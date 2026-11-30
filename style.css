@@ -571,3 +571,8 @@ body.project-page {
   .project-page .project-hero { padding-top: 4rem; padding-bottom: 2.8rem; }
   .project-page h2 { margin-top: 2.4rem; }
 }
+.project-page .cite-box { margin: 3rem 0 0; padding: 1.4rem 1.6rem; background: #fff; border-radius: 14px; box-shadow: var(--pp-shadow); border-top: 4px solid var(--pp-teal); }
+.project-page .cite-box h2 { margin: 0 0 .8rem; padding: 0; border: 0; font-size: 1.3rem; }
+.project-page .cite-text { font-family: "Source Serif 4", Georgia, serif; font-size: 1.02rem; color: var(--pp-ink); margin: 0 0 1rem; overflow-wrap: anywhere; }
+.project-page .cite-copy { border: 0; border-radius: 999px; background: var(--pp-ink); color: #fff; font: 600 .85rem/1 "Inter", system-ui, sans-serif; padding: .7rem 1.1rem; cursor: pointer; }
+.project-page .cite-copy:hover { background: var(--pp-teal); }
