@@ -449,3 +449,125 @@ img.zoomable { cursor: zoom-in; }
 .lightbox-close { position: absolute; top: 12px; right: 16px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255,255,255,.15); color: #fff; font-size: 28px; cursor: pointer; }
 body.no-scroll { overflow: hidden; }
 .project-toc ol { -webkit-mask-image: linear-gradient(90deg, #000 92%, transparent); mask-image: linear-gradient(90deg, #000 92%, transparent); }
+
+/* ===== Design des fiches projets ===== */
+body.project-page {
+  --pp-ink: #12303d;
+  --pp-text: #33444c;
+  --pp-muted: #64757d;
+  --pp-teal: #087e8b;
+  --pp-teal-dark: #0b4f5c;
+  --pp-navy: #0b2e3b;
+  --pp-bg: #f5f8f9;
+  --pp-soft: #eaf3f4;
+  --pp-line: #dde7ea;
+  --pp-shadow: 0 1px 2px rgba(18, 48, 61, .05), 0 6px 20px rgba(18, 48, 61, .06);
+  background: var(--pp-bg);
+  color: var(--pp-text);
+  font: 16px/1.72 "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  overflow-x: clip;
+}
+.project-page main { max-width: 1080px; padding-top: 0; }
+.project-page h1, .project-page h2, .project-page h3 { font-family: "Source Serif 4", Georgia, "Times New Roman", serif; color: var(--pp-ink); letter-spacing: -.01em; }
+.project-page h2 { font-size: clamp(1.5rem, 2.6vw, 1.85rem); margin: 3.2rem 0 1rem; padding: 0 0 0 .9rem; border: 0; border-left: 4px solid var(--pp-teal); line-height: 1.25; }
+.project-page h3 { font-size: 1.2rem; margin: 1.8rem 0 .6rem; }
+.project-page a { color: var(--pp-teal-dark); text-decoration-color: rgba(8, 126, 139, .35); }
+.project-page a:hover { color: var(--pp-teal); text-decoration-color: currentColor; }
+
+/* Bandeau de contexte et retour */
+.project-page .portfolio-context { margin: 0; border: 0; border-radius: 0; background: var(--pp-navy); color: #c9dde2; font-size: .86rem; padding: .55rem max(1rem, calc((100vw - 1080px) / 2 + 2.5rem)); }
+.project-page .portfolio-context strong { color: #fff; }
+.project-page .page-back { position: relative; z-index: 2; margin: 0; padding: 1.1rem 0 0; }
+.project-page .page-back a { color: #d8eef1; text-decoration: none; font-size: .9rem; font-weight: 500; }
+.project-page .page-back a::before { content: "← "; }
+.project-page .page-back a:hover { color: #fff; }
+
+/* En-tête pleine largeur */
+.project-page .project-hero {
+  position: relative;
+  margin: -3.2rem calc(50% - 50vw) 0;
+  padding: 4.6rem max(1rem, calc((100vw - 1080px) / 2 + 2.5rem)) 3.4rem;
+  border: 0;
+  border-radius: 0;
+  color: #fff;
+  background:
+    radial-gradient(circle at 1px 1px, rgba(255, 255, 255, .09) 1px, transparent 0) 0 0 / 22px 22px,
+    radial-gradient(ellipse at 85% 0%, rgba(42, 178, 190, .45), transparent 55%),
+    linear-gradient(135deg, var(--pp-navy) 0%, #0c4757 55%, var(--pp-teal) 100%);
+}
+.project-page .project-hero .eyebrow { display: inline-block; color: #bfeaee; background: rgba(255, 255, 255, .1); border: 1px solid rgba(255, 255, 255, .18); border-radius: 999px; padding: .3rem .8rem; font-size: .72rem; }
+.project-page .project-hero h1 { color: #fff; font-size: clamp(2.1rem, 4.6vw, 3.3rem); line-height: 1.1; max-width: 900px; margin: 1rem 0 1rem; }
+.project-page .project-hero p { color: #d3e6ea; font-size: 1.08rem; max-width: 780px; }
+.project-page .project-hero .study-badge { margin-top: .6rem; border: 0; border-radius: 999px; background: #fff; color: var(--pp-teal-dark); padding: .4rem .9rem; font: 600 .75rem/1.3 "Inter", system-ui, sans-serif; }
+
+/* En bref : carte flottante sur le bandeau */
+.project-page .project-brief { position: relative; margin: -1.6rem 0 0; border: 0; border-radius: 14px; overflow: hidden; box-shadow: 0 10px 30px rgba(11, 46, 59, .14); }
+.project-page .project-brief div { border-color: var(--pp-line); padding: 1.1rem 1.2rem; }
+.project-page .project-brief dt { color: var(--pp-teal); }
+.project-page .project-brief dd { color: var(--pp-ink); font-size: .92rem; }
+
+/* Sommaire collant */
+.project-page .project-toc { margin: 1.6rem calc(50% - 50vw) 0; padding: 0 max(1rem, calc((100vw - 1080px) / 2 + 2.5rem)); background: rgba(245, 248, 249, .92); border-bottom: 1px solid var(--pp-line); }
+.project-page .project-toc a { color: var(--pp-muted); font-weight: 500; }
+.project-page .project-toc a.active { background: var(--pp-ink); color: #fff; }
+
+/* Indicateurs */
+.project-page .metrics { gap: 1.1rem; margin: 2rem 0; }
+.project-page .metric { border: 0; border-radius: 14px; background: #fff; box-shadow: var(--pp-shadow); padding: 1.3rem 1.4rem; position: relative; overflow: hidden; }
+.project-page .metric::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 4px; background: linear-gradient(var(--pp-teal), #39b5c0); }
+.project-page .metric strong { font-family: "Source Serif 4", Georgia, serif; color: var(--pp-ink); font-size: 2.1rem; }
+.project-page .metric span { color: var(--pp-muted); }
+
+/* Cartes, figures et photos */
+.project-page .method-card, .project-page .figure-card, .project-page .skill-block { border: 0; border-radius: 14px; background: #fff; box-shadow: var(--pp-shadow); padding: 1.3rem 1.4rem; }
+.project-page .method-card h3 { color: var(--pp-teal-dark); margin-top: 0; }
+.project-page .figure-card { margin: 1.6rem 0; }
+.project-page .figure-card img { border-radius: 8px; }
+.project-page .figure-meta { border-top: 1px solid var(--pp-line); color: var(--pp-muted); font-size: .88rem; }
+.project-page .photo-steps { gap: 1.1rem; }
+.project-page .photo-steps .gallery-card { border: 0; border-radius: 14px; overflow: hidden; padding: 0; background: #fff; box-shadow: var(--pp-shadow); transition: transform .2s, box-shadow .2s; }
+.project-page .photo-steps .gallery-card:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(18, 48, 61, .14); }
+.project-page .photo-steps .gallery-card figcaption { padding: .9rem 1.1rem 1.1rem; font-size: .86rem; color: var(--pp-text); }
+.project-page .photo-steps .gallery-card small { color: var(--pp-muted); }
+
+/* Encadrés */
+.project-page .note, .project-page .notice, .project-page .caution, .project-page .status-note {
+  border: 0; border-left: 4px solid var(--pp-teal); border-radius: 0 12px 12px 0; background: var(--pp-soft); color: var(--pp-ink); padding: 1rem 1.2rem;
+}
+
+/* Tableaux */
+.project-page .data-table { border: 0; border-radius: 12px; background: #fff; box-shadow: var(--pp-shadow); margin: 1.2rem 0; }
+.project-page table { font-size: .9rem; margin: 0; background: transparent; }
+.project-page td, .project-page th { border: 0; border-bottom: 1px solid var(--pp-line); padding: .7rem .9rem; }
+.project-page th { background: var(--pp-ink); color: #fff; font-weight: 600; font-size: .82rem; letter-spacing: .02em; }
+.project-page .data-table thead th { background: var(--pp-ink); }
+.project-page tbody tr:nth-child(even) td { background: #f7fafb; }
+.project-page tbody tr:hover td { background: var(--pp-soft); }
+
+/* Sections repliables */
+.project-page details { background: #fff; border-radius: 12px; box-shadow: var(--pp-shadow); margin: .9rem 0; overflow: hidden; }
+.project-page details > summary { list-style: none; cursor: pointer; padding: .95rem 1.2rem; font-weight: 600; color: var(--pp-ink); display: flex; align-items: center; gap: .7rem; }
+.project-page details > summary::-webkit-details-marker { display: none; }
+.project-page details > summary::before { content: ""; width: .5rem; height: .5rem; border-right: 2px solid var(--pp-teal); border-bottom: 2px solid var(--pp-teal); transform: rotate(-45deg); transition: transform .2s; flex: none; }
+.project-page details[open] > summary::before { transform: rotate(45deg); }
+.project-page details[open] > summary { border-bottom: 1px solid var(--pp-line); }
+.project-page details > :not(summary) { margin-left: 1rem; margin-right: 1rem; }
+.project-page details .data-table { box-shadow: none; }
+
+/* Code */
+.project-page pre { background: #0f2530; color: #d8e6ea; border: 0; border-radius: 12px; padding: 1.1rem 1.2rem; font-size: .82rem; line-height: 1.6; }
+.project-page pre code { background: none; color: inherit; padding: 0; }
+.project-page :not(pre) > code { background: var(--pp-soft); color: var(--pp-teal-dark); border-radius: 5px; padding: .1rem .35rem; font-size: .88em; }
+
+/* Listes, références et navigation */
+.project-page main li::marker { color: var(--pp-teal); }
+.project-page .project-pager a { border: 0; border-radius: 14px; box-shadow: var(--pp-shadow); transition: transform .2s; }
+.project-page .project-pager a:hover { transform: translateY(-2px); }
+.project-page .site-footer { background: var(--pp-navy); color: #a9c3ca; border: 0; padding: 1.4rem clamp(1rem, 4vw, 2.5rem); }
+.project-page .site-footer a { color: #fff; }
+.project-page .back-to-top { background: var(--pp-ink); color: #fff; border: 0; }
+.project-page .reading-progress { background: linear-gradient(90deg, #39b5c0, var(--pp-teal)); }
+@media (max-width: 680px) {
+  .project-page .project-hero { padding-top: 4rem; padding-bottom: 2.8rem; }
+  .project-page h2 { margin-top: 2.4rem; }
+}
