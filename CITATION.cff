@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Si vous utilisez ce travail, merci de le citer comme suit."
+title: "Portfolio scientifique : microbiologie clinique, bio-informatique et santé publique"
+type: software
+authors:
+  - family-names: Singbo
+    given-names: "Akonassou Sèdjro Tchédrac"
+    affiliation: "CHU de la Mère et de l'Enfant-Lagune (CHU-MEL), Cotonou, Bénin"
+repository-code: "https://github.com/akonassousedjrotchedracs-commits/portfolio-singbo-scientifique"
+url: "https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/"
+keywords:
+  - microbiologie clinique
+  - antibiogramme
+  - résistance aux antimicrobiens
+  - bio-informatique
+  - santé publique
+  - Bénin
+license: CC-BY-4.0
+date-released: "2026-11-30"
