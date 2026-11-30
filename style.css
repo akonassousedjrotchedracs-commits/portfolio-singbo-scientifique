@@ -730,3 +730,6 @@ body.profile-page .software-list span { border: 0; border-radius: 999px; backgro
 .st.done { background: #e2f4ea; color: #1f7a4a; }
 .st.doing { background: #fdf1d8; color: #9a6400; }
 .st.next { background: #e8eef1; color: #4b5d65; }
+.why-box { margin: .8rem 0 .4rem; padding: .85rem 1rem; border-radius: 12px; background: linear-gradient(135deg, #eaf6f7, #f4fafa); border-left: 4px solid #087e8b; }
+.why-box strong { display: block; font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: #087e8b; margin-bottom: .3rem; }
+.why-box p { margin: 0; font-size: .9rem; line-height: 1.55; color: #12303d; }
