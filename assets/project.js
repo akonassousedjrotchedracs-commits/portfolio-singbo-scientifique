@@ -75,6 +75,16 @@
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
+  // Copie de la référence bibliographique.
+  document.querySelectorAll(".cite-copy").forEach(function (button) {
+    button.addEventListener("click", function () {
+      var text = button.getAttribute("data-cite");
+      function done() { button.textContent = "Référence copiée ✓"; setTimeout(function () { button.textContent = "Copier la référence"; }, 2500); }
+      if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, function () { window.prompt("Copiez la référence :", text); });
+      else window.prompt("Copiez la référence :", text);
+    });
+  });
+
   // Agrandissement des figures et photographies.
   var overlay = document.createElement("div");
   overlay.className = "lightbox";
