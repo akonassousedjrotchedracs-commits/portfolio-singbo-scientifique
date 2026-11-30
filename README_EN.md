@@ -1,33 +1,48 @@
-# Scientific Portfolio — AKONASSOU SÈDJRO TCHÉDRAC SINGBO
+# Akonassou Sèdjro Tchédrac Singbo · Scientific portfolio
 
-**Medical biotechnologist · hospital laboratory · biomedical data analysis** · Cotonou, Benin
+**🌐 Website: [akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique](https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/)**
 
-I hold a Professional Bachelor's degree (Licence professionnelle) in Medical Biotechnology (ENSBBA–UNSTIM, 2024) and have worked since August 2026 as a Health Action Inspector in Biomedical Analysis (IAS/ABM) in the Laboratory Department of the Mother and Child University Hospital–Lagune (CHU-MEL), Cotonou. This portfolio brings together my bachelor's thesis and reproducible technical projects in microbiology, antimicrobial resistance and biomedical data.
+Biomedical analyst (Health Action Inspector, IAS/ABM) in the laboratory of the Mother and Child University Hospital (CHU-MEL), Cotonou, Benin. In silico research in bacterial genomics with a team at INRS (Québec, Canada). Professional bachelor’s degree in Medical Biotechnology (ENSBBA–UNSTIM, 2024).
 
-## Portfolio
+## Projects
 
-1. [Antimicrobial resistance](project_01_antimicrobial_resistance/README_EN.md)
-2. [Bacterial sequence quality control](project_02_bacterial_sequence/README_EN.md)
-3. [SQL modelling and ETL](project_03_sql_advanced/README_EN.md)
-4. [Biomedical statistical analysis](project_04_advanced_biomedical_analysis/README_EN.md)
-5. [Thesis: inflammatory biomarkers in prostatic dysfunction](project_05_memoire_soutenance_prostate/README_EN.md)
-6. [Public health in Benin using public data](project_06_sante_publique/README.md)
-7. **In progress** — Remote (in silico) research collaboration in bacterial genomics with a research team at INRS (Québec), since November 2026. Details will be shared with the team's agreement.
+### Research and real data
 
-## Research and additional skills
+| | Project | Summary |
+|---|---|---|
+| 07 | Bacterial genomics research collaboration (INRS, ongoing) | Phylogenetics, genome curation and structural modelling; unpublished results are not detailed here. |
+| 05 | [Bachelor’s thesis: inflammation and prostate dysfunction](project_05_memoire_soutenance_prostate/README_EN.md) | 81 patients, PSA, CRP and complete blood count; grade 17.67/20. |
+| 06 | [Public health in Benin, 2000–2024](project_06_sante_publique/README.md) | Malaria, child mortality and vaccination from WHO, UNICEF and World Bank data (French). |
 
-My bachelor's thesis, defended on 23 July 2024 and graded 17.67/20, evaluates inflammation in prostatic dysfunction in 81 patients at CHUD Ouémé-Plateau (total PSA, CRP, complete blood count; retrospective and prospective components). Only aggregate results are presented: individual patient data remain confidential. Projects 01 to 04 use standard-library Python, SQL/SQLite, data-quality checks, confidence intervals and automated tests; the Power BI specification is a dashboard design plan.
+### Technical demonstrations (synthetic data)
 
-Demonstration datasets in the portfolio projects are labelled synthetic. Professional experience is distinguished from portfolio work; projects in this repository are not represented as tools deployed at a hospital.
+| | Project | Summary |
+|---|---|---|
+| 01 | [Clinical microbiology and susceptibility testing](project_01_antimicrobial_resistance/README_EN.md) | Traceable chain from S/I/R results to resistance proportions. |
+| 02 | [Sequence quality control](project_02_bacterial_sequence/README_EN.md) | FASTA/FASTQ: GC content, ambiguous bases, Phred scores. |
+| 03 | [SQL and ETL pipeline](project_03_sql_advanced/README_EN.md) | SQLite loading, anomaly log, traceability. |
+| 04 | [Proportions and Wilson intervals](project_04_advanced_biomedical_analysis/README_EN.md) | Uncertainty around a resistance proportion. |
 
-## Documentation
+Projects 01–04 use synthetic data only: they do not represent patients or CHU-MEL activity. The thesis is presented as aggregated results only.
 
-- [Scientific profile](profile/PROFILE_EN.md)
-- [Methods and results](METHODOLOGY_AND_RESULTS_EN.md)
-- [References](REFERENCES.md)
+## Reproduce
 
-**Professional contact:** [akonassousedjrotchedracs@gmail.com](mailto:akonassousedjrotchedracs@gmail.com)
+```bash
+pip install matplotlib numpy
+python tools/make_figures.py                         # figures for projects 01-05
+python project_06_sante_publique/scripts/analyse.py  # project 06
+python -m unittest discover tests                    # automated tests
+```
 
-Reproduction scripts, synthetic data and outputs are included in the project folders; automated tests are in `tests/`.
+## Repository layout
 
-[Version française](README.md)
+- `project_0*/`: one folder per project (web page, scripts, data, results).
+- `docs/`: detailed methodology, public-data workflow and references.
+- `tools/`: figure generation. `tests/`: automated tests.
+- Openly licensed laboratory photographs: credits in each `photos/CREDITS.md`.
+
+## Cite and reuse
+
+See [`CITATION.cff`](CITATION.cff) and [`LICENSE`](LICENSE).
+
+**Contact:** [akonassousedjrotchedracs@gmail.com](mailto:akonassousedjrotchedracs@gmail.com) · [Version française](README.md)
