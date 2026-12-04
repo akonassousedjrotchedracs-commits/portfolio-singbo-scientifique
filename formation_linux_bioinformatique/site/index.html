@@ -152,6 +152,18 @@
   .sayline .say-ic{font-size:1em;margin-right:.1em}
   .sayline .say-slow{margin-left:auto;font-size:1.05em;opacity:.7}
   .say.busy,.sayline.busy{opacity:.55}
+
+  /* ===== Lecteur d'écoute longue (podcast) ===== */
+  .pc-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;position:sticky;top:env(safe-area-inset-top,0px);
+    background:var(--bg);padding:.6rem 0;z-index:4;border-bottom:1px solid var(--line);margin-bottom:.8rem}
+  .pc-status{font-size:.8rem;color:var(--muted)}
+  .pc-tr{display:flex;flex-direction:column;gap:.1rem;margin:.4rem 0}
+  .pc-line{padding:.45rem .65rem;border-radius:8px;cursor:pointer;line-height:1.55}
+  .pc-line:hover{background:var(--accent-soft)}
+  .pc-line.pc-active{background:var(--accent-soft);border-left:3px solid var(--accent);font-weight:500}
+  .pc-sp{font-weight:700;color:var(--accent)}
+  .pc-vocab{padding-left:1.2rem}
+  .pc-vocab li{margin:.4rem 0}
 </style>
 
 <div class="app" id="app">
@@ -232,7 +244,104 @@
     ]}
   ]};
 
+  // ===== Écoute longue : épisodes (lecture continue, type podcast) =====
+  var PODCAST_GROUP = {group:"🎙️ Écoute longue (type podcast)", modules:[
+    {id:"pc_amr", title:"Ép. 1 · Antibiotic resistance (dialogue, C1)", podcast:true, ep:{
+      intro:"<p><strong>Niveau C1 · dialogue animateur / microbiologiste · ~4 min.</strong> Clique sur <b>▶️ Écouter l'épisode</b> : tout se lit en continu et la ligne en cours est surlignée. <b>Méthode :</b> 1<sup>re</sup> écoute sans lire, 2<sup>e</sup> en suivant la transcription, 3<sup>e</sup> en <em>shadowing</em> (tu parles par-dessus). Clique une ligne pour la rejouer seule.</p><p class=\"at-priv\">🔈 Voix de synthèse (claude.ai). Pour de vraies voix humaines, va voir « Ressources d'écoute réelles ».</p>",
+      lines:[
+        {sp:"Host",voice:"rounded",text:"Welcome back to the show. Today we're tackling one of the most pressing challenges in modern medicine: antimicrobial resistance. I'm joined by a microbiologist who studies it."},
+        {sp:"Expert",voice:"buttery",text:"Thanks for having me. It's a topic I could talk about for hours."},
+        {sp:"Host",voice:"rounded",text:"Let's start simple. When we say a bacterium is resistant, what do we actually mean?"},
+        {sp:"Expert",voice:"buttery",text:"Essentially, it means the bacterium can survive a drug that used to kill it. Through mutation and the exchange of genetic material, the populations that withstand the antibiotic come to dominate."},
+        {sp:"Host",voice:"rounded",text:"So we're watching evolution unfold in real time."},
+        {sp:"Expert",voice:"buttery",text:"Precisely. Every time we use an antibiotic, we apply selective pressure. The susceptible cells die off, and the resistant ones are left to multiply. It's natural selection, accelerated by our own behaviour."},
+        {sp:"Host",voice:"rounded",text:"And that's where misuse comes in, I assume."},
+        {sp:"Expert",voice:"buttery",text:"Exactly. Taking antibiotics for viral infections, not finishing a course, or using them heavily in agriculture — all of these give resistance a foothold."},
+        {sp:"Host",voice:"rounded",text:"Let's talk about the genomics, because that's your area. How do you track resistance in the lab?"},
+        {sp:"Expert",voice:"buttery",text:"We sequence the genome of the organism and then search for known resistance genes. Databases like CARD catalogue these markers, so we can flag them computationally rather than relying solely on culture."},
+        {sp:"Host",voice:"rounded",text:"Is it as simple as finding a gene and declaring the bug resistant?"},
+        {sp:"Expert",voice:"buttery",text:"Not quite. Carrying a gene doesn't guarantee it's expressed, and resistance can be multifactorial. That's why we're careful to say the data suggest resistance rather than prove it."},
+        {sp:"Host",voice:"rounded",text:"A nice bit of scientific caution there."},
+        {sp:"Expert",voice:"buttery",text:"It's essential. Overstating our findings would be irresponsible."},
+        {sp:"Host",voice:"rounded",text:"Before we wrap up, give our listeners one reason for hope."},
+        {sp:"Expert",voice:"buttery",text:"Surveillance has never been better. With rapid sequencing, we can detect outbreaks earlier and tailor treatment more precisely than ever before. Knowledge is our best defence."},
+        {sp:"Host",voice:"rounded",text:"On that optimistic note, thank you for joining us."},
+        {sp:"Expert",voice:"buttery",text:"My pleasure."}
+      ],
+      vocab:[
+        {w:"pressing",d:"urgent, pressant (adj.)",ex:"This is a pressing issue."},
+        {w:"to withstand",d:"résister à, supporter",ex:"Materials that withstand high heat."},
+        {w:"to die off (phrasal)",d:"disparaître peu à peu (population)",ex:"The weaker cells die off."},
+        {w:"a foothold",d:"un point d'ancrage, une prise",ex:"The disease gained a foothold."},
+        {w:"to flag",d:"signaler, repérer",ex:"The software flags errors automatically."},
+        {w:"multifactorial",d:"multifactoriel",ex:"The cause is multifactorial."},
+        {w:"to overstate",d:"exagérer, surévaluer",ex:"Don't overstate your results."},
+        {w:"to tailor",d:"adapter sur mesure",ex:"We tailor the treatment to each patient."},
+        {w:"on that note",d:"sur ces mots (transition pour conclure)",ex:"On that note, let's finish."}
+      ],
+      q:["Pourquoi l'experte dit-elle « suggest » et non « prove » ?","Cite deux comportements qui accélèrent la résistance.","À quoi sert la base CARD ?"]
+    }},
+    {id:"pc_talk", title:"Ép. 2 · Presenting your research (monologue, C1)", podcast:true, ep:{
+      intro:"<p><strong>Niveau C1 · monologue (conseils) · ~3 min.</strong> Un essai parlé, soutenu, sur l'art de présenter sa recherche en anglais. Écoute plusieurs fois, puis réutilise les tournures à l'oral.</p><p class=\"at-priv\">🔈 Voix de synthèse (claude.ai).</p>",
+      lines:[
+        {sp:"",voice:"glassy",text:"If you want to speak English at a high level, there is no substitute for immersion, but let me share a few hard-won lessons about presenting your research to an international audience."},
+        {sp:"",voice:"glassy",text:"First, resist the temptation to read your slides word for word. Your audience can read; what they need from you is emphasis, structure, and the occasional pause that lets an idea sink in."},
+        {sp:"",voice:"glassy",text:"Second, signpost relentlessly. Phrases like let me turn to, this brings me to my main point, and to put it another way act as handrails, guiding your listeners through the argument."},
+        {sp:"",voice:"glassy",text:"Third, embrace hedging. In English academic culture, bold claims without qualification sound naive. We say the data suggest, this may indicate, or it seems plausible that. Caution is a mark of sophistication, not weakness."},
+        {sp:"",voice:"glassy",text:"Fourth, prepare for questions you cannot answer. A graceful that is an excellent question; I don't have the data to answer it definitively, but my intuition is will serve you far better than a confident guess."},
+        {sp:"",voice:"glassy",text:"Finally, rehearse out loud, not in your head. Record yourself, listen back, and be ruthless. The gap between what you think you said and what you actually said is where fluency is won."},
+        {sp:"",voice:"glassy",text:"Do this consistently, and within a few months you will not merely survive a conference in English — you will command the room."}
+      ],
+      vocab:[
+        {w:"hard-won",d:"durement acquis",ex:"Hard-won experience."},
+        {w:"word for word",d:"mot à mot",ex:"Don't read it word for word."},
+        {w:"to sink in",d:"être assimilé, faire son effet",ex:"Give the idea time to sink in."},
+        {w:"to signpost",d:"baliser, annoncer la structure",ex:"Good speakers signpost their talk."},
+        {w:"relentlessly",d:"sans relâche",ex:"She works relentlessly."},
+        {w:"hedging",d:"la prudence, la nuance (ne pas affirmer trop fort)",ex:"Academic English relies on hedging."},
+        {w:"qualification",d:"nuance, réserve (ici : pas « diplôme »)",ex:"A claim without qualification."},
+        {w:"ruthless",d:"impitoyable (ici : avec soi-même)",ex:"Be ruthless when you edit."},
+        {w:"to command the room",d:"capter/dominer l'auditoire",ex:"A speaker who commands the room."}
+      ],
+      q:["Pourquoi le hedging est-il valorisé dans la culture académique anglaise ?","Que faut-il faire au lieu de lire ses diapos ?","Comment répondre élégamment à une question dont on n'a pas la réponse ?"]
+    }},
+    {id:"pc_chat", title:"Ép. 3 · Real conversation & idioms (dialogue, C1/C2)", podcast:true, ep:{
+      intro:"<p><strong>Niveau C1/C2 · conversation entre amis · ~3 min.</strong> De l'anglais <b>réel</b> : expressions idiomatiques et registre familier (ce que les natifs disent vraiment). Les notes expliquent le <b>sens, le registre et quand les employer</b>.</p><p class=\"at-priv\">🔈 Voix de synthèse (claude.ai).</p>",
+      lines:[
+        {sp:"Amy",voice:"airy",text:"Hey, long time no see! How have you been?"},
+        {sp:"Ben",voice:"buttery",text:"Honestly? Snowed under. Work has been absolutely full-on lately."},
+        {sp:"Amy",voice:"airy",text:"Tell me about it. I've been burning the candle at both ends myself."},
+        {sp:"Ben",voice:"buttery",text:"Are you still working on that start-up idea, or did you put it on the back burner?"},
+        {sp:"Amy",voice:"airy",text:"Funny you should ask. I nearly threw in the towel last month, but then things started to look up."},
+        {sp:"Ben",voice:"buttery",text:"Good for you. I always said you'd land on your feet."},
+        {sp:"Amy",voice:"airy",text:"We'll see. It's still early days. I don't want to count my chickens."},
+        {sp:"Ben",voice:"buttery",text:"Fair enough. So, are you free this weekend, or shall we play it by ear?"},
+        {sp:"Amy",voice:"airy",text:"Let's play it by ear. I'll give you a shout if I'm around."},
+        {sp:"Ben",voice:"buttery",text:"Sounds good. Right, I'd better get going — I'm swamped. Let's catch up properly soon."},
+        {sp:"Amy",voice:"airy",text:"Definitely. Take care!"}
+      ],
+      vocab:[
+        {w:"long time no see",d:"ça fait longtemps ! (salutation, informel)",ex:"Long time no see!"},
+        {w:"snowed under / swamped",d:"débordé (travail) — informel, très courant",ex:"I'm completely swamped this week."},
+        {w:"full-on",d:"intense, à fond (informel, GB)",ex:"It's been a full-on month."},
+        {w:"tell me about it",d:"à qui le dis-tu ! (= je vis la même chose ; PAS une vraie demande d'info)",ex:"Tell me about it, I'm exhausted too."},
+        {w:"to burn the candle at both ends",d:"se surmener, brûler la chandelle par les deux bouts",ex:"Stop burning the candle at both ends."},
+        {w:"to put sth on the back burner",d:"mettre en veilleuse, remettre à plus tard",ex:"We put the project on the back burner."},
+        {w:"to throw in the towel",d:"jeter l'éponge, abandonner",ex:"Don't throw in the towel yet."},
+        {w:"to look up",d:"s'améliorer (situation)",ex:"Things are finally looking up."},
+        {w:"to land on your feet",d:"retomber sur ses pieds",ex:"He always lands on his feet."},
+        {w:"it's early days",d:"c'est encore tôt (pour juger)",ex:"It's early days, we'll see."},
+        {w:"to count your chickens (before they hatch)",d:"vendre la peau de l'ours avant de l'avoir tué",ex:"Don't count your chickens."},
+        {w:"to play it by ear",d:"improviser, voir sur le moment",ex:"Let's play it by ear."},
+        {w:"to give someone a shout",d:"faire signe à qqn (informel)",ex:"Give me a shout when you're free."}
+      ],
+      q:["Que veut dire « play it by ear » ?","« Tell me about it » est-il une vraie demande d'information ?","Repère trois expressions de registre familier."]
+    }},
+    {id:"pc_res", title:"Ressources d'écoute réelles (vraies voix, liens)", md:"# Écoute réelle : podcasts, chaînes et outils (vraies voix humaines)\n\n> Les épisodes ci-dessus sont lus par une voix de synthèse pour t'entraîner. Pour l'**immersion avec de vraies voix**, écoute ces ressources authentiques, tous les jours. Ouvre-les dans ton navigateur ou ton appli de podcast.\n\n## Pour progresser vite (avec transcription)\n\n- **BBC 6 Minute English** — épisodes de 6 min, transcription fournie, idéal B1→B2. <https://www.bbc.co.uk/learningenglish/english/features/6-minute-english>\n- **The English We Speak (BBC)** — expressions et idiomes expliqués, 3 min. <https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak>\n- **Luke's English Podcast** — long, naturel, britannique, B2→C1. <https://teacherluke.co.uk/>\n- **All Ears English** — anglais américain du quotidien, B1→B2. <https://www.allearsenglish.com/episodes/>\n\n## Haut niveau (C1–C2, vraies voix natives)\n\n- **TED Talks / TED-Ed** — exposés, sous-titres + transcription. <https://www.ted.com/talks>\n- **BBC Radio 4 — In Our Time** — discussions d'experts très soutenues (histoire, science, idées). <https://www.bbc.co.uk/programmes/b006qykl>\n- **The Economist — podcasts** — actualité et analyse, anglais dense. <https://www.economist.com/podcasts>\n\n## Science (ton domaine : tu travailles l'anglais ET la bio)\n\n- **Nature Podcast** — l'actualité de la recherche. <https://www.nature.com/nature/articles?type=nature-podcast>\n- **This Week in Microbiology (TWiM)** — microbiologie, discussions longues. <https://www.microbe.tv/twim/>\n- **Conférences YouTube** de ton domaine (microbiologie, génomique) : écoute une conférence entière, note le vocabulaire technique prononcé.\n\n## Outils pour écouter « intelligemment »\n\n- **Language Reactor** (extension navigateur) — doubles sous-titres + dictionnaire sur **Netflix** et **YouTube**. <https://www.languagereactor.com/>\n- **YouTube** — règle la vitesse à **0,75×** pour ralentir sans déformer la voix ; active les sous-titres anglais.\n- **LingQ** — lire + écouter en important des textes/podcasts. <https://www.lingq.com/>\n\n## Méthode d'écoute (rappel — voir aussi D07)\n\n1. **1re écoute** sans rien lire : capte l'idée générale.\n2. **2e écoute** avec la transcription/sous-titres anglais : fais le lien son ↔ mot.\n3. **3e écoute** sans sous-titres : maintenant tu entends tout.\n4. **Shadowing** : répète par-dessus pour l'accent et le rythme.\n5. **30 min par jour**, tous les jours : l'oreille se fait par l'exposition **régulière**.\n"}
+  ]};
+
   var DATA = window.FORMATION || [];
+  DATA.push(PODCAST_GROUP);
   DATA.push(ATELIER_GROUP);
   var flat = [];
   DATA.forEach(function(g){ g.modules.forEach(function(m){ m.group=g.group; flat.push(m); }); });
@@ -402,6 +511,92 @@
     });
   }
 
+  // ===== Lecteur d'écoute longue (lecture continue, type podcast) =====
+  function renderPodcast(m){
+    content.innerHTML='';
+    content.appendChild(el('h1',null,m.title));
+    var ep=m.ep;
+    var intro=el('div','at-intro'); intro.innerHTML=ep.intro; content.appendChild(intro);
+
+    var curRate=1, rates=[1,0.85,1.15], ri=0;
+    var bar=el('div','pc-bar');
+    var play=el('button','at-btn','▶️ Écouter l\'épisode');
+    var rateBtn=el('button','at-btn at-ghost','1×');
+    var status=el('span','pc-status','');
+    bar.appendChild(play); bar.appendChild(rateBtn); bar.appendChild(status);
+    content.appendChild(bar);
+
+    content.appendChild(el('h2',null,'Transcription'));
+    var tr=el('div','pc-tr'); var lineEls=[];
+    ep.lines.forEach(function(ln){
+      var d=el('div','pc-line');
+      if(ln.sp){ var sp=el('span','pc-sp',ln.sp+' : '); d.appendChild(sp); }
+      d.appendChild(document.createTextNode(ln.text));
+      d.addEventListener('click',function(){ speak(ln.text,curRate,d); });
+      tr.appendChild(d); lineEls.push(d);
+    });
+    content.appendChild(tr);
+
+    if(ep.vocab&&ep.vocab.length){
+      content.appendChild(el('h2',null,'Vocabulaire & expressions (niveau avancé)'));
+      var ul=el('ul','pc-vocab');
+      ep.vocab.forEach(function(v){
+        var li=document.createElement('li');
+        li.innerHTML='<b>'+esc(v.w)+'</b> — '+esc(v.d)+(v.ex?' · <span class="say">'+esc(v.ex)+'</span>':'');
+        ul.appendChild(li);
+      });
+      content.appendChild(ul);
+    }
+    if(ep.q&&ep.q.length){
+      content.appendChild(el('h2',null,'Compréhension'));
+      ep.q.forEach(function(q){ content.appendChild(el('p',null,'• '+q)); });
+    }
+    enhanceAudio(content);
+
+    var playing=false, paused=false;
+    function clearHi(){ lineEls.forEach(function(e){e.classList.remove('pc-active');}); }
+    function hi(i){ clearHi(); if(lineEls[i]){ lineEls[i].classList.add('pc-active'); try{lineEls[i].scrollIntoView({block:'center',behavior:'smooth'});}catch(e){} } }
+    function reset(){ playing=false; paused=false; play.textContent='▶️ Écouter l\'épisode'; status.textContent=''; clearHi(); _atStop=null; }
+    rateBtn.onclick=function(){ ri=(ri+1)%rates.length; curRate=rates[ri]; rateBtn.textContent=curRate+'×'; try{ if(playing&&TTS&&TTS.setRate)TTS.setRate(curRate); }catch(e){} };
+    play.onclick=function(){
+      if(!playing){ startPlay(); return; }
+      if(TTS){ if(!paused){ try{TTS.pause&&TTS.pause();}catch(e){} paused=true; play.textContent='▶️ Reprendre'; status.textContent='En pause'; }
+               else { try{TTS.resume&&TTS.resume();}catch(e){} paused=false; play.textContent='⏸ Pause'; status.textContent='Lecture…'; } }
+      else { stopAll(); reset(); }
+    };
+    function startPlay(){
+      stopAll(); playing=true; paused=false; play.textContent='⏸ Pause'; status.textContent='Lecture…';
+      if(TTS){
+        var idx=-1;
+        var offL=TTS.onLine?TTS.onLine(function(){ idx++; hi(idx); }):null;
+        var offS=TTS.onState?TTS.onState(function(e){
+          if(e.state==='idle'){ cleanup(); reset(); }
+          else if(e.state==='paused'){ status.textContent='En pause'; }
+          else if(e.state==='speaking'){ status.textContent='Lecture…'; }
+        }):null;
+        function cleanup(){ try{offL&&offL();offS&&offS();}catch(e){} }
+        _atStop=function(){ try{TTS.stop();}catch(e){} cleanup(); };
+        var lines=ep.lines.map(function(ln){ return {text:ln.text, voice:ln.voice||'buttery', language:'en', rate:curRate}; });
+        try{ TTS.speak(lines).catch(function(){ cleanup(); reset(); nativePlay(); }); }
+        catch(e){ cleanup(); reset(); nativePlay(); }
+      } else { nativePlay(); }
+    }
+    function nativePlay(){
+      if(!window.speechSynthesis){ status.textContent='Audio indisponible dans ce navigateur.'; reset(); return; }
+      playing=true; paused=false; play.textContent='⏹ Arrêter'; status.textContent='Lecture (voix du navigateur)…';
+      var i=0;
+      _atStop=function(){ try{speechSynthesis.cancel();}catch(e){} };
+      (function next(){
+        if(i>=ep.lines.length){ reset(); return; }
+        hi(i);
+        var u=new SpeechSynthesisUtterance(ep.lines[i].text); u.lang='en-GB'; u.rate=curRate;
+        try{ var vs=speechSynthesis.getVoices()||[]; var v=vs.filter(function(x){return /^en/i.test(x.lang);})[0]; if(v)u.voice=v; }catch(e){}
+        u.onend=function(){ i++; next(); };
+        speechSynthesis.speak(u);
+      })();
+    }
+  }
+
   marked.setOptions({gfm:true, breaks:false});
 
   var nav=document.getElementById('nav'), content=document.getElementById('content'),
@@ -430,6 +625,8 @@
     crumb.textContent=m.group;
     if(m.atelier){
       renderAtelier(m);
+    } else if(m.podcast){
+      renderPodcast(m);
     } else {
       content.innerHTML=marked.parse(m.md);
       content.querySelectorAll('a[href]').forEach(function(a){
