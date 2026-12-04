@@ -9,6 +9,7 @@ Ce parcours ne parle **pas** de génomique. Il couvre Linux pour lui-même, de l
 
 | # | Module | Ce que vous saurez faire |
 |---|--------|--------------------------|
+| A00 | [**Référence : chaque commande expliquée**](A00_reference_commandes_expliquees.md) | Pour chaque commande : définition, rôle exact, contexte, **pourquoi celle-ci et pas une autre**, pièges |
 | A01 | [Ubuntu au quotidien (bureau)](A01_ubuntu_quotidien.md) | Installer, configurer et utiliser Ubuntu comme ordinateur principal |
 | A02 | [Le shell en profondeur](A02_shell_en_profondeur.md) | Comprendre exactement ce que fait bash quand vous tapez une commande |
 | A03 | [Fichiers et systèmes de fichiers](A03_fichiers_systemes_de_fichiers.md) | inodes, liens, montages, ext4, Btrfs, réparation, images disque |

@@ -12,6 +12,8 @@
 | B04 | [**Maîtriser les bases de données**](B04_bases_de_donnees.md) | NCBI, ENA, UniProt, PDB, KEGG, CARD, PubMLST, Pathogen Detection, PubMed ; sur le web et en ligne de commande ; déposer ses données |
 | B05 | [**De l'hypothèse à l'analyse**](B05_hypothese_a_analyse.md) | Méthode scientifique, statistiques essentielles, 3 études complètes réalisées seul |
 | B06 | [Glossaire et auto-évaluation](B06_glossaire_autoevaluation.md) | 120 termes et 40 questions pour vérifier vos acquis |
+| B07 | [**Chercher dans les bases de données depuis le terminal**](B07_recherche_bases_terminal.md) | EDirect, datasets, ENA, UniProt, BLAST, KEGG, PDB : quelle commande, pourquoi, pièges |
+| B08 | [**Les protéines : tout, des codes aux conclusions**](B08_proteines_tout.md) | Acides aminés, traduction, similarité, domaines, structure 3D, résistance — au terminal |
 
 ## Comment ce parcours s'articule avec les autres
 
