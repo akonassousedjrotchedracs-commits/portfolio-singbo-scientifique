@@ -34,6 +34,17 @@ Ce parcours part de **A2/B1** (vous connaissez déjà les bases absolues) et vou
 | D11 | [Devenir quasi natif : habitudes et immersion](D11_habitudes_immersion.md) | Routine quotidienne, immersion à domicile, erreurs des francophones, plan 12 mois |
 | D12 | [Ressources, examens et auto-évaluation](D12_ressources_examens.md) | IELTS, TOEFL, Cambridge ; outils ; test de niveau CECRL |
 
+### Modules « haut niveau » (C1–C2) — pour aller beaucoup plus loin
+
+| # | Module | Contenu |
+|---|--------|---------|
+| D13 | [Grammaire avancée](D13_grammaire_avancee.md) | Inversion, phrases clivées, subjonctif, conditionnels mixtes/sans *if*, modalité fine, participiales, ellipse, nominalisation |
+| D14 | [Vocabulaire avancé](D14_vocabulaire_avance.md) | Registre, connotation, collocations avancées, phrasal verbs formels, quasi-synonymes, hedging/boosting, binomes, lexique académique |
+| D15 | [Orthographe & ponctuation](D15_orthographe_ponctuation.md) | Systèmes GB/US, règles d'orthographe, mots confondus, ponctuation soutenue (virgule, point-virgule, tiret, trait d'union) |
+| D16 | [Syntaxe & style avancés](D16_syntaxe_style.md) | Structure de l'information, cohésion, parallélisme, concision, variété des phrases, connecteurs soutenus, calques à éviter, registre académique |
+
+> **Écoute longue (type podcast)** et **Atelier de prononciation notée (🎤)** : disponibles dans la **version site** (`../site/`), avec audio sur tous les exemples et des épisodes de niveau C1/C2.
+
 ## Comment utiliser ce parcours
 
 1. **La grammaire se lit, la langue se pratique.** Lisez un module, mais passez l'essentiel de votre temps à écouter, parler, lire — pas à étudier des règles.
