@@ -1,0 +1,460 @@
+<title>Formation Linux & Biosciences</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+  /* Layout : portail de lecture à deux colonnes (barre latérale de navigation + article), repliable en pile sur mobile */
+  :root{
+    --bg:#f6f7f4; --surface:#ffffff; --sidebar:#1c2b24; --sidebar-fg:#cdd8d0;
+    --fg:#1a211d; --muted:#5d6b62; --line:#e2e6df;
+    --accent:#1f7a53; --accent-soft:#e4f1ea; --code-bg:#f0f2ee; --code-fg:#243b31;
+    --warn:#9a5b00;
+    --mono:"JetBrains Mono",ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+    --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --display:"Space Grotesk","Inter",system-ui,sans-serif;
+  }
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+    --bg:#10140f; --surface:#161c15; --sidebar:#0c120e; --sidebar-fg:#b7c6bb;
+    --fg:#e7ece5; --muted:#93a394; --line:#263026;
+    --accent:#4bbd84; --accent-soft:#17271d; --code-bg:#0e140f; --code-fg:#bfe6cf;
+    --warn:#e0a24a; color-scheme:dark;
+  }}
+  :root[data-theme="dark"]{
+    --bg:#10140f; --surface:#161c15; --sidebar:#0c120e; --sidebar-fg:#b7c6bb;
+    --fg:#e7ece5; --muted:#93a394; --line:#263026;
+    --accent:#4bbd84; --accent-soft:#17271d; --code-bg:#0e140f; --code-fg:#bfe6cf;
+    --warn:#e0a24a; color-scheme:dark;
+  }
+  *{box-sizing:border-box}
+  body{background:var(--bg);color:var(--fg);font-family:var(--sans);line-height:1.6;margin:0}
+  .app{display:grid;grid-template-columns:320px minmax(0,1fr);min-height:100vh}
+
+  /* Barre latérale */
+  .side{background:var(--sidebar);color:var(--sidebar-fg);position:sticky;top:0;align-self:start;
+    height:100vh;overflow-y:auto;padding:0 0 2rem}
+  .brand{position:sticky;top:0;background:var(--sidebar);padding:1.1rem max(1rem,env(safe-area-inset-left,0px)) .8rem 1.2rem;
+    border-bottom:1px solid rgba(255,255,255,.08);z-index:2}
+  .brand h1{font-family:var(--display);font-size:1.02rem;margin:0;color:#fff;letter-spacing:.01em}
+  .brand p{margin:.25rem 0 0;font-size:.72rem;color:var(--sidebar-fg);opacity:.75}
+  .search{width:100%;margin-top:.7rem;padding:.5rem .65rem;border-radius:8px;border:1px solid rgba(255,255,255,.14);
+    background:rgba(255,255,255,.05);color:#fff;font-size:.82rem;font-family:var(--sans)}
+  .search::placeholder{color:var(--sidebar-fg);opacity:.6}
+  .grp{margin-top:1.1rem}
+  .grp>h2{font-family:var(--display);font-size:.7rem;text-transform:uppercase;letter-spacing:.09em;
+    color:var(--accent);margin:0;padding:.3rem 1.2rem;font-weight:600}
+  .side a{display:block;padding:.4rem 1.2rem .4rem 1.3rem;color:var(--sidebar-fg);text-decoration:none;
+    font-size:.84rem;border-left:3px solid transparent;cursor:pointer}
+  .side a:hover{background:rgba(255,255,255,.05);color:#fff}
+  .side a.active{background:rgba(255,255,255,.07);color:#fff;border-left-color:var(--accent);font-weight:500}
+  .side a.hide{display:none}
+
+  /* Zone de lecture */
+  .main{min-width:0;padding:0 max(16px,env(safe-area-inset-right,0px)) 5rem max(16px,env(safe-area-inset-left,0px))}
+  .wrap{max-width:820px;margin:0 auto;padding-top:1.4rem}
+  .topbar{display:none;align-items:center;gap:.6rem;position:sticky;top:env(safe-area-inset-top,0px);
+    background:var(--bg);padding:.6rem 0;border-bottom:1px solid var(--line);z-index:5;margin-bottom:1rem}
+  .iconbtn{appearance:none;border:1px solid var(--line);background:var(--surface);color:var(--fg);
+    border-radius:8px;padding:.45rem .7rem;font-size:.9rem;cursor:pointer;font-family:var(--sans)}
+  .crumb{font-size:.76rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin:.2rem 0 .3rem}
+
+  article{font-size:1rem}
+  article h1{font-family:var(--display);font-size:1.9rem;line-height:1.15;margin:.2rem 0 1rem;text-wrap:balance}
+  article h2{font-family:var(--display);font-size:1.3rem;margin:2.2rem 0 .7rem;padding-top:.6rem;
+    border-top:1px solid var(--line);text-wrap:balance}
+  article h3{font-family:var(--display);font-size:1.06rem;margin:1.5rem 0 .5rem}
+  article h4{font-size:.95rem;margin:1.1rem 0 .4rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+  article p,article li{color:var(--fg)}
+  article a{color:var(--accent)}
+  article strong{font-weight:650}
+  article blockquote{margin:1rem 0;padding:.6rem 1rem;border-left:3px solid var(--accent);
+    background:var(--accent-soft);border-radius:0 8px 8px 0;color:var(--fg)}
+  article code{font-family:var(--mono);font-size:.86em;background:var(--code-bg);color:var(--code-fg);
+    padding:.12em .38em;border-radius:5px}
+  article pre{background:var(--code-bg);color:var(--code-fg);padding:1rem 1.1rem;border-radius:10px;
+    overflow-x:auto;border:1px solid var(--line);font-size:.86rem;line-height:1.55}
+  article pre code{background:none;padding:0;font-size:1em;color:inherit}
+  article table{border-collapse:collapse;width:100%;font-size:.9rem;margin:1rem 0;display:block;overflow-x:auto}
+  article th,article td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+  article th{background:var(--accent-soft);font-family:var(--display);font-weight:600}
+  article tr:nth-child(even) td{background:color-mix(in srgb,var(--surface) 55%,var(--bg))}
+  article ul,article ol{padding-left:1.3rem}
+  article li{margin:.25rem 0}
+  article hr{border:none;border-top:1px solid var(--line);margin:1.6rem 0}
+  article details{border:1px solid var(--line);border-radius:10px;padding:.6rem .9rem;margin:1rem 0;background:var(--surface)}
+  article summary{cursor:pointer;font-weight:600;font-family:var(--display)}
+  article img{max-width:100%}
+  .pager{display:flex;justify-content:space-between;gap:1rem;margin-top:3rem;border-top:1px solid var(--line);padding-top:1.2rem}
+  .pager button{flex:1;min-width:0;text-align:left;background:var(--surface);border:1px solid var(--line);
+    border-radius:10px;padding:.7rem .9rem;cursor:pointer;color:var(--fg);font-family:var(--sans)}
+  .pager button:last-child{text-align:right}
+  .pager button:disabled{opacity:.35;cursor:default}
+  .pager span{display:block;font-size:.68rem;color:var(--muted);text-transform:uppercase;letter-spacing:.07em}
+  .pager b{font-weight:600;font-size:.9rem}
+  .scrim{display:none}
+
+  @media (max-width:860px){
+    .app{grid-template-columns:1fr}
+    .side{position:fixed;left:0;top:0;width:290px;max-width:85vw;z-index:30;transform:translateX(-100%);
+      transition:transform .25s ease;padding-top:env(safe-area-inset-top,0px)}
+    .app.open .side{transform:translateX(0)}
+    .scrim{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:20;border:0}
+    .app.open .scrim{display:block}
+    .topbar{display:flex}
+  }
+
+  /* ===== Atelier audio & prononciation ===== */
+  .at-intro{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;margin:0 0 1.2rem}
+  .at-intro p{margin:.3rem 0}
+  .at-priv{font-size:.84rem;color:var(--muted)}
+  .at-status{display:flex;flex-wrap:wrap;gap:.6rem;margin:0 0 1.2rem;font-size:.8rem;align-items:center}
+  .at-status span{padding:.25rem .6rem;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
+  .at-status .ok{color:var(--accent);border-color:var(--accent)}
+  .at-status .no{color:var(--warn);border-color:var(--warn)}
+  .at-status .no-hint{color:var(--muted);border:none;background:none;padding:.25rem 0}
+  .at-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;margin:0 0 1rem}
+  .at-phrase{font-family:var(--display);font-size:1.15rem;font-weight:600;color:var(--fg)}
+  .at-hint{font-size:.82rem;color:var(--muted);margin-top:.25rem}
+  .at-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.7rem}
+  .at-btn{appearance:none;border:1px solid var(--accent);background:var(--accent);color:#fff;border-radius:9px;
+    padding:.5rem .85rem;font-size:.86rem;cursor:pointer;font-family:var(--sans);font-weight:500}
+  .at-btn:hover{filter:brightness(1.06)}
+  .at-btn.at-ghost{background:transparent;color:var(--accent)}
+  .at-btn.at-mic{background:#b5443a;border-color:#b5443a}
+  .at-btn.busy{opacity:.55}
+  .at-btn.rec{background:#b5443a;border-color:#b5443a;animation:atpulse 1s infinite}
+  @keyframes atpulse{0%,100%{opacity:1}50%{opacity:.5}}
+  .at-fb{margin-top:.7rem;display:none}
+  .at-fb.show{display:block}
+  .at-live{font-size:.95rem;color:var(--fg);background:var(--code-bg);border-radius:8px;padding:.5rem .7rem}
+  .at-msg{font-size:.9rem;color:var(--warn);background:var(--accent-soft);border-radius:8px;padding:.55rem .75rem}
+  .at-score{display:flex;align-items:center;gap:.85rem;margin:.4rem 0 .5rem}
+  .at-note{font-family:var(--display);font-size:2rem;font-weight:700;line-height:1;min-width:2.5em;text-align:center;
+    border-radius:10px;padding:.4rem .2rem;background:var(--accent-soft);color:var(--accent)}
+  .at-note small{font-size:.48em;font-weight:500;color:var(--muted)}
+  .at-score.v-c .at-note{background:#f6e3df;color:#b5443a}
+  .at-vd b{display:block;font-size:1rem;color:var(--fg)}
+  .at-vd span{font-size:.8rem;color:var(--muted)}
+  .at-target{margin:.4rem 0;font-size:1.05rem;line-height:1.9}
+  .at-target .m-ok{color:var(--accent);font-weight:600}
+  .at-target .m-miss{color:#b5443a;text-decoration:underline wavy}
+  .at-heard{font-size:.88rem;color:var(--muted);margin:.3rem 0}
+  .at-missed{font-size:.88rem;margin-top:.2rem;color:var(--fg)}
+</style>
+
+<div class="app" id="app">
+  <button class="scrim" id="scrim" aria-label="Fermer le menu"></button>
+  <nav class="side" id="side">
+    <div class="brand">
+      <h1>Formation Linux &amp; Biosciences</h1>
+      <p>Débutant → expert · Linux, sécurité, séquençage, protéines, anglais</p>
+      <input class="search" id="search" type="search" placeholder="Filtrer les modules…" autocomplete="off">
+    </div>
+    <div id="nav"></div>
+  </nav>
+  <div class="main">
+    <div class="wrap">
+      <div class="topbar">
+        <button class="iconbtn" id="menuBtn" aria-label="Menu">☰ Modules</button>
+        <button class="iconbtn" id="themeBtn" aria-label="Thème">◐</button>
+      </div>
+      <div class="crumb" id="crumb"></div>
+      <article id="content">Chargement…</article>
+      <div class="pager" id="pager"></div>
+    </div>
+  </div>
+</div>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;650&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
+<script src="data.js"></script>
+<script>
+(function(){
+  // ===== Atelier : banque de phrases à écouter et à prononcer =====
+  var ATELIER_GROUP = {group:"🎧 Atelier (écoute + prononciation notée)", modules:[
+    {id:"atelier_sons", title:"Sons & paires minimales", atelier:true, items:[
+      {t:"This is the thing I think.", h:"Les sons /ð/ (this) et /θ/ (think) : langue entre les dents."},
+      {t:"These brothers bought those clothes.", h:"/ð/ doux, et le pluriel difficile « clothes »."},
+      {t:"The sheep is on the ship.", h:"Voyelle longue /iː/ (sheep) vs courte /ɪ/ (ship)."},
+      {t:"He had a bad day in bed.", h:"/æ/ (bad) vs /e/ (bed)."},
+      {t:"A very good berry.", h:"/v/ (very) ≠ /b/ (berry)."},
+      {t:"Work hard, then walk slowly.", h:"/ɜːr/ (work) vs /ɔː/ (walk)."},
+      {t:"Three free trees.", h:"/θr/ (three) vs /fr/ (free)."},
+      {t:"I live here but I want to leave.", h:"/ɪ/ (live) vs /iː/ (leave)."}
+    ]},
+    {id:"atelier_mots", title:"Mots fréquents (pièges)", atelier:true, items:[
+      {t:"comfortable", h:"/ˈkʌmftəbl/ — 3 syllabes, pas « com-for-ta-ble »."},
+      {t:"vegetable", h:"/ˈvedʒtəbl/ — le « e » du milieu disparaît."},
+      {t:"Wednesday", h:"/ˈwenzdeɪ/ — le premier « d » est muet."},
+      {t:"thorough", h:"/ˈθʌrə/ — rien à voir avec « through »."},
+      {t:"clothes", h:"/kləʊðz/ — presque « close »."},
+      {t:"develop", h:"/dɪˈveləp/ — accent au milieu, pas de « e » final prononcé."},
+      {t:"analysis", h:"/əˈnæləsɪs/ — accent sur « nal »."},
+      {t:"bacteria", h:"/bækˈtɪəriə/ — accent sur « te »."}
+    ]},
+    {id:"atelier_phrases", title:"Phrases du quotidien", atelier:true, items:[
+      {t:"Could you help me, please?"},
+      {t:"I would like a cup of coffee."},
+      {t:"What time does the train leave?"},
+      {t:"I'm sorry, I didn't catch that."},
+      {t:"How much does it cost?"},
+      {t:"I have been living here for five years."},
+      {t:"I'm not sure I agree with you."},
+      {t:"Could you say that again, more slowly?"}
+    ]},
+    {id:"atelier_science", title:"Phrases scientifiques", atelier:true, items:[
+      {t:"We analysed the bacterial genome."},
+      {t:"The samples were sequenced on an Illumina machine."},
+      {t:"Our results suggest antibiotic resistance."},
+      {t:"This protein folds into a stable structure."},
+      {t:"We aligned the reads to the reference genome."},
+      {t:"These findings are consistent with previous studies."},
+      {t:"Further research is needed to confirm the hypothesis."}
+    ]},
+    {id:"atelier_vire", title:"Virelangues (défis)", atelier:true, items:[
+      {t:"She sells sea shells by the sea shore.", h:"Alterne /ʃ/ (she) et /s/ (sells)."},
+      {t:"Red lorry, yellow lorry.", h:"Alterne /l/ et /r/ — très dur !"},
+      {t:"The thirty-three thieves thought that they thrilled the throne.", h:"/θ/ en rafale."},
+      {t:"Peter Piper picked a peck of pickled peppers.", h:"Le /p/ aspiré."},
+      {t:"How much wood would a woodchuck chuck?", h:"/w/ et /tʃ/."}
+    ]}
+  ]};
+
+  var DATA = window.FORMATION || [];
+  DATA.push(ATELIER_GROUP);
+  var flat = [];
+  DATA.forEach(function(g){ g.modules.forEach(function(m){ m.group=g.group; flat.push(m); }); });
+
+  // ===== Capacités audio (voix + dictée) de claude.ai, avec repli navigateur =====
+  var TTS, DICT, _atStop=null;
+  if(window.claude && claude.use){
+    try{ claude.use("tts").then(function(x){TTS=x;}).catch(function(){}); }catch(e){}
+    try{ claude.use("dictation").then(function(x){DICT=x;}).catch(function(){}); }catch(e){}
+  }
+  var NSR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
+
+  function stopAll(){
+    if(_atStop){ try{_atStop();}catch(e){} _atStop=null; }
+    try{ if(TTS&&TTS.stop)TTS.stop(); }catch(e){}
+    try{ if(window.speechSynthesis)speechSynthesis.cancel(); }catch(e){}
+  }
+  function esc(s){ return (s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+
+  function speak(text, rate, btn){
+    try{ if(window.speechSynthesis)speechSynthesis.cancel(); }catch(e){}
+    if(TTS){
+      if(btn)btn.classList.add('busy');
+      TTS.speak(text,{language:"en",rate:rate||1})
+        .then(function(){ if(btn)btn.classList.remove('busy'); })
+        .catch(function(){ if(btn)btn.classList.remove('busy'); nativeSpeak(text,rate); });
+      return;
+    }
+    nativeSpeak(text,rate);
+  }
+  function nativeSpeak(text,rate){
+    if(!window.speechSynthesis)return;
+    var u=new SpeechSynthesisUtterance(text); u.lang="en-GB"; u.rate=rate||1;
+    try{ var vs=speechSynthesis.getVoices()||[]; var v=vs.filter(function(x){return /^en/i.test(x.lang);})[0]; if(v)u.voice=v; }catch(e){}
+    speechSynthesis.speak(u);
+  }
+
+  function norm(s){ return (s||'').toLowerCase().replace(/[^a-z0-9'\s]/g,' ').replace(/\s+/g,' ').trim().split(' ').filter(Boolean); }
+  function align(a,b){
+    var n=a.length,m=b.length,i,j,dp=[];
+    for(i=0;i<=n;i++){dp[i]=[];for(j=0;j<=m;j++)dp[i][j]=0;}
+    for(i=1;i<=n;i++)for(j=1;j<=m;j++){ dp[i][j]= a[i-1]===b[j-1]?dp[i-1][j-1]+1:Math.max(dp[i-1][j],dp[i][j-1]); }
+    var matched={}; i=n;j=m;
+    while(i>0&&j>0){ if(a[i-1]===b[j-1]){matched[i-1]=true;i--;j--;} else if(dp[i-1][j]>=dp[i][j-1])i--; else j--; }
+    return {len:dp[n][m],matched:matched};
+  }
+  function micError(code){
+    var m={not_granted:"Micro refusé. Autorise le micro pour cette page (menu Permissions de l'artifact), puis réessaie.",
+      dismissed:"Tu as fermé la demande d'accès. Reclique pour réessayer.",
+      unavailable:"La notation vocale n'est pas disponible ici (essaie Chrome/Edge sur ordinateur, ou l'app Claude).",
+      rate_limited:"Trop de tentatives d'un coup : réessaie dans quelques secondes.",
+      stopped:"Enregistrement arrêté.",
+      upstream_error:"Le micro ou le service a échoué. Réessaie."};
+    return m[code]||"Micro indisponible, réessaie.";
+  }
+
+  function el(tag,cls,txt){ var e=document.createElement(tag); if(cls)e.className=cls; if(txt!=null)e.textContent=txt; return e; }
+
+  function renderAtelier(m){
+    content.innerHTML='';
+    content.appendChild(el('h1',null,m.title));
+    var intro=el('div','at-intro');
+    intro.innerHTML='<p><strong>Comment ça marche.</strong> Clique sur <b>🔊 Écouter</b> pour entendre la phrase en anglais, ou <b>🐢 Lent</b> pour une version ralentie. Puis clique sur <b>🎤 Me noter</b>, autorise le micro, lis la phrase à voix haute, et arrête : l\'outil compare ce que tu as dit à la phrase et te donne une <b>note sur 10</b>, avec les mots réussis en <span style="color:var(--accent);font-weight:600">vert</span> et les mots manqués en <span style="color:#b5443a">rouge</span>.</p>'
+      + '<p class="at-priv">🔒 Le micro est géré par claude.ai, pas par cette page : ta voix est transcrite par le service d\'Anthropic et la page ne reçoit que le texte. La notation vocale marche surtout sur <b>Chrome / Edge</b> (ordinateur) et dans l\'app Claude.</p>';
+    content.appendChild(intro);
+    var st=el('div','at-status'); content.appendChild(st);
+    refreshStatus(st);
+    setTimeout(function(){ refreshStatus(st); },1800);
+    m.items.forEach(function(it){
+      var c=el('div','at-card');
+      c.appendChild(el('div','at-phrase',it.t));
+      if(it.h) c.appendChild(el('div','at-hint',it.h));
+      var row=el('div','at-row');
+      var b1=el('button','at-btn','🔊 Écouter'); b1.onclick=function(){ speak(it.t,1,b1); };
+      var b2=el('button','at-btn at-ghost','🐢 Lent'); b2.onclick=function(){ speak(it.t,0.7,b2); };
+      var b3=el('button','at-btn at-mic','🎤 Me noter');
+      var fb=el('div','at-fb');
+      b3.onclick=function(){ startScore(it.t,b3,fb); };
+      row.appendChild(b1); row.appendChild(b2); row.appendChild(b3);
+      c.appendChild(row); c.appendChild(fb);
+      content.appendChild(c);
+    });
+  }
+  function refreshStatus(st){
+    var canListen = TTS || window.speechSynthesis;
+    var canScore = DICT || NSR;
+    st.innerHTML = '<span class="'+(canListen?'ok':'no')+'">'+(canListen?'✓':'✗')+' Écoute (audio)</span>'
+                 + '<span class="'+(canScore?'ok':'no')+'">'+(canScore?'✓':'✗')+' Notation vocale (micro)</span>'
+                 + (canScore?'':'<span class="no-hint">→ ouvre cette page dans Chrome/Edge ou l\'app Claude pour la notation vocale.</span>');
+  }
+
+  function startScore(target, btn, fb){
+    stopAll();
+    fb.className='at-fb show';
+    if(DICT){
+      var finalText='', partial='', done=false;
+      btn.classList.add('rec'); btn.textContent='⏹ Arrêter';
+      var offP=DICT.onPartial(function(e){ partial=e.text||''; live(); });
+      var offF=DICT.onFinal(function(e){ finalText+=e.text; partial=''; live(); });
+      var offS=DICT.onState(function(e){ if(e.state==='idle') end(e.reason); });
+      function live(){ fb.innerHTML='<div class="at-live">🎙️ '+esc((finalText+' '+partial).trim()||'… parle maintenant, puis clique sur ⏹ Arrêter')+'</div>'; }
+      function cleanup(){ try{offP();offF();offS();}catch(e){} _atStop=null; btn.classList.remove('rec'); btn.textContent='🎤 Me noter'; }
+      function end(reason){ if(done)return; done=true; cleanup();
+        var said=finalText.trim();
+        if(!said){ fb.innerHTML='<div class="at-msg">'+(reason==='not_granted'?micError('not_granted'):"Je n'ai rien entendu. Réessaie en parlant plus près du micro.")+'</div>'; return; }
+        showScore(target,said,fb);
+      }
+      live();
+      _atStop=function(){ try{DICT.stop();}catch(e){} };
+      DICT.start().catch(function(err){ if(done)return; done=true; cleanup(); fb.innerHTML='<div class="at-msg">'+micError(err&&err.code)+'</div>'; });
+      return;
+    }
+    if(NSR){ startNative(target,btn,fb); return; }
+    fb.innerHTML='<div class="at-msg">'+micError('unavailable')+'</div>';
+  }
+
+  function startNative(target,btn,fb){
+    var r; try{ r=new NSR(); }catch(e){ fb.innerHTML='<div class="at-msg">'+micError('unavailable')+'</div>'; return; }
+    r.lang='en-GB'; r.interimResults=true; r.maxAlternatives=1; r.continuous=false;
+    var finalText='', done=false;
+    btn.classList.add('rec'); btn.textContent='⏹ Arrêter';
+    _atStop=function(){ try{r.stop();}catch(e){} };
+    function reset(){ _atStop=null; btn.classList.remove('rec'); btn.textContent='🎤 Me noter'; }
+    r.onresult=function(ev){ var interim=''; finalText='';
+      for(var i=0;i<ev.results.length;i++){ var tr=ev.results[i][0].transcript; if(ev.results[i].isFinal)finalText+=tr; else interim+=tr; }
+      fb.innerHTML='<div class="at-live">🎙️ '+esc((finalText||interim).trim()||'… parle')+'</div>'; };
+    r.onerror=function(ev){ if(done)return; done=true; reset(); fb.innerHTML='<div class="at-msg">'+micError(ev&&ev.error==='not-allowed'?'not_granted':'upstream_error')+'</div>'; };
+    r.onend=function(){ if(done)return; done=true; reset(); var said=finalText.trim();
+      if(!said){ fb.innerHTML='<div class="at-msg">Je n\'ai rien entendu. Réessaie.</div>'; return; }
+      showScore(target,said,fb); };
+    fb.innerHTML='<div class="at-live">🎙️ … parle maintenant</div>';
+    try{ r.start(); }catch(e){ done=true; reset(); fb.innerHTML='<div class="at-msg">Impossible de démarrer le micro.</div>'; }
+  }
+
+  function showScore(target,said,fb){
+    var tw=norm(target), sw=norm(said), al=align(tw,sw);
+    var pct=tw.length?Math.round(100*al.len/tw.length):0;
+    var note=Math.round(pct/10);
+    var marks=tw.map(function(w,i){ return '<span class="'+(al.matched[i]?'m-ok':'m-miss')+'">'+esc(w)+'</span>'; }).join(' ');
+    var missed=tw.filter(function(w,i){ return !al.matched[i]; });
+    var vd = pct>=90?['Excellent — presque natif ! 🌟','v-a']
+           : pct>=75?['Très bien 👍','v-a']
+           : pct>=55?['Bien, continue 🙂','v-b']
+           : pct>=35?['À retravailler 💪','v-c']
+           :          ['Reprends doucement (ou le micro a mal capté) 🎧','v-c'];
+    var html='<div class="at-score '+vd[1]+'"><div class="at-note">'+note+'<small>/10</small></div>'
+      +'<div class="at-vd"><b>'+vd[0]+'</b><span>'+pct+'% des mots reconnus</span></div></div>'
+      +'<div class="at-target">'+marks+'</div>'
+      +'<div class="at-heard"><em>Ce que j\'ai entendu :</em> '+esc(said)+'</div>';
+    if(missed.length) html+='<div class="at-missed">À retravailler : <b>'+esc(missed.join(', '))+'</b></div>';
+    fb.innerHTML=html;
+  }
+
+  marked.setOptions({gfm:true, breaks:false});
+
+  var nav=document.getElementById('nav'), content=document.getElementById('content'),
+      crumb=document.getElementById('crumb'), pager=document.getElementById('pager'),
+      app=document.getElementById('app');
+
+  // Construire la navigation
+  DATA.forEach(function(g){
+    var box=document.createElement('div'); box.className='grp';
+    var h=document.createElement('h2'); h.textContent=g.group; box.appendChild(h);
+    g.modules.forEach(function(m){
+      var a=document.createElement('a'); a.textContent=m.title; a.dataset.id=m.id;
+      a.href='#'+m.id;
+      a.addEventListener('click',function(e){e.preventDefault();show(m.id);closeMenu();});
+      box.appendChild(a);
+    });
+    nav.appendChild(box);
+  });
+
+  function idxOf(id){ for(var i=0;i<flat.length;i++) if(flat[i].id===id) return i; return -1; }
+
+  function show(id){
+    stopAll();
+    var i=idxOf(id); if(i<0){ i=0; id=flat[0].id; }
+    var m=flat[i];
+    crumb.textContent=m.group;
+    if(m.atelier){
+      renderAtelier(m);
+    } else {
+      content.innerHTML=marked.parse(m.md);
+      content.querySelectorAll('a[href]').forEach(function(a){
+        var h=a.getAttribute('href')||'';
+        if(/^https?:/.test(h)){ a.target='_blank'; a.rel='noopener'; }
+        else if(/\.md$/.test(h)){ // lien interne entre modules .md → ouvrir le bon module
+          var key=h.replace(/^\.\//,'').replace(/^\.\.\//,'');
+          var cand=flat.filter(function(x){return x.id.indexOf(key.replace('/','_').replace('.md',''))>-1;});
+          if(cand.length){ a.href='#'+cand[0].id; a.addEventListener('click',function(e){e.preventDefault();show(cand[0].id);closeMenu();}); }
+        }
+      });
+    }
+    // marquer l'actif
+    document.querySelectorAll('.side a').forEach(function(a){ a.classList.toggle('active', a.dataset.id===id); });
+    // pagination
+    pager.innerHTML='';
+    pager.appendChild(pbtn(flat[i-1],'◀ Précédent',false));
+    pager.appendChild(pbtn(flat[i+1],'Suivant ▶',true));
+    try{ history.replaceState(null,'','#'+id); }catch(e){}
+    window.scrollTo(0,0); content.scrollIntoView({block:'start'});
+  }
+  function pbtn(m,label,right){
+    var b=document.createElement('button'); b.disabled=!m;
+    b.innerHTML='<span>'+label+'</span><b>'+(m?escape(m.title):'—')+'</b>';
+    if(m) b.addEventListener('click',function(){show(m.id);});
+    return b;
+  }
+  function escape(s){return s.replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});}
+
+  // Recherche / filtre
+  document.getElementById('search').addEventListener('input',function(e){
+    var q=e.target.value.toLowerCase().trim();
+    document.querySelectorAll('.side a').forEach(function(a){
+      var m=flat[idxOf(a.dataset.id)];
+      var hit=!q || a.textContent.toLowerCase().indexOf(q)>-1 || (m&&m.md&&m.md.toLowerCase().indexOf(q)>-1);
+      a.classList.toggle('hide',!hit);
+    });
+  });
+
+  // Menu mobile
+  function closeMenu(){app.classList.remove('open');}
+  document.getElementById('menuBtn').addEventListener('click',function(){app.classList.toggle('open');});
+  document.getElementById('scrim').addEventListener('click',closeMenu);
+
+  // Thème
+  document.getElementById('themeBtn').addEventListener('click',function(){
+    var cur=document.documentElement.getAttribute('data-theme');
+    var mq=window.matchMedia('(prefers-color-scheme:dark)').matches;
+    var next = cur ? (cur==='dark'?'light':'dark') : (mq?'light':'dark');
+    document.documentElement.setAttribute('data-theme',next);
+    try{localStorage.setItem('form_theme',next);}catch(e){}
+  });
+  try{var t=localStorage.getItem('form_theme'); if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}
+
+  var start=(location.hash||'').replace('#','');
+  show(idxOf(start)>-1?start:flat[0].id);
+  window.addEventListener('hashchange',function(){var id=(location.hash||'').replace('#','');if(idxOf(id)>-1)show(id);});
+})();
+</script>
