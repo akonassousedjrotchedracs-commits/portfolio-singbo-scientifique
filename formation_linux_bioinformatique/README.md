@@ -12,7 +12,17 @@
 4. **Tenez un carnet** (`~/notes/linux.md`) où vous notez chaque commande nouvelle avec un exemple qui vous parle.
 5. **Rythme conseillé** : 1 à 2 h par jour. Vous trouverez plus bas une durée estimée pour chaque module.
 
-## Plan de la formation
+## Trois façons de suivre cette formation
+
+Cette formation contient maintenant **trois parcours** complémentaires. Choisissez selon votre besoin du moment (vous pouvez les mener en parallèle) :
+
+- **[Parcours A — Linux complet (Ubuntu), sans biologie](parcours_A_linux_complet/README.md)** : tout ce que fait Linux, pour ouvrir votre terminal et **réaliser seul** n'importe quelle tâche système (bureau, serveur, réseau, services, sécurité, conteneurs, automatisation). 12 modules (A01–A12) + un laboratoire de 120 tâches.
+- **[Parcours B — Biosciences : ADN, microbiologie, séquençage, bases de données](parcours_B_biosciences/README.md)** : comprendre la biologie et la technologie qui produisent les données, **maîtriser le séquençage de A à Z**, interroger les bases de données, et passer **d'une hypothèse à une analyse** menée vous-même. 6 modules (B01–B06).
+- **Parcours intégré** (ci-dessous, modules 01–12) : Linux **et** bioinformatique réunis, du débutant à l'expert, pour appliquer directement à la génomique et aux protéines.
+
+Ordre conseillé si vous voulez tout : A01–A06 et B01–B04 d'abord (bases Linux + bases biologiques), puis les modules 05–12 et B05 (analyse et pipelines).
+
+## Plan de la formation (parcours intégré Linux + bioinformatique)
 
 | # | Module | Niveau | Durée |
 |---|--------|--------|-------|
