@@ -1,103 +1,180 @@
-# D01 — Prononciation et phonétique
+# D01 — Prononciation : les sons, avec audio sur chaque exemple
 
-> On commence par ici, et non par la grammaire. **Pourquoi** : si vous ne reconnaissez pas les sons, vous ne comprendrez pas à l'oral ; si vous ne les produisez pas, on ne vous comprendra pas, même avec une grammaire parfaite. La prononciation est la fondation du *listening* et du *speaking*.
+> 🔊 **Clique sur n'importe quel exemple en bleu pour l'entendre.** Le petit 🐢 le répète lentement.
+> Écoute, puis **répète à voix haute** juste après. C'est la base pour parler : si tu prononces mal,
+> on ne te comprend pas, même avec une grammaire parfaite.
 
-## 1. Pourquoi l'anglais est difficile à l'oreille d'un francophone
+## Comment travailler ce module (3 gestes)
 
-- **L'orthographe ment.** `through`, `though`, `tough`, `thought` se lisent tous différemment. On apprend donc les **sons**, pas les lettres. D'où l'alphabet phonétique (API) : les dictionnaires donnent la prononciation entre crochets, ex. *though* /ðəʊ/.
-- **L'anglais a plus de voyelles** que le français (~20 sons voyelles contre ~16, et surtout des distinctions que le français n'a pas).
-- **L'anglais est une langue à accent (*stress-timed*)** : certaines syllabes sont fortes, les autres sont réduites et avalées. Le français est **syllabique** (*syllable-timed*) : chaque syllabe a presque la même durée. C'est **la** grande différence, et la raison n°1 pour laquelle on ne comprend pas les natifs : ils « mangent » les syllabes faibles.
+1. **Écoute** l'exemple (clic sur 🔊).
+2. **Répète** immédiatement, en imitant le son, pas l'orthographe.
+3. **Teste-toi** dans l'« Atelier » (bouton 🎤 *Me noter*) : tu parles, on te note.
 
-## 2. Les sons voyelles (les pièges pour un francophone)
+---
 
-| API | Exemple | Piège francophone |
-|-----|---------|-------------------|
-| /iː/ | sh**ee**p | à distinguer de /ɪ/ |
-| /ɪ/ | sh**i**p | son bref, relâché ; **ship ≠ sheep** |
-| /e/ | b**e**d | proche du é/è français |
-| /æ/ | c**a**t | entre « a » et « è » ; n'existe pas en français |
-| /ʌ/ | c**u**p | « a » bref et central ; **cup ≠ cap** |
-| /ɑː/ | c**ar** | « a » long et postérieur |
-| /ɒ/ | h**o**t (GB) | « o » bref ouvert |
-| /ɔː/ | f**our** | « o » long |
-| /ʊ/ | b**oo**k | « ou » bref |
-| /uː/ | f**oo**d | « ou » long ; **full /ʊ/ ≠ fool /uː/** |
-| /ɜː/ | b**ir**d | voyelle centrale longue, n'existe pas en français |
-| /ə/ | **a**bout | le **schwa** : voyelle neutre, la plus fréquente de l'anglais |
+## 1. L'anglais ne se prononce pas comme il s'écrit
 
-**Les paires qui changent le sens (minimal pairs)** — entraînez-vous à les distinguer à l'oreille ET à les produire :
-- ship /ɪ/ ≠ sheep /iː/ · cup /ʌ/ ≠ cap /æ/ · full /ʊ/ ≠ fool /uː/ · bad /æ/ ≠ bed /e/ · live /ɪ/ ≠ leave /iː/.
+Même suite de lettres, sons différents :
+<div class="sayline">through</div>
+<div class="sayline">though</div>
+<div class="sayline">tough</div>
+<div class="sayline">thought</div>
 
-### Le schwa /ə/ : le son le plus important de l'anglais
-C'est une voyelle neutre et faible, dans les syllabes **non accentuées**. *about* = /əˈbaʊt/, *computer* = /kəmˈpjuːtə/, *banana* = /bəˈnɑːnə/. **Pourquoi c'est crucial** : les francophones prononcent toutes les voyelles pleinement ; les anglophones réduisent les syllabes faibles en schwa. Maîtriser le schwa, c'est 50 % de l'accent.
+➡️ Conclusion : on apprend un mot par son **son**, pas par ses lettres. D'où l'importance d'**écouter** chaque mot.
 
-## 3. Les consonnes qui posent problème
+---
 
-- **/θ/ et /ð/ (les « th »)** : *think* /θ/ (sourd), *this* /ð/ (sonore). La langue entre les dents. Les francophones les remplacent par /s/-/z/ ou /t/-/d/. À travailler : *thing / sing*, *they / day*.
-- **/h/** : il se prononce ! *house*, *behind*. Les francophones l'oublient (« ouse »). À l'inverse, n'ajoutez pas de /h/ là où il n'y en a pas.
-- **/r/** : il est différent du « r » français (pas de vibration dans la gorge), plus proche d'un « r » recourbé, et en anglais britannique standard **le r final ne se prononce pas** (*car* = /kɑː/) alors qu'en américain oui (*car* = /kɑːr/).
-- **/ŋ/** : *sing*, *running* — un son nasal, sans « g » dur après.
-- **Le « w »** : *water*, *we* — un vrai /w/, pas un /v/.
-- **Consonnes finales** : en anglais, on prononce les consonnes finales (*dog*, *bad*, *five*) ; en français souvent non. Ne les avalez pas.
+## 2. Les voyelles : courtes vs longues (le piège n°1 du francophone)
 
-## 4. L'accent tonique (word stress) : la clé n°1
+L'anglais distingue des voyelles **courtes** et **longues**. Confondre les deux change le mot.
 
-Chaque mot de plusieurs syllabes a **une** syllabe forte (accentuée). Se tromper d'accent rend le mot incompréhensible, même si tous les sons sont corrects.
-- `PHOtograph` /ˈfəʊtəɡrɑːf/ → `phoTOGraphy` /fəˈtɒɡrəfi/ → `photoGRAPHic` : **l'accent se déplace** et les voyelles changent (les faibles deviennent des schwas).
-- Noms/verbes identiques, accent différent : **a** `REcord` (nom) / **to** `reCORD` (verbe) ; `PREsent` / `preSENT` ; `OBject` / `obJECT`.
-- Dans les dictionnaires, le `ˈ` précède la syllabe accentuée : `/kəmˈpjuːtə/`.
+| Son | Exemple | Contraste (paire minimale) |
+|-----|---------|-----------------------------|
+| /ɪ/ court | <span class="say">ship</span> (navire) | <span class="say">ship</span> ≠ <span class="say">sheep</span> (mouton) |
+| /iː/ long | <span class="say">sheep</span> | |
+| /e/ | <span class="say">bed</span> (lit) | <span class="say">bed</span> ≠ <span class="say">bad</span> |
+| /æ/ | <span class="say">bad</span> (mauvais) | |
+| /ʌ/ | <span class="say">cup</span> (tasse) | <span class="say">cup</span> ≠ <span class="say">cap</span> (casquette) |
+| /ɒ/ | <span class="say">hot</span> (chaud) | <span class="say">hot</span> ≠ <span class="say">hat</span> (chapeau) |
+| /uː/ long | <span class="say">food</span> | <span class="say">food</span> ≠ <span class="say">foot</span> |
+| /ʊ/ court | <span class="say">foot</span> (pied) | |
 
-**Habitude à prendre** : pour chaque mot nouveau, apprenez **où tombe l'accent** en même temps que le sens. Notez-le (ex. `deVElop`).
+Écoute et répète les paires :
+<div class="sayline">live, leave</div>
+<div class="sayline">it, eat</div>
+<div class="sayline">full, fool</div>
 
-## 5. Le rythme et les mots faibles (weak forms)
+**Piège francophone :** le français n'a pas cette différence courte/longue. Entraîne l'oreille avec ces paires tous les jours.
 
-Dans une phrase, les mots **de contenu** (noms, verbes, adjectifs) sont accentués ; les mots **de grammaire** (articles, prépositions, auxiliaires, pronoms) sont **réduits**.
-- *I can speak English* : *can* devient /kən/ (faible). Mais *I can't* reste fort /kɑːnt/. **D'où la confusion can/can't** des apprenants : la différence s'entend surtout sur la **voyelle** et le rythme, pas sur le « t » final souvent inaudible.
-- *a cup of tea* → /ə ˈkʌp ə ˈtiː/ (*of* réduit à /ə/).
-- Formes faibles courantes : *and* → /ən/, *to* → /tə/, *for* → /fə/, *are* → /ə/, *you* → /jə/, *have* → /əv/.
+---
 
-**Pourquoi ça compte pour comprendre** : quand un natif dit « I shoulda gone » (*should have* → /ˈʃʊdə/), vous ne reconnaissez pas *should have* si vous attendez les mots pleins. Écouter beaucoup entraîne l'oreille à ces formes réduites.
+## 3. Les consonnes difficiles
 
-## 6. Les liaisons (connected speech)
+### Le « th » : deux sons que le français n'a pas
 
-Les mots ne sont pas séparés dans le discours réel — ils **s'enchaînent**.
-- **Liaison consonne→voyelle** : *an apple* → « a-napple » ; *pick it up* → « pi-ki-tup ».
-- **Élision** : des sons disparaissent, *next day* → « nex day ».
-- **Assimilation** : des sons changent, *did you* → « didju » /ˈdɪdʒə/, *want to* → « wanna », *going to* → « gonna », *got to* → « gotta ».
-- **Intrusion** : un son /r/, /w/ ou /j/ se glisse entre deux voyelles : *law and order* → « law-r-and order ».
+Langue **entre les dents**. Deux versions :
+- /θ/ (sourd, souffle) :
+<div class="sayline">think</div>
+<div class="sayline">three</div>
+<div class="sayline">thank you</div>
+- /ð/ (sonore, la gorge vibre) :
+<div class="sayline">this</div>
+<div class="sayline">that</div>
+<div class="sayline">the brother</div>
 
-> Ces formes (*gonna, wanna, gotta, kinda, lemme, gimme*) s'**entendent** et se **comprennent**, et on les **dit** à l'oral informel — mais on ne les **écrit pas** (sauf dialogue, SMS). Savoir les reconnaître est indispensable au *listening*.
+**Piège :** ne dis pas « sink » pour *think*, ni « ze » pour *the*. Mets vraiment la langue entre les dents.
+<div class="sayline">I think this is the third thing.</div>
 
-## 7. L'intonation
+### /h/ aspiré (il se prononce !)
 
-- **Questions fermées (yes/no)** → intonation **montante** : *Are you coming?* ↗
-- **Questions ouvertes (wh-) et affirmations** → intonation **descendante** : *Where do you live?* ↘
-- **Listes** : montée sur chaque élément, descente sur le dernier : *red ↗, green ↗, and blue ↘*.
-- L'intonation porte l'émotion et le sens (surprise, ironie, politesse). *Really?* ↗ (surprise) vs *Really.* ↘ (constat).
+Le français ne prononce pas le « h ». En anglais, si.
+<div class="sayline">house</div>
+<div class="sayline">happy</div>
+<div class="sayline">I have a big house.</div>
 
-## 8. Britannique ou américain ?
+**Piège :** ne dis pas *'ouse* ; et n'ajoute pas de « h » là où il n'y en a pas (<span class="say">apple</span>, pas « happle »).
 
-Les deux sont parfaits. Choisissez-en **un comme modèle principal** (pour la cohérence de votre accent) mais **entraînez-vous à comprendre les deux**. Différences marquantes :
-- le /r/ final (prononcé en américain, muet en britannique standard),
-- *bath*, *dance* : /ɑː/ en britannique, /æ/ en américain,
-- le « t » entre voyelles devient un /d/ léger en américain (*water* → « wader »).
+### /r/ et /l/
 
-Pour un francophone d'Afrique de l'Ouest, l'anglais **britannique** est souvent le modèle de référence (Nigéria, Ghana voisins), mais l'américain domine les médias. Comprendre les deux est l'objectif.
+<div class="sayline">right, light</div>
+<div class="sayline">rice, lice</div>
+Le /r/ anglais ne roule pas (il n'est pas comme le « r » français). Écoute :
+<div class="sayline">red lorry, yellow lorry</div>
 
-## 9. Comment s'entraîner (le concret)
+### /v/ ≠ /b/ ≠ /w/
 
-- **IPA** : apprenez à lire les symboles API (une page suffit). Ensuite, chaque mot de dictionnaire vous donne sa prononciation exacte.
-- **Shadowing** (voir D08) : écoutez une phrase et répétez **par-dessus**, en imitant le rythme et la mélodie. C'est l'exercice le plus efficace.
-- **Minimal pairs** : entraînez votre oreille avec des applications ou listes (ship/sheep…).
-- **Enregistrez-vous** et comparez avec l'original. On ne s'entend pas parler ; l'enregistrement est un miroir.
-- **Dictionnaires audio** : Cambridge, Oxford, et **YouGlish** (entend un mot dans des milliers de vidéos réelles).
-- **Outils** : le dictionnaire Cambridge (API + audio GB/US), Forvo (prononciations par des natifs), Elsa Speak (retour sur votre prononciation).
+<div class="sayline">very</div>
+<div class="sayline">berry</div>
+<div class="sayline">we went west</div>
+
+---
+
+## 4. L'accent tonique (word stress) : capital
+
+En anglais, **une syllabe est plus forte** que les autres. Se tromper d'accent rend le mot incompréhensible.
+
+Entends où tombe l'accent (en gras) :
+<div class="sayline">photograph</div>
+<div class="sayline">photographer</div>
+<div class="sayline">photographic</div>
+➡️ Même famille, l'accent **bouge** : PHO-to-graph / pho-TO-gra-pher / pho-to-GRA-phic.
+
+Exemples utiles :
+<div class="sayline">develop</div>
+<div class="sayline">important</div>
+<div class="sayline">comfortable</div>
+<div class="sayline">necessary</div>
+
+**Nom vs verbe** — l'accent change le sens :
+<div class="sayline">a record</div> (un disque, accent au début)
+<div class="sayline">to record</div> (enregistrer, accent à la fin)
+<div class="sayline">a present</div> / <div class="sayline">to present</div>
+
+**Piège francophone :** le français accentue la fin des mots ; l'anglais, souvent le début. Ne dis pas « com-for-TABLE ».
+
+---
+
+## 5. Les formes faibles (weak forms) — pourquoi tu ne comprends pas les natifs
+
+Les petits mots (*a, the, to, of, and, for, can, are…*) sont **non accentués** : ils se réduisent à un son très court, le **schwa /ə/**.
+
+Mot seul vs dans la phrase :
+<div class="sayline">to</div>
+<div class="sayline">I want to go.</div>
+<div class="sayline">and</div>
+<div class="sayline">fish and chips</div>
+<div class="sayline">can</div>
+<div class="sayline">I can swim.</div> (« kən », pas « kann »)
+
+**Pourquoi c'est important :** les natifs « avalent » ces mots. Ton oreille doit apprendre à les reconnaître réduits (voir D07 Listening).
+
+---
+
+## 6. Le speech enchaîné (connected speech)
+
+Les mots se **collent** et fusionnent. Écoute lentement (🐢) puis vite (🔊) :
+<div class="sayline">an apple</div> (« anapple »)
+<div class="sayline">What do you want?</div> (« wadaya want »)
+<div class="sayline">next day</div> (« nex day »)
+<div class="sayline">I'm going to do it.</div> (« gonna »)
+
+➡️ Entraîne-toi au **shadowing** : écoute une phrase et parle **en même temps** par-dessus (voir D08).
+
+---
+
+## 7. Le rythme et l'intonation (la « musique »)
+
+L'anglais est **stress-timed** : les syllabes fortes tombent à intervalles réguliers, le reste est comprimé.
+<div class="sayline">I WANT to GO to the CINema with my FRIENDS.</div>
+
+L'intonation **monte** sur l'info nouvelle et les questions ouvertes, **descend** à la fin d'une affirmation :
+<div class="sayline">Where do you live?</div> (descend)
+<div class="sayline">Do you like it?</div> (monte)
+<div class="sayline">Really?</div> (monte = surprise)
+
+---
+
+## 8. GB ou US ? Choisis-en un
+
+<div class="sayline">water</div> (écoute : en US le « t » devient un « d » doux)
+<div class="sayline">car</div> (le « r » final se prononce en US, souvent muet en GB)
+
+Choisis une norme (GB **ou** US) et imite-la, pour rester cohérent. Comprends les deux.
+
+---
+
+## 9. Test de prononciation (à faire dans l'Atelier 🎤)
+
+Lis ces phrases à voix haute, puis note-toi dans l'onglet **Atelier → Sons & paires minimales** :
+<div class="sayline">The sheep is on the ship.</div>
+<div class="sayline">I think these three things are free.</div>
+<div class="sayline">He had a bad day in bed.</div>
+<div class="sayline">She sells sea shells by the sea shore.</div>
 
 ## Exercices D01
 
-1. Apprenez les 12 symboles voyelles du tableau et trouvez 3 mots pour chacun.
-2. Entraînez 5 *minimal pairs* (ship/sheep…) : écoutez, distinguez, puis produisez. Enregistrez-vous.
-3. Prenez 10 mots longs (*photograph, develop, necessary, comfortable, vegetable*) et marquez l'accent tonique ; vérifiez dans un dictionnaire.
-4. Repérez les schwas dans *banana, computer, about, family, chocolate* (attention aux syllabes avalées : *comf-ta-ble*, *choc-late*, *fam-ly*).
-5. Faites du *shadowing* sur un extrait de 30 secondes d'une vidéo, 5 fois de suite.
-6. Écoutez une phrase avec *gonna/wanna/didja* et réécrivez-la en anglais « plein » (going to / want to / did you).
+1. Écoute + répète chaque paire du §2 cinq fois. Enregistre-toi (Atelier) sur <span class="say">ship</span>/<span class="say">sheep</span>.
+2. « th » : répète <div class="sayline">These brothers think the same thing.</div> jusqu'à ce que ta langue soit bien entre les dents.
+3. Accent tonique : prononce <span class="say">comfortable</span> en 3 syllabes (KUMf-tə-bəl), vérifie au 🔊.
+4. Formes faibles : dis <div class="sayline">a cup of tea and a piece of cake</div> vite, en réduisant *of/and/a*.
+5. Note-toi sur les 4 phrases du §9 ; vise 8/10.

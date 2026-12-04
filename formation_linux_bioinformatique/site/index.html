@@ -137,6 +137,21 @@
   .at-target .m-miss{color:#b5443a;text-decoration:underline wavy}
   .at-heard{font-size:.88rem;color:var(--muted);margin:.3rem 0}
   .at-missed{font-size:.88rem;margin-top:.2rem;color:var(--fg)}
+
+  /* ===== Exemples audio dans les leçons (.say inline, .sayline bloc) ===== */
+  .say{cursor:pointer;color:var(--accent);background:var(--accent-soft);border-radius:6px;
+    padding:.02em .4em;white-space:nowrap}
+  .say:hover{outline:1px solid var(--accent)}
+  .say-ic{font-size:.8em;margin-right:.22em;opacity:.85}
+  .say-slow{appearance:none;border:none;background:none;cursor:pointer;font-size:.82em;margin-left:.3em;padding:0;opacity:.55;line-height:1}
+  .say-slow:hover{opacity:1}
+  .sayline{display:flex;align-items:center;gap:.25rem;cursor:pointer;color:var(--fg);
+    background:var(--accent-soft);border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+    padding:.5rem .75rem;margin:.35rem 0;font-size:1.03rem;font-family:var(--sans)}
+  .sayline:hover{filter:brightness(1.02)}
+  .sayline .say-ic{font-size:1em;margin-right:.1em}
+  .sayline .say-slow{margin-left:auto;font-size:1.05em;opacity:.7}
+  .say.busy,.sayline.busy{opacity:.55}
 </style>
 
 <div class="app" id="app">
@@ -371,6 +386,22 @@
     fb.innerHTML=html;
   }
 
+  // Rend cliquables (audio) les exemples .say / .sayline des leçons
+  function enhanceAudio(root){
+    root.querySelectorAll('.say, .sayline').forEach(function(s){
+      if(s.getAttribute('data-enh'))return; s.setAttribute('data-enh','1');
+      var txt=(s.textContent||'').trim();
+      if(!txt)return;
+      s.setAttribute('role','button'); s.title='Cliquer pour écouter';
+      s.addEventListener('click',function(e){ e.preventDefault(); speak(txt,1,s); });
+      var ic=document.createElement('span'); ic.className='say-ic'; ic.textContent='🔊';
+      s.insertBefore(ic,s.firstChild);
+      var sl=document.createElement('button'); sl.className='say-slow'; sl.textContent='🐢'; sl.title='Écouter lentement';
+      sl.addEventListener('click',function(e){ e.stopPropagation(); e.preventDefault(); speak(txt,0.7,sl); });
+      s.appendChild(sl);
+    });
+  }
+
   marked.setOptions({gfm:true, breaks:false});
 
   var nav=document.getElementById('nav'), content=document.getElementById('content'),
@@ -410,6 +441,7 @@
           if(cand.length){ a.href='#'+cand[0].id; a.addEventListener('click',function(e){e.preventDefault();show(cand[0].id);closeMenu();}); }
         }
       });
+      enhanceAudio(content);
     }
     // marquer l'actif
     document.querySelectorAll('.side a').forEach(function(a){ a.classList.toggle('active', a.dataset.id===id); });
