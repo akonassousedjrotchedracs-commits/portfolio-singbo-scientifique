@@ -13,6 +13,7 @@ Analyste biomédical (inspecteur d’actions sanitaires, IAS/ABM) au laboratoire
 | 07 | Collaboration de recherche en génomique bactérienne (INRS, en cours) | Phylogénie, curation de génomes et modélisation structurale ; résultats non publiés, non détaillés ici. |
 | 05 | [Mémoire : inflammation et dysfonctionnement de la prostate](project_05_memoire_soutenance_prostate/README.md) | 81 patients, PSA, CRP et NFS ; note 17,67/20. |
 | 06 | [Santé publique au Bénin, 2000–2024](project_06_sante_publique/README.md) | Paludisme, mortalité infantile et vaccination sur données OMS, UNICEF et Banque mondiale. |
+| 08 | [Carbapénémases NDM et OXA-48](project_08_carbapenemases/README.md) | 747 séquences réelles du NCBI : phylogénie, qualité des dépôts publics, tests d’association. |
 
 ### Démonstrations techniques (données synthétiques)
 

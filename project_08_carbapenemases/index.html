@@ -1,0 +1,922 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Analyse de 747 séquences réelles de carbapénémases du NCBI : attribution de famille par identité protéique, phylogénie, qualité des métadonnées et tests d’association."><title>Carbapénémases NDM et OXA-48 : phylogénie, qualité des données publiques et absence de l’Afrique | Akonassou Singbo</title><meta property="og:type" content="website"><meta property="og:title" content="Carbapénémases NDM et OXA-48 : phylogénie, qualité des données publiques et absence de l’Afrique | Akonassou Singbo"><meta property="og:description" content="Analyse de 747 séquences réelles de carbapénémases du NCBI : attribution de famille par identité protéique, phylogénie, qualité des métadonnées et tests d’association."><meta property="og:url" content="https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/project_08_carbapenemases/"><meta property="og:image" content="https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/assets/apercu-partage.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Akonassou Sèdjro Tchédrac Singbo, portfolio scientifique : microbiologie, génomique bactérienne, santé publique"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Portfolio scientifique · A. S. T. Singbo"><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/project_08_carbapenemases/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap"><link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Carbapénémases NDM et OXA-48 : phylogénie et qualité des données publiques", "name": "Carbapénémases NDM et OXA-48 : phylogénie et qualité des données publiques", "description": "Analyse de 747 séquences réelles de carbapénémases du NCBI : attribution de famille par identité protéique, phylogénie, qualité des métadonnées et tests d’association.", "inLanguage": "fr", "author": {"@type": "Person", "name": "Akonassou Sèdjro Tchédrac Singbo", "url": "https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/", "sameAs": ["https://github.com/akonassousedjrotchedracs-commits"]}, "url": "https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/project_08_carbapenemases/", "keywords": "carbapénémase, NDM, OXA-48, résistance aux antimicrobiens, entérobactéries, phylogénie, bio-informatique, NCBI, qualité des données, santé publique", "image": "https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/assets/apercu-partage.jpg", "isBasedOn": {"@type": "Dataset", "name": "NCBI Nucleotide : séquences blaNDM et blaOXA", "url": "https://www.ncbi.nlm.nih.gov/nuccore"}}</script></head>
+<body class="project-page">
+<aside class="portfolio-context"><strong>Lien avec le parcours :</strong> ce projet applique sur données publiques réelles les méthodes de génomique comparative que j’emploie dans ma collaboration de recherche en cours. Aucune donnée du CHU-MEL n’y figure.</aside>
+<main><p class="page-back"><a href="../index.html">Retour au portfolio</a></p>
+<header class="project-hero"><span class="eyebrow">Projet 08 · résistance aux antimicrobiens</span><h1>Carbapénémases NDM et OXA-48 : ce que les séquences publiques disent, et ce qu’elles taisent</h1><p>Analyse de 747 séquences réelles téléchargées du NCBI : attribution de famille par identité protéique, phylogénie, contrôle de la qualité des métadonnées et tests d’association.</p><span class="study-badge">Données publiques réelles · analyse reproductible</span></header>
+<dl class="project-brief" aria-label="En bref"><div><dt>Objectif</dt><dd>Décrire la diversité et la répartition de deux familles de carbapénémases, et mesurer ce que les bases publiques permettent réellement de conclure.</dd></div><div><dt>Données &amp; méthodes</dt><dd>1 797 enregistrements NCBI ; famille attribuée par identité protéique ; MAFFT, arbre de proximité, khi-deux et test par permutation.</dd></div><div><dt>Résultat clé</dt><dd>L’Afrique ne pèse que 0,27 % des séquences, et 19,2 % des OXA-48 déposées sont incomplètes.</dd></div><div><dt>Reproductibilité</dt><dd>Trois scripts, numéros d’accession enregistrés, graine fixée pour le rééchantillonnage.</dd></div></dl>
+
+<div class="why-box"><strong>Pourquoi c’est important</strong><p>Les carbapénèmes sont les antibiotiques de dernier recours contre les entérobactéries multirésistantes. Les carbapénémases sont des enzymes qui les détruisent : quand une bactérie en acquiert une, l’arsenal thérapeutique se réduit à presque rien. L’OMS place ces bactéries au plus haut niveau de priorité mondiale. Faute de surveillance de terrain dans beaucoup de pays, les bases publiques de séquences sont devenues la principale fenêtre sur la diffusion de ces gènes : savoir ce qu’elles contiennent vraiment, et ce qu’elles ignorent, conditionne toute conclusion que l’on en tire.</p></div>
+
+<div class="metrics"><div class="metric"><strong>747</strong><span>séquences réelles analysées, 38 pays</span></div><div class="metric"><strong>0,27 %</strong><span>part de l’Afrique dans ces dépôts</span></div><div class="metric"><strong>19,2 %</strong><span>des OXA-48 déposées sont des séquences incomplètes</span></div></div>
+
+<h2>1. Contexte et justification</h2>
+<p>Deux familles d’enzymes dominent la résistance aux carbapénèmes chez les entérobactéries. <strong>NDM</strong> est une métallo-bêta-lactamase de classe B, qui a besoin de zinc pour fonctionner. <strong>OXA-48</strong> est une oxacillinase de classe D, dont le mécanisme catalytique est entièrement différent. Les deux n’ont aucune parenté structurale : ce sont deux solutions indépendantes au même problème, apparues séparément puis diffusées par des plasmides.</p>
+<p>Les suivre à l’échelle mondiale suppose de s’appuyer sur les séquences que les laboratoires déposent dans les bases publiques. Ces dépôts ne résultent d’aucun plan d’échantillonnage : ils reflètent qui séquence, où, et avec quels moyens. Avant d’en tirer la moindre carte de diffusion, il faut donc traiter la base elle-même comme un objet d’étude.</p>
+
+<h2>2. Question et objectifs</h2>
+<p><strong>Question :</strong> que peut-on, et que ne peut-on pas, conclure sur la répartition mondiale des carbapénémases à partir des seules séquences publiques ?</p>
+<ul><li>Constituer un jeu de séquences propre, en séparant les vraies carbapénémases des gènes homonymes.</li><li>Reconstruire la parenté des variantes de chaque famille.</li><li>Mesurer la complétude et la fiabilité des métadonnées associées.</li><li>Tester si la variante dominante dépend de la région, puis vérifier si ce résultat résiste au regroupement des dépôts redondants.</li></ul>
+
+<h2>3. Données et méthode</h2>
+<p><strong>Source :</strong> base NCBI Nucleotide, interrogée le 2026-12-20 par les E-utilities. Deux requêtes, bornées par la longueur attendue de la séquence codante : <code>blaNDM[Gene Name] AND 780:850[SLEN]</code> et <code>blaOXA[Gene Name] AND 760:820[SLEN]</code>. 1 797 enregistrements récupérés.</p>
+<ol>
+<li><strong>Filtrage.</strong> Seuls les enregistrements portant une séquence codante unique de 700 à 900 paires de bases sont conservés : 1138 sur 1 797. Les autres sont des projets de génome entier sans séquence attachée.</li>
+<li><strong>Attribution de famille par la protéine, non par le texte.</strong> Chaque séquence est traduite, puis alignée aux deux protéines de référence — NDM-1 (<code>WP_004201164.1</code>) et OXA-48 (<code>AAP70012.1</code>, l’entrée de la publication d’origine). La famille n’est retenue qu’au-delà de 90 % d’identité. C’est ce contrôle qui écarte les 391 séquences ramenées par la requête mais étrangères à ces deux familles.</li>
+<li><strong>Protéotypes.</strong> Les séquences codant exactement la même protéine sont regroupées. L’étiquette de variante est l’annotation majoritaire du groupe ; les désaccords sont comptés et publiés plutôt qu’écrasés.</li>
+<li><strong>Contrôle de complétude.</strong> Une protéine dont la longueur diffère de la référence est signalée comme incomplète et écartée de l’arbre.</li>
+<li><strong>Phylogénie.</strong> Alignement par MAFFT, distance p entre protéines, arbre de proximité, soutien des branches par 100 rééchantillonnages des colonnes de l’alignement.</li>
+<li><strong>Tests.</strong> Khi-deux sur la table variante × région, complété par un test de permutation à 10 000 tirages qui ne suppose rien des effectifs, et par le V de Cramér pour la taille de l’effet.</li>
+<li><strong>Analyse de sensibilité.</strong> Tous les tests sont refaits après regroupement des dépôts redondants, en ne gardant qu’une observation par combinaison protéotype × pays × année.</li>
+</ol>
+<p class="note">Les séquences proviennent de dépôts spontanés et non d’un échantillonnage planifié. Aucune proportion calculée ici ne mesure la prévalence réelle d’une variante dans un pays.</p>
+
+<h2>4. Résultats</h2>
+<h3>Une carte mondiale avec un trou</h3>
+<p>Les 747 séquences proviennent de 38 pays. Deux régions en fournissent les deux tiers : l’Asie du Sud-Est (295 séquences) et la Méditerranée orientale (200). L’Afrique en compte <strong>2</strong>, soit 0,27 % du total, alors qu’elle porte une part majeure du fardeau mondial de la résistance. Le Bénin n’y figure pas.</p>
+<figure class="figure-card"><img src="results/fig_repartition_geographique.png" alt="Répartition des séquences de carbapénémases par région de l’OMS : l’Afrique n’en compte que deux" loading="lazy"><figcaption class="figure-meta">Figure produite par <code>scripts/analyse.py</code>. Ce déséquilibre mesure l’effort de séquençage, pas la circulation réelle des gènes.</figcaption></figure>
+
+<h3>Près d’un dépôt OXA-48 sur cinq est une séquence incomplète</h3>
+<p>Le contrôle de longueur révèle que 19,2 % des séquences OXA-48 codent une protéine plus courte que la référence de 265 acides aminés — de 248 à 264 acides aminés. Ce ne sont pas des variantes nouvelles, mais des séquences codantes tronquées. Leur effet est trompeur : elles font passer le nombre de protéines OXA-48 distinctes de 60 à 90, soit une diversité apparente gonflée de moitié. Chez NDM, le problème est bien plus limité (96,1 % de séquences complètes).</p>
+<div class="data-table"><table><thead><tr><th>Famille</th><th>Séquences</th><th>Protéine complète</th><th>Pays renseigné</th><th>Année de collecte</th><th>Origine renseignée</th><th>Pays distincts</th></tr></thead><tbody><tr><td>NDM</td><td>533</td><td>512 (96.1 %)</td><td>469 (88.0 %)</td><td>108 (20.3 %)</td><td>498 (93.4 %)</td><td>27</td></tr><tr><td>OXA-48-like</td><td>214</td><td>173 (80.8 %)</td><td>183 (85.5 %)</td><td>47 (22.0 %)</td><td>200 (93.5 %)</td><td>22</td></tr><tr><td>hors périmètre</td><td>391</td><td>0 (0.0 %)</td><td>363 (92.8 %)</td><td>258 (66.0 %)</td><td>380 (97.2 %)</td><td>32</td></tr></tbody></table></div>
+<figure class="figure-card"><img src="results/fig_qualite_metadonnees.png" alt="Part des enregistrements renseignant le pays, l’année et l’origine" loading="lazy"><figcaption class="figure-meta">L’année de collecte, indispensable à toute analyse de tendance, manque dans environ quatre dépôts sur cinq.</figcaption></figure>
+
+<h3>La requête par nom de gène ne suffit pas</h3>
+<p>Interroger la base sur le nom du gène ramène 391 séquences dont la protéine n’appartient à aucune des deux familles étudiées : OXA-51 et OXA-23 d’<em>Acinetobacter</em>, OXA-1 qui n’est même pas une carbapénémase. Sans le contrôle d’identité protéique, elles auraient été comptées comme des OXA-48.</p>
+<div class="data-table"><table><thead><tr><th>Gène annoté</th><th>Séquences écartées</th></tr></thead><tbody><tr><td>OXA-51</td><td>53</td></tr><tr><td>OXA-23</td><td>19</td></tr><tr><td>non annotée</td><td>14</td></tr><tr><td>OXA-366</td><td>7</td></tr><tr><td>OXA-61</td><td>6</td></tr><tr><td>OXA-50</td><td>5</td></tr><tr><td>OXA-1</td><td>5</td></tr><tr><td>OXA-24</td><td>5</td></tr></tbody></table></div>
+
+<h3>Des annotations qui se contredisent</h3>
+<p>Trois enregistrements annotés <code>blaNDM-1</code> codent en réalité une protéine portant les deux substitutions V88L et M154L qui définissent NDM-5. Le regroupement par protéine les a mis en évidence ; la comparaison position par position l’a confirmé.</p>
+<div class="data-table"><table><thead><tr><th>Protéotype</th><th>Famille</th><th>Étiquette majoritaire</th><th>Effectif</th><th>Étiquettes minoritaires</th></tr></thead><tbody><tr><td>NDM-P002</td><td>NDM</td><td>NDM-5</td><td>123</td><td>NDM-1 x3</td></tr><tr><td>HORS-P018</td><td>hors périmètre</td><td>OXA-904</td><td>2</td><td>OXA-50 x1</td></tr></tbody></table></div>
+
+<h3>Parenté des variantes</h3>
+<p>Chez OXA-48, l’arbre sépare nettement un groupe divergent (OXA-1436, OXA-1438, OXA-1442) du noyau OXA-48 / OXA-181 / OXA-232, avec un soutien de 100 sur 100 rééchantillonnages. Chez NDM, aucune branche interne n’atteint 70 : les variantes diffèrent de trop peu d’acides ami­nés pour que l’arbre les sépare de façon fiable. C’est un résultat en soi, et non un échec de la méthode.</p>
+<figure class="figure-card"><img src="results/fig_arbre_OXA_48_like.png" alt="Arbre de proximité des protéines OXA-48 récurrentes" loading="lazy"><figcaption class="figure-meta">OXA-48-like : 9 protéines complètes vues au moins deux fois, couvrant 70,5 % des séquences. Les nombres sur les branches sont le soutien sur 100 rééchantillonnages.</figcaption></figure>
+<figure class="figure-card"><img src="results/fig_arbre_NDM.png" alt="Arbre de proximité des protéines NDM récurrentes" loading="lazy"><figcaption class="figure-meta">NDM : 11 protéines complètes récurrentes, 86,5 % des séquences. Aucune branche interne ne dépasse le seuil de 70.</figcaption></figure>
+
+<h3>La variante dominante change d’une région à l’autre</h3>
+<p>Sur les données brutes, l’association entre variante et région est très marquée : NDM-5 domine en Asie du Sud-Est tandis que NDM-1 domine en Méditerranée orientale (khi-deux = 77.54, p &lt; 10⁻¹⁵, V de Cramér = 0,455). Même constat pour OXA-232, concentré en Asie du Sud-Est (V = 0,581).</p>
+<figure class="figure-card"><img src="results/fig_variantes_par_region.png" alt="Part de chaque variante par région, pour les deux familles" loading="lazy"><figcaption class="figure-meta">Parts calculées sur les séquences dont la région est renseignée.</figcaption></figure>
+
+<h3>Mais ce résultat ne résiste pas au dégroupage</h3>
+<p>Un même laboratoire dépose souvent des dizaines de séquences identiques issues d’une seule étude. En ne gardant qu’une observation par combinaison protéotype × pays × année, les 747 séquences se réduisent à 236 observations, et l’association cesse d’être significative (p = 0,206 pour NDM). La taille de l’effet reste pourtant moyenne (V = 0,3) : ce n’est pas que l’association n’existe pas, c’est que le nombre d’observations réellement indépendantes ne permet pas de la démontrer.</p>
+<div class="data-table"><table><thead><tr><th>Jeu de données</th><th>Famille</th><th>n</th><th>Khi-deux</th><th>ddl</th><th>p</th><th>p (permutation)</th><th>V de Cramér</th></tr></thead><tbody><tr><td>données brutes</td><td>NDM</td><td>375</td><td>77.54</td><td>4</td><td>5.79e-16</td><td>0.0001</td><td>0.455</td></tr><tr><td>données brutes</td><td>OXA-48-like</td><td>123</td><td>41.56</td><td>2</td><td>9.45e-10</td><td>0.0001</td><td>0.581</td></tr><tr><td>après dégroupage</td><td>NDM</td><td>35</td><td>3.16</td><td>2</td><td>2.06e-01</td><td>0.2669</td><td>0.3</td></tr><tr><td>après dégroupage</td><td>OXA-48-like</td><td>14</td><td>3.82</td><td>2</td><td>1.48e-01</td><td>0.1977</td><td>0.522</td></tr></tbody></table></div>
+
+<h2>5. Interprétation</h2>
+<p>Le résultat le plus solide de ce travail n’est pas une carte de diffusion : c’est une mesure de ce que les données publiques permettent. Trois constats tiennent.</p>
+<p><strong>D’abord, la géographie des dépôts n’est pas celle de la maladie.</strong> Deux séquences africaines sur 747 ne disent rien de la circulation des carbapénémases en Afrique ; elles disent que presque personne n’y séquence et n’y dépose. Pour un laboratoire béninois, c’est à la fois un angle mort et une opportunité : chaque isolat correctement séquencé et déposé depuis l’Afrique de l’Ouest a une valeur informative sans commune mesure avec le millième dépôt indien.</p>
+<p><strong>Ensuite, la qualité des dépôts conditionne les conclusions.</strong> Séquences tronquées, gènes homonymes, annotations contredites par la traduction, année de collecte absente quatre fois sur cinq : une analyse qui ferait confiance aux étiquettes produirait une diversité surestimée et des variantes fantômes.</p>
+<p><strong>Enfin, la significativité statistique peut être un artefact de la structure des dépôts.</strong> Le passage de p &lt; 10⁻¹⁵ à p = 0,206 entre données brutes et données dégroupées illustre la pseudo-réplication : compter cent séquences d’une même étude comme cent observations indépendantes fabrique de la certitude là où il n’y en a pas.</p>
+
+<h2>6. Limites</h2>
+<ul>
+<li>Échantillon de commodité : les dépôts ne suivent aucun plan d’échantillonnage et dépendent des moyens de séquençage et des politiques de publication.</li>
+<li>Le contexte génétique est ignoré : plasmide, transposon et souche hôte ne sont pas analysés, alors qu’ils gouvernent la diffusion de ces gènes.</li>
+<li>La distance entre protéines est une mesure simple ; elle ne remplace pas un modèle d’évolution ajusté, et l’arbre obtenu n’est pas daté.</li>
+<li>Le dégroupage par protéotype × pays × année est une approximation : faute d’identifiant d’étude exploité ici, il peut réunir des dépôts réellement distincts.</li>
+<li>L’attribution de variante repose sur l’annotation majoritaire ; une variante jamais annotée correctement resterait mal nommée.</li>
+<li>Avec deux séquences africaines, aucune conclusion régionale ne peut être tirée pour le Bénin.</li>
+</ul>
+
+<h2>7. Conclusion et prolongements</h2>
+<p>Deux familles d’enzymes sans parenté, une même résistance, et une base publique qui éclaire surtout les pays qui séquencent. Ce travail montre qu’une analyse honnête de ces données commence par leur contrôle qualité, et que la conclusion prudente — « les données ne permettent pas de trancher » — est parfois le résultat le plus utile.</p>
+<p>Prolongements possibles : reprendre l’analyse sur le contexte plasmidique, ajouter les identifiants de projet pour un dégroupage exact, et comparer ces dépôts aux données de surveillance de terrain là où elles existent.</p>
+
+<h2>Données et code</h2>
+<details><summary>Synthèse par variante · 14 lignes</summary><div class="data-table"><table><thead><tr><th>Famille</th><th>Variante</th><th>Séquences</th><th>Protéine complète</th><th>Pays</th><th>Régions</th></tr></thead><tbody><tr><td>NDM</td><td>NDM-1</td><td>276</td><td>100 %</td><td>11</td><td>4</td></tr><tr><td>NDM</td><td>NDM-5</td><td>139</td><td>100 %</td><td>8</td><td>4</td></tr><tr><td>OXA-48-like</td><td>OXA-232</td><td>80</td><td>100 %</td><td>1</td><td>1</td></tr><tr><td>NDM</td><td>non annotée</td><td>26</td><td>27 %</td><td>7</td><td>4</td></tr><tr><td>OXA-48-like</td><td>OXA-181</td><td>23</td><td>100 %</td><td>2</td><td>1</td></tr><tr><td>OXA-48-like</td><td>OXA-48</td><td>23</td><td>22 %</td><td>5</td><td>4</td></tr><tr><td>NDM</td><td>NDM-7</td><td>13</td><td>100 %</td><td>6</td><td>4</td></tr><tr><td>OXA-48-like</td><td>non annotée</td><td>7</td><td>14 %</td><td>3</td><td>2</td></tr><tr><td>NDM</td><td>NDM-80</td><td>3</td><td>100 %</td><td>2</td><td>1</td></tr><tr><td>OXA-48-like</td><td>OXA-1205</td><td>3</td><td>100 %</td><td>1</td><td>1</td></tr><tr><td>OXA-48-like</td><td>OXA-1399</td><td>3</td><td>0 %</td><td>1</td><td>1</td></tr><tr><td>OXA-48-like</td><td>OXA-1438</td><td>3</td><td>100 %</td><td>1</td><td>1</td></tr><tr><td>NDM</td><td>NDM-16</td><td>2</td><td>100 %</td><td>2</td><td>2</td></tr><tr><td>NDM</td><td>NDM-24</td><td>2</td><td>100 %</td><td>2</td><td>2</td></tr></tbody></table></div></details>
+<details><summary>Qualité des métadonnées · 3 lignes</summary><div class="data-table"><table><thead><tr><th>Famille</th><th>Séquences</th><th>% complètes</th><th>% avec pays</th><th>% avec année</th><th>% avec origine</th><th>Pays distincts</th></tr></thead><tbody><tr><td>NDM</td><td>533</td><td>96.1</td><td>88.0</td><td>20.3</td><td>93.4</td><td>27</td></tr><tr><td>OXA-48-like</td><td>214</td><td>80.8</td><td>85.5</td><td>22.0</td><td>93.5</td><td>22</td></tr><tr><td>hors périmètre</td><td>391</td><td>0.0</td><td>92.8</td><td>66.0</td><td>97.2</td><td>32</td></tr></tbody></table></div></details>
+<details><summary>Séquences écartées de la famille · 268 lignes</summary><div class="data-table"><table><thead><tr><th>Gène annoté</th><th>Séquences</th></tr></thead><tbody><tr><td>OXA-51</td><td>53</td></tr><tr><td>OXA-23</td><td>19</td></tr><tr><td>non annotée</td><td>14</td></tr><tr><td>OXA-366</td><td>7</td></tr><tr><td>OXA-61</td><td>6</td></tr><tr><td>OXA-50</td><td>5</td></tr><tr><td>OXA-1</td><td>5</td></tr><tr><td>OXA-24</td><td>5</td></tr><tr><td>OXA-1255</td><td>3</td></tr><tr><td>OXA-1041</td><td>3</td></tr><tr><td>OXA-904</td><td>3</td></tr><tr><td>OXA-1387</td><td>2</td></tr><tr><td>OXA-1351</td><td>2</td></tr><tr><td>OXA-1352</td><td>2</td></tr><tr><td>OXA-1284</td><td>2</td></tr><tr><td>OXA-1054</td><td>2</td></tr><tr><td>OXA-1246</td><td>2</td></tr><tr><td>OXA-1087</td><td>2</td></tr><tr><td>OXA-1035</td><td>2</td></tr><tr><td>OXA-905</td><td>2</td></tr><tr><td>OXA-461</td><td>2</td></tr><tr><td>OXA-577</td><td>2</td></tr><tr><td>OXA-1483</td><td>1</td></tr><tr><td>OXA-1479</td><td>1</td></tr><tr><td>OXA-1453</td><td>1</td></tr><tr><td>OXA-1447</td><td>1</td></tr><tr><td>OXA-1433</td><td>1</td></tr><tr><td>OXA-1210</td><td>1</td></tr><tr><td>OXA-1209</td><td>1</td></tr><tr><td>OXA-1427</td><td>1</td></tr><tr><td>OXA-1425</td><td>1</td></tr><tr><td>OXA-1386</td><td>1</td></tr><tr><td>OXA-1395</td><td>1</td></tr><tr><td>OXA-1394</td><td>1</td></tr><tr><td>OXA-1393</td><td>1</td></tr><tr><td>OXA-1392</td><td>1</td></tr><tr><td>OXA-1379</td><td>1</td></tr><tr><td>OXA-1372</td><td>1</td></tr><tr><td>OXA-1365</td><td>1</td></tr><tr><td>OXA-1364</td><td>1</td></tr><tr><td>OXA-1363</td><td>1</td></tr><tr><td>OXA-1362</td><td>1</td></tr><tr><td>OXA-1361</td><td>1</td></tr><tr><td>OXA-1360</td><td>1</td></tr><tr><td>OXA-1359</td><td>1</td></tr><tr><td>OXA-1358</td><td>1</td></tr><tr><td>OXA-1357</td><td>1</td></tr><tr><td>OXA-1356</td><td>1</td></tr><tr><td>OXA-1355</td><td>1</td></tr><tr><td>OXA-1354</td><td>1</td></tr><tr><td>OXA-1353</td><td>1</td></tr><tr><td>OXA-1350</td><td>1</td></tr><tr><td>OXA-1349</td><td>1</td></tr><tr><td>OXA-1334</td><td>1</td></tr><tr><td>OXA-1332</td><td>1</td></tr><tr><td>OXA-1256</td><td>1</td></tr><tr><td>OXA-1254</td><td>1</td></tr><tr><td>OXA-1253</td><td>1</td></tr><tr><td>OXA-1252</td><td>1</td></tr><tr><td>OXA-1250</td><td>1</td></tr><tr><td>OXA-1302</td><td>1</td></tr><tr><td>OXA-1301</td><td>1</td></tr><tr><td>OXA-1300</td><td>1</td></tr><tr><td>OXA-1299</td><td>1</td></tr><tr><td>OXA-1298</td><td>1</td></tr><tr><td>OXA-1297</td><td>1</td></tr><tr><td>OXA-1296</td><td>1</td></tr><tr><td>OXA-1295</td><td>1</td></tr><tr><td>OXA-1294</td><td>1</td></tr><tr><td>OXA-1293</td><td>1</td></tr><tr><td>OXA-1292</td><td>1</td></tr><tr><td>OXA-1291</td><td>1</td></tr><tr><td>OXA-1290</td><td>1</td></tr><tr><td>OXA-1289</td><td>1</td></tr><tr><td>OXA-1288</td><td>1</td></tr><tr><td>OXA-1287</td><td>1</td></tr><tr><td>OXA-1286</td><td>1</td></tr><tr><td>OXA-1285</td><td>1</td></tr><tr><td>OXA-1283</td><td>1</td></tr><tr><td>OXA-1282</td><td>1</td></tr><tr><td>OXA-1281</td><td>1</td></tr><tr><td>OXA-1280</td><td>1</td></tr><tr><td>OXA-1279</td><td>1</td></tr><tr><td>OXA-1278</td><td>1</td></tr><tr><td>OXA-1277</td><td>1</td></tr><tr><td>OXA-1276</td><td>1</td></tr><tr><td>OXA-1275</td><td>1</td></tr><tr><td>OXA-1274</td><td>1</td></tr><tr><td>OXA-1273</td><td>1</td></tr><tr><td>OXA-1272</td><td>1</td></tr><tr><td>OXA-1271</td><td>1</td></tr><tr><td>OXA-1270</td><td>1</td></tr><tr><td>OXA-1269</td><td>1</td></tr><tr><td>OXA-1268</td><td>1</td></tr><tr><td>OXA-1267</td><td>1</td></tr><tr><td>OXA-1204</td><td>1</td></tr><tr><td>OXA-1257</td><td>1</td></tr><tr><td>OXA-1248</td><td>1</td></tr><tr><td>OXA-1247</td><td>1</td></tr><tr><td>OXA-1245</td><td>1</td></tr><tr><td>OXA-1244</td><td>1</td></tr><tr><td>OXA-1233</td><td>1</td></tr><tr><td>OXA-1232</td><td>1</td></tr><tr><td>OXA-1231</td><td>1</td></tr><tr><td>OXA-48</td><td>1</td></tr><tr><td>OXA-1202</td><td>1</td></tr><tr><td>OXA-1199</td><td>1</td></tr><tr><td>OXA-1198</td><td>1</td></tr><tr><td>OXA-1186</td><td>1</td></tr><tr><td>OXA-950</td><td>1</td></tr><tr><td>OXA-1088</td><td>1</td></tr><tr><td>OXA-957</td><td>1</td></tr><tr><td>OXA-1174</td><td>1</td></tr><tr><td>OXA-1171</td><td>1</td></tr><tr><td>OXA-1170</td><td>1</td></tr><tr><td>OXA-1169</td><td>1</td></tr><tr><td>OXA-1168</td><td>1</td></tr><tr><td>OXA-958</td><td>1</td></tr><tr><td>OXA-1147</td><td>1</td></tr><tr><td>OXA-1143</td><td>1</td></tr><tr><td>OXA-1142</td><td>1</td></tr><tr><td>OXA-1141</td><td>1</td></tr><tr><td>OXA-1140</td><td>1</td></tr><tr><td>OXA-1135</td><td>1</td></tr><tr><td>OXA-1134</td><td>1</td></tr><tr><td>OXA-1133</td><td>1</td></tr><tr><td>OXA-1132</td><td>1</td></tr><tr><td>OXA-1131</td><td>1</td></tr><tr><td>OXA-1130</td><td>1</td></tr><tr><td>OXA-1129</td><td>1</td></tr><tr><td>OXA-1128</td><td>1</td></tr><tr><td>OXA-1127</td><td>1</td></tr><tr><td>OXA-1126</td><td>1</td></tr><tr><td>OXA-1125</td><td>1</td></tr><tr><td>OXA-1124</td><td>1</td></tr><tr><td>OXA-1122</td><td>1</td></tr><tr><td>OXA-1120</td><td>1</td></tr><tr><td>OXA-1108</td><td>1</td></tr><tr><td>OXA-1107</td><td>1</td></tr><tr><td>OXA-1106</td><td>1</td></tr><tr><td>OXA-1105</td><td>1</td></tr><tr><td>OXA-1104</td><td>1</td></tr><tr><td>OXA-1103</td><td>1</td></tr><tr><td>OXA-1102</td><td>1</td></tr><tr><td>OXA-1101</td><td>1</td></tr><tr><td>OXA-1100</td><td>1</td></tr><tr><td>OXA-1099</td><td>1</td></tr><tr><td>OXA-1086</td><td>1</td></tr><tr><td>OXA-1085</td><td>1</td></tr><tr><td>OXA-1057</td><td>1</td></tr><tr><td>OXA-1056</td><td>1</td></tr><tr><td>OXA-1046</td><td>1</td></tr><tr><td>OXA-1034</td><td>1</td></tr><tr><td>OXA-1033</td><td>1</td></tr><tr><td>OXA-1032</td><td>1</td></tr><tr><td>OXA-1031</td><td>1</td></tr><tr><td>OXA-1030</td><td>1</td></tr><tr><td>OXA-1029</td><td>1</td></tr><tr><td>OXA-1028</td><td>1</td></tr><tr><td>OXA-1027</td><td>1</td></tr><tr><td>OXA-1026</td><td>1</td></tr><tr><td>OXA-1025</td><td>1</td></tr><tr><td>OXA-1024</td><td>1</td></tr><tr><td>OXA-1023</td><td>1</td></tr><tr><td>OXA-1022</td><td>1</td></tr><tr><td>OXA-1021</td><td>1</td></tr><tr><td>OXA-1020</td><td>1</td></tr><tr><td>OXA-1019</td><td>1</td></tr><tr><td>OXA-1018</td><td>1</td></tr><tr><td>OXA-1016</td><td>1</td></tr><tr><td>OXA-1015</td><td>1</td></tr><tr><td>OXA-1014</td><td>1</td></tr><tr><td>OXA-959</td><td>1</td></tr><tr><td>OXA-10</td><td>1</td></tr><tr><td>OXA-932</td><td>1</td></tr><tr><td>OXA-928</td><td>1</td></tr><tr><td>OXA-900</td><td>1</td></tr><tr><td>OXA-926</td><td>1</td></tr><tr><td>OXA-917</td><td>1</td></tr><tr><td>OXA-914</td><td>1</td></tr><tr><td>OXA-913</td><td>1</td></tr><tr><td>OXA-912</td><td>1</td></tr><tr><td>OXA-908</td><td>1</td></tr><tr><td>OXA-907</td><td>1</td></tr><tr><td>OXA-906</td><td>1</td></tr><tr><td>OXA-903</td><td>1</td></tr><tr><td>OXA-902</td><td>1</td></tr><tr><td>OXA-901</td><td>1</td></tr><tr><td>OXA-898</td><td>1</td></tr><tr><td>OXA-830</td><td>1</td></tr><tr><td>OXA-851</td><td>1</td></tr><tr><td>OXA-850</td><td>1</td></tr><tr><td>OXA-849</td><td>1</td></tr><tr><td>OXA-848</td><td>1</td></tr><tr><td>OXA-847</td><td>1</td></tr><tr><td>OXA-846</td><td>1</td></tr><tr><td>OXA-836</td><td>1</td></tr><tr><td>OXA-835</td><td>1</td></tr><tr><td>OXA-827</td><td>1</td></tr><tr><td>OXA-824</td><td>1</td></tr><tr><td>OXA-823</td><td>1</td></tr><tr><td>OXA-795</td><td>1</td></tr><tr><td>OXA-794</td><td>1</td></tr><tr><td>OXA-784</td><td>1</td></tr><tr><td>OXA-669</td><td>1</td></tr><tr><td>OXA-736</td><td>1</td></tr><tr><td>OXA-779</td><td>1</td></tr><tr><td>OXA-677</td><td>1</td></tr><tr><td>OXA-676</td><td>1</td></tr><tr><td>OXA-621</td><td>1</td></tr><tr><td>OXA-615</td><td>1</td></tr><tr><td>OXA-624</td><td>1</td></tr><tr><td>OXA-617</td><td>1</td></tr><tr><td>OXA-618</td><td>1</td></tr><tr><td>OXA-622</td><td>1</td></tr><tr><td>OXA-614</td><td>1</td></tr><tr><td>OXA-605</td><td>1</td></tr><tr><td>OXA-582</td><td>1</td></tr><tr><td>OXA-606</td><td>1</td></tr><tr><td>OXA-602</td><td>1</td></tr><tr><td>OXA-604</td><td>1</td></tr><tr><td>OXA-590</td><td>1</td></tr><tr><td>OXA-598</td><td>1</td></tr><tr><td>OXA-612</td><td>1</td></tr><tr><td>OXA-610</td><td>1</td></tr><tr><td>OXA-599</td><td>1</td></tr><tr><td>OXA-593</td><td>1</td></tr><tr><td>OXA-589</td><td>1</td></tr><tr><td>OXA-588</td><td>1</td></tr><tr><td>OXA-600</td><td>1</td></tr><tr><td>OXA-596</td><td>1</td></tr><tr><td>OXA-587</td><td>1</td></tr><tr><td>OXA-586</td><td>1</td></tr><tr><td>OXA-585</td><td>1</td></tr><tr><td>OXA-584</td><td>1</td></tr><tr><td>OXA-601</td><td>1</td></tr><tr><td>OXA-597</td><td>1</td></tr><tr><td>OXA-583</td><td>1</td></tr><tr><td>OXA-609</td><td>1</td></tr><tr><td>OXA-581</td><td>1</td></tr><tr><td>OXA-580</td><td>1</td></tr><tr><td>OXA-592</td><td>1</td></tr><tr><td>OXA-579</td><td>1</td></tr><tr><td>OXA-595</td><td>1</td></tr><tr><td>OXA-578</td><td>1</td></tr><tr><td>OXA-591</td><td>1</td></tr><tr><td>OXA-611</td><td>1</td></tr><tr><td>OXA-608</td><td>1</td></tr><tr><td>OXA-594</td><td>1</td></tr><tr><td>OXA-603</td><td>1</td></tr><tr><td>OXA-620</td><td>1</td></tr><tr><td>OXA-619</td><td>1</td></tr><tr><td>OXA-641</td><td>1</td></tr><tr><td>OXA-573</td><td>1</td></tr><tr><td>OXA-571</td><td>1</td></tr><tr><td>OXA-570</td><td>1</td></tr><tr><td>OXA-489</td><td>1</td></tr><tr><td>OXA-491</td><td>1</td></tr><tr><td>OXA-490</td><td>1</td></tr><tr><td>OXA-464</td><td>1</td></tr><tr><td>OXA-520</td><td>1</td></tr><tr><td>OXA-460</td><td>1</td></tr><tr><td>OXA-453</td><td>1</td></tr><tr><td>OXA-452</td><td>1</td></tr><tr><td>OXA-451</td><td>1</td></tr><tr><td>OXA-193</td><td>1</td></tr><tr><td>OXA-450</td><td>1</td></tr><tr><td>OXA-447</td><td>1</td></tr></tbody></table></div></details>
+<details><summary>Tests d’association · 4 lignes</summary><div class="data-table"><table><thead><tr><th>Jeu</th><th>Famille</th><th>n</th><th>Khi-deux</th><th>ddl</th><th>p</th><th>p (permutation)</th><th>V</th></tr></thead><tbody><tr><td>données brutes</td><td>NDM</td><td>375</td><td>77.54</td><td>4</td><td>5.79e-16</td><td>0.0001</td><td>0.455</td></tr><tr><td>données brutes</td><td>OXA-48-like</td><td>123</td><td>41.56</td><td>2</td><td>9.45e-10</td><td>0.0001</td><td>0.581</td></tr><tr><td>après dégroupage</td><td>NDM</td><td>35</td><td>3.16</td><td>2</td><td>2.06e-01</td><td>0.2669</td><td>0.3</td></tr><tr><td>après dégroupage</td><td>OXA-48-like</td><td>14</td><td>3.82</td><td>2</td><td>1.48e-01</td><td>0.1977</td><td>0.522</td></tr></tbody></table></div></details>
+<details><summary>Script de téléchargement · fetch_data.py · 139 lignes</summary><pre><code>&quot;&quot;&quot;Télécharge depuis le NCBI les séquences codantes de deux familles de carbapénémases.
+
+Usage : python scripts/fetch_data.py
+Écrit data/ncbi_brut.jsonl (un enregistrement par ligne) et data/requetes.json.
+Relancer ne retélécharge rien si data/ncbi_brut.jsonl existe déjà.
+&quot;&quot;&quot;
+import json
+import re
+import time
+import urllib.parse
+import urllib.request
+from datetime import date
+from pathlib import Path
+
+EUTILS = &quot;https://eutils.ncbi.nlm.nih.gov/entrez/eutils/&quot;
+AGENT = &quot;portfolio-carbapenemases/1.0 (usage academique)&quot;
+DATA = Path(__file__).resolve().parents[1] / &quot;data&quot;
+
+# Deux familles sans parenté structurale, qui confèrent la même résistance.
+# Les bornes de longueur encadrent la séquence codante attendue.
+REQUETES = {
+    &quot;NDM&quot;: &quot;blaNDM[Gene Name] AND 780:850[SLEN]&quot;,
+    &quot;OXA-48-like&quot;: &quot;blaOXA[Gene Name] AND 760:820[SLEN]&quot;,
+}
+LOT = 200
+
+# Protéines de référence servant à définir chaque famille.
+# NDM-1 : séquence RefSeq. OXA-48 : entrée de la publication d&#x27;origine (Poirel et al., 2004).
+REFERENCES = {&quot;NDM&quot;: &quot;WP_004201164.1&quot;, &quot;OXA-48-like&quot;: &quot;AAP70012.1&quot;}
+
+
+def appel(url, essais=5):
+    for i in range(essais):
+        try:
+            requete = urllib.request.Request(url, headers={&quot;User-Agent&quot;: AGENT})
+            return urllib.request.urlopen(requete, timeout=180).read().decode(&quot;utf-8&quot;, &quot;replace&quot;)
+        except Exception as erreur:
+            if i == essais - 1:
+                raise
+            print(f&quot;    nouvel essai ({erreur})&quot;)
+            time.sleep(5 * (i + 1))
+
+
+def rechercher(terme):
+    url = EUTILS + &quot;esearch.fcgi?&quot; + urllib.parse.urlencode(
+        {&quot;db&quot;: &quot;nuccore&quot;, &quot;retmode&quot;: &quot;json&quot;, &quot;retmax&quot;: 5000, &quot;term&quot;: terme})
+    resultat = json.loads(appel(url))[&quot;esearchresult&quot;]
+    return resultat[&quot;idlist&quot;], int(resultat[&quot;count&quot;])
+
+
+def champ(motif, texte, defaut=&quot;&quot;):
+    trouve = re.search(motif, texte, re.S | re.M)
+    return re.sub(r&quot;\s+&quot;, &quot; &quot;, trouve.group(1)).strip() if trouve else defaut
+
+
+def lire_genbank(bloc):
+    &quot;&quot;&quot;Extrait d&#x27;un enregistrement GenBank ses métadonnées et la traduction de ses CDS.&quot;&quot;&quot;
+    accession = champ(r&quot;^VERSION\s+(\S+)&quot;, bloc)
+    if not accession:
+        return None
+    sequence = &quot;&quot;
+    origine = re.search(r&quot;\nORIGIN(.*)$&quot;, bloc, re.S)
+    if origine:
+        sequence = re.sub(r&quot;[^acgtnACGTN]&quot;, &quot;&quot;, origine.group(1)).upper()
+    return {
+        &quot;accession&quot;: accession,
+        &quot;organisme&quot;: champ(r&#x27;/organism=&quot;([^&quot;]+)&quot;&#x27;, bloc),
+        &quot;lieu_brut&quot;: champ(r&#x27;/(?:geo_loc_name|country)=&quot;([^&quot;]+)&quot;&#x27;, bloc),
+        &quot;date_brute&quot;: champ(r&#x27;/collection_date=&quot;([^&quot;]+)&quot;&#x27;, bloc),
+        &quot;hote_brut&quot;: champ(r&#x27;/host=&quot;([^&quot;]+)&quot;&#x27;, bloc),
+        &quot;source_brute&quot;: champ(r&#x27;/isolation_source=&quot;([^&quot;]+)&quot;&#x27;, bloc),
+        &quot;titre&quot;: champ(r&quot;^DEFINITION\s+(.*?)\nACCESSION&quot;, bloc),
+        &quot;genes&quot;: re.findall(r&#x27;/gene=&quot;([^&quot;]+)&quot;&#x27;, bloc),
+        &quot;alleles&quot;: re.findall(r&#x27;/allele=&quot;([^&quot;]+)&quot;&#x27;, bloc),
+        &quot;produits&quot;: re.findall(r&#x27;/product=&quot;([^&quot;]+)&quot;&#x27;, bloc),
+        &quot;traductions&quot;: [re.sub(r&quot;\s+&quot;, &quot;&quot;, t) for t in re.findall(r&#x27;/translation=&quot;([^&quot;]+)&quot;&#x27;, bloc)],
+        &quot;longueur&quot;: len(sequence),
+        &quot;sequence&quot;: sequence,
+    }
+
+
+def telecharger_references():
+    &quot;&quot;&quot;Récupère les protéines de référence qui définissent chaque famille.&quot;&quot;&quot;
+    cible = DATA / &quot;references.fasta&quot;
+    if cible.exists():
+        return
+    morceaux = []
+    for famille, accession in REFERENCES.items():
+        url = EUTILS + &quot;efetch.fcgi?&quot; + urllib.parse.urlencode(
+            {&quot;db&quot;: &quot;protein&quot;, &quot;rettype&quot;: &quot;fasta&quot;, &quot;retmode&quot;: &quot;text&quot;, &quot;id&quot;: accession})
+        sequence = &quot;&quot;.join(appel(url).split(&quot;\n&quot;)[1:]).strip()
+        morceaux.append(f&quot;&gt;{famille}|{accession}\n{sequence}\n&quot;)
+        print(f&quot;référence {famille} : {accession}, {len(sequence)} acides aminés&quot;)
+        time.sleep(1)
+    cible.write_text(&quot;&quot;.join(morceaux), encoding=&quot;utf-8&quot;)
+
+
+def main():
+    DATA.mkdir(exist_ok=True)
+    telecharger_references()
+    sortie = DATA / &quot;ncbi_brut.jsonl&quot;
+    if sortie.exists():
+        print(f&quot;{sortie.name} existe déjà ; supprimez-le pour retélécharger.&quot;)
+        return
+    journal = {&quot;date_extraction&quot;: date.today().isoformat(), &quot;base&quot;: &quot;NCBI Nucleotide&quot;, &quot;requetes&quot;: {}}
+    total = 0
+    with sortie.open(&quot;w&quot;, encoding=&quot;utf-8&quot;) as fichier:
+        for famille, terme in REQUETES.items():
+            identifiants, annonce = rechercher(terme)
+            journal[&quot;requetes&quot;][famille] = {
+                &quot;terme&quot;: terme,
+                &quot;resultats_annonces&quot;: annonce,
+                &quot;identifiants_recus&quot;: len(identifiants),
+            }
+            print(f&quot;{famille} : {annonce} résultats annoncés, {len(identifiants)} identifiants reçus&quot;)
+            time.sleep(1)
+            for debut in range(0, len(identifiants), LOT):
+                tranche = identifiants[debut:debut + LOT]
+                url = EUTILS + &quot;efetch.fcgi?&quot; + urllib.parse.urlencode(
+                    {&quot;db&quot;: &quot;nuccore&quot;, &quot;rettype&quot;: &quot;gb&quot;, &quot;retmode&quot;: &quot;text&quot;, &quot;id&quot;: &quot;,&quot;.join(tranche)})
+                for bloc in appel(url).split(&quot;\n//\n&quot;):
+                    if not bloc.strip():
+                        continue
+                    enregistrement = lire_genbank(bloc)
+                    if enregistrement:
+                        enregistrement[&quot;famille_requete&quot;] = famille
+                        fichier.write(json.dumps(enregistrement, ensure_ascii=False) + &quot;\n&quot;)
+                        total += 1
+                print(f&quot;  {min(debut + LOT, len(identifiants))}/{len(identifiants)}&quot;)
+                time.sleep(1)
+    journal[&quot;enregistrements_ecrits&quot;] = total
+    (DATA / &quot;requetes.json&quot;).write_text(
+        json.dumps(journal, ensure_ascii=False, indent=2), encoding=&quot;utf-8&quot;)
+    print(f&quot;{total} enregistrements écrits dans {sortie.name}&quot;)
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre></details>
+<details><summary>Script de curation · curate.py · 252 lignes</summary><pre><code>&quot;&quot;&quot;Cure les enregistrements NCBI : famille, variante, métadonnées géographiques et temporelles.
+
+Usage : python scripts/curate.py
+Lit data/ncbi_brut.jsonl et data/references.fasta.
+Écrit data/sequences_curees.csv, data/proteines_&lt;famille&gt;.fasta,
+results/qualite_metadonnees.csv et results/conflits_annotation.csv.
+
+Deux principes guident cette étape :
+  - la famille est décidée par l&#x27;identité de la protéine traduite avec une référence,
+    jamais par le texte de l&#x27;annotation, qui mélange des gènes sans parenté ;
+  - la variante est l&#x27;étiquette majoritaire des enregistrements qui partagent exactement
+    la même protéine ; les désaccords sont comptés et publiés au lieu d&#x27;être écrasés.
+&quot;&quot;&quot;
+import collections
+import csv
+import json
+import re
+from pathlib import Path
+
+from Bio import Align
+
+RACINE = Path(__file__).resolve().parents[1]
+DATA, RESULTATS = RACINE / &quot;data&quot;, RACINE / &quot;results&quot;
+
+SEUIL_FAMILLE = 90.0        # identité minimale, en pourcentage, pour rattacher une protéine
+LONGUEUR_MIN, LONGUEUR_MAX = 700, 900
+ANNEE_MIN, ANNEE_MAX = 1980, 2026
+
+REGIONS_OMS = {
+    &quot;AFR&quot;: [&quot;Nigeria&quot;, &quot;Tanzania&quot;],
+    &quot;AMR&quot;: [&quot;Argentina&quot;, &quot;Brazil&quot;, &quot;Canada&quot;, &quot;Cuba&quot;, &quot;Ecuador&quot;, &quot;Mexico&quot;, &quot;Panama&quot;,
+            &quot;Puerto Rico&quot;, &quot;USA&quot;, &quot;Venezuela&quot;],
+    &quot;EMR&quot;: [&quot;Egypt&quot;, &quot;Iran&quot;, &quot;Iraq&quot;, &quot;Kuwait&quot;, &quot;Pakistan&quot;, &quot;United Arab Emirates&quot;],
+    &quot;EUR&quot;: [&quot;Croatia&quot;, &quot;Denmark&quot;, &quot;France&quot;, &quot;Georgia&quot;, &quot;Germany&quot;, &quot;Greece&quot;, &quot;Italy&quot;,
+            &quot;Netherlands&quot;, &quot;Poland&quot;, &quot;Portugal&quot;, &quot;Russia&quot;, &quot;Spain&quot;, &quot;Switzerland&quot;,
+            &quot;Turkey&quot;, &quot;Ukraine&quot;, &quot;United Kingdom&quot;],
+    &quot;SEAR&quot;: [&quot;Bangladesh&quot;, &quot;India&quot;, &quot;Indonesia&quot;, &quot;Myanmar&quot;, &quot;Nepal&quot;, &quot;Thailand&quot;],
+    &quot;WPR&quot;: [&quot;China&quot;, &quot;Japan&quot;, &quot;Malaysia&quot;, &quot;New Zealand&quot;, &quot;Philippines&quot;, &quot;South Korea&quot;, &quot;Taiwan&quot;],
+}
+PAYS_VERS_REGION = {pays: region for region, liste in REGIONS_OMS.items() for pays in liste}
+
+NOMS_OMS = {
+    &quot;AFR&quot;: &quot;Afrique&quot;, &quot;AMR&quot;: &quot;Amériques&quot;, &quot;EMR&quot;: &quot;Méditerranée orientale&quot;,
+    &quot;EUR&quot;: &quot;Europe&quot;, &quot;SEAR&quot;: &quot;Asie du Sud-Est&quot;, &quot;WPR&quot;: &quot;Pacifique occidental&quot;,
+}
+
+MOTS_HUMAINS = (&quot;homo sapiens&quot;, &quot;human&quot;, &quot;patient&quot;)
+MOTS_ANIMAUX = (&quot;chicken&quot;, &quot;dog&quot;, &quot;canine&quot;, &quot;calf&quot;, &quot;cattle&quot;, &quot;swine&quot;, &quot;pig&quot;, &quot;bovine&quot;,
+                &quot;oyster&quot;, &quot;sparus&quot;, &quot;layer&quot;, &quot;poultry&quot;, &quot;cow&quot;, &quot;horse&quot;, &quot;sheep&quot;, &quot;goat&quot;,
+                &quot;fish&quot;, &quot;shrimp&quot;, &quot;duck&quot;, &quot;cat&quot;, &quot;felis&quot;, &quot;bos &quot;, &quot;sus scrofa&quot;, &quot;gallus&quot;,
+                &quot;bird&quot;, &quot;mytilus&quot;, &quot;mussel&quot;, &quot;bovin&quot;, &quot;rat&quot;, &quot;mouse&quot;, &quot;mus musculus&quot;)
+MOTS_ENVIRONNEMENT = (&quot;water&quot;, &quot;soil&quot;, &quot;sewage&quot;, &quot;river&quot;, &quot;effluent&quot;, &quot;environment&quot;,
+                      &quot;surface&quot;, &quot;sediment&quot;, &quot;plant&quot;, &quot;halimione&quot;, &quot;sludge&quot;, &quot;wastewater&quot;)
+# Types de prélèvement qui n&#x27;ont de sens qu&#x27;en clinique humaine : ils servent à
+# rattraper les enregistrements dépourvus de champ « hôte ».
+PRELEVEMENTS_CLINIQUES = (&quot;urine&quot;, &quot;pus&quot;, &quot;blood&quot;, &quot;wound&quot;, &quot;sputum&quot;, &quot;clinical&quot;, &quot;tracheal&quot;,
+                          &quot;respiratory&quot;, &quot;csf&quot;, &quot;cerebrospinal&quot;, &quot;rectal swab&quot;, &quot;stool&quot;,
+                          &quot;catheter&quot;, &quot;abscess&quot;, &quot;bile&quot;, &quot;peritoneal&quot;, &quot;nicu&quot;, &quot;icu&quot;,
+                          &quot;aspirate&quot;, &quot;secretion&quot;, &quot;pleural&quot;, &quot;ascites&quot;, &quot;drain&quot;, &quot;throat&quot;)
+
+
+def lire_references():
+    references, nom = {}, None
+    for ligne in (DATA / &quot;references.fasta&quot;).read_text(encoding=&quot;utf-8&quot;).splitlines():
+        if ligne.startswith(&quot;&gt;&quot;):
+            nom = ligne[1:].split(&quot;|&quot;)[0]
+            references[nom] = &quot;&quot;
+        elif nom:
+            references[nom] += ligne.strip()
+    return references
+
+
+def identite(aligneur, proteine, reference):
+    &quot;&quot;&quot;Pourcentage de positions identiques dans le meilleur alignement global.&quot;&quot;&quot;
+    alignement = aligneur.align(proteine, reference)[0]
+    gauche, droite = alignement[0], alignement[1]
+    identiques = sum(1 for a, b in zip(gauche, droite) if a == b and a != &quot;-&quot;)
+    return 100.0 * identiques / max(len(gauche), 1)
+
+
+def etiquette_annotation(enregistrement):
+    &quot;&quot;&quot;Nom de variante lisible dans l&#x27;annotation, par exemple « NDM-5 » ; sinon une chaîne vide.&quot;&quot;&quot;
+    texte = &quot; &quot;.join(enregistrement[&quot;alleles&quot;] + enregistrement[&quot;genes&quot;]
+                     + enregistrement[&quot;produits&quot;] + [enregistrement[&quot;titre&quot;]])
+    trouves = re.findall(r&quot;(?:bla)?((?:NDM|OXA)-\d+)&quot;, texte, re.I)
+    return trouves[0].upper() if trouves else &quot;&quot;
+
+
+def categorie_hote(hote, source):
+    &quot;&quot;&quot;Renvoie la catégorie d&#x27;origine et la façon dont elle a été obtenue.
+
+    Le champ « hôte » prime. S&#x27;il est absent, un type de prélèvement proprement
+    clinique vaut rattachement à l&#x27;humain, mais l&#x27;origine reste signalée comme déduite.
+    &quot;&quot;&quot;
+    champ_hote = hote.lower().strip()
+    if any(mot in champ_hote for mot in MOTS_HUMAINS):
+        return &quot;humain&quot;, &quot;hôte déclaré&quot;
+    if any(mot in champ_hote for mot in MOTS_ANIMAUX):
+        return &quot;animal&quot;, &quot;hôte déclaré&quot;
+    if any(mot in champ_hote for mot in MOTS_ENVIRONNEMENT):
+        return &quot;environnement&quot;, &quot;hôte déclaré&quot;
+    prelevement = source.lower().strip()
+    if any(mot in prelevement for mot in MOTS_ANIMAUX):
+        return &quot;animal&quot;, &quot;type de prélèvement&quot;
+    if any(mot in prelevement for mot in MOTS_ENVIRONNEMENT):
+        return &quot;environnement&quot;, &quot;type de prélèvement&quot;
+    if any(mot in prelevement for mot in PRELEVEMENTS_CLINIQUES):
+        return &quot;humain&quot;, &quot;type de prélèvement&quot;
+    if champ_hote or prelevement:
+        return &quot;autre ou imprécis&quot;, &quot;non classable&quot;
+    return &quot;non renseigné&quot;, &quot;aucune information&quot;
+
+
+def annee(date_brute):
+    annees = [int(a) for a in re.findall(r&quot;\b(\d{4})\b&quot;, date_brute)]
+    valides = [a for a in annees if ANNEE_MIN &lt;= a &lt;= ANNEE_MAX]
+    return valides[0] if valides else &quot;&quot;
+
+
+def main():
+    RESULTATS.mkdir(exist_ok=True)
+    references = lire_references()
+    bruts = [json.loads(ligne) for ligne in (DATA / &quot;ncbi_brut.jsonl&quot;).open(encoding=&quot;utf-8&quot;)]
+
+    retenus = [x for x in bruts
+               if len(x[&quot;traductions&quot;]) == 1 and LONGUEUR_MIN &lt; len(x[&quot;sequence&quot;]) &lt; LONGUEUR_MAX]
+    print(f&quot;{len(bruts)} enregistrements bruts, {len(retenus)} avec une séquence codante unique&quot;)
+
+    aligneur = Align.PairwiseAligner(scoring=&quot;blastp&quot;, mode=&quot;global&quot;)
+    proteines_uniques = sorted({x[&quot;traductions&quot;][0] for x in retenus})
+    print(f&quot;{len(proteines_uniques)} protéines distinctes à comparer aux références&quot;)
+    appartenance = {}
+    for proteine in proteines_uniques:
+        scores = {fam: identite(aligneur, proteine, ref) for fam, ref in references.items()}
+        meilleure = max(scores, key=scores.get)
+        appartenance[proteine] = (
+            meilleure if scores[meilleure] &gt;= SEUIL_FAMILLE else &quot;hors périmètre&quot;,
+            round(scores[meilleure], 2))
+
+    # Étiquette de variante : annotation majoritaire parmi les enregistrements d&#x27;une même protéine.
+    annotations = collections.defaultdict(collections.Counter)
+    for x in retenus:
+        etiquette = etiquette_annotation(x)
+        if etiquette:
+            annotations[x[&quot;traductions&quot;][0]][etiquette] += 1
+
+    identifiants, variantes, conflits = {}, {}, []
+    for index, proteine in enumerate(
+            sorted(proteines_uniques, key=lambda p: -sum(annotations[p].values())), start=1):
+        famille = appartenance[proteine][0]
+        prefixe = &quot;HORS&quot; if famille == &quot;hors périmètre&quot; else famille
+        identifiants[proteine] = f&quot;{prefixe}-P{index:03d}&quot;
+        compte = annotations[proteine]
+        if not compte:
+            variantes[proteine] = &quot;non annotée&quot;
+            continue
+        majoritaire, effectif = compte.most_common(1)[0]
+        variantes[proteine] = majoritaire
+        minoritaires = sum(compte.values()) - effectif
+        if minoritaires:
+            conflits.append({
+                &quot;proteotype&quot;: identifiants[proteine], &quot;famille&quot;: famille,
+                &quot;etiquette_retenue&quot;: majoritaire, &quot;effectif_retenu&quot;: effectif,
+                &quot;etiquettes_minoritaires&quot;: &quot;; &quot;.join(
+                    f&quot;{nom} x{n}&quot; for nom, n in compte.most_common()[1:]),
+                &quot;effectif_minoritaire&quot;: minoritaires,
+            })
+
+    lignes = []
+    for x in retenus:
+        proteine = x[&quot;traductions&quot;][0]
+        famille, score = appartenance[proteine]
+        pays = x[&quot;lieu_brut&quot;].split(&quot;:&quot;)[0].strip()
+        cat_hote, base_hote = categorie_hote(x[&quot;hote_brut&quot;], x[&quot;source_brute&quot;])
+        lignes.append({
+            &quot;accession&quot;: x[&quot;accession&quot;], &quot;famille&quot;: famille, &quot;variante&quot;: variantes[proteine],
+            &quot;proteotype&quot;: identifiants[proteine], &quot;identite_reference_pct&quot;: score,
+            &quot;organisme&quot;: x[&quot;organisme&quot;], &quot;pays&quot;: pays or &quot;non renseigné&quot;,
+            &quot;region_oms&quot;: NOMS_OMS.get(PAYS_VERS_REGION.get(pays, &quot;&quot;), &quot;non renseigné&quot;),
+            &quot;annee&quot;: annee(x[&quot;date_brute&quot;]), &quot;categorie_hote&quot;: cat_hote, &quot;base_categorie_hote&quot;: base_hote,
+            &quot;longueur_nt&quot;: len(x[&quot;sequence&quot;]), &quot;longueur_aa&quot;: len(proteine),
+            &quot;proteine_complete&quot;: &quot;oui&quot; if len(proteine) == len(references.get(famille, &quot;&quot;)) else &quot;non&quot;,
+        })
+
+    with (DATA / &quot;sequences_curees.csv&quot;).open(&quot;w&quot;, newline=&quot;&quot;, encoding=&quot;utf-8&quot;) as fichier:
+        ecrivain = csv.DictWriter(fichier, fieldnames=list(lignes[0]))
+        ecrivain.writeheader()
+        ecrivain.writerows(sorted(lignes, key=lambda l: (l[&quot;famille&quot;], l[&quot;variante&quot;], l[&quot;accession&quot;])))
+
+    # Protéines distinctes de chaque famille, pour l&#x27;alignement et l&#x27;arbre.
+    for famille in references:
+        vues = {}
+        for ligne, x in zip(lignes, retenus):
+            if ligne[&quot;famille&quot;] == famille and ligne[&quot;proteine_complete&quot;] == &quot;oui&quot;:
+                vues.setdefault(x[&quot;traductions&quot;][0], ligne)
+        chemin = DATA / f&quot;proteines_{famille.replace(&#x27;-&#x27;, &#x27;_&#x27;)}.fasta&quot;
+        with chemin.open(&quot;w&quot;, encoding=&quot;utf-8&quot;) as fichier:
+            for proteine, ligne in sorted(vues.items(), key=lambda kv: kv[1][&quot;proteotype&quot;]):
+                # MAFFT tronque les identifiants au premier espace : on les en prive.
+                etiquette_sans_espace = ligne[&quot;variante&quot;].replace(&quot; &quot;, &quot;_&quot;)
+                fichier.write(f&quot;&gt;{ligne[&#x27;proteotype&#x27;]}|{etiquette_sans_espace}\n{proteine}\n&quot;)
+        total_famille = [l for l in lignes if l[&quot;famille&quot;] == famille]
+        tronquees = sum(1 for l in total_famille if l[&quot;proteine_complete&quot;] == &quot;non&quot;)
+        print(f&quot;{famille} : {len(total_famille)} séquences, dont {tronquees} à protéine &quot;
+              f&quot;incomplète écartées de l&#x27;arbre ; {len(vues)} protéines complètes distinctes&quot;)
+
+    familles = sorted({l[&quot;famille&quot;] for l in lignes})
+    with (RESULTATS / &quot;qualite_metadonnees.csv&quot;).open(&quot;w&quot;, newline=&quot;&quot;, encoding=&quot;utf-8&quot;) as fichier:
+        ecrivain = csv.writer(fichier)
+        ecrivain.writerow([&quot;famille&quot;, &quot;sequences&quot;, &quot;proteine_complete&quot;, &quot;proteine_complete_pct&quot;,
+                           &quot;avec_pays&quot;, &quot;avec_pays_pct&quot;, &quot;avec_annee&quot;, &quot;avec_annee_pct&quot;,
+                           &quot;avec_hote&quot;, &quot;avec_hote_pct&quot;, &quot;pays_distincts&quot;])
+        for famille in familles:
+            sous = [l for l in lignes if l[&quot;famille&quot;] == famille]
+            pays = sum(1 for l in sous if l[&quot;pays&quot;] != &quot;non renseigné&quot;)
+            ans = sum(1 for l in sous if l[&quot;annee&quot;] != &quot;&quot;)
+            hotes = sum(1 for l in sous if l[&quot;categorie_hote&quot;] != &quot;non renseigné&quot;)
+            n = len(sous)
+            complets = sum(1 for l in sous if l[&quot;proteine_complete&quot;] == &quot;oui&quot;)
+            ecrivain.writerow([famille, n, complets, round(100 * complets / n, 1),
+                               pays, round(100 * pays / n, 1), ans,
+                               round(100 * ans / n, 1), hotes, round(100 * hotes / n, 1),
+                               len({l[&quot;pays&quot;] for l in sous if l[&quot;pays&quot;] != &quot;non renseigné&quot;})])
+
+    with (RESULTATS / &quot;conflits_annotation.csv&quot;).open(&quot;w&quot;, newline=&quot;&quot;, encoding=&quot;utf-8&quot;) as fichier:
+        champs = [&quot;proteotype&quot;, &quot;famille&quot;, &quot;etiquette_retenue&quot;, &quot;effectif_retenu&quot;,
+                  &quot;etiquettes_minoritaires&quot;, &quot;effectif_minoritaire&quot;]
+        ecrivain = csv.DictWriter(fichier, fieldnames=champs)
+        ecrivain.writeheader()
+        ecrivain.writerows(sorted(conflits, key=lambda c: -c[&quot;effectif_minoritaire&quot;]))
+
+    hors = [l for l in lignes if l[&quot;famille&quot;] == &quot;hors périmètre&quot;]
+    if hors:
+        compte_hors = collections.Counter(l[&quot;variante&quot;] for l in hors)
+        with (RESULTATS / &quot;hors_perimetre.csv&quot;).open(&quot;w&quot;, newline=&quot;&quot;, encoding=&quot;utf-8&quot;) as fichier:
+            ecrivain = csv.writer(fichier)
+            ecrivain.writerow([&quot;gene_annote&quot;, &quot;sequences&quot;])
+            ecrivain.writerows(compte_hors.most_common())
+        print(f&quot;\n{len(hors)} séquences écartées : la requête les ramène, &quot;
+              f&quot;mais leur protéine n&#x27;appartient à aucune des deux familles&quot;)
+        print(&quot;  &quot; + &quot;, &quot;.join(f&quot;{nom} ({n})&quot; for nom, n in compte_hors.most_common(8)))
+
+    print(f&quot;\n{len(conflits)} protéotypes portent des étiquettes contradictoires &quot;
+          f&quot;({sum(c[&#x27;effectif_minoritaire&#x27;] for c in conflits)} enregistrements concernés)&quot;)
+    for conflit in sorted(conflits, key=lambda c: -c[&quot;effectif_minoritaire&quot;])[:5]:
+        print(f&quot;  {conflit[&#x27;proteotype&#x27;]} : {conflit[&#x27;etiquette_retenue&#x27;]} &quot;
+              f&quot;x{conflit[&#x27;effectif_retenu&#x27;]} contre {conflit[&#x27;etiquettes_minoritaires&#x27;]}&quot;)
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre></details>
+<details><summary>Script d’analyse · analyse.py · 424 lignes</summary><pre><code>&quot;&quot;&quot;Phylogénie et analyse statistique des deux familles de carbapénémases.
+
+Usage : python scripts/analyse.py
+Lit data/sequences_curees.csv et data/proteines_*.fasta.
+Écrit les tableaux et figures dans results/.
+
+Nécessite MAFFT (apt-get install mafft) pour l&#x27;alignement.
+&quot;&quot;&quot;
+import collections
+import csv
+import json
+import math
+import shutil
+import subprocess
+from pathlib import Path
+
+import matplotlib
+
+matplotlib.use(&quot;Agg&quot;)
+import matplotlib.pyplot as plt
+import numpy as np
+from Bio import AlignIO, Phylo
+from Bio.Phylo.TreeConstruction import DistanceMatrix, DistanceTreeConstructor
+from scipy import stats
+
+RACINE = Path(__file__).resolve().parents[1]
+DATA, RESULTATS = RACINE / &quot;data&quot;, RACINE / &quot;results&quot;
+
+ENCRE, ESTOMPE, TRAIT = &quot;#12303d&quot;, &quot;#64757d&quot;, &quot;#dde7ea&quot;
+COULEURS = {&quot;NDM-1&quot;: &quot;#c0392b&quot;, &quot;NDM-5&quot;: &quot;#087e8b&quot;, &quot;NDM-7&quot;: &quot;#e0a526&quot;,
+            &quot;OXA-48&quot;: &quot;#c0392b&quot;, &quot;OXA-181&quot;: &quot;#087e8b&quot;, &quot;OXA-232&quot;: &quot;#2f8f5b&quot;}
+ORDRE_REGIONS = [&quot;Afrique&quot;, &quot;Amériques&quot;, &quot;Méditerranée orientale&quot;, &quot;Europe&quot;,
+                 &quot;Asie du Sud-Est&quot;, &quot;Pacifique occidental&quot;]
+
+plt.rcParams.update({
+    &quot;font.family&quot;: &quot;DejaVu Sans&quot;, &quot;font.size&quot;: 10, &quot;axes.edgecolor&quot;: TRAIT,
+    &quot;axes.labelcolor&quot;: ENCRE, &quot;xtick.color&quot;: ESTOMPE, &quot;ytick.color&quot;: ESTOMPE,
+    &quot;axes.spines.top&quot;: False, &quot;axes.spines.right&quot;: False, &quot;figure.dpi&quot;: 100,
+})
+
+
+def charger():
+    with (DATA / &quot;sequences_curees.csv&quot;).open(encoding=&quot;utf-8&quot;) as fichier:
+        lignes = list(csv.DictReader(fichier))
+    return [l for l in lignes if l[&quot;famille&quot;] != &quot;hors périmètre&quot;]
+
+
+def enregistrer(figure, nom):
+    figure.savefig(RESULTATS / nom, dpi=160, bbox_inches=&quot;tight&quot;, facecolor=&quot;white&quot;)
+    plt.close(figure)
+    print(&quot;écrit&quot;, nom)
+
+
+def v_de_cramer(tableau):
+    &quot;&quot;&quot;Taille d&#x27;effet d&#x27;une association, entre 0 (aucune) et 1 (totale).&quot;&quot;&quot;
+    khi2 = stats.chi2_contingency(tableau)[0]
+    n = tableau.sum()
+    return math.sqrt(khi2 / (n * (min(tableau.shape) - 1)))
+
+
+def tableau_variante_region(lignes, famille, variantes):
+    &quot;&quot;&quot;Table de contingence variantes x régions, limitée aux régions renseignées.&quot;&quot;&quot;
+    regions = [r for r in ORDRE_REGIONS
+               if any(l[&quot;region_oms&quot;] == r and l[&quot;variante&quot;] in variantes
+                      for l in lignes if l[&quot;famille&quot;] == famille)]
+    compte = collections.Counter(
+        (l[&quot;region_oms&quot;], l[&quot;variante&quot;]) for l in lignes
+        if l[&quot;famille&quot;] == famille and l[&quot;variante&quot;] in variantes)
+    tableau = np.array([[compte[(r, v)] for v in variantes] for r in regions])
+    return regions, tableau
+
+
+def p_permutation(tableau, tirages=10000, graine=2027):
+    &quot;&quot;&quot;Probabilité critique obtenue en rebattant les étiquettes de région.
+
+    Le khi-deux suppose des effectifs attendus suffisants, ce que de petits
+    échantillons ne garantissent pas. Rebattre les étiquettes au hasard donne
+    une référence valable quels que soient les effectifs.
+    &quot;&quot;&quot;
+    observe = stats.chi2_contingency(tableau)[0]
+    lignes_plates = np.repeat(np.arange(tableau.shape[0]), tableau.sum(axis=1))
+    colonnes_plates = np.repeat(np.arange(tableau.shape[1]), tableau.sum(axis=0))
+    generateur = np.random.default_rng(graine)
+    au_moins_aussi_extreme = 0
+    for _ in range(tirages):
+        melange = generateur.permutation(colonnes_plates)
+        simule = np.zeros_like(tableau)
+        np.add.at(simule, (lignes_plates, melange), 1)
+        try:
+            if stats.chi2_contingency(simule)[0] &gt;= observe - 1e-9:
+                au_moins_aussi_extreme += 1
+        except ValueError:
+            au_moins_aussi_extreme += 1
+    return (au_moins_aussi_extreme + 1) / (tirages + 1)
+
+
+def test_association(lignes, famille, variantes, effectif_min=10, tirages=10000):
+    &quot;&quot;&quot;Teste l&#x27;indépendance entre variante et région de l&#x27;OMS.
+
+    Les régions trop peu représentées sont réunies sous « autres régions »
+    plutôt qu&#x27;écartées : les écarter reviendrait à choisir les données après
+    les avoir vues, et le regroupement conserve toutes les séquences.
+    &quot;&quot;&quot;
+    regions, tableau = tableau_variante_region(lignes, famille, variantes)
+    grandes = [i for i, r in enumerate(regions) if tableau[i].sum() &gt;= effectif_min]
+    petites = [i for i in range(len(regions)) if i not in grandes]
+    noms = [regions[i] for i in grandes]
+    reduit = tableau[grandes]
+    if petites:
+        reste = tableau[petites].sum(axis=0, keepdims=True)
+        if reste.sum():
+            reduit = np.vstack([reduit, reste])
+            noms = noms + [&quot;autres régions&quot;]
+    resultat = {
+        &quot;famille&quot;: famille, &quot;variantes&quot;: &quot; vs &quot;.join(variantes),
+        &quot;regions_testees&quot;: &quot;; &quot;.join(noms),
+        &quot;regions_regroupees&quot;: &quot;; &quot;.join(regions[i] for i in petites) or &quot;aucune&quot;,
+        &quot;sequences&quot;: int(reduit.sum()),
+    }
+    if min(reduit.shape) &lt; 2:
+        resultat.update({&quot;khi2&quot;: &quot;&quot;, &quot;ddl&quot;: &quot;&quot;, &quot;p&quot;: &quot;&quot;, &quot;p_permutation&quot;: &quot;&quot;,
+                         &quot;v_cramer&quot;: &quot;&quot;, &quot;effectifs_attendus_sous_5&quot;: &quot;&quot;})
+        return resultat, noms, reduit
+    khi2, p, ddl, attendus = stats.chi2_contingency(reduit)
+    resultat.update({
+        &quot;khi2&quot;: round(khi2, 2), &quot;ddl&quot;: int(ddl), &quot;p&quot;: p,
+        &quot;p_permutation&quot;: p_permutation(reduit, tirages),
+        &quot;v_cramer&quot;: round(v_de_cramer(reduit), 3),
+        &quot;effectifs_attendus_sous_5&quot;: int((attendus &lt; 5).sum()),
+    })
+    return resultat, noms, reduit
+
+
+def deduplication(lignes):
+    &quot;&quot;&quot;Garde un enregistrement par combinaison protéotype x pays x année.
+
+    Un même laboratoire dépose souvent des dizaines de séquences identiques issues
+    d&#x27;une seule étude : sans ce regroupement, chaque dépôt pèse autant qu&#x27;une
+    observation indépendante et gonfle artificiellement la significativité.
+    &quot;&quot;&quot;
+    vus, sortie = set(), []
+    for ligne in lignes:
+        cle = (ligne[&quot;proteotype&quot;], ligne[&quot;pays&quot;], ligne[&quot;annee&quot;])
+        if cle not in vus:
+            vus.add(cle)
+            sortie.append(ligne)
+    return sortie
+
+
+def figure_geographie(lignes):
+    familles = [&quot;NDM&quot;, &quot;OXA-48-like&quot;]
+    compte = collections.Counter((l[&quot;region_oms&quot;], l[&quot;famille&quot;]) for l in lignes)
+    regions = ORDRE_REGIONS + [&quot;non renseigné&quot;]
+    figure, axe = plt.subplots(figsize=(9.5, 4.4))
+    y = np.arange(len(regions))
+    gauche = np.zeros(len(regions))
+    for famille, couleur in zip(familles, [&quot;#0b4f5c&quot;, &quot;#39b5c0&quot;]):
+        valeurs = np.array([compte[(r, famille)] for r in regions])
+        axe.barh(y, valeurs, left=gauche, color=couleur, label=famille, height=.7)
+        gauche += valeurs
+    for i, total in enumerate(gauche):
+        axe.text(total + 6, i, f&quot;{int(total)}&quot;, va=&quot;center&quot;, fontsize=9, color=ESTOMPE)
+    axe.set_xlim(0, gauche.max() * 1.12)
+    axe.set_yticks(y, regions)
+    axe.invert_yaxis()
+    axe.set_xlabel(&quot;Séquences publiques déposées&quot;)
+    axe.xaxis.grid(True, color=TRAIT)
+    axe.set_axisbelow(True)
+    axe.legend(frameon=False, loc=&quot;lower right&quot;)
+    part = 100 * sum(1 for l in lignes if l[&quot;region_oms&quot;] == &quot;Afrique&quot;) / len(lignes)
+    axe.set_title(&quot;Où sont séquencées les carbapénémases publiées&quot;, loc=&quot;left&quot;,
+                  color=ENCRE, fontweight=&quot;bold&quot;)
+    part_texte = f&quot;{part:.1f}&quot;.replace(&quot;.&quot;, &quot;,&quot;)
+    figure.suptitle(f&quot;L’Afrique représente {part_texte} % des {len(lignes)} séquences, &quot;
+                    &quot;alors qu’elle porte une part majeure du fardeau de la résistance&quot;,
+                    x=0.01, ha=&quot;left&quot;, color=ESTOMPE, fontsize=9.5, y=1.02)
+    enregistrer(figure, &quot;fig_repartition_geographique.png&quot;)
+
+
+def figure_variantes(lignes, tests):
+    figure, axes = plt.subplots(1, 2, figsize=(13, 4.4))
+    for axe, (famille, variantes) in zip(axes, [(&quot;NDM&quot;, [&quot;NDM-1&quot;, &quot;NDM-5&quot;]),
+                                                (&quot;OXA-48-like&quot;, [&quot;OXA-48&quot;, &quot;OXA-181&quot;, &quot;OXA-232&quot;])]):
+        regions, tableau = tableau_variante_region(lignes, famille, variantes)
+        totaux = tableau.sum(axis=1)
+        garde = totaux &gt; 0
+        regions = [r for r, g in zip(regions, garde) if g]
+        tableau, totaux = tableau[garde], totaux[garde]
+        y = np.arange(len(regions))
+        gauche = np.zeros(len(regions))
+        for index, variante in enumerate(variantes):
+            parts = 100 * tableau[:, index] / totaux
+            axe.barh(y, parts, left=gauche, height=.68,
+                     color=COULEURS.get(variante, &quot;#90a4ae&quot;), label=variante)
+            for i, (valeur, base) in enumerate(zip(parts, gauche)):
+                if valeur &gt;= 10:
+                    axe.text(base + valeur / 2, i, f&quot;{valeur:.0f} %&quot;, ha=&quot;center&quot;, va=&quot;center&quot;,
+                             color=&quot;white&quot;, fontsize=8.5, fontweight=&quot;bold&quot;)
+            gauche += parts
+        axe.set_yticks(y, [f&quot;{r}\n(n={t})&quot; for r, t in zip(regions, totaux)], fontsize=8.5)
+        axe.invert_yaxis()
+        axe.set_xlim(0, 100)
+        axe.set_xlabel(&quot;Part des séquences de la famille (%)&quot;)
+        test = next(t for t in tests if t[&quot;famille&quot;] == famille)
+        axe.set_title(f&quot;{famille} · p = {test[&#x27;p&#x27;]:.2g}, V de Cramér = {test[&#x27;v_cramer&#x27;]}&quot;,
+                      loc=&quot;left&quot;, color=ENCRE, fontweight=&quot;bold&quot;, fontsize=11)
+        axe.legend(frameon=False, ncol=len(variantes), fontsize=8.5,
+                   loc=&quot;lower center&quot;, bbox_to_anchor=(.5, 1.12))
+    figure.suptitle(&quot;La variante dominante change d’une région à l’autre&quot;, x=0.01, ha=&quot;left&quot;,
+                    color=ESTOMPE, fontsize=9.5, y=1.08)
+    figure.tight_layout()
+    enregistrer(figure, &quot;fig_variantes_par_region.png&quot;)
+
+
+def figure_qualite(lignes):
+    champs = [(&quot;pays&quot;, lambda l: l[&quot;pays&quot;] != &quot;non renseigné&quot;),
+              (&quot;année de collecte&quot;, lambda l: l[&quot;annee&quot;] != &quot;&quot;),
+              (&quot;origine (hôte déclaré)&quot;, lambda l: l[&quot;base_categorie_hote&quot;] == &quot;hôte déclaré&quot;),
+              (&quot;origine (hôte ou prélèvement)&quot;, lambda l: l[&quot;categorie_hote&quot;]
+               not in (&quot;non renseigné&quot;, &quot;autre ou imprécis&quot;))]
+    figure, axe = plt.subplots(figsize=(9, 3.4))
+    familles = [&quot;NDM&quot;, &quot;OXA-48-like&quot;]
+    largeur = .36
+    x = np.arange(len(champs))
+    for index, (famille, couleur) in enumerate(zip(familles, [&quot;#0b4f5c&quot;, &quot;#39b5c0&quot;])):
+        sous = [l for l in lignes if l[&quot;famille&quot;] == famille]
+        parts = [100 * sum(1 for l in sous if test(l)) / len(sous) for _, test in champs]
+        barres = axe.bar(x + (index - .5) * largeur, parts, largeur, color=couleur,
+                         label=f&quot;{famille} (n={len(sous)})&quot;)
+        axe.bar_label(barres, fmt=&quot;%.0f %%&quot;, fontsize=8.5, color=ESTOMPE, padding=2)
+    axe.set_xticks(x, [nom for nom, _ in champs], fontsize=9)
+    axe.set_ylim(0, 108)
+    axe.set_ylabel(&quot;Enregistrements renseignés (%)&quot;)
+    axe.yaxis.grid(True, color=TRAIT)
+    axe.set_axisbelow(True)
+    axe.legend(frameon=False, fontsize=9)
+    axe.set_title(&quot;Ce que les dépôts publics documentent vraiment&quot;, loc=&quot;left&quot;,
+                  color=ENCRE, fontweight=&quot;bold&quot;)
+    enregistrer(figure, &quot;fig_qualite_metadonnees.png&quot;)
+
+
+def matrice_distances(noms, grille, colonnes=None):
+    &quot;&quot;&quot;Distance p : proportion de positions où deux protéines diffèrent.
+
+    Le calcul est vectorisé sur toutes les paires à la fois ; les positions
+    où les deux séquences portent un trou d&#x27;alignement sont ignorées.
+    &quot;&quot;&quot;
+    sous = grille if colonnes is None else grille[:, colonnes]
+    differe = sous[:, None, :] != sous[None, :, :]
+    comparable = ~((sous[:, None, :] == ord(&quot;-&quot;)) &amp; (sous[None, :, :] == ord(&quot;-&quot;)))
+    distances = (differe &amp; comparable).sum(axis=2) / np.maximum(comparable.sum(axis=2), 1)
+    triangle = [[float(distances[i, j]) for j in range(i + 1)] for i in range(len(noms))]
+    return DistanceMatrix(names=list(noms), matrix=triangle)
+
+
+def arbre(famille, lignes, reechantillons=100, occurrences_min=2):
+    &quot;&quot;&quot;Aligne les protéines récurrentes et reconstruit un arbre de proximité.
+
+    Les protéines vues une seule fois sont écartées de la figure : elles sont
+    souvent propres à un dépôt isolé, et leur nombre rendrait l&#x27;arbre illisible.
+    L&#x27;alignement complet reste disponible dans results/.
+    &quot;&quot;&quot;
+    if not shutil.which(&quot;mafft&quot;):
+        print(&quot;MAFFT absent : arbre non reconstruit pour&quot;, famille)
+        return None
+    court = famille.replace(&quot;-&quot;, &quot;_&quot;)
+    effectifs_tous = collections.Counter(
+        l[&quot;proteotype&quot;] for l in lignes
+        if l[&quot;famille&quot;] == famille and l[&quot;proteine_complete&quot;] == &quot;oui&quot;)
+    gardes = {p for p, n in effectifs_tous.items() if n &gt;= occurrences_min}
+    entree = DATA / f&quot;proteines_{court}.fasta&quot;
+    retenues, identifiant = [], None
+    for ligne in entree.read_text(encoding=&quot;utf-8&quot;).splitlines():
+        if ligne.startswith(&quot;&gt;&quot;):
+            identifiant = ligne[1:].split(&quot;|&quot;)[0]
+            if identifiant in gardes:
+                retenues.append(ligne)
+        elif identifiant in gardes:
+            retenues.append(ligne)
+    filtre = RESULTATS / f&quot;proteines_recurrentes_{court}.fasta&quot;
+    filtre.write_text(&quot;\n&quot;.join(retenues) + &quot;\n&quot;, encoding=&quot;utf-8&quot;)
+
+    alignement_chemin = RESULTATS / f&quot;alignement_{court}.fasta&quot;
+    subprocess.run(f&quot;mafft --auto --quiet &#x27;{filtre}&#x27; &gt; &#x27;{alignement_chemin}&#x27;&quot;,
+                   shell=True, check=True)
+    alignement = AlignIO.read(alignement_chemin, &quot;fasta&quot;)
+    noms = [enregistrement.id for enregistrement in alignement]
+    grille = np.array([[ord(c) for c in str(e.seq).upper()] for e in alignement], dtype=np.int16)
+    colonnes = grille.shape[1]
+
+    constructeur = DistanceTreeConstructor()
+    arbre_principal = constructeur.nj(matrice_distances(noms, grille))
+    arbre_principal.root_at_midpoint()
+
+    # Soutien des branches par rééchantillonnage des colonnes de l&#x27;alignement.
+    generateur = np.random.default_rng(2027)
+    partitions = collections.Counter()
+    for _ in range(reechantillons):
+        tirage = generateur.integers(0, colonnes, colonnes)
+        replique = constructeur.nj(matrice_distances(noms, grille, tirage))
+        for clade in replique.get_nonterminals():
+            feuilles = frozenset(f.name for f in clade.get_terminals())
+            if 1 &lt; len(feuilles) &lt; len(noms):
+                partitions[feuilles] += 1
+    for clade in arbre_principal.get_nonterminals():
+        feuilles = frozenset(f.name for f in clade.get_terminals())
+        clade.confidence = round(100 * partitions[feuilles] / reechantillons)
+    Phylo.write(arbre_principal, RESULTATS / f&quot;arbre_{court}.newick&quot;, &quot;newick&quot;)
+
+    noms_affiches = {}
+    for enregistrement in alignement:
+        identifiant, variante = enregistrement.id.split(&quot;|&quot;)
+        variante = variante.replace(&quot;_&quot;, &quot; &quot;)
+        noms_affiches[enregistrement.id] = (
+            f&quot;{variante} · {effectifs_tous[identifiant]} séq.&quot;, variante)
+    figure, axe = plt.subplots(figsize=(9.5, max(4.2, .34 * len(alignement))))
+
+    def etiquette(clade):
+        return noms_affiches.get(clade.name, (&quot;&quot;, &quot;&quot;))[0] if clade.is_terminal() else &quot;&quot;
+
+    couleur_par_texte = {texte: COULEURS.get(variante, ENCRE)
+                         for texte, variante in noms_affiches.values()}
+    def soutien(clade):
+        valeur = clade.confidence
+        return f&quot;{valeur}&quot; if valeur is not None and valeur &gt;= 50 else None
+
+    Phylo.draw(arbre_principal, axes=axe, do_show=False, label_func=etiquette,
+               show_confidence=False, branch_labels=soutien,
+               label_colors=lambda t: couleur_par_texte.get(t, ESTOMPE))
+    axe.set_xlabel(&quot;Distance : proportion de positions différentes&quot;)
+    axe.set_ylabel(&quot;&quot;)
+    axe.set_yticks([])
+    for cote in (&quot;top&quot;, &quot;right&quot;, &quot;left&quot;):
+        axe.spines[cote].set_visible(False)
+    couvertes = sum(effectifs_tous[p] for p in gardes)
+    total = sum(effectifs_tous.values())
+    axe.set_title(f&quot;{famille} : {len(alignement)} protéines vues au moins &quot;
+                  f&quot;{occurrences_min} fois, soit {100 * couvertes / total:.0f} % des séquences&quot;,
+                  loc=&quot;left&quot;, color=ENCRE, fontweight=&quot;bold&quot;)
+    figure.suptitle(f&quot;Arbre de proximité, soutien des branches sur {reechantillons} &quot;
+                    f&quot;rééchantillonnages · {len(effectifs_tous) - len(gardes)} protéines &quot;
+                    &quot;vues une seule fois écartées de la figure&quot;,
+                    x=0.01, ha=&quot;left&quot;, color=ESTOMPE, fontsize=9, y=1.0)
+    enregistrer(figure, f&quot;fig_arbre_{court}.png&quot;)
+    soutenues = sum(1 for c in arbre_principal.get_nonterminals() if (c.confidence or 0) &gt;= 70)
+    return {&quot;famille&quot;: famille, &quot;proteines_affichees&quot;: len(alignement),
+            &quot;proteines_totales&quot;: len(effectifs_tous),
+            &quot;part_sequences_couvertes_pct&quot;: round(100 * couvertes / total, 1),
+            &quot;colonnes&quot;: colonnes, &quot;branches_internes&quot;: len(arbre_principal.get_nonterminals()),
+            &quot;branches_soutenues_70&quot;: soutenues}
+
+
+def main():
+    RESULTATS.mkdir(exist_ok=True)
+    lignes = charger()
+    print(f&quot;{len(lignes)} séquences dans les deux familles&quot;)
+
+    tests, detail = [], {}
+    for famille, variantes in [(&quot;NDM&quot;, [&quot;NDM-1&quot;, &quot;NDM-5&quot;]),
+                               (&quot;OXA-48-like&quot;, [&quot;OXA-48&quot;, &quot;OXA-181&quot;, &quot;OXA-232&quot;])]:
+        resultat, noms, tableau = test_association(lignes, famille, variantes)
+        tests.append(resultat)
+        detail[famille] = (noms, tableau)
+        print(f&quot;{famille} : khi2 = {resultat[&#x27;khi2&#x27;]}, ddl = {resultat[&#x27;ddl&#x27;]}, &quot;
+              f&quot;p = {resultat[&#x27;p&#x27;]:.3g}, V = {resultat[&#x27;v_cramer&#x27;]}&quot;)
+
+    # Analyse de sensibilité sur données dégroupées.
+    reduites = deduplication(lignes)
+    print(f&quot;\nAprès regroupement des dépôts redondants : {len(reduites)} observations &quot;
+          f&quot;(contre {len(lignes)})&quot;)
+    tests_sensibilite = []
+    for famille, variantes in [(&quot;NDM&quot;, [&quot;NDM-1&quot;, &quot;NDM-5&quot;]),
+                               (&quot;OXA-48-like&quot;, [&quot;OXA-48&quot;, &quot;OXA-181&quot;, &quot;OXA-232&quot;])]:
+        try:
+            resultat, _, _ = test_association(reduites, famille, variantes, effectif_min=5)
+            resultat[&quot;jeu&quot;] = &quot;dégroupé&quot;
+            tests_sensibilite.append(resultat)
+            print(f&quot;  {famille} : p = {resultat[&#x27;p&#x27;]:.3g}, V = {resultat[&#x27;v_cramer&#x27;]} &quot;
+                  f&quot;sur {resultat[&#x27;sequences&#x27;]} observations&quot;)
+        except ValueError as erreur:
+            print(f&quot;  {famille} : test impossible ({erreur})&quot;)
+
+    with (RESULTATS / &quot;tests_association.csv&quot;).open(&quot;w&quot;, newline=&quot;&quot;, encoding=&quot;utf-8&quot;) as fichier:
+        champs = [&quot;jeu&quot;, &quot;famille&quot;, &quot;variantes&quot;, &quot;regions_testees&quot;, &quot;regions_regroupees&quot;,
+                  &quot;sequences&quot;, &quot;khi2&quot;, &quot;ddl&quot;, &quot;p&quot;, &quot;p_permutation&quot;, &quot;v_cramer&quot;,
+                  &quot;effectifs_attendus_sous_5&quot;]
+        ecrivain = csv.DictWriter(fichier, fieldnames=champs, extrasaction=&quot;ignore&quot;)
+        ecrivain.writeheader()
+        for resultat in tests:
+            ecrivain.writerow({**resultat, &quot;jeu&quot;: &quot;complet&quot;})
+        ecrivain.writerows(tests_sensibilite)
+
+    figure_geographie(lignes)
+    figure_variantes(lignes, tests)
+    figure_qualite(lignes)
+
+    arbres = [a for a in (arbre(&quot;NDM&quot;, lignes), arbre(&quot;OXA-48-like&quot;, lignes)) if a]
+
+    synthese = {
+        &quot;sequences_retenues&quot;: len(lignes),
+        &quot;observations_degroupees&quot;: len(reduites),
+        &quot;par_famille&quot;: dict(collections.Counter(l[&quot;famille&quot;] for l in lignes)),
+        &quot;par_region&quot;: dict(collections.Counter(l[&quot;region_oms&quot;] for l in lignes)),
+        &quot;part_afrique_pct&quot;: round(
+            100 * sum(1 for l in lignes if l[&quot;region_oms&quot;] == &quot;Afrique&quot;) / len(lignes), 2),
+        &quot;proteines_incompletes&quot;: {
+            famille: {
+                &quot;sequences&quot;: sum(1 for l in lignes
+                                 if l[&quot;famille&quot;] == famille and l[&quot;proteine_complete&quot;] == &quot;non&quot;),
+                &quot;part_pct&quot;: round(100 * sum(1 for l in lignes if l[&quot;famille&quot;] == famille
+                                            and l[&quot;proteine_complete&quot;] == &quot;non&quot;)
+                                  / max(sum(1 for l in lignes if l[&quot;famille&quot;] == famille), 1), 1),
+            } for famille in sorted({l[&quot;famille&quot;] for l in lignes})},
+        &quot;pays_distincts&quot;: len({l[&quot;pays&quot;] for l in lignes if l[&quot;pays&quot;] != &quot;non renseigné&quot;}),
+        &quot;tests&quot;: tests, &quot;tests_degroupes&quot;: tests_sensibilite, &quot;arbres&quot;: arbres,
+    }
+    (RESULTATS / &quot;synthese.json&quot;).write_text(
+        json.dumps(synthese, ensure_ascii=False, indent=2), encoding=&quot;utf-8&quot;)
+    print(&quot;\nsynthese.json écrit&quot;)
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre></details>
+<p>Reproduire : <code>pip install matplotlib numpy scipy biopython</code> et <code>apt-get install mafft</code>, puis <code>python scripts/fetch_data.py</code>, <code>python scripts/curate.py</code> et <code>python scripts/analyse.py</code>.</p>
+
+<h2>Références</h2>
+<ol class="references">
+<li>OMS. <em>WHO bacterial priority pathogens list, 2024</em>. <a href="https://www.who.int/publications/i/item/9789240093461" target="_blank" rel="noopener">Source</a></li>
+<li>Poirel L, Héritier C, Tolün V, Nordmann P. Emergence of oxacillinase-mediated resistance to imipenem in <em>Klebsiella pneumoniae</em>. <em>Antimicrob Agents Chemother</em>, 2004. <a href="https://pubmed.ncbi.nlm.nih.gov/14693529/" target="_blank" rel="noopener">Source</a></li>
+<li>Yong D et al. Characterization of a new metallo-β-lactamase gene, bla(NDM-1). <em>Antimicrob Agents Chemother</em>, 2009. <a href="https://pubmed.ncbi.nlm.nih.gov/19770275/" target="_blank" rel="noopener">Source</a></li>
+<li>Katoh K, Standley DM. MAFFT multiple sequence alignment software version 7. <em>Mol Biol Evol</em>, 2013. <a href="https://pubmed.ncbi.nlm.nih.gov/23329690/" target="_blank" rel="noopener">Source</a></li>
+<li>Saitou N, Nei M. The neighbor-joining method. <em>Mol Biol Evol</em>, 1987. <a href="https://pubmed.ncbi.nlm.nih.gov/3447015/" target="_blank" rel="noopener">Source</a></li>
+<li>NCBI. Entrez Programming Utilities. <a href="https://www.ncbi.nlm.nih.gov/books/NBK25501/" target="_blank" rel="noopener">Source</a></li>
+</ol>
+
+<section class="cite-box" aria-labelledby="citer"><h2 id="citer">Citer ce travail</h2><p class="cite-text">Singbo A. S. T. (2026). <em>Carbapénémases NDM et OXA-48 : phylogénie, qualité des données publiques et absence de l’Afrique</em>. Portfolio scientifique. <a href="https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/project_08_carbapenemases/">https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/project_08_carbapenemases/</a></p><button type="button" class="cite-copy" data-cite="Singbo A. S. T. (2026). Carbapénémases NDM et OXA-48 : phylogénie, qualité des données publiques et absence de l’Afrique. Portfolio scientifique. https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/project_08_carbapenemases/">Copier la référence</button></section>
+<nav class="project-pager" aria-label="Autres projets"><a class="prev" href="../project_06_sante_publique/index.html"><span>← Projet précédent</span><strong>Paludisme, mortalité infantile et vaccination au Bénin</strong></a><a class="next" href="../project_01_antimicrobial_resistance/index.html"><span>Projet suivant →</span><strong>Microbiologie clinique</strong></a></nav>
+</main><footer class="site-footer"><div class="site-footer-inner"><span>Akonassou Sèdjro Tchédrac Singbo · Biotechnologie médicale</span><a href="mailto:akonassousedjrotchedracs@gmail.com">Contact professionnel</a></div></footer>
+<script src="../assets/project.js" defer></script>
+</body></html>

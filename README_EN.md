@@ -13,6 +13,7 @@ Biomedical analyst (Health Action Inspector, IAS/ABM) in the laboratory of the M
 | 07 | Bacterial genomics research collaboration (INRS, ongoing) | Phylogenetics, genome curation and structural modelling; unpublished results are not detailed here. |
 | 05 | [Bachelor’s thesis: inflammation and prostate dysfunction](project_05_memoire_soutenance_prostate/README_EN.md) | 81 patients, PSA, CRP and complete blood count; grade 17.67/20. |
 | 06 | [Public health in Benin, 2000–2024](project_06_sante_publique/README.md) | Malaria, child mortality and vaccination from WHO, UNICEF and World Bank data (French). |
+| 08 | [NDM and OXA-48 carbapenemases](project_08_carbapenemases/README.md) | 747 real NCBI sequences: phylogeny, public-deposit quality, association tests (French). |
 
 ### Technical demonstrations (synthetic data)
 

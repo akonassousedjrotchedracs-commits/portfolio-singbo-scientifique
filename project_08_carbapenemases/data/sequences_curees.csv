@@ -1,0 +1,1139 @@
+accession,famille,variante,proteotype,identite_reference_pct,organisme,pays,region_oms,annee,categorie_hote,base_categorie_hote,longueur_nt,longueur_aa,proteine_complete
+KX249707.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MF140525.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,India,Asie du Sud-Est,,animal,hôte déclaré,813,270,oui
+MF140526.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,India,Asie du Sud-Est,,animal,hôte déclaré,813,270,oui
+MF379685.1,NDM,NDM-1,NDM-P001,100.0,Pseudomonas aeruginosa,Nepal,Asie du Sud-Est,2016,humain,type de prélèvement,813,270,oui
+MF379686.1,NDM,NDM-1,NDM-P001,100.0,Pseudomonas aeruginosa,Nepal,Asie du Sud-Est,2016,humain,type de prélèvement,813,270,oui
+MF379687.1,NDM,NDM-1,NDM-P001,100.0,Pseudomonas aeruginosa,Nepal,Asie du Sud-Est,2016,humain,type de prélèvement,813,270,oui
+MF379688.1,NDM,NDM-1,NDM-P001,100.0,Pseudomonas aeruginosa,Nepal,Asie du Sud-Est,2016,humain,type de prélèvement,813,270,oui
+MF379689.1,NDM,NDM-1,NDM-P001,100.0,Pseudomonas aeruginosa,Nepal,Asie du Sud-Est,2016,humain,type de prélèvement,813,270,oui
+MF379690.1,NDM,NDM-1,NDM-P001,100.0,Pseudomonas aeruginosa,Nepal,Asie du Sud-Est,2016,humain,type de prélèvement,813,270,oui
+MF379691.1,NDM,NDM-1,NDM-P001,100.0,Pseudomonas aeruginosa,Nepal,Asie du Sud-Est,2016,humain,type de prélèvement,813,270,oui
+MG008908.1,NDM,NDM-1,NDM-P001,100.0,Salmonella enterica subsp. enterica serovar Stanley,China,Pacifique occidental,,autre ou imprécis,non classable,813,270,oui
+MG701314.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Bangladesh,Asie du Sud-Est,2015,humain,type de prélèvement,813,270,oui
+MG701328.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Bangladesh,Asie du Sud-Est,2015,humain,type de prélèvement,813,270,oui
+MG773521.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,non renseigné,non renseigné,,non renseigné,aucune information,813,270,oui
+MG773522.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,non renseigné,non renseigné,,non renseigné,aucune information,813,270,oui
+MG773523.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,non renseigné,non renseigné,,non renseigné,aucune information,813,270,oui
+MG773524.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,non renseigné,non renseigné,,non renseigné,aucune information,813,270,oui
+MG773525.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,non renseigné,non renseigné,,non renseigné,aucune information,813,270,oui
+MG773526.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,non renseigné,non renseigné,,non renseigné,aucune information,813,270,oui
+MG773527.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,non renseigné,non renseigné,,non renseigné,aucune information,813,270,oui
+MG773528.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,non renseigné,non renseigné,,non renseigné,aucune information,813,270,oui
+MG773529.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,non renseigné,non renseigné,,non renseigné,aucune information,813,270,oui
+MG773530.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,non renseigné,non renseigné,,non renseigné,aucune information,813,270,oui
+MH054260.1,NDM,NDM-1,NDM-P001,100.0,Salmonella enterica subsp. enterica serovar Stanley,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+MH411119.1,NDM,NDM-1,NDM-P001,100.0,Stenotrophomonas maltophilia,India,Asie du Sud-Est,,animal,type de prélèvement,813,270,oui
+MH411120.1,NDM,NDM-1,NDM-P001,100.0,Brucella anthropi,India,Asie du Sud-Est,,animal,type de prélèvement,813,270,oui
+MH411121.1,NDM,NDM-1,NDM-P001,100.0,Acinetobacter baumannii,India,Asie du Sud-Est,,animal,type de prélèvement,813,270,oui
+MH900520.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Cuba,Amériques,2016,humain,type de prélèvement,813,270,oui
+MH900521.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Cuba,Amériques,2016,autre ou imprécis,non classable,813,270,oui
+MK112890.1,NDM,NDM-1,NDM-P001,100.0,Atlantibacter hermannii,India,Asie du Sud-Est,,humain,hôte déclaré,813,270,oui
+MK112891.1,NDM,NDM-1,NDM-P001,100.0,Acinetobacter baumannii,India,Asie du Sud-Est,,humain,hôte déclaré,813,270,oui
+MK112892.1,NDM,NDM-1,NDM-P001,100.0,Stenotrophomonas maltophilia,India,Asie du Sud-Est,,autre ou imprécis,non classable,813,270,oui
+MK159351.1,NDM,NDM-1,NDM-P001,100.0,Pseudomonas aeruginosa,Iraq,Méditerranée orientale,2018,autre ou imprécis,non classable,813,270,oui
+MK159352.1,NDM,NDM-1,NDM-P001,100.0,Pseudomonas aeruginosa,Iraq,Méditerranée orientale,2018,autre ou imprécis,non classable,813,270,oui
+MK263176.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae subsp. pneumoniae,Iran,Méditerranée orientale,2016,animal,type de prélèvement,825,270,oui
+MK425045.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425046.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425047.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425048.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425049.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425050.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425051.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425052.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425053.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425054.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425055.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425056.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425057.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425058.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK682763.1,NDM,NDM-1,NDM-P001,100.0,Acinetobacter baumannii,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK682764.1,NDM,NDM-1,NDM-P001,100.0,Acinetobacter baumannii,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK682765.1,NDM,NDM-1,NDM-P001,100.0,Acinetobacter baumannii,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK682766.1,NDM,NDM-1,NDM-P001,100.0,Acinetobacter baumannii,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK682767.1,NDM,NDM-1,NDM-P001,100.0,Acinetobacter baumannii,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK682768.1,NDM,NDM-1,NDM-P001,100.0,Acinetobacter baumannii,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK834310.1,NDM,NDM-1,NDM-P001,100.0,Proteus sp. (in: enterobacteria),India,Asie du Sud-Est,2015,environnement,type de prélèvement,813,270,oui
+MK834311.1,NDM,NDM-1,NDM-P001,100.0,Proteus vulgaris,India,Asie du Sud-Est,2015,environnement,type de prélèvement,813,270,oui
+MK834315.1,NDM,NDM-1,NDM-P001,100.0,Acinetobacter johnsonii,India,Asie du Sud-Est,2016,environnement,type de prélèvement,813,270,oui
+MK834316.1,NDM,NDM-1,NDM-P001,100.0,Myroides profundi,India,Asie du Sud-Est,2016,environnement,type de prélèvement,813,270,oui
+MN251664.1,NDM,NDM-1,NDM-P001,100.0,Acinetobacter sp.,non renseigné,non renseigné,,environnement,type de prélèvement,813,270,oui
+MN251665.1,NDM,NDM-1,NDM-P001,100.0,Acinetobacter sp.,non renseigné,non renseigné,,environnement,type de prélèvement,813,270,oui
+MN251666.1,NDM,NDM-1,NDM-P001,100.0,Acinetobacter sp.,non renseigné,non renseigné,,environnement,type de prélèvement,813,270,oui
+MN251667.1,NDM,NDM-1,NDM-P001,100.0,Acinetobacter sp.,non renseigné,non renseigné,,environnement,type de prélèvement,813,270,oui
+MN251668.1,NDM,NDM-1,NDM-P001,100.0,Pseudomonas sp.,non renseigné,non renseigné,,environnement,type de prélèvement,813,270,oui
+MN251669.1,NDM,NDM-1,NDM-P001,100.0,Pseudomonas sp.,non renseigné,non renseigné,,environnement,type de prélèvement,813,270,oui
+MN251670.1,NDM,NDM-1,NDM-P001,100.0,Acinetobacter sp.,non renseigné,non renseigné,,environnement,type de prélèvement,813,270,oui
+MN251671.1,NDM,NDM-1,NDM-P001,100.0,Acinetobacter sp.,non renseigné,non renseigné,,environnement,type de prélèvement,813,270,oui
+MN422296.1,NDM,NDM-1,NDM-P001,100.0,Acinetobacter sp.,India,Asie du Sud-Est,2015,environnement,type de prélèvement,813,270,oui
+MN443003.1,NDM,NDM-1,NDM-P001,100.0,Providencia stuartii,Brazil,Amériques,2016,humain,type de prélèvement,813,270,oui
+MN443004.1,NDM,NDM-1,NDM-P001,100.0,Providencia stuartii,Brazil,Amériques,2016,humain,type de prélèvement,813,270,oui
+MN443005.1,NDM,NDM-1,NDM-P001,100.0,Providencia stuartii,Brazil,Amériques,2016,humain,type de prélèvement,813,270,oui
+MN443006.1,NDM,NDM-1,NDM-P001,100.0,Providencia stuartii,Brazil,Amériques,2016,humain,type de prélèvement,813,270,oui
+MN443007.1,NDM,NDM-1,NDM-P001,100.0,Providencia stuartii,Brazil,Amériques,2016,humain,type de prélèvement,813,270,oui
+MN443008.1,NDM,NDM-1,NDM-P001,100.0,Providencia stuartii,Brazil,Amériques,2016,humain,type de prélèvement,813,270,oui
+MN443009.1,NDM,NDM-1,NDM-P001,100.0,Providencia stuartii,Brazil,Amériques,2016,humain,type de prélèvement,813,270,oui
+MN443010.1,NDM,NDM-1,NDM-P001,100.0,Providencia stuartii,Brazil,Amériques,2016,humain,type de prélèvement,813,270,oui
+MN443011.1,NDM,NDM-1,NDM-P001,100.0,Providencia stuartii,Brazil,Amériques,2016,humain,type de prélèvement,813,270,oui
+MN443012.1,NDM,NDM-1,NDM-P001,100.0,Providencia stuartii,Brazil,Amériques,2016,humain,type de prélèvement,813,270,oui
+MN443013.1,NDM,NDM-1,NDM-P001,100.0,Providencia stuartii,Brazil,Amériques,2016,humain,type de prélèvement,813,270,oui
+MN786376.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Myanmar,Asie du Sud-Est,2018,humain,type de prélèvement,813,270,oui
+MT312213.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320894.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320895.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320896.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320897.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320898.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320899.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320900.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320901.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320902.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,autre ou imprécis,non classable,813,270,oui
+MT320903.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320904.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320905.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320906.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320907.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320908.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320909.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320910.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320911.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320912.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320913.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320914.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320915.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320916.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320917.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320918.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320919.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT320920.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MT367572.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,India,Asie du Sud-Est,,environnement,type de prélèvement,813,270,oui
+MW075220.1,NDM,NDM-1,NDM-P001,100.0,Salmonella enterica subsp. enterica serovar Enteritidis,Iran,Méditerranée orientale,2019,animal,type de prélèvement,810,270,oui
+MW440456.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,810,270,oui
+MW440457.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,810,270,oui
+MW440458.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,810,270,oui
+MW440459.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,810,270,oui
+MW440463.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,810,270,oui
+MW440464.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,810,270,oui
+MW474778.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,810,270,oui
+MW474782.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,810,270,oui
+MW474783.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,810,270,oui
+MW474784.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,810,270,oui
+MW474785.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,810,270,oui
+MW474786.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,810,270,oui
+MW474787.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,810,270,oui
+MW474788.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,810,270,oui
+MW474789.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,810,270,oui
+MW474790.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,810,270,oui
+MW474791.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,810,270,oui
+MW474792.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,810,270,oui
+MW474793.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,810,270,oui
+MW474794.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,810,270,oui
+MW474795.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,810,270,oui
+MW474796.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,810,270,oui
+MW474797.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,810,270,oui
+MW474803.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,810,270,oui
+MW474804.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,810,270,oui
+MW581777.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581778.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581779.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581780.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581781.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581782.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581783.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581784.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581785.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581786.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581787.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581788.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581789.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581790.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581791.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581792.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581793.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581794.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581795.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581796.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,autre ou imprécis,non classable,813,270,oui
+MW581797.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581798.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581799.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581800.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581801.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581802.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581803.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581804.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581805.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581806.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581807.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581808.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581809.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581810.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581811.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581812.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581813.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581814.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581815.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581816.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581817.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581818.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581819.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581820.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581821.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581822.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581823.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MW581824.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+MZ419358.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,813,270,oui
+MZ419359.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,813,270,oui
+MZ419360.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,813,270,oui
+MZ419361.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,813,270,oui
+MZ419362.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,813,270,oui
+OL474360.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae,non renseigné,non renseigné,,humain,hôte déclaré,813,270,oui
+OL474361.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae,non renseigné,non renseigné,,humain,hôte déclaré,813,270,oui
+OL474362.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae,non renseigné,non renseigné,,humain,hôte déclaré,813,270,oui
+OL542491.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,non renseigné,non renseigné,,humain,hôte déclaré,813,270,oui
+OL542492.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,non renseigné,non renseigné,,humain,hôte déclaré,813,270,oui
+OL542493.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,non renseigné,non renseigné,,humain,hôte déclaré,813,270,oui
+OL542494.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,non renseigné,non renseigné,,humain,hôte déclaré,813,270,oui
+OL542495.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,non renseigné,non renseigné,,humain,hôte déclaré,813,270,oui
+OL542496.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,non renseigné,non renseigné,,humain,hôte déclaré,813,270,oui
+OL542502.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,non renseigné,non renseigné,,humain,hôte déclaré,813,270,oui
+OL542503.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,non renseigné,non renseigné,,humain,hôte déclaré,813,270,oui
+OL542504.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,non renseigné,non renseigné,,humain,hôte déclaré,813,270,oui
+OL542505.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,non renseigné,non renseigné,,humain,hôte déclaré,813,270,oui
+OL542506.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,non renseigné,non renseigné,,humain,hôte déclaré,813,270,oui
+OL542507.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,non renseigné,non renseigné,,humain,hôte déclaré,813,270,oui
+OL542508.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,non renseigné,non renseigné,,humain,hôte déclaré,813,270,oui
+OM276848.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,non renseigné,non renseigné,,humain,type de prélèvement,810,270,oui
+OM937933.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,India,Asie du Sud-Est,2021,animal,hôte déclaré,813,270,oui
+ON511101.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae subsp. pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+ON511102.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae subsp. pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+ON511103.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae subsp. pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+ON511104.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae subsp. pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+ON511105.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae subsp. pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,820,270,oui
+ON511106.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae subsp. pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+ON715003.1,NDM,NDM-1,NDM-P001,100.0,Salmonella enterica subsp. enterica serovar Enteritidis,Iran,Méditerranée orientale,2019,animal,hôte déclaré,810,270,oui
+OP287997.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iraq,Méditerranée orientale,2022,autre ou imprécis,non classable,813,270,oui
+OP287999.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iraq,Méditerranée orientale,2021,autre ou imprécis,non classable,813,270,oui
+OP288000.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae,Iraq,Méditerranée orientale,2022,autre ou imprécis,non classable,813,270,oui
+OP288003.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iraq,Méditerranée orientale,2022,autre ou imprécis,non classable,813,270,oui
+OP288004.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Iraq,Méditerranée orientale,2021,humain,type de prélèvement,813,270,oui
+OP288005.1,NDM,NDM-1,NDM-P001,100.0,Acinetobacter baumannii,Iraq,Méditerranée orientale,2020,humain,type de prélèvement,813,270,oui
+OP346063.1,NDM,NDM-1,NDM-P001,100.0,Pantoea agglomerans,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346064.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346065.1,NDM,NDM-1,NDM-P001,100.0,Pantoea agglomerans,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346066.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,autre ou imprécis,non classable,813,270,oui
+OP346067.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346068.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346069.1,NDM,NDM-1,NDM-P001,100.0,Pantoea agglomerans,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346070.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,autre ou imprécis,non classable,813,270,oui
+OP346071.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346072.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346073.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346074.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346075.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346076.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,autre ou imprécis,non classable,813,270,oui
+OP346077.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,animal,type de prélèvement,813,270,oui
+OP346078.1,NDM,NDM-1,NDM-P001,100.0,Pseudomonas aeruginosa,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346079.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346080.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346081.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346083.1,NDM,NDM-1,NDM-P001,100.0,Acinetobacter calcoaceticus,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346084.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346086.1,NDM,NDM-1,NDM-P001,100.0,Pantoea agglomerans,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346087.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP806911.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806914.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806915.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806916.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806917.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806918.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806919.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806920.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806922.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806923.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806924.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806927.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806928.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806931.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806932.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806933.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806934.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806935.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806936.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806937.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806940.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806941.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OR699549.1,NDM,NDM-1,NDM-P001,100.0,Enterobacter cloacae complex sp.,India,Asie du Sud-Est,,humain,hôte déclaré,813,270,oui
+OR786309.1,NDM,NDM-1,NDM-P001,100.0,Salmonella enterica subsp. enterica serovar Enteritidis,Iran,Méditerranée orientale,,animal,type de prélèvement,810,270,oui
+PP701812.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+PX204619.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+PX204620.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+PX204621.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+PX204622.1,NDM,NDM-1,NDM-P001,100.0,Acinetobacter baumannii,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+PX204623.1,NDM,NDM-1,NDM-P001,100.0,Acinetobacter baumannii,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+PX920266.1,NDM,NDM-1,NDM-P001,100.0,Escherichia coli,Egypt,Méditerranée orientale,2025,humain,hôte déclaré,810,270,oui
+PX920267.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae,Egypt,Méditerranée orientale,2025,humain,hôte déclaré,810,270,oui
+PX920268.1,NDM,NDM-1,NDM-P001,100.0,Proteus mirabilis,Egypt,Méditerranée orientale,2025,humain,hôte déclaré,810,270,oui
+PZ020858.1,NDM,NDM-1,NDM-P001,100.0,Klebsiella pneumoniae subsp. pneumoniae,non renseigné,non renseigné,,non renseigné,aucune information,813,270,oui
+MK348670.1,NDM,NDM-11,NDM-P097,99.63,Escherichia coli,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+KU285430.1,NDM,NDM-16,NDM-P024,98.89,Escherichia coli,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MW474776.1,NDM,NDM-16,NDM-P024,98.89,Escherichia coli,Germany,Europe,2016,humain,hôte déclaré,813,270,oui
+KX812714.1,NDM,NDM-17,NDM-P081,98.89,Escherichia coli,China,Pacifique occidental,2015,animal,hôte déclaré,813,270,oui
+KY503030.1,NDM,NDM-18,NDM-P114,98.18,Escherichia coli,Germany,Europe,,humain,hôte déclaré,828,275,non
+MF370080.1,NDM,NDM-19,NDM-P098,98.89,Escherichia coli,Canada,Amériques,2015,environnement,type de prélèvement,813,270,oui
+OR633453.1,NDM,NDM-2,NDM-P061,99.63,Acinetobacter baumannii,non renseigné,non renseigné,,humain,hôte déclaré,813,270,oui
+KY654092.1,NDM,NDM-20,NDM-P074,98.89,Escherichia coli,China,Pacifique occidental,,animal,hôte déclaré,813,270,oui
+MG183694.1,NDM,NDM-21,NDM-P108,98.89,Escherichia coli,non renseigné,non renseigné,,non renseigné,aucune information,813,270,oui
+MH243357.1,NDM,NDM-22,NDM-P089,99.63,Enterobacter cloacae,Philippines,Pacifique occidental,2017,humain,hôte déclaré,813,270,oui
+MH450214.1,NDM,NDM-23,NDM-P103,99.63,Klebsiella pneumoniae,Spain,Europe,2017,humain,hôte déclaré,813,270,oui
+MH450215.1,NDM,NDM-24,NDM-P025,99.63,Providencia stuartii,Georgia,Europe,2017,humain,hôte déclaré,813,270,oui
+OR733245.1,NDM,NDM-24,NDM-P025,99.63,Enterobacter cloacae complex sp.,India,Asie du Sud-Est,,humain,hôte déclaré,813,270,oui
+MH986670.1,NDM,NDM-25,NDM-P111,99.63,Klebsiella pneumoniae,non renseigné,non renseigné,,autre ou imprécis,non classable,813,270,oui
+MK079575.1,NDM,NDM-26,NDM-P078,98.89,Escherichia coli,China,Pacifique occidental,2016,animal,hôte déclaré,813,270,oui
+MK105832.1,NDM,NDM-27,NDM-P104,99.26,Escherichia coli,USA,Amériques,2015,humain,hôte déclaré,813,270,oui
+MK425035.1,NDM,NDM-28,NDM-P091,99.63,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+OR715108.1,NDM,NDM-29,NDM-P099,99.63,Enterobacter cloacae complex sp.,India,Asie du Sud-Est,,humain,hôte déclaré,813,270,oui
+MK348668.1,NDM,NDM-3,NDM-P028,99.63,Escherichia coli,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK348669.1,NDM,NDM-3,NDM-P028,99.63,Escherichia coli,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MW306748.1,NDM,NDM-30,NDM-P093,99.63,Klebsiella oxytoca,South Korea,Pacifique occidental,2020,humain,hôte déclaré,813,270,oui
+MW306749.1,NDM,NDM-31,NDM-P096,99.63,Citrobacter werkmanii,South Korea,Pacifique occidental,2020,humain,hôte déclaré,813,270,oui
+MW805188.1,NDM,NDM-33,NDM-P106,98.89,Escherichia coli,China,Pacifique occidental,,environnement,type de prélèvement,813,270,oui
+MZ254705.1,NDM,NDM-34,NDM-P113,98.89,Vibrio parahaemolyticus,China,Pacifique occidental,2016,non renseigné,aucune information,813,270,oui
+MZ265788.1,NDM,NDM-35,NDM-P068,98.89,Escherichia coli,Switzerland,Europe,2021,humain,type de prélèvement,813,270,oui
+MZ359766.1,NDM,NDM-38,NDM-P116,99.63,Providencia rettgeri,Nigeria,Afrique,,humain,hôte déclaré,813,270,oui
+MZ748325.1,NDM,NDM-39,NDM-P058,98.89,Klebsiella pneumoniae,Canada,Amériques,,humain,hôte déclaré,813,270,oui
+MK112880.1,NDM,NDM-4,NDM-P026,99.63,Shigella sp.,India,Asie du Sud-Est,,environnement,type de prélèvement,813,270,oui
+MZ419363.1,NDM,NDM-4,NDM-P026,99.63,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,813,270,oui
+MZ748326.1,NDM,NDM-40,NDM-P119,99.63,Acinetobacter baumannii,Canada,Amériques,,humain,hôte déclaré,813,270,oui
+MZ913436.1,NDM,NDM-41,NDM-P029,98.89,Klebsiella pneumoniae,China,Pacifique occidental,2021,humain,hôte déclaré,813,270,oui
+OP696901.1,NDM,NDM-41,NDM-P029,98.89,Klebsiella pneumoniae,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+ON954084.1,NDM,NDM-43,NDM-P092,99.26,Klebsiella pneumoniae,Iran,Méditerranée orientale,2019,humain,hôte déclaré,813,270,oui
+OP288001.1,NDM,NDM-44,NDM-P090,99.63,Klebsiella pneumoniae,Iraq,Méditerranée orientale,2021,autre ou imprécis,non classable,813,270,oui
+OP696898.1,NDM,NDM-45,NDM-P070,98.89,Escherichia coli,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP696899.1,NDM,NDM-46,NDM-P118,98.89,Escherichia coli,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP696900.1,NDM,NDM-47,NDM-P088,99.63,Enterobacter cloacae,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP696902.1,NDM,NDM-48,NDM-P062,98.89,Escherichia coli,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP966824.1,NDM,NDM-49,NDM-P080,98.89,Escherichia coli,non renseigné,non renseigné,,humain,type de prélèvement,813,270,oui
+KC769583.2,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,autre ou imprécis,non classable,813,270,oui
+MF140527.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,animal,hôte déclaré,813,270,oui
+MF140528.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,animal,hôte déclaré,813,270,oui
+MF140529.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,animal,hôte déclaré,813,270,oui
+MF140530.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,animal,hôte déclaré,813,270,oui
+MF140531.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,animal,hôte déclaré,813,270,oui
+MF140532.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,animal,hôte déclaré,813,270,oui
+MF140533.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,animal,hôte déclaré,813,270,oui
+MF379693.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,Nepal,Asie du Sud-Est,2016,humain,type de prélèvement,813,270,oui
+MG701315.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,Bangladesh,Asie du Sud-Est,2015,humain,type de prélèvement,813,270,oui
+MG761778.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,non renseigné,aucune information,813,270,oui
+MG761779.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,non renseigné,aucune information,813,270,oui
+MG761780.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,non renseigné,aucune information,813,270,oui
+MG761781.1,NDM,NDM-5,NDM-P012,98.89,Escherichia coli,India,Asie du Sud-Est,,non renseigné,aucune information,813,270,oui
+MG761782.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,non renseigné,aucune information,813,270,oui
+MG761783.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,non renseigné,aucune information,813,270,oui
+MG761784.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,non renseigné,aucune information,813,270,oui
+MG761785.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,non renseigné,aucune information,813,270,oui
+MG761786.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,non renseigné,aucune information,813,270,oui
+MG761787.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,non renseigné,aucune information,813,270,oui
+MG761788.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,non renseigné,aucune information,813,270,oui
+MG761789.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,non renseigné,aucune information,813,270,oui
+MG761790.1,NDM,NDM-5,NDM-P012,98.89,Escherichia coli,India,Asie du Sud-Est,,non renseigné,aucune information,813,270,oui
+MG761791.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,non renseigné,aucune information,813,270,oui
+MG761792.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,non renseigné,aucune information,813,270,oui
+MG761793.1,NDM,NDM-5,NDM-P012,98.89,Escherichia coli,India,Asie du Sud-Est,,non renseigné,aucune information,813,270,oui
+MG761794.1,NDM,NDM-5,NDM-P012,98.89,Escherichia coli,India,Asie du Sud-Est,,non renseigné,aucune information,813,270,oui
+MG761795.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,non renseigné,aucune information,813,270,oui
+MH817044.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,2016,animal,hôte déclaré,814,270,oui
+MK348659.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK348660.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK348661.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK348662.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK348663.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK348664.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK348665.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK348666.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK348667.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425027.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425028.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425029.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425030.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425031.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425032.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425033.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425034.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425036.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425037.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425038.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425039.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425040.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425041.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425042.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425043.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425044.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK682761.1,NDM,NDM-5,NDM-P002,99.26,Acinetobacter baumannii,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK682762.1,NDM,NDM-5,NDM-P002,99.26,Acinetobacter baumannii,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MN786377.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,Myanmar,Asie du Sud-Est,2018,humain,type de prélèvement,813,270,oui
+MT050525.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,non renseigné,non renseigné,,animal,hôte déclaré,813,270,oui
+MT462582.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,non renseigné,non renseigné,,environnement,type de prélèvement,813,270,oui
+MW382955.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,2018,environnement,type de prélèvement,813,270,oui
+MW382956.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,2018,environnement,type de prélèvement,813,270,oui
+MW382957.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,2018,environnement,type de prélèvement,813,270,oui
+MW382958.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,2018,environnement,type de prélèvement,813,270,oui
+MZ419349.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,813,270,oui
+MZ419350.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,813,270,oui
+MZ419351.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,813,270,oui
+MZ419352.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,813,270,oui
+MZ419353.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,813,270,oui
+MZ419354.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,813,270,oui
+MZ419355.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,813,270,oui
+MZ419356.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,813,270,oui
+MZ419357.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,813,270,oui
+MZ557403.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,2018,environnement,type de prélèvement,813,270,oui
+MZ557404.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,2018,environnement,type de prélèvement,813,270,oui
+OL699946.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,animal,hôte déclaré,813,270,oui
+OL699947.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae subsp. pneumoniae,India,Asie du Sud-Est,,animal,hôte déclaré,813,270,oui
+OL744240.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,animal,hôte déclaré,813,270,oui
+OL744249.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,animal,hôte déclaré,813,270,oui
+OM276847.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,non renseigné,non renseigné,,humain,type de prélèvement,813,270,oui
+OM937932.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae subsp. pneumoniae,India,Asie du Sud-Est,2021,animal,hôte déclaré,813,270,oui
+ON553465.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae subsp. pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+ON553466.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae subsp. pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+ON572245.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,non renseigné,non renseigné,,environnement,type de prélèvement,813,270,oui
+OP287998.1,NDM,NDM-5,NDM-P002,99.26,Pseudomonas aeruginosa,Iraq,Méditerranée orientale,2021,humain,type de prélèvement,813,270,oui
+OP288002.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,Iraq,Méditerranée orientale,2022,humain,type de prélèvement,813,270,oui
+OP346082.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346085.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346088.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346089.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346090.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346091.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346092.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346093.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,Pakistan,Méditerranée orientale,,autre ou imprécis,non classable,813,270,oui
+OP346094.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346095.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346096.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346097.1,NDM,NDM-5,NDM-P002,99.26,Pseudomonas aeruginosa,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346098.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346099.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346100.1,NDM,NDM-5,NDM-P002,99.26,Enterobacter cloacae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346101.1,NDM,NDM-5,NDM-P002,99.26,Pseudomonas aeruginosa,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346102.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346103.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346104.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346105.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,autre ou imprécis,non classable,813,270,oui
+OP346106.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346107.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346108.1,NDM,NDM-5,NDM-P002,99.26,Acinetobacter calcoaceticus,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346109.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346110.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP806912.1,NDM,NDM-5,NDM-P002,99.26,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806913.1,NDM,NDM-5,NDM-P002,99.26,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806921.1,NDM,NDM-5,NDM-P002,99.26,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806925.1,NDM,NDM-5,NDM-P002,99.26,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806929.1,NDM,NDM-5,NDM-P002,99.26,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806930.1,NDM,NDM-5,NDM-P002,99.26,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806938.1,NDM,NDM-5,NDM-P002,99.26,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806939.1,NDM,NDM-5,NDM-P002,99.26,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806942.1,NDM,NDM-5,NDM-P002,99.26,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OP806943.1,NDM,NDM-5,NDM-P002,99.26,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OQ357728.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,China,Pacifique occidental,2022,humain,type de prélèvement,813,270,oui
+OQ357729.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,China,Pacifique occidental,2022,humain,type de prélèvement,813,270,oui
+OQ428225.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,environnement,type de prélèvement,813,270,oui
+OQ428226.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,environnement,type de prélèvement,813,270,oui
+OQ428227.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,environnement,type de prélèvement,813,270,oui
+OQ428228.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,environnement,type de prélèvement,813,270,oui
+OQ442328.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,China,Pacifique occidental,2023,humain,type de prélèvement,813,270,oui
+OQ442329.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,China,Pacifique occidental,2023,autre ou imprécis,non classable,813,270,oui
+OQ442330.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,China,Pacifique occidental,2023,humain,type de prélèvement,813,270,oui
+OQ674162.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,2022,animal,hôte déclaré,813,270,oui
+OQ851640.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,China,Pacifique occidental,,humain,type de prélèvement,813,270,oui
+OQ851641.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,China,Pacifique occidental,,autre ou imprécis,non classable,813,270,oui
+OR744856.1,NDM,NDM-5,NDM-P002,99.26,Enterobacter cloacae complex sp.,India,Asie du Sud-Est,,humain,hôte déclaré,814,270,oui
+PX204624.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+PX204625.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+PX204626.1,NDM,NDM-5,NDM-P002,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+PX204627.1,NDM,NDM-5,NDM-P002,99.26,Acinetobacter baumannii,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+PZ407649.1,NDM,NDM-5,NDM-P002,99.26,Escherichia coli,Tanzania,Afrique,2024,humain,hôte déclaré,813,270,oui
+OQ442836.1,NDM,NDM-51,NDM-P075,98.89,Escherichia coli,non renseigné,non renseigné,,humain,hôte déclaré,813,270,oui
+OQ564973.1,NDM,NDM-52,NDM-P086,99.63,Klebsiella pneumoniae,non renseigné,non renseigné,,humain,type de prélèvement,813,270,oui
+OQ595422.1,NDM,NDM-53,NDM-P063,98.89,Escherichia coli,non renseigné,non renseigné,2020,humain,hôte déclaré,813,270,oui
+OQ595423.1,NDM,NDM-54,NDM-P064,99.63,Klebsiella pneumoniae,non renseigné,non renseigné,2020,humain,hôte déclaré,813,270,oui
+OQ708894.1,NDM,NDM-55,NDM-P083,98.89,Escherichia coli,USA,Amériques,2022,humain,hôte déclaré,813,270,oui
+OQ870699.1,NDM,NDM-56,NDM-P110,97.41,Escherichia coli,non renseigné,non renseigné,,humain,type de prélèvement,813,270,oui
+OQ870700.1,NDM,NDM-57,NDM-P123,98.89,Escherichia coli,non renseigné,non renseigné,,humain,type de prélèvement,813,270,oui
+OR081828.1,NDM,NDM-58,NDM-P095,99.63,Pseudomonas aeruginosa,India,Asie du Sud-Est,2021,humain,hôte déclaré,813,270,oui
+OR101944.1,NDM,NDM-59,NDM-P100,98.89,Escherichia coli,China,Pacifique occidental,,humain,type de prélèvement,813,270,oui
+OR139852.1,NDM,NDM-60,NDM-P079,98.89,Escherichia coli,Netherlands,Europe,,humain,hôte déclaré,813,270,oui
+OR667647.1,NDM,NDM-63,NDM-P109,98.89,Klebsiella pneumoniae,non renseigné,non renseigné,,humain,type de prélèvement,810,269,non
+PP238488.1,NDM,NDM-64,NDM-P117,99.63,Pseudomonas aeruginosa,India,Asie du Sud-Est,2020,humain,hôte déclaré,813,270,oui
+PP296993.1,NDM,NDM-65,NDM-P094,99.63,Enterobacter cloacae,non renseigné,non renseigné,,non renseigné,aucune information,813,270,oui
+MG701316.1,NDM,NDM-7,NDM-P007,99.26,Escherichia coli,Bangladesh,Asie du Sud-Est,2015,humain,type de prélèvement,813,270,oui
+MK425059.1,NDM,NDM-7,NDM-P007,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425060.1,NDM,NDM-7,NDM-P007,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK425061.1,NDM,NDM-7,NDM-P007,99.26,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK682760.1,NDM,NDM-7,NDM-P007,99.26,Acinetobacter baumannii,India,Asie du Sud-Est,,humain,type de prélèvement,813,270,oui
+MK834312.1,NDM,NDM-7,NDM-P007,99.26,Shigella sonnei,India,Asie du Sud-Est,2015,environnement,type de prélèvement,813,270,oui
+MK834313.1,NDM,NDM-7,NDM-P007,99.26,Shigella sonnei,India,Asie du Sud-Est,2016,environnement,type de prélèvement,813,270,oui
+MK834314.1,NDM,NDM-7,NDM-P007,99.26,Shigella sonnei,India,Asie du Sud-Est,2016,environnement,type de prélèvement,813,270,oui
+MN786378.1,NDM,NDM-7,NDM-P007,99.26,Klebsiella pneumoniae,Myanmar,Asie du Sud-Est,2018,humain,type de prélèvement,813,270,oui
+MW036197.1,NDM,NDM-7,NDM-P007,99.26,Klebsiella pneumoniae,Brazil,Amériques,,humain,type de prélèvement,813,270,oui
+MW581776.1,NDM,NDM-7,NDM-P007,99.26,Escherichia coli,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP346111.1,NDM,NDM-7,NDM-P007,99.26,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,,humain,type de prélèvement,813,270,oui
+OP806926.1,NDM,NDM-7,NDM-P007,99.26,Enterobacter cloacae complex sp.,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+PP895199.1,NDM,NDM-70,NDM-P071,98.89,Escherichia coli,non renseigné,non renseigné,,humain,type de prélèvement,813,270,oui
+PQ117761.1,NDM,NDM-71,NDM-P084,99.63,Klebsiella pneumoniae,non renseigné,non renseigné,,humain,type de prélèvement,813,270,oui
+PQ117763.1,NDM,NDM-72,NDM-P060,98.89,Klebsiella pneumoniae,non renseigné,non renseigné,,humain,type de prélèvement,813,270,oui
+PQ394556.1,NDM,NDM-73,NDM-P059,99.63,Klebsiella pneumoniae,Ukraine,Europe,2023,humain,hôte déclaré,813,270,oui
+PQ394557.1,NDM,NDM-74,NDM-P087,99.26,Escherichia coli,South Korea,Pacifique occidental,2021,humain,hôte déclaré,813,270,oui
+PQ484195.1,NDM,NDM-75,NDM-P069,98.52,Escherichia coli,Canada,Amériques,2017,humain,hôte déclaré,813,270,oui
+PQ484196.1,NDM,NDM-76,NDM-P115,98.89,Citrobacter koseri,Canada,Amériques,2018,humain,hôte déclaré,813,270,oui
+PQ484197.1,NDM,NDM-77,NDM-P102,99.63,Acinetobacter baumannii,Canada,Amériques,2019,humain,hôte déclaré,813,270,oui
+PQ484198.1,NDM,NDM-78,NDM-P076,97.78,Escherichia coli,Canada,Amériques,2021,humain,hôte déclaré,813,270,oui
+PQ664912.1,NDM,NDM-79,NDM-P085,99.26,Escherichia coli,China,Pacifique occidental,2023,humain,hôte déclaré,813,270,oui
+PQ834530.1,NDM,NDM-80,NDM-P014,98.89,Escherichia coli,non renseigné,non renseigné,,non renseigné,aucune information,813,270,oui
+PV430024.1,NDM,NDM-80,NDM-P014,98.89,Escherichia coli,China,Pacifique occidental,2024,humain,hôte déclaré,813,270,oui
+PV700348.1,NDM,NDM-80,NDM-P014,98.89,Escherichia coli,New Zealand,Pacifique occidental,2025,humain,hôte déclaré,813,270,oui
+PQ834531.1,NDM,NDM-81,NDM-P072,98.89,Escherichia coli,non renseigné,non renseigné,,non renseigné,aucune information,813,270,oui
+PV075117.1,NDM,NDM-83,NDM-P073,98.89,Escherichia coli,Taiwan,Pacifique occidental,2023,autre ou imprécis,non classable,813,270,oui
+PV088247.1,NDM,NDM-84,NDM-P066,98.89,Klebsiella pneumoniae,non renseigné,non renseigné,,humain,type de prélèvement,813,270,oui
+PV454384.1,NDM,NDM-85,NDM-P027,99.26,Escherichia coli,China,Pacifique occidental,2017,animal,type de prélèvement,813,270,oui
+PX136048.1,NDM,NDM-85,NDM-P027,99.26,Klebsiella pneumoniae,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+PV549322.1,NDM,NDM-86,NDM-P112,98.89,Escherichia coli,non renseigné,non renseigné,,humain,hôte déclaré,813,270,oui
+PV588279.1,NDM,NDM-87,NDM-P107,99.26,Acinetobacter baumannii,China,Pacifique occidental,2019,humain,hôte déclaré,813,270,oui
+PV665649.1,NDM,NDM-89,NDM-P101,99.63,Pseudomonas aeruginosa,Italy,Europe,,humain,hôte déclaré,813,270,oui
+PV700346.1,NDM,NDM-90,NDM-P056,98.89,Escherichia coli,New Zealand,Pacifique occidental,2023,humain,hôte déclaré,813,270,oui
+PV700347.1,NDM,NDM-91,NDM-P067,98.89,Escherichia coli,New Zealand,Pacifique occidental,2024,humain,hôte déclaré,813,270,oui
+PX238181.1,NDM,NDM-92,NDM-P105,98.89,Escherichia coli,non renseigné,non renseigné,,humain,type de prélèvement,813,270,oui
+PX516303.1,NDM,NDM-94,NDM-P082,98.89,Klebsiella pneumoniae,non renseigné,non renseigné,,humain,type de prélèvement,813,270,oui
+PX738366.1,NDM,NDM-95,NDM-P065,99.63,Escherichia coli,non renseigné,non renseigné,,humain,type de prélèvement,813,270,oui
+PZ694303.1,NDM,NDM-99,NDM-P077,98.89,Klebsiella pneumoniae,Germany,Europe,2026,non renseigné,aucune information,813,270,oui
+KY074638.1,NDM,non annotée,NDM-P459,99.63,Klebsiella pneumoniae,Venezuela,Amériques,2015,autre ou imprécis,non classable,814,270,oui
+LC861705.1,NDM,non annotée,NDM-P450,99.63,Acinetobacter nosocomialis,Myanmar,Asie du Sud-Est,2023,humain,type de prélèvement,813,270,oui
+MF379682.1,NDM,non annotée,NDM-P458,99.63,Pseudomonas aeruginosa,Nepal,Asie du Sud-Est,2016,humain,type de prélèvement,813,270,oui
+MF379683.1,NDM,non annotée,NDM-P460,99.26,Pseudomonas aeruginosa,Nepal,Asie du Sud-Est,2016,humain,type de prélèvement,813,270,oui
+MN193102.1,NDM,non annotée,NDM-P448,95.56,Escherichia coli,non renseigné,non renseigné,,humain,type de prélèvement,813,270,oui
+MN193103.1,NDM,non annotée,NDM-P449,95.19,Escherichia coli,non renseigné,non renseigné,,humain,type de prélèvement,813,270,oui
+MW440460.1,NDM,non annotée,NDM-P457,99.63,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,807,269,non
+MW440461.1,NDM,non annotée,NDM-P457,99.63,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,807,269,non
+MW440462.1,NDM,non annotée,NDM-P456,99.26,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,804,268,non
+MW440465.1,NDM,non annotée,NDM-P456,99.26,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,804,268,non
+MW474779.1,NDM,non annotée,NDM-P457,99.63,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,807,269,non
+MW474780.1,NDM,non annotée,NDM-P457,99.63,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,807,269,non
+MW474781.1,NDM,non annotée,NDM-P457,99.63,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,807,269,non
+MW474798.1,NDM,non annotée,NDM-P457,99.63,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,807,269,non
+MW474799.1,NDM,non annotée,NDM-P457,99.63,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,807,269,non
+MW474800.1,NDM,non annotée,NDM-P457,99.63,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,807,269,non
+MW474801.1,NDM,non annotée,NDM-P457,99.63,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,807,269,non
+MW474802.1,NDM,non annotée,NDM-P457,99.63,Klebsiella pneumoniae,Iran,Méditerranée orientale,,humain,type de prélèvement,807,269,non
+MW589540.1,NDM,non annotée,NDM-P452,98.89,Escherichia coli,China,Pacifique occidental,,humain,hôte déclaré,813,270,oui
+OR744852.1,NDM,non annotée,NDM-P461,95.19,Enterobacter cloacae complex sp.,India,Asie du Sud-Est,,humain,hôte déclaré,781,260,non
+OR744857.1,NDM,non annotée,NDM-P451,95.56,Enterobacter cloacae complex sp.,India,Asie du Sud-Est,,humain,hôte déclaré,781,260,non
+OR744860.1,NDM,non annotée,NDM-P451,95.56,Enterobacter cloacae complex sp.,India,Asie du Sud-Est,,humain,hôte déclaré,781,260,non
+OR745282.1,NDM,non annotée,NDM-P455,96.3,Enterobacter cloacae complex sp.,India,Asie du Sud-Est,,humain,hôte déclaré,781,260,non
+OR745289.1,NDM,non annotée,NDM-P457,99.63,Enterobacter cloacae complex sp.,India,Asie du Sud-Est,,humain,hôte déclaré,806,269,non
+OR745292.1,NDM,non annotée,NDM-P454,95.93,Enterobacter cloacae complex sp.,India,Asie du Sud-Est,,humain,hôte déclaré,780,260,non
+PV235617.1,NDM,non annotée,NDM-P453,91.11,Klebsiella pneumoniae,Pakistan,Méditerranée orientale,2024,humain,hôte déclaré,800,251,non
+MZ368699.1,OXA-48-like,OXA-1012,OXA-48-like-P397,98.49,Citrobacter freundii,non renseigné,non renseigné,,non renseigné,aucune information,789,262,non
+OK180617.1,OXA-48-like,OXA-1038,OXA-48-like-P400,99.25,Shewanella xiamenensis,China,Pacifique occidental,,environnement,type de prélèvement,798,265,oui
+OK180618.1,OXA-48-like,OXA-1039,OXA-48-like-P398,99.62,Shewanella xiamenensis,China,Pacifique occidental,,environnement,type de prélèvement,798,265,oui
+OM321042.1,OXA-48-like,OXA-1055,OXA-48-like-P395,98.87,Klebsiella pneumoniae,non renseigné,non renseigné,,autre ou imprécis,non classable,792,263,non
+ON586156.1,OXA-48-like,OXA-1119,OXA-48-like-P364,98.11,Escherichia coli,Denmark,Europe,2021,humain,type de prélèvement,798,265,oui
+OP158702.1,OXA-48-like,OXA-1146,OXA-48-like-P385,99.25,Klebsiella oxytoca,non renseigné,non renseigné,,humain,type de prélèvement,792,263,non
+OP802841.1,OXA-48-like,OXA-1167,OXA-48-like-P396,99.62,Klebsiella pneumoniae,non renseigné,non renseigné,,humain,hôte déclaré,798,265,oui
+OP966822.1,OXA-48-like,OXA-1181,OXA-48-like-P046,98.11,Escherichia coli,non renseigné,non renseigné,,humain,type de prélèvement,798,265,oui
+OR350403.1,OXA-48-like,OXA-1181,OXA-48-like-P046,98.11,Escherichia coli,non renseigné,non renseigné,,non renseigné,aucune information,798,265,oui
+OQ813782.1,OXA-48-like,OXA-1200,OXA-48-like-P393,98.49,Klebsiella pneumoniae,non renseigné,non renseigné,,humain,type de prélèvement,786,261,non
+OQ858941.1,OXA-48-like,OXA-1201,OXA-48-like-P413,97.74,Klebsiella pneumoniae,non renseigné,non renseigné,2023,non renseigné,aucune information,798,265,oui
+OR076750.1,OXA-48-like,OXA-1205,OXA-48-like-P020,97.74,Escherichia coli,Netherlands,Europe,,humain,hôte déclaré,798,265,oui
+PP296991.1,OXA-48-like,OXA-1205,OXA-48-like-P020,97.74,Escherichia coli,non renseigné,non renseigné,,non renseigné,aucune information,798,265,oui
+PZ322713.1,OXA-48-like,OXA-1205,OXA-48-like-P020,97.74,Escherichia coli,Netherlands,Europe,2026,humain,hôte déclaré,798,265,oui
+OR139853.1,OXA-48-like,OXA-1207,OXA-48-like-P365,97.74,Escherichia coli,Netherlands,Europe,,humain,hôte déclaré,798,265,oui
+OR282803.1,OXA-48-like,OXA-1211,OXA-48-like-P363,98.11,Klebsiella pneumoniae,United Kingdom,Europe,,humain,type de prélèvement,798,265,oui
+OR282804.1,OXA-48-like,OXA-1212,OXA-48-like-P390,99.62,Klebsiella pneumoniae,Turkey,Europe,,humain,type de prélèvement,798,265,oui
+OR282805.1,OXA-48-like,OXA-1213,OXA-48-like-P356,99.25,Escherichia coli,United Kingdom,Europe,,humain,type de prélèvement,798,265,oui
+PP296992.1,OXA-48-like,OXA-1226,OXA-48-like-P362,98.11,Escherichia coli,non renseigné,non renseigné,,non renseigné,aucune information,798,265,oui
+PP551583.1,OXA-48-like,OXA-1240,OXA-48-like-P381,98.11,Providencia stuartii,Argentina,Amériques,2020,humain,type de prélèvement,786,261,non
+ON651448.1,OXA-48-like,OXA-1242,OXA-48-like-P402,99.62,Klebsiella pneumoniae,Poland,Europe,2020,humain,hôte déclaré,798,265,oui
+PQ399801.1,OXA-48-like,OXA-1304,OXA-48-like-P376,99.25,Escherichia coli,Switzerland,Europe,,humain,hôte déclaré,798,265,oui
+PQ394558.1,OXA-48-like,OXA-1305,OXA-48-like-P360,98.11,Klebsiella pneumoniae,Mexico,Amériques,2022,humain,hôte déclaré,798,265,oui
+PQ394559.1,OXA-48-like,OXA-1306,OXA-48-like-P416,99.62,Klebsiella pneumoniae,Spain,Europe,2022,humain,hôte déclaré,798,265,oui
+PQ394560.1,OXA-48-like,OXA-1307,OXA-48-like-P412,97.74,Klebsiella pneumoniae,Thailand,Asie du Sud-Est,2022,humain,hôte déclaré,798,265,oui
+PQ394561.1,OXA-48-like,OXA-1308,OXA-48-like-P408,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,2023,humain,hôte déclaré,798,265,oui
+PQ394562.1,OXA-48-like,OXA-1309,OXA-48-like-P359,97.74,Klebsiella pneumoniae,India,Asie du Sud-Est,2023,humain,hôte déclaré,798,265,oui
+PV767493.1,OXA-48-like,OXA-1382,OXA-48-like-P374,99.25,Escherichia coli,non renseigné,non renseigné,,humain,hôte déclaré,798,265,oui
+PV787182.1,OXA-48-like,OXA-1384,OXA-48-like-P384,99.25,Escherichia coli,non renseigné,non renseigné,,humain,type de prélèvement,798,265,oui
+PV787183.1,OXA-48-like,OXA-1385,OXA-48-like-P367,96.98,Klebsiella pneumoniae,non renseigné,non renseigné,,humain,type de prélèvement,786,261,non
+PV878578.1,OXA-48-like,OXA-1396,OXA-48-like-P371,97.74,Escherichia coli,New Zealand,Pacifique occidental,2024,humain,hôte déclaré,798,265,oui
+PV878580.1,OXA-48-like,OXA-1398,OXA-48-like-P368,98.11,Escherichia coli,New Zealand,Pacifique occidental,2025,humain,hôte déclaré,798,265,oui
+PX204141.1,OXA-48-like,OXA-1399,OXA-48-like-P021,98.49,Escherichia coli,France,Europe,,humain,hôte déclaré,786,261,non
+PX238182.1,OXA-48-like,OXA-1399,OXA-48-like-P021,98.49,Klebsiella pneumoniae,non renseigné,non renseigné,,humain,type de prélèvement,786,261,non
+PZ594814.1,OXA-48-like,OXA-1399,OXA-48-like-P021,98.49,Escherichia coli,France,Europe,2026,non renseigné,aucune information,786,261,non
+PX238183.1,OXA-48-like,OXA-1400,OXA-48-like-P372,98.87,Citrobacter freundii,non renseigné,non renseigné,,humain,type de prélèvement,798,265,oui
+PX516304.1,OXA-48-like,OXA-1420,OXA-48-like-P403,99.25,Escherichia coli,non renseigné,non renseigné,,humain,type de prélèvement,798,265,oui
+PX516305.1,OXA-48-like,OXA-1421,OXA-48-like-P366,98.11,Klebsiella oxytoca,non renseigné,non renseigné,,humain,type de prélèvement,795,264,non
+PX738365.1,OXA-48-like,OXA-1431,OXA-48-like-P404,99.62,Klebsiella pneumoniae,non renseigné,non renseigné,,humain,type de prélèvement,798,265,oui
+PX880087.1,OXA-48-like,OXA-1435,OXA-48-like-P233,92.08,Shewanella decolorationis,non renseigné,non renseigné,,humain,type de prélèvement,799,265,oui
+PX892022.1,OXA-48-like,OXA-1436,OXA-48-like-P038,91.32,Shewanella seohaensis,Brazil,Amériques,2023,animal,hôte déclaré,798,265,oui
+PX892028.1,OXA-48-like,OXA-1436,OXA-48-like-P038,91.32,Shewanella seohaensis,Brazil,Amériques,2023,environnement,type de prélèvement,798,265,oui
+PX892023.1,OXA-48-like,OXA-1437,OXA-48-like-P238,91.32,Shewanella seohaensis,Brazil,Amériques,2023,animal,hôte déclaré,798,265,oui
+PX892024.1,OXA-48-like,OXA-1438,OXA-48-like-P016,91.32,Shewanella seohaensis,Brazil,Amériques,2023,animal,hôte déclaré,798,265,oui
+PX892025.1,OXA-48-like,OXA-1438,OXA-48-like-P016,91.32,Shewanella seohaensis,Brazil,Amériques,2023,animal,hôte déclaré,798,265,oui
+PX892032.1,OXA-48-like,OXA-1438,OXA-48-like-P016,91.32,Shewanella seohaensis,Brazil,Amériques,2023,animal,hôte déclaré,798,265,oui
+PX892026.1,OXA-48-like,OXA-1439,OXA-48-like-P237,91.7,Shewanella seohaensis,Brazil,Amériques,2023,animal,hôte déclaré,798,265,oui
+PX892027.1,OXA-48-like,OXA-1440,OXA-48-like-P235,91.32,Shewanella seohaensis,Brazil,Amériques,2023,animal,hôte déclaré,798,265,oui
+PX892029.1,OXA-48-like,OXA-1441,OXA-48-like-P234,92.08,Shewanella seohaensis,Brazil,Amériques,2023,animal,hôte déclaré,798,265,oui
+PX892030.1,OXA-48-like,OXA-1442,OXA-48-like-P037,91.7,Shewanella seohaensis,Brazil,Amériques,2023,animal,hôte déclaré,798,265,oui
+PX892031.1,OXA-48-like,OXA-1442,OXA-48-like-P037,91.7,Shewanella seohaensis,Brazil,Amériques,2023,animal,hôte déclaré,798,265,oui
+PX892033.1,OXA-48-like,OXA-1443,OXA-48-like-P236,91.7,Shewanella seohaensis,Brazil,Amériques,2023,animal,hôte déclaré,798,265,oui
+PZ357135.1,OXA-48-like,OXA-1450,OXA-48-like-P386,98.49,Escherichia coli,France,Europe,2025,non renseigné,aucune information,792,263,non
+PZ362225.1,OXA-48-like,OXA-1452,OXA-48-like-P410,99.25,Escherichia coli,Netherlands,Europe,2024,humain,hôte déclaré,798,265,oui
+PZ694301.1,OXA-48-like,OXA-1477,OXA-48-like-P382,99.25,Escherichia coli,Germany,Europe,2026,humain,type de prélèvement,798,265,oui
+QB261398.1,OXA-48-like,OXA-1481,OXA-48-like-P407,99.62,Klebsiella pneumoniae,Germany,Europe,2026,humain,type de prélèvement,798,265,oui
+QB261399.1,OXA-48-like,OXA-1482,OXA-48-like-P405,99.25,Escherichia coli,Germany,Europe,2026,humain,type de prélèvement,798,265,oui
+QB427840.1,OXA-48-like,OXA-1485,OXA-48-like-P414,98.87,Escherichia coli,France,Europe,2026,non renseigné,aucune information,798,265,oui
+OK086972.1,OXA-48-like,OXA-163,OXA-48-like-P380,98.11,Pseudomonas aeruginosa,Argentina,Amériques,2021,humain,hôte déclaré,786,261,non
+MG701317.1,OXA-48-like,OXA-181,OXA-48-like-P005,98.49,Escherichia coli,Bangladesh,Asie du Sud-Est,2015,humain,type de prélèvement,798,265,oui
+MN652091.1,OXA-48-like,OXA-181,OXA-48-like-P005,98.49,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652092.1,OXA-48-like,OXA-181,OXA-48-like-P005,98.49,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652093.1,OXA-48-like,OXA-181,OXA-48-like-P005,98.49,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652094.1,OXA-48-like,OXA-181,OXA-48-like-P005,98.49,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652095.1,OXA-48-like,OXA-181,OXA-48-like-P005,98.49,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652096.1,OXA-48-like,OXA-181,OXA-48-like-P005,98.49,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652097.1,OXA-48-like,OXA-181,OXA-48-like-P005,98.49,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652098.1,OXA-48-like,OXA-181,OXA-48-like-P005,98.49,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652099.1,OXA-48-like,OXA-181,OXA-48-like-P005,98.49,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652100.1,OXA-48-like,OXA-181,OXA-48-like-P005,98.49,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652101.1,OXA-48-like,OXA-181,OXA-48-like-P005,98.49,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652102.1,OXA-48-like,OXA-181,OXA-48-like-P005,98.49,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652103.1,OXA-48-like,OXA-181,OXA-48-like-P005,98.49,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654412.1,OXA-48-like,OXA-181,OXA-48-like-P005,98.49,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654413.1,OXA-48-like,OXA-181,OXA-48-like-P005,98.49,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654414.1,OXA-48-like,OXA-181,OXA-48-like-P005,98.49,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654415.1,OXA-48-like,OXA-181,OXA-48-like-P005,98.49,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654416.1,OXA-48-like,OXA-181,OXA-48-like-P005,98.49,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654417.1,OXA-48-like,OXA-181,OXA-48-like-P005,98.49,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654418.1,OXA-48-like,OXA-181,OXA-48-like-P005,98.49,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654419.1,OXA-48-like,OXA-181,OXA-48-like-P005,98.49,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+OM460174.1,OXA-48-like,OXA-181,OXA-48-like-P005,98.49,Escherichia coli,non renseigné,non renseigné,,humain,hôte déclaré,798,265,oui
+MN652104.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652105.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652106.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652107.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652108.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652109.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652110.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652111.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652112.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652113.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652114.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652115.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652116.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652117.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652118.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652119.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652120.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652121.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652122.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652123.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652124.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652125.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652126.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652127.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652128.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652129.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652130.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652131.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN652132.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654420.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654421.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654422.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654423.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654424.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654425.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654426.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654427.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654428.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654429.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654430.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654431.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654432.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654433.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654434.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654435.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654436.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654437.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654438.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654439.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654440.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654441.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654442.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654443.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654444.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654445.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654446.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654447.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654448.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654449.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654450.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654451.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654452.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654453.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654454.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654455.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654456.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654457.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654458.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654459.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654460.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654461.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654462.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654463.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654464.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654465.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654466.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654467.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654468.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+MN654469.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,hôte déclaré,798,265,oui
+PX204636.1,OXA-48-like,OXA-232,OXA-48-like-P003,98.11,Escherichia coli,India,Asie du Sud-Est,,humain,type de prélèvement,798,265,oui
+MW887654.2,OXA-48-like,OXA-48,OXA-48-like-P011,100.0,Shewanella xiamenensis,Portugal,Europe,2019,animal,hôte déclaré,798,265,oui
+OR745293.1,OXA-48-like,OXA-48,OXA-48-like-P044,94.72,Enterobacter cloacae complex sp.,India,Asie du Sud-Est,,humain,hôte déclaré,765,255,non
+OR745295.1,OXA-48-like,OXA-48,OXA-48-like-P044,94.72,Enterobacter cloacae complex sp.,India,Asie du Sud-Est,,humain,hôte déclaré,765,255,non
+OR745296.1,OXA-48-like,OXA-48,OXA-48-like-P369,94.34,Enterobacter cloacae complex sp.,India,Asie du Sud-Est,,humain,hôte déclaré,762,254,non
+OR745299.1,OXA-48-like,OXA-48,OXA-48-like-P045,96.6,Enterobacter cloacae complex sp.,India,Asie du Sud-Est,,humain,hôte déclaré,780,260,non
+OR745300.1,OXA-48-like,OXA-48,OXA-48-like-P045,96.6,Enterobacter cloacae complex sp.,India,Asie du Sud-Est,,humain,hôte déclaré,780,260,non
+PP158749.1,OXA-48-like,OXA-48,OXA-48-like-P370,98.11,Escherichia coli,Egypt,Méditerranée orientale,,animal,type de prélèvement,792,264,non
+PP158753.1,OXA-48-like,OXA-48,OXA-48-like-P389,97.36,Escherichia coli,Egypt,Méditerranée orientale,,animal,type de prélèvement,774,258,non
+PP175346.1,OXA-48-like,OXA-48,OXA-48-like-P051,97.74,Klebsiella pneumoniae,Egypt,Méditerranée orientale,,animal,type de prélèvement,779,259,non
+PP175347.1,OXA-48-like,OXA-48,OXA-48-like-P443,97.74,Klebsiella pneumoniae,Egypt,Méditerranée orientale,,animal,type de prélèvement,792,263,non
+PQ150461.1,OXA-48-like,OXA-48,OXA-48-like-P011,100.0,Klebsiella pneumoniae subsp. pneumoniae,non renseigné,non renseigné,,humain,hôte déclaré,798,265,oui
+PQ162583.1,OXA-48-like,OXA-48,OXA-48-like-P011,100.0,Klebsiella pneumoniae subsp. pneumoniae,non renseigné,non renseigné,,humain,hôte déclaré,798,265,oui
+PX204628.1,OXA-48-like,OXA-48,OXA-48-like-P008,97.36,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,789,262,non
+PX204629.1,OXA-48-like,OXA-48,OXA-48-like-P008,97.36,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,789,262,non
+PX204630.1,OXA-48-like,OXA-48,OXA-48-like-P008,97.36,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,789,262,non
+PX204631.1,OXA-48-like,OXA-48,OXA-48-like-P008,97.36,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,789,262,non
+PX204632.1,OXA-48-like,OXA-48,OXA-48-like-P008,97.36,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,789,262,non
+PX204633.1,OXA-48-like,OXA-48,OXA-48-like-P008,97.36,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,789,262,non
+PX204634.1,OXA-48-like,OXA-48,OXA-48-like-P008,97.36,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,789,262,non
+PX204635.1,OXA-48-like,OXA-48,OXA-48-like-P008,97.36,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,789,262,non
+PX782163.1,OXA-48-like,OXA-48,OXA-48-like-P011,100.0,Shewanella xiamenensis,China,Pacifique occidental,,humain,hôte déclaré,798,265,oui
+PX879083.1,OXA-48-like,OXA-48,OXA-48-like-P011,100.0,Shewanella bicestrii,China,Pacifique occidental,,humain,hôte déclaré,798,265,oui
+RZUQ01000457.1,OXA-48-like,OXA-48,OXA-48-like-P388,93.58,Escherichia coli,France,Europe,2017,humain,hôte déclaré,777,248,non
+KU531433.1,OXA-48-like,OXA-505,OXA-48-like-P415,99.62,Klebsiella pneumoniae,Spain,Europe,,non renseigné,aucune information,798,265,oui
+KU866382.1,OXA-48-like,OXA-514,OXA-48-like-P377,99.25,Shewanella sp. 10A,Indonesia,Asie du Sud-Est,,animal,type de prélèvement,798,265,oui
+KU866383.1,OXA-48-like,OXA-515,OXA-48-like-P358,99.25,Shewanella sp. W17,Netherlands,Europe,,environnement,type de prélèvement,798,265,oui
+KU878974.1,OXA-48-like,OXA-517,OXA-48-like-P387,98.87,Klebsiella pneumoniae,non renseigné,non renseigné,,non renseigné,aucune information,792,263,non
+KX349732.1,OXA-48-like,OXA-519,OXA-48-like-P375,99.62,Klebsiella pneumoniae,non renseigné,non renseigné,,non renseigné,aucune information,798,265,oui
+KX828709.1,OXA-48-like,OXA-535,OXA-48-like-P239,91.32,Shewanella sp.,non renseigné,non renseigné,,humain,type de prélèvement,804,265,oui
+KY682756.1,OXA-48-like,OXA-546,OXA-48-like-P357,99.25,Shewanella xiamenensis,Portugal,Europe,,environnement,hôte déclaré,798,265,oui
+MF099636.1,OXA-48-like,OXA-566,OXA-48-like-P401,99.62,Escherichia coli,New Zealand,Pacifique occidental,2017,humain,hôte déclaré,798,265,oui
+MG062673.1,OXA-48-like,OXA-567,OXA-48-like-P379,98.49,Klebsiella pneumoniae,Argentina,Amériques,2016,humain,hôte déclaré,795,264,non
+MH718729.1,OXA-48-like,OXA-731,OXA-48-like-P232,91.32,Shewanella sp.,non renseigné,non renseigné,,environnement,type de prélèvement,798,265,oui
+MK416209.1,OXA-48-like,OXA-788,OXA-48-like-P373,97.74,Providencia stuartii,Argentina,Amériques,2017,humain,hôte déclaré,786,261,non
+MK469978.1,OXA-48-like,OXA-793,OXA-48-like-P394,99.25,Klebsiella pneumoniae,France,Europe,,non renseigné,aucune information,792,263,non
+MN525568.1,OXA-48-like,OXA-894,OXA-48-like-P378,99.62,Shewanella xiamenensis,China,Pacifique occidental,2015,animal,type de prélèvement,798,265,oui
+MT463291.1,OXA-48-like,OXA-918,OXA-48-like-P406,99.62,Klebsiella pneumoniae,Russia,Europe,2019,humain,hôte déclaré,798,265,oui
+MT520791.1,OXA-48-like,OXA-920,OXA-48-like-P391,99.62,Klebsiella pneumoniae,non renseigné,non renseigné,,non renseigné,aucune information,798,265,oui
+MT636504.1,OXA-48-like,OXA-922,OXA-48-like-P361,97.74,Enterobacter kobei,Denmark,Europe,2020,humain,type de prélèvement,798,265,oui
+MT675122.1,OXA-48-like,OXA-923,OXA-48-like-P409,98.11,Enterobacter kobei,Denmark,Europe,2020,humain,type de prélèvement,798,265,oui
+MT675123.1,OXA-48-like,OXA-924,OXA-48-like-P043,98.11,Citrobacter freundii,Denmark,Europe,2020,humain,type de prélèvement,798,265,oui
+OP056623.1,OXA-48-like,OXA-924,OXA-48-like-P043,98.11,Citrobacter freundii,non renseigné,non renseigné,2022,environnement,type de prélèvement,798,265,oui
+MK989990.1,OXA-48-like,OXA-929,OXA-48-like-P383,98.11,Escherichia coli,non renseigné,non renseigné,,non renseigné,aucune information,786,261,non
+MW073108.1,OXA-48-like,OXA-933,OXA-48-like-P399,99.62,Klebsiella pneumoniae,non renseigné,non renseigné,,humain,hôte déclaré,798,265,oui
+MW073109.1,OXA-48-like,OXA-934,OXA-48-like-P411,99.62,Klebsiella aerogenes,non renseigné,non renseigné,,humain,hôte déclaré,798,265,oui
+MK341123.1,OXA-48-like,non annotée,OXA-48-like-P472,96.98,Klebsiella pneumoniae,Egypt,Méditerranée orientale,,humain,type de prélèvement,798,265,oui
+MK680005.1,OXA-48-like,non annotée,OXA-48-like-P447,96.23,Klebsiella pneumoniae,Iran,Méditerranée orientale,2017,humain,type de prélèvement,780,255,non
+OK351259.1,OXA-48-like,non annotée,OXA-48-like-P445,96.98,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,814,262,non
+OK351260.1,OXA-48-like,non annotée,OXA-48-like-P444,96.6,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,809,261,non
+OK351261.1,OXA-48-like,non annotée,OXA-48-like-P446,95.09,Klebsiella pneumoniae,India,Asie du Sud-Est,,humain,type de prélèvement,810,260,non
+PX069031.1,OXA-48-like,non annotée,OXA-48-like-P476,95.85,Klebsiella pneumoniae,Iran,Méditerranée orientale,2024,humain,hôte déclaré,763,254,non
+PX069032.1,OXA-48-like,non annotée,OXA-48-like-P477,96.23,Klebsiella pneumoniae,Iran,Méditerranée orientale,2024,humain,hôte déclaré,766,255,non
+KY400944.1,hors périmètre,OXA-1,HORS-P047,27.8,Citrobacter freundii,China,Pacifique occidental,2014,autre ou imprécis,non classable,788,262,non
+KY400945.1,hors périmètre,OXA-1,HORS-P047,27.8,Proteus mirabilis,China,Pacifique occidental,2014,autre ou imprécis,non classable,788,262,non
+OP651440.1,hors périmètre,OXA-1,HORS-P048,27.66,Pseudomonas aeruginosa,Iran,Méditerranée orientale,,humain,hôte déclaré,802,267,non
+OP999010.1,hors périmètre,OXA-1,HORS-P050,25.99,Escherichia coli,Thailand,Asie du Sud-Est,2020,humain,type de prélèvement,764,254,non
+OR460690.1,hors périmètre,OXA-1,HORS-P442,26.81,Escherichia coli,India,Asie du Sud-Est,2022,animal,hôte déclaré,811,270,non
+MZ133818.1,hors périmètre,OXA-10,HORS-P187,45.72,Escherichia coli,Russia,Europe,,non renseigné,aucune information,801,266,non
+MZ449317.1,hors périmètre,OXA-1014,HORS-P273,36.84,Pseudomonas aeruginosa,France,Europe,2018,humain,hôte déclaré,789,262,non
+MZ449318.1,hors périmètre,OXA-1015,HORS-P211,45.35,Ectopseudomonas oleovorans,France,Europe,2020,humain,hôte déclaré,801,266,non
+MZ449319.1,hors périmètre,OXA-1016,HORS-P126,39.62,Ectopseudomonas oleovorans,France,Europe,2020,humain,hôte déclaré,774,257,non
+MZ672117.1,hors périmètre,OXA-1018,HORS-P257,36.09,Pseudomonas aeruginosa,France,Europe,2014,humain,hôte déclaré,789,262,non
+MZ672118.1,hors périmètre,OXA-1019,HORS-P344,35.71,Pseudomonas aeruginosa,France,Europe,2020,humain,hôte déclaré,789,262,non
+MZ672119.1,hors périmètre,OXA-1020,HORS-P310,36.09,Pseudomonas aeruginosa,France,Europe,2020,humain,hôte déclaré,789,262,non
+MZ672120.1,hors périmètre,OXA-1021,HORS-P255,36.84,Pseudomonas aeruginosa,France,Europe,2017,humain,hôte déclaré,792,263,non
+MZ672121.1,hors périmètre,OXA-1022,HORS-P268,36.47,Pseudomonas aeruginosa,France,Europe,2020,humain,hôte déclaré,789,262,non
+MZ672122.1,hors périmètre,OXA-1023,HORS-P290,37.22,Pseudomonas aeruginosa,France,Europe,2017,humain,hôte déclaré,789,262,non
+MZ672123.1,hors périmètre,OXA-1024,HORS-P269,36.47,Pseudomonas aeruginosa,France,Europe,2018,humain,hôte déclaré,789,262,non
+MZ672124.1,hors périmètre,OXA-1025,HORS-P339,36.09,Pseudomonas aeruginosa,France,Europe,2020,humain,hôte déclaré,789,262,non
+MZ672125.1,hors périmètre,OXA-1026,HORS-P295,36.47,Pseudomonas aeruginosa,France,Europe,2019,humain,hôte déclaré,789,262,non
+MZ672126.1,hors périmètre,OXA-1027,HORS-P286,36.47,Pseudomonas aeruginosa,France,Europe,2020,humain,hôte déclaré,789,262,non
+MZ672127.1,hors périmètre,OXA-1028,HORS-P309,36.09,Pseudomonas aeruginosa,France,Europe,2019,humain,hôte déclaré,789,262,non
+MZ672128.1,hors périmètre,OXA-1029,HORS-P350,36.09,Pseudomonas aeruginosa,France,Europe,2020,humain,hôte déclaré,789,262,non
+MZ672129.1,hors périmètre,OXA-1030,HORS-P348,36.09,Pseudomonas aeruginosa,France,Europe,2020,humain,hôte déclaré,789,262,non
+MZ672130.1,hors périmètre,OXA-1031,HORS-P283,36.09,Pseudomonas aeruginosa,France,Europe,2020,humain,hôte déclaré,789,262,non
+MZ672131.1,hors périmètre,OXA-1032,HORS-P267,36.47,Pseudomonas aeruginosa,France,Europe,2020,humain,hôte déclaré,789,262,non
+MZ672132.1,hors périmètre,OXA-1033,HORS-P352,36.09,Pseudomonas aeruginosa,France,Europe,2017,humain,hôte déclaré,789,262,non
+MZ672133.1,hors périmètre,OXA-1034,HORS-P353,36.47,Pseudomonas aeruginosa,France,Europe,2020,humain,hôte déclaré,789,262,non
+MZ720789.1,hors périmètre,OXA-1035,HORS-P042,35.71,Pseudomonas aeruginosa,France,Europe,2013,humain,hôte déclaré,789,262,non
+ON651477.1,hors périmètre,OXA-1035,HORS-P042,35.71,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+OK576522.1,hors périmètre,OXA-1041,HORS-P022,26.41,Citrobacter freundii,China,Pacifique occidental,2020,humain,type de prélèvement,795,264,non
+OP056622.1,hors périmètre,OXA-1041,HORS-P022,26.41,Citrobacter freundii,Egypt,Méditerranée orientale,2022,environnement,type de prélèvement,795,264,non
+OP142533.1,hors périmètre,OXA-1041,HORS-P022,26.41,Escherichia coli,non renseigné,non renseigné,2020,humain,hôte déclaré,795,264,non
+OL901270.1,hors périmètre,OXA-1046,HORS-P183,45.35,Pseudomonas aeruginosa,France,Europe,2021,humain,hôte déclaré,801,266,non
+OM322820.1,hors périmètre,OXA-1054,HORS-P030,40.38,Citrobacter freundii,non renseigné,non renseigné,,non renseigné,aucune information,774,257,non
+PQ507915.1,hors périmètre,OXA-1054,HORS-P030,40.38,Pseudomonas aeruginosa,Spain,Europe,2024,autre ou imprécis,non classable,774,257,non
+OM460738.1,hors périmètre,OXA-1056,HORS-P418,36.6,Pseudomonas aeruginosa,France,Europe,2019,humain,hôte déclaré,777,258,non
+OM460739.1,hors périmètre,OXA-1057,HORS-P419,36.23,Ectopseudomonas oleovorans,France,Europe,2019,humain,hôte déclaré,777,258,non
+OM638111.1,hors périmètre,OXA-1085,HORS-P053,37.28,Pseudomonas aeruginosa,non renseigné,non renseigné,,non renseigné,aucune information,816,271,non
+OM643280.1,hors périmètre,OXA-1086,HORS-P199,44.98,Pseudomonas aeruginosa,France,Europe,2021,humain,hôte déclaré,801,266,non
+OM681520.1,hors périmètre,OXA-1087,HORS-P036,44.98,Pseudomonas aeruginosa,China,Pacifique occidental,,humain,hôte déclaré,801,266,non
+ON651492.1,hors périmètre,OXA-1087,HORS-P036,44.98,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,801,266,non
+OM681521.1,hors périmètre,OXA-1088,HORS-P196,45.35,Pseudomonas aeruginosa,China,Pacifique occidental,,humain,hôte déclaré,801,266,non
+OM977008.1,hors périmètre,OXA-1099,HORS-P421,37.41,Brachyspira pilosicoli,United Kingdom,Europe,2007,animal,hôte déclaré,810,269,non
+OM977009.1,hors périmètre,OXA-1100,HORS-P422,38.15,Brachyspira pilosicoli,United Kingdom,Europe,2015,animal,hôte déclaré,810,269,non
+OM977010.1,hors périmètre,OXA-1101,HORS-P420,38.15,Brachyspira pilosicoli,United Kingdom,Europe,2007,animal,hôte déclaré,810,269,non
+OM977011.1,hors périmètre,OXA-1102,HORS-P436,36.06,Brachyspira pulli,United Kingdom,Europe,2007,animal,hôte déclaré,810,269,non
+OM977012.1,hors périmètre,OXA-1103,HORS-P440,36.06,Brachyspira pulli,United Kingdom,Europe,2007,animal,hôte déclaré,810,269,non
+OM977013.1,hors périmètre,OXA-1104,HORS-P439,36.43,Brachyspira pulli,United Kingdom,Europe,2007,animal,hôte déclaré,810,269,non
+OM977014.1,hors périmètre,OXA-1105,HORS-P437,36.43,Brachyspira pulli,United Kingdom,Europe,2007,animal,hôte déclaré,810,269,non
+OM977015.1,hors périmètre,OXA-1106,HORS-P435,36.06,Brachyspira pulli,United Kingdom,Europe,2007,animal,hôte déclaré,810,269,non
+OM977016.1,hors périmètre,OXA-1107,HORS-P438,36.06,Brachyspira pulli,United Kingdom,Europe,2015,animal,hôte déclaré,810,269,non
+OM617734.1,hors périmètre,OXA-1108,HORS-P226,39.62,Aliarcobacter butzleri,France,Europe,,humain,hôte déclaré,762,253,non
+ON721379.1,hors périmètre,OXA-1120,HORS-P212,45.35,Enterobacter cloacae,non renseigné,non renseigné,,humain,type de prélèvement,801,266,non
+ON651458.1,hors périmètre,OXA-1122,HORS-P225,32.97,Acinetobacter baumannii,France,Europe,2020,humain,hôte déclaré,804,267,non
+ON651474.1,hors périmètre,OXA-1124,HORS-P263,36.84,Pseudomonas aeruginosa,France,Europe,2019,animal,hôte déclaré,789,262,non
+ON651475.1,hors périmètre,OXA-1125,HORS-P304,36.09,Pseudomonas aeruginosa,France,Europe,2019,animal,hôte déclaré,789,262,non
+ON651476.1,hors périmètre,OXA-1126,HORS-P319,35.71,Pseudomonas aeruginosa,France,Europe,2019,animal,hôte déclaré,789,262,non
+ON651478.1,hors périmètre,OXA-1127,HORS-P261,36.47,Pseudomonas aeruginosa,France,Europe,2019,animal,hôte déclaré,789,262,non
+ON651479.1,hors périmètre,OXA-1128,HORS-P315,36.09,Pseudomonas aeruginosa,France,Europe,2017,humain,hôte déclaré,789,262,non
+ON651480.1,hors périmètre,OXA-1129,HORS-P327,35.71,Pseudomonas aeruginosa,France,Europe,2019,animal,hôte déclaré,789,262,non
+ON651481.1,hors périmètre,OXA-1130,HORS-P355,36.47,Pseudomonas aeruginosa,France,Europe,2019,animal,hôte déclaré,789,262,non
+ON651482.1,hors périmètre,OXA-1131,HORS-P285,36.47,Pseudomonas aeruginosa,France,Europe,2019,animal,hôte déclaré,789,262,non
+ON651483.1,hors périmètre,OXA-1132,HORS-P325,35.71,Pseudomonas aeruginosa,France,Europe,2019,animal,hôte déclaré,789,262,non
+ON651484.1,hors périmètre,OXA-1133,HORS-P326,35.71,Pseudomonas aeruginosa,France,Europe,2019,animal,hôte déclaré,789,262,non
+ON651485.1,hors périmètre,OXA-1134,HORS-P258,35.71,Pseudomonas aeruginosa,France,Europe,2019,animal,hôte déclaré,789,262,non
+ON651486.1,hors périmètre,OXA-1135,HORS-P323,35.71,Pseudomonas aeruginosa,France,Europe,2019,animal,hôte déclaré,789,262,non
+OP131857.1,hors périmètre,OXA-1140,HORS-P312,36.09,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+OP131858.1,hors périmètre,OXA-1141,HORS-P195,44.98,Pseudomonas parasichuanensis,France,Europe,2022,humain,hôte déclaré,801,266,non
+OP131859.1,hors périmètre,OXA-1142,HORS-P177,24.66,Burkholderia cenocepacia,France,Europe,2022,humain,hôte déclaré,807,268,non
+OP131860.1,hors périmètre,OXA-1143,HORS-P231,25.26,Aeromonas caviae,France,Europe,2022,humain,hôte déclaré,795,264,non
+OP158703.1,hors périmètre,OXA-1147,HORS-P204,44.65,Providencia rettgeri,non renseigné,non renseigné,,humain,type de prélèvement,807,268,non
+OP806895.1,hors périmètre,OXA-1168,HORS-P219,45.05,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,813,270,non
+OP806896.1,hors périmètre,OXA-1169,HORS-P221,45.35,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,801,266,non
+OP806897.1,hors périmètre,OXA-1170,HORS-P216,45.35,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,801,266,non
+OP806898.1,hors périmètre,OXA-1171,HORS-P213,45.35,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,801,266,non
+OP806901.1,hors périmètre,OXA-1174,HORS-P279,36.09,Pseudomonas aeruginosa,France,Europe,2021,humain,hôte déclaré,789,262,non
+OQ442837.1,hors périmètre,OXA-1186,HORS-P417,35.47,Citrobacter freundii,non renseigné,non renseigné,,humain,hôte déclaré,777,258,non
+OQ695552.1,hors périmètre,OXA-1198,HORS-P274,36.47,Pseudomonas aeruginosa,China,Pacifique occidental,2022,humain,hôte déclaré,789,262,non
+OQ709074.1,hors périmètre,OXA-1199,HORS-P354,36.09,Pseudomonas aeruginosa,China,Pacifique occidental,2022,humain,hôte déclaré,789,262,non
+OQ948126.1,hors périmètre,OXA-1202,HORS-P208,44.98,Pseudomonas aeruginosa,non renseigné,non renseigné,,non renseigné,aucune information,801,266,non
+OR025344.1,hors périmètre,OXA-1204,HORS-P207,44.98,Pseudomonas aeruginosa,non renseigné,non renseigné,,non renseigné,aucune information,801,266,non
+OR209681.1,hors périmètre,OXA-1209,HORS-P424,26.32,Aeromonas veronii,non renseigné,non renseigné,,environnement,type de prélèvement,795,264,non
+OR209690.1,hors périmètre,OXA-1210,HORS-P423,26.32,Aeromonas media,non renseigné,non renseigné,,environnement,type de prélèvement,795,264,non
+PP328942.1,hors périmètre,OXA-1231,HORS-P215,45.35,Pseudomonas aeruginosa,France,Europe,2023,humain,hôte déclaré,801,266,non
+PP328943.1,hors périmètre,OXA-1232,HORS-P214,45.35,Pseudomonas aeruginosa,France,Europe,2023,humain,hôte déclaré,801,266,non
+PP328944.1,hors périmètre,OXA-1233,HORS-P218,45.72,Ectopseudomonas oleovorans,France,Europe,2023,humain,hôte déclaré,801,266,non
+PP766712.1,hors périmètre,OXA-1244,HORS-P334,35.71,Pseudomonas aeruginosa,China,Pacifique occidental,2023,humain,type de prélèvement,789,262,non
+PP766713.1,hors périmètre,OXA-1245,HORS-P272,36.47,Pseudomonas aeruginosa,China,Pacifique occidental,2023,humain,type de prélèvement,789,262,non
+PP766714.1,hors périmètre,OXA-1246,HORS-P040,36.09,Pseudomonas aeruginosa,China,Pacifique occidental,2023,autre ou imprécis,non classable,789,262,non
+PP850001.1,hors périmètre,OXA-1246,HORS-P040,36.09,Achromobacter ruhlandii,China,Pacifique occidental,,humain,type de prélèvement,789,262,non
+PP766715.1,hors périmètre,OXA-1247,HORS-P206,44.98,Pseudomonas aeruginosa,China,Pacifique occidental,2023,autre ou imprécis,non classable,801,266,non
+PP766716.1,hors périmètre,OXA-1248,HORS-P181,45.35,Pseudomonas aeruginosa,China,Pacifique occidental,2023,autre ou imprécis,non classable,801,266,non
+PP850000.1,hors périmètre,OXA-1250,HORS-P343,35.71,Pseudomonas aeruginosa,China,Pacifique occidental,,humain,type de prélèvement,789,262,non
+PP850003.1,hors périmètre,OXA-1252,HORS-P346,36.09,Pseudomonas aeruginosa,China,Pacifique occidental,,humain,type de prélèvement,789,262,non
+PP850004.1,hors périmètre,OXA-1253,HORS-P307,35.71,Pseudomonas aeruginosa,China,Pacifique occidental,,humain,type de prélèvement,789,262,non
+PP850005.1,hors périmètre,OXA-1254,HORS-P341,36.09,Pseudomonas aeruginosa,China,Pacifique occidental,,humain,type de prélèvement,789,262,non
+PP850006.1,hors périmètre,OXA-1255,HORS-P019,36.09,Pseudomonas aeruginosa,China,Pacifique occidental,,humain,type de prélèvement,789,262,non
+PQ203892.1,hors périmètre,OXA-1255,HORS-P019,36.09,Pseudomonas aeruginosa,France,Europe,2023,humain,hôte déclaré,789,262,non
+PV075126.1,hors périmètre,OXA-1255,HORS-P019,36.09,Pseudomonas aeruginosa,Panama,Amériques,2023,animal,type de prélèvement,789,262,non
+PP850007.1,hors périmètre,OXA-1256,HORS-P324,36.09,Pseudomonas aeruginosa,China,Pacifique occidental,,humain,type de prélèvement,789,262,non
+PP895198.1,hors périmètre,OXA-1257,HORS-P197,45.72,Pseudomonas aeruginosa,non renseigné,non renseigné,,humain,type de prélèvement,801,266,non
+PQ203856.1,hors périmètre,OXA-1267,HORS-P124,35.71,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203857.1,hors périmètre,OXA-1268,HORS-P278,36.09,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203858.1,hors périmètre,OXA-1269,HORS-P256,35.71,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203859.1,hors périmètre,OXA-1270,HORS-P297,37.22,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203860.1,hors périmètre,OXA-1271,HORS-P330,36.09,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203861.1,hors périmètre,OXA-1272,HORS-P266,36.09,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203862.1,hors périmètre,OXA-1273,HORS-P288,36.47,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203863.1,hors périmètre,OXA-1274,HORS-P280,36.47,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203864.1,hors périmètre,OXA-1275,HORS-P242,37.22,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203865.1,hors périmètre,OXA-1276,HORS-P318,36.47,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203866.1,hors périmètre,OXA-1277,HORS-P294,36.47,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203867.1,hors périmètre,OXA-1278,HORS-P287,36.09,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203868.1,hors périmètre,OXA-1279,HORS-P317,36.47,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203869.1,hors périmètre,OXA-1280,HORS-P260,36.47,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203870.1,hors périmètre,OXA-1281,HORS-P340,36.09,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203871.1,hors périmètre,OXA-1282,HORS-P336,36.09,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203872.1,hors périmètre,OXA-1283,HORS-P305,35.71,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203873.1,hors périmètre,OXA-1284,HORS-P039,37.22,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PV184587.1,hors périmètre,OXA-1284,HORS-P039,37.22,Pseudomonas aeruginosa,France,Europe,2025,humain,hôte déclaré,789,262,non
+PQ203874.1,hors périmètre,OXA-1285,HORS-P282,36.47,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203875.1,hors périmètre,OXA-1286,HORS-P321,35.71,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203876.1,hors périmètre,OXA-1287,HORS-P345,36.09,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203877.1,hors périmètre,OXA-1288,HORS-P335,36.09,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203878.1,hors périmètre,OXA-1289,HORS-P265,36.47,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203879.1,hors périmètre,OXA-1290,HORS-P244,37.22,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203880.1,hors périmètre,OXA-1291,HORS-P347,36.09,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203881.1,hors périmètre,OXA-1292,HORS-P333,36.09,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203882.1,hors périmètre,OXA-1293,HORS-P303,35.71,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203883.1,hors périmètre,OXA-1294,HORS-P243,37.22,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203885.1,hors périmètre,OXA-1295,HORS-P289,36.09,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203886.1,hors périmètre,OXA-1296,HORS-P349,36.09,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203887.1,hors périmètre,OXA-1297,HORS-P302,35.71,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203888.1,hors périmètre,OXA-1298,HORS-P277,36.09,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+PQ203889.1,hors périmètre,OXA-1299,HORS-P328,35.71,Pseudomonas aeruginosa,France,Europe,2023,humain,hôte déclaré,789,262,non
+PQ203890.1,hors périmètre,OXA-1300,HORS-P300,36.09,Pseudomonas aeruginosa,France,Europe,2023,humain,hôte déclaré,789,262,non
+PQ203891.1,hors périmètre,OXA-1301,HORS-P331,35.71,Pseudomonas aeruginosa,France,Europe,2023,humain,hôte déclaré,789,262,non
+PQ218334.1,hors périmètre,OXA-1302,HORS-P203,44.98,Pseudomonas soli,France,Europe,2024,humain,hôte déclaré,801,266,non
+PV035073.1,hors périmètre,OXA-1332,HORS-P179,46.1,Pseudomonas aeruginosa,Spain,Europe,2018,animal,type de prélèvement,801,266,non
+PV054791.1,hors périmètre,OXA-1334,HORS-P316,36.09,Pseudomonas aeruginosa,France,Europe,2024,humain,hôte déclaré,789,262,non
+PV075120.1,hors périmètre,OXA-1349,HORS-P222,44.07,Pseudomonas aeruginosa,Brazil,Amériques,2023,animal,type de prélèvement,804,267,non
+PV075121.1,hors périmètre,OXA-1350,HORS-P201,45.35,Pseudomonas aeruginosa,Taiwan,Pacifique occidental,2023,animal,type de prélèvement,801,266,non
+PV075122.1,hors périmètre,OXA-1351,HORS-P033,44.98,Pseudomonas aeruginosa,Greece,Europe,2023,animal,type de prélèvement,801,266,non
+PV878577.1,hors périmètre,OXA-1351,HORS-P033,44.98,Pseudomonas aeruginosa,New Zealand,Pacifique occidental,2024,humain,hôte déclaré,801,266,non
+PV075123.1,hors périmètre,OXA-1352,HORS-P035,45.52,Pseudomonas aeruginosa,Philippines,Pacifique occidental,2023,animal,type de prélèvement,798,265,non
+PV878570.1,hors périmètre,OXA-1352,HORS-P035,45.52,Escherichia coli,New Zealand,Pacifique occidental,2021,humain,hôte déclaré,798,265,non
+PV075124.1,hors périmètre,OXA-1353,HORS-P178,44.81,Pseudomonas aeruginosa,Argentina,Amériques,2023,animal,type de prélèvement,804,267,non
+PV075125.1,hors périmètre,OXA-1354,HORS-P342,35.71,Pseudomonas aeruginosa,USA,Amériques,2023,animal,type de prélèvement,789,262,non
+PV075127.1,hors périmètre,OXA-1355,HORS-P306,36.09,Pseudomonas aeruginosa,USA,Amériques,2023,animal,type de prélèvement,789,262,non
+PV075128.1,hors périmètre,OXA-1356,HORS-P311,36.09,Pseudomonas aeruginosa,Spain,Europe,2023,humain,type de prélèvement,789,262,non
+PV075129.1,hors périmètre,OXA-1357,HORS-P320,35.71,Pseudomonas aeruginosa,Argentina,Amériques,2023,animal,type de prélèvement,789,262,non
+PV075130.1,hors périmètre,OXA-1358,HORS-P338,36.09,Pseudomonas aeruginosa,Taiwan,Pacifique occidental,2023,animal,type de prélèvement,789,262,non
+PV075131.1,hors périmètre,OXA-1359,HORS-P301,36.09,Pseudomonas aeruginosa,Puerto Rico,Amériques,2023,animal,type de prélèvement,789,262,non
+PV075132.1,hors périmètre,OXA-1360,HORS-P284,36.47,Pseudomonas aeruginosa,Croatia,Europe,2023,humain,type de prélèvement,789,262,non
+PV075133.1,hors périmètre,OXA-1361,HORS-P299,36.09,Pseudomonas aeruginosa,Mexico,Amériques,2023,animal,type de prélèvement,789,262,non
+PV075134.1,hors périmètre,OXA-1362,HORS-P262,36.47,Pseudomonas aeruginosa,Spain,Europe,2023,animal,type de prélèvement,789,262,non
+PV075135.1,hors périmètre,OXA-1363,HORS-P322,35.34,Pseudomonas aeruginosa,Kuwait,Méditerranée orientale,2023,animal,type de prélèvement,789,262,non
+PV075136.1,hors périmètre,OXA-1364,HORS-P293,36.09,Pseudomonas aeruginosa,Germany,Europe,2023,humain,type de prélèvement,789,262,non
+PV075137.1,hors périmètre,OXA-1365,HORS-P271,36.84,Pseudomonas aeruginosa,United Arab Emirates,Méditerranée orientale,2023,animal,type de prélèvement,789,262,non
+PV103220.1,hors périmètre,OXA-1372,HORS-P054,36.92,Pseudomonas aeruginosa,Spain,Europe,2023,humain,type de prélèvement,810,269,non
+PV672126.1,hors périmètre,OXA-1379,HORS-P230,48.52,medical waste metagenome,United Kingdom,Europe,2010,environnement,type de prélèvement,804,267,non
+PV844849.1,hors périmètre,OXA-1386,HORS-P428,24.73,Aeromonas dhakensis,non renseigné,non renseigné,,non renseigné,aucune information,795,264,non
+PV878567.1,hors périmètre,OXA-1387,HORS-P034,45.72,Pseudomonas aeruginosa,New Zealand,Pacifique occidental,2016,humain,hôte déclaré,801,266,non
+PX488330.1,hors périmètre,OXA-1387,HORS-P034,45.72,Pseudomonas aeruginosa,Thailand,Asie du Sud-Est,2018,humain,type de prélèvement,801,266,non
+PV878573.1,hors périmètre,OXA-1392,HORS-P205,44.98,Pseudomonas aeruginosa,New Zealand,Pacifique occidental,2023,humain,hôte déclaré,801,266,non
+PV878574.1,hors périmètre,OXA-1393,HORS-P186,45.72,Pseudomonas putida,New Zealand,Pacifique occidental,2024,humain,hôte déclaré,801,266,non
+PV878575.1,hors périmètre,OXA-1394,HORS-P427,23.94,Aeromonas dhakensis,New Zealand,Pacifique occidental,2024,humain,hôte déclaré,795,264,non
+PV878576.1,hors périmètre,OXA-1395,HORS-P275,36.09,Pseudomonas aeruginosa,New Zealand,Pacifique occidental,2024,humain,hôte déclaré,789,262,non
+PX654918.1,hors périmètre,OXA-1425,HORS-P313,36.09,Pseudomonas aeruginosa,non renseigné,non renseigné,2025,humain,hôte déclaré,789,262,non
+PX654920.1,hors périmètre,OXA-1427,HORS-P200,44.98,Pseudomonas aeruginosa,France,Europe,2025,humain,hôte déclaré,801,266,non
+PX843018.1,hors périmètre,OXA-1433,HORS-P432,25.09,Aeromonas veronii,non renseigné,non renseigné,,animal,hôte déclaré,795,264,non
+PX904227.1,hors périmètre,OXA-1447,HORS-P198,44.98,Pseudomonas aeruginosa,France,Europe,2025,humain,hôte déclaré,801,266,non
+PZ370723.1,hors périmètre,OXA-1453,HORS-P193,46.07,Pseudomonas aeruginosa,France,Europe,2025,humain,hôte déclaré,789,262,non
+PZ946314.1,hors périmètre,OXA-1479,HORS-P210,44.74,Pseudomonas aeruginosa,France,Europe,2026,humain,hôte déclaré,783,260,non
+QB325856.1,hors périmètre,OXA-1483,HORS-P191,45.86,Aquipseudomonas alcaligenes,Spain,Europe,2026,non renseigné,aucune information,786,261,non
+KR061503.1,hors périmètre,OXA-193,HORS-P144,33.82,Campylobacter jejuni,United Kingdom,Europe,,animal,hôte déclaré,774,257,non
+OP554169.1,hors périmètre,OXA-23,HORS-P006,35.27,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,820,273,non
+OP554170.1,hors périmètre,OXA-23,HORS-P006,35.27,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,820,273,non
+OP554172.1,hors périmètre,OXA-23,HORS-P006,35.27,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,820,273,non
+OP554173.1,hors périmètre,OXA-23,HORS-P006,35.27,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,820,273,non
+OP554174.1,hors périmètre,OXA-23,HORS-P006,35.27,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,820,273,non
+OP554175.1,hors périmètre,OXA-23,HORS-P006,35.27,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,820,273,non
+OP554176.1,hors périmètre,OXA-23,HORS-P006,35.27,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,820,273,non
+OP554177.1,hors périmètre,OXA-23,HORS-P006,35.27,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,820,273,non
+OP554178.1,hors périmètre,OXA-23,HORS-P006,35.27,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,820,273,non
+OP554180.1,hors périmètre,OXA-23,HORS-P006,35.27,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,820,273,non
+OP554181.1,hors périmètre,OXA-23,HORS-P006,35.27,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,820,273,non
+OP554182.1,hors périmètre,OXA-23,HORS-P006,35.27,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,820,273,non
+OP554185.1,hors périmètre,OXA-23,HORS-P006,35.27,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,820,273,non
+OP554186.1,hors périmètre,OXA-23,HORS-P006,35.27,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,820,273,non
+OP554187.1,hors périmètre,OXA-23,HORS-P006,35.27,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,820,273,non
+OP554189.1,hors périmètre,OXA-23,HORS-P006,35.27,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,820,273,non
+OP554191.1,hors périmètre,OXA-23,HORS-P006,35.27,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,820,273,non
+OP554192.1,hors périmètre,OXA-23,HORS-P006,35.27,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,820,273,non
+OP554193.1,hors périmètre,OXA-23,HORS-P006,35.27,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,820,273,non
+MF594778.2,hors périmètre,OXA-24,HORS-P013,30.94,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,817,272,non
+MF594779.2,hors périmètre,OXA-24,HORS-P013,30.94,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,817,272,non
+MF594782.2,hors périmètre,OXA-24,HORS-P013,30.94,Acinetobacter pittii,Ecuador,Amériques,,humain,hôte déclaré,817,272,non
+MF594783.2,hors périmètre,OXA-24,HORS-P013,30.94,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,817,272,non
+MG254529.1,hors périmètre,OXA-24,HORS-P127,29.96,Acinetobacter baumannii,Russia,Europe,2015,humain,hôte déclaré,765,250,non
+MW362302.1,hors périmètre,OXA-366,HORS-P189,45.72,uncultured bacterium,non renseigné,non renseigné,,animal,type de prélèvement,801,266,non
+OP554171.1,hors périmètre,OXA-366,HORS-P010,35.02,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,820,273,non
+OP554179.1,hors périmètre,OXA-366,HORS-P010,35.02,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,820,273,non
+OP554183.1,hors périmètre,OXA-366,HORS-P010,35.02,Acinetobacter pittii,Ecuador,Amériques,,humain,hôte déclaré,820,273,non
+OP554184.1,hors périmètre,OXA-366,HORS-P010,35.02,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,820,273,non
+OP554188.1,hors périmètre,OXA-366,HORS-P010,35.02,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,820,273,non
+OP554190.1,hors périmètre,OXA-366,HORS-P010,35.02,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,820,273,non
+KR061496.1,hors périmètre,OXA-447,HORS-P245,33.46,Campylobacter jejuni,United Kingdom,Europe,,animal,hôte déclaré,774,257,non
+KR061502.1,hors périmètre,OXA-450,HORS-P169,33.46,Campylobacter coli,United Kingdom,Europe,,animal,hôte déclaré,774,257,non
+KR061504.1,hors périmètre,OXA-451,HORS-P164,33.46,Campylobacter jejuni,United Kingdom,Europe,,animal,hôte déclaré,774,257,non
+KR061505.1,hors périmètre,OXA-452,HORS-P128,33.82,Campylobacter jejuni,United Kingdom,Europe,,animal,hôte déclaré,774,257,non
+KR061507.1,hors périmètre,OXA-453,HORS-P162,33.82,Campylobacter jejuni,United Kingdom,Europe,,animal,hôte déclaré,774,257,non
+KR061508.1,hors périmètre,OXA-460,HORS-P158,33.21,Campylobacter coli,United Kingdom,Europe,,animal,hôte déclaré,762,253,non
+KR061509.1,hors périmètre,OXA-461,HORS-P031,33.58,Campylobacter jejuni,United Kingdom,Europe,,animal,hôte déclaré,762,253,non
+MH085559.1,hors périmètre,OXA-461,HORS-P031,33.58,Campylobacter jejuni,United Kingdom,Europe,2016,humain,hôte déclaré,761,253,non
+KU721146.1,hors périmètre,OXA-464,HORS-P227,39.25,Aliarcobacter butzleri,non renseigné,non renseigné,,animal,hôte déclaré,762,253,non
+PP061215.1,hors périmètre,OXA-48,HORS-P392,81.13,Serratia marcescens,Italy,Europe,2023,humain,hôte déclaré,787,216,non
+KU721145.1,hors périmètre,OXA-489,HORS-P133,33.58,Campylobacter coli,non renseigné,non renseigné,,animal,hôte déclaré,762,253,non
+KU721147.1,hors périmètre,OXA-490,HORS-P228,39.25,Aliarcobacter butzleri,non renseigné,non renseigné,,animal,hôte déclaré,762,253,non
+KU721148.1,hors périmètre,OXA-491,HORS-P229,39.62,Aliarcobacter butzleri,non renseigné,non renseigné,,animal,hôte déclaré,762,253,non
+OR419505.1,hors périmètre,OXA-50,HORS-P017,35.34,Pseudomonas aeruginosa,Iraq,Méditerranée orientale,,humain,hôte déclaré,803,256,non
+OR419506.1,hors périmètre,OXA-50,HORS-P017,35.34,Pseudomonas aeruginosa,Iraq,Méditerranée orientale,,humain,hôte déclaré,804,256,non
+OR419507.1,hors périmètre,OXA-50,HORS-P017,35.34,Pseudomonas aeruginosa,Iraq,Méditerranée orientale,,humain,hôte déclaré,805,256,non
+OR419508.1,hors périmètre,OXA-50,HORS-P291,34.72,Pseudomonas aeruginosa,Iraq,Méditerranée orientale,,humain,hôte déclaré,783,256,non
+PQ203884.1,hors périmètre,OXA-50,HORS-P332,36.09,Pseudomonas aeruginosa,France,Europe,2022,humain,hôte déclaré,789,262,non
+LC742737.1,hors périmètre,OXA-51,HORS-P224,32.61,Acinetobacter baumannii,Japan,Pacifique occidental,2019,humain,type de prélèvement,806,263,non
+MF594725.2,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+MF594726.2,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+MF594727.2,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+MF594728.2,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+MF594730.2,hors périmètre,OXA-51,HORS-P441,33.83,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,776,255,non
+MF594731.2,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+MF594732.2,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+MF594733.2,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+MF594735.2,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+MF594738.2,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+MF594739.2,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+MF594740.2,hors périmètre,OXA-51,HORS-P023,33.7,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+MF594741.2,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+MF594742.2,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+MF594743.2,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+MF594744.2,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+MF594745.2,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+MF594747.2,hors périmètre,OXA-51,HORS-P023,33.7,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+OP554146.1,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+OP554147.1,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+OP554148.1,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+OP554149.1,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+OP554150.1,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+OP554151.1,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+OP554152.1,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+OP554153.1,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+OP554154.1,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+OP554155.1,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+OP554156.1,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+OP554157.1,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+OP554158.1,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+OP554159.1,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+OP554160.1,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+OP554161.1,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+OP554162.1,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+OP554163.1,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+OP554164.1,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+OP554165.1,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+OP554166.1,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+OP554167.1,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+OP554168.1,hors périmètre,OXA-51,HORS-P004,34.07,Acinetobacter baumannii,Ecuador,Amériques,,humain,hôte déclaré,813,271,non
+OQ916423.1,hors périmètre,OXA-51,HORS-P049,34.21,Acinetobacter baumannii,Iraq,Méditerranée orientale,2022,humain,type de prélèvement,781,260,non
+QB222570.1,hors périmètre,OXA-51,HORS-P009,32.97,Acinetobacter baumannii,Tanzania,Afrique,2024,environnement,type de prélèvement,800,262,non
+QB222571.1,hors périmètre,OXA-51,HORS-P009,32.97,Acinetobacter baumannii,Tanzania,Afrique,2024,environnement,type de prélèvement,800,262,non
+QB222572.1,hors périmètre,OXA-51,HORS-P009,32.97,Acinetobacter baumannii,Tanzania,Afrique,2024,environnement,type de prélèvement,800,262,non
+QB222573.1,hors périmètre,OXA-51,HORS-P009,32.97,Acinetobacter baumannii,Tanzania,Afrique,2024,environnement,type de prélèvement,800,262,non
+QB222574.1,hors périmètre,OXA-51,HORS-P015,32.61,Acinetobacter baumannii,Tanzania,Afrique,2024,environnement,type de prélèvement,789,259,non
+QB222575.1,hors périmètre,OXA-51,HORS-P015,32.61,Acinetobacter baumannii,Tanzania,Afrique,2024,environnement,type de prélèvement,789,259,non
+QB222576.1,hors périmètre,OXA-51,HORS-P009,32.97,Acinetobacter baumannii,Tanzania,Afrique,2024,environnement,type de prélèvement,800,262,non
+QB222577.1,hors périmètre,OXA-51,HORS-P015,32.61,Acinetobacter baumannii,Tanzania,Afrique,2024,environnement,type de prélèvement,789,259,non
+QB222578.1,hors périmètre,OXA-51,HORS-P009,32.97,Acinetobacter baumannii,Tanzania,Afrique,2024,environnement,type de prélèvement,800,262,non
+QB222579.1,hors périmètre,OXA-51,HORS-P009,32.97,Acinetobacter baumannii,Tanzania,Afrique,2024,environnement,type de prélèvement,800,262,non
+KX388630.1,hors périmètre,OXA-520,HORS-P185,45.35,Pseudomonas aeruginosa,non renseigné,non renseigné,,non renseigné,aucune information,801,266,non
+MG736317.1,hors périmètre,OXA-570,HORS-P120,37.13,Ralstonia insidiosa,China,Pacifique occidental,2017,humain,hôte déclaré,816,271,non
+MG736318.1,hors périmètre,OXA-571,HORS-P122,35.79,Ralstonia mannitolilytica,China,Pacifique occidental,2017,humain,hôte déclaré,816,271,non
+MG736320.1,hors périmètre,OXA-573,HORS-P121,37.13,Ralstonia insidiosa,China,Pacifique occidental,2017,humain,hôte déclaré,816,271,non
+MH085533.1,hors périmètre,OXA-577,HORS-P032,33.46,Campylobacter jejuni,United Kingdom,Europe,2006,humain,hôte déclaré,774,257,non
+MH085541.1,hors périmètre,OXA-577,HORS-P032,33.46,Campylobacter jejuni,United Kingdom,Europe,2014,humain,hôte déclaré,774,257,non
+MH085520.1,hors périmètre,OXA-578,HORS-P160,33.82,Campylobacter jejuni,United Kingdom,Europe,2013,animal,hôte déclaré,774,257,non
+MH085522.1,hors périmètre,OXA-579,HORS-P132,33.46,Campylobacter jejuni,United Kingdom,Europe,2012,humain,hôte déclaré,774,257,non
+MH085524.1,hors périmètre,OXA-580,HORS-P166,33.46,Campylobacter jejuni,United Kingdom,Europe,2012,humain,hôte déclaré,774,257,non
+MH085525.1,hors périmètre,OXA-581,HORS-P139,33.82,Campylobacter jejuni,United Kingdom,Europe,2012,humain,hôte déclaré,774,257,non
+MH085553.1,hors périmètre,OXA-582,HORS-P138,33.82,Campylobacter jejuni,United Kingdom,Europe,2005,humain,hôte déclaré,774,257,non
+MH085527.1,hors périmètre,OXA-583,HORS-P137,34.19,Campylobacter jejuni,United Kingdom,Europe,2015,humain,hôte déclaré,774,257,non
+MH085530.1,hors périmètre,OXA-584,HORS-P146,33.46,Campylobacter jejuni,United Kingdom,Europe,2013,humain,hôte déclaré,774,257,non
+MH085531.1,hors périmètre,OXA-585,HORS-P150,33.82,Campylobacter jejuni,United Kingdom,Europe,2005,humain,hôte déclaré,774,257,non
+MH085532.1,hors périmètre,OXA-586,HORS-P136,33.46,Campylobacter jejuni,United Kingdom,Europe,2013,animal,hôte déclaré,774,257,non
+MH085534.1,hors périmètre,OXA-587,HORS-P156,33.82,Campylobacter jejuni,United Kingdom,Europe,2016,humain,hôte déclaré,774,257,non
+MH085537.1,hors périmètre,OXA-588,HORS-P165,33.82,Campylobacter jejuni,United Kingdom,Europe,2011,humain,hôte déclaré,774,257,non
+MH085538.1,hors périmètre,OXA-589,HORS-P141,33.82,Campylobacter jejuni,United Kingdom,Europe,2012,humain,hôte déclaré,774,257,non
+MH085546.1,hors périmètre,OXA-590,HORS-P129,33.82,Campylobacter jejuni,United Kingdom,Europe,2016,humain,hôte déclaré,774,257,non
+MH085519.1,hors périmètre,OXA-591,HORS-P142,33.82,Campylobacter jejuni,United Kingdom,Europe,2014,animal,hôte déclaré,774,257,non
+MH085523.1,hors périmètre,OXA-592,HORS-P175,34.19,Campylobacter jejuni,United Kingdom,Europe,2012,humain,hôte déclaré,774,257,non
+MH085539.1,hors périmètre,OXA-593,HORS-P159,33.46,Campylobacter jejuni,United Kingdom,Europe,2013,humain,hôte déclaré,774,257,non
+MH085516.1,hors périmètre,OXA-594,HORS-P153,33.46,Campylobacter jejuni,United Kingdom,Europe,2013,humain,hôte déclaré,774,257,non
+MH085521.1,hors périmètre,OXA-595,HORS-P155,33.46,Campylobacter jejuni,United Kingdom,Europe,2011,humain,hôte déclaré,774,257,non
+MH085535.1,hors périmètre,OXA-596,HORS-P168,33.46,Campylobacter jejuni,United Kingdom,Europe,2011,humain,hôte déclaré,774,257,non
+MH085528.1,hors périmètre,OXA-597,HORS-P174,34.19,Campylobacter jejuni,United Kingdom,Europe,2012,humain,hôte déclaré,774,257,non
+MH085544.1,hors périmètre,OXA-598,HORS-P152,33.82,Campylobacter jejuni,United Kingdom,Europe,2016,humain,hôte déclaré,771,256,non
+MH085540.1,hors périmètre,OXA-599,HORS-P135,33.82,Campylobacter jejuni,United Kingdom,Europe,2013,animal,hôte déclaré,774,257,non
+MH085536.1,hors périmètre,OXA-600,HORS-P163,33.46,Campylobacter jejuni,United Kingdom,Europe,2011,humain,hôte déclaré,774,257,non
+MH085529.1,hors périmètre,OXA-601,HORS-P154,33.21,Campylobacter jejuni,United Kingdom,Europe,2012,humain,hôte déclaré,762,253,non
+MH085548.1,hors périmètre,OXA-602,HORS-P140,33.58,Campylobacter jejuni,United Kingdom,Europe,2013,humain,hôte déclaré,762,253,non
+MH085515.1,hors périmètre,OXA-603,HORS-P149,33.96,Campylobacter jejuni,United Kingdom,Europe,2013,humain,hôte déclaré,762,253,non
+MH085547.1,hors périmètre,OXA-604,HORS-P161,33.58,Campylobacter jejuni,United Kingdom,Europe,2013,humain,hôte déclaré,762,253,non
+MH085561.1,hors périmètre,OXA-605,HORS-P157,32.16,Campylobacter jejuni,United Kingdom,Europe,2011,humain,hôte déclaré,807,268,non
+MH085549.1,hors périmètre,OXA-606,HORS-P148,34.19,Campylobacter jejuni,United Kingdom,Europe,2016,humain,hôte déclaré,774,257,non
+MH085517.1,hors périmètre,OXA-608,HORS-P147,33.82,Campylobacter jejuni,United Kingdom,Europe,2012,humain,hôte déclaré,774,257,non
+MH085526.1,hors périmètre,OXA-609,HORS-P143,33.82,Campylobacter jejuni,United Kingdom,Europe,2012,humain,hôte déclaré,774,257,non
+KR061506.1,hors périmètre,OXA-61,HORS-P151,33.46,Campylobacter jejuni,United Kingdom,Europe,,animal,hôte déclaré,774,257,non
+MH085554.1,hors périmètre,OXA-61,HORS-P173,33.82,Campylobacter jejuni,United Kingdom,Europe,2016,humain,hôte déclaré,773,257,non
+MH085555.1,hors périmètre,OXA-61,HORS-P170,33.82,Campylobacter jejuni,United Kingdom,Europe,2015,humain,hôte déclaré,773,257,non
+MH085556.1,hors périmètre,OXA-61,HORS-P130,33.82,Campylobacter jejuni,United Kingdom,Europe,2016,humain,hôte déclaré,773,257,non
+MH085558.1,hors périmètre,OXA-61,HORS-P131,33.58,Campylobacter jejuni,United Kingdom,Europe,2016,humain,hôte déclaré,761,253,non
+MH085563.1,hors périmètre,OXA-61,HORS-P134,32.62,Campylobacter jejuni,United Kingdom,Europe,2016,humain,hôte déclaré,803,267,non
+MH085542.1,hors périmètre,OXA-610,HORS-P145,33.82,Campylobacter jejuni,United Kingdom,Europe,2016,humain,hôte déclaré,774,257,non
+MH085518.1,hors périmètre,OXA-611,HORS-P172,33.82,Campylobacter jejuni,United Kingdom,Europe,2012,humain,hôte déclaré,774,257,non
+MH085543.1,hors périmètre,OXA-612,HORS-P171,34.56,Campylobacter jejuni,United Kingdom,Europe,2016,animal,hôte déclaré,774,257,non
+MH085567.1,hors périmètre,OXA-614,HORS-P249,33.09,Campylobacter jejuni,United Kingdom,Europe,2014,humain,hôte déclaré,774,257,non
+MH085574.1,hors périmètre,OXA-615,HORS-P248,33.46,Campylobacter jejuni,United Kingdom,Europe,,humain,hôte déclaré,774,257,non
+MH085571.1,hors périmètre,OXA-617,HORS-P252,33.46,Campylobacter jejuni,United Kingdom,Europe,2015,animal,hôte déclaré,774,257,non
+MH085570.1,hors périmètre,OXA-618,HORS-P253,33.09,Campylobacter jejuni,United Kingdom,Europe,2015,animal,hôte déclaré,774,257,non
+MH085498.1,hors périmètre,OXA-619,HORS-P246,33.46,Campylobacter jejuni,United Kingdom,Europe,2013,humain,hôte déclaré,774,257,non
+MH085499.1,hors périmètre,OXA-620,HORS-P247,33.82,Campylobacter jejuni,United Kingdom,Europe,2016,humain,hôte déclaré,774,257,non
+MH085575.1,hors périmètre,OXA-621,HORS-P240,33.46,Campylobacter jejuni,United Kingdom,Europe,2012,humain,hôte déclaré,774,257,non
+MH085569.1,hors périmètre,OXA-622,HORS-P250,33.09,Campylobacter jejuni,United Kingdom,Europe,2015,animal,hôte déclaré,774,257,non
+MH085572.1,hors périmètre,OXA-624,HORS-P251,33.09,Campylobacter jejuni,United Kingdom,Europe,2015,animal,hôte déclaré,774,257,non
+MH211331.1,hors périmètre,OXA-641,HORS-P125,39.62,Morganella morganii,non renseigné,non renseigné,,non renseigné,aucune information,774,257,non
+MH704577.1,hors périmètre,OXA-669,HORS-P433,42.44,Pseudomonas aeruginosa,France,Europe,2016,humain,hôte déclaré,801,266,non
+MH780097.1,hors périmètre,OXA-676,HORS-P217,45.35,Pseudomonas aeruginosa,France,Europe,2018,humain,hôte déclaré,801,266,non
+MH780098.1,hors périmètre,OXA-677,HORS-P180,45.35,Pseudomonas aeruginosa,France,Europe,2017,humain,hôte déclaré,801,266,non
+MH780094.1,hors périmètre,OXA-736,HORS-P220,44.98,Pseudomonas mosselii,France,Europe,2015,humain,hôte déclaré,801,266,non
+MH670655.1,hors périmètre,OXA-779,HORS-P052,39.42,Pseudomonas aeruginosa,France,Europe,2016,humain,hôte déclaré,801,266,non
+MK181519.1,hors périmètre,OXA-784,HORS-P167,33.46,Campylobacter jejuni,Nigeria,Afrique,,animal,type de prélèvement,774,257,non
+MK482719.1,hors périmètre,OXA-794,HORS-P184,45.35,Pseudomonas aeruginosa,Spain,Europe,,non renseigné,aucune information,801,266,non
+MK482720.1,hors périmètre,OXA-795,HORS-P194,44.98,Pseudomonas aeruginosa,Spain,Europe,,non renseigné,aucune information,795,264,non
+MK750000.1,hors périmètre,OXA-823,HORS-P192,45.35,Pseudomonas aeruginosa,Spain,Europe,,autre ou imprécis,non classable,801,266,non
+MK750001.1,hors périmètre,OXA-824,HORS-P182,45.35,Pseudomonas aeruginosa,non renseigné,non renseigné,,autre ou imprécis,non classable,801,266,non
+MK840577.1,hors périmètre,OXA-827,HORS-P188,45.72,Pseudomonas aeruginosa,France,Europe,2019,humain,hôte déclaré,801,266,non
+MK926981.1,hors périmètre,OXA-830,HORS-P434,25.43,Aeromonas simiae,non renseigné,non renseigné,,environnement,type de prélèvement,801,266,non
+MN057923.1,hors périmètre,OXA-835,HORS-P055,39.78,Pseudomonas aeruginosa,France,Europe,2018,humain,hôte déclaré,801,266,non
+MN186038.1,hors périmètre,OXA-836,HORS-P202,44.65,Pseudomonas aeruginosa,France,Europe,2018,humain,hôte déclaré,807,268,non
+MN370854.1,hors périmètre,OXA-846,HORS-P276,36.09,Pseudomonas aeruginosa,France,Europe,2015,humain,hôte déclaré,789,262,non
+MN370855.1,hors périmètre,OXA-847,HORS-P308,36.09,Pseudomonas aeruginosa,France,Europe,2018,humain,hôte déclaré,789,262,non
+MN370856.1,hors périmètre,OXA-848,HORS-P292,36.84,Pseudomonas aeruginosa,France,Europe,2017,humain,hôte déclaré,789,262,non
+MN370857.1,hors périmètre,OXA-849,HORS-P351,36.09,Pseudomonas aeruginosa,France,Europe,2017,humain,hôte déclaré,789,262,non
+MN370858.1,hors périmètre,OXA-850,HORS-P329,36.09,Pseudomonas aeruginosa,France,Europe,2016,humain,hôte déclaré,789,262,non
+MN370859.1,hors périmètre,OXA-851,HORS-P281,36.47,Pseudomonas aeruginosa,France,Europe,2017,humain,hôte déclaré,789,262,non
+MN968728.1,hors périmètre,OXA-898,HORS-P223,35.79,Ralstonia pickettii,China,Pacifique occidental,,humain,type de prélèvement,816,271,non
+MN936180.1,hors périmètre,OXA-900,HORS-P241,81.11,Citrobacter freundii,non renseigné,non renseigné,,humain,type de prélèvement,813,270,non
+MT040739.1,hors périmètre,OXA-901,HORS-P298,36.47,Pseudomonas aeruginosa,France,Europe,2019,humain,hôte déclaré,789,262,non
+MT040740.1,hors périmètre,OXA-902,HORS-P254,37.22,Pseudomonas aeruginosa,France,Europe,2015,humain,hôte déclaré,792,263,non
+MT040741.1,hors périmètre,OXA-903,HORS-P314,36.09,Pseudomonas aeruginosa,France,Europe,2015,humain,hôte déclaré,789,262,non
+MT040742.1,hors périmètre,OXA-904,HORS-P018,36.09,Pseudomonas aeruginosa,France,Europe,2015,humain,hôte déclaré,789,262,non
+MT210603.1,hors périmètre,OXA-904,HORS-P018,36.09,Pseudomonas aeruginosa,Switzerland,Europe,,humain,hôte déclaré,789,262,non
+VAOQ01005340.1,hors périmètre,OXA-904,HORS-P018,36.09,Pseudomonas aeruginosa,Malaysia,Pacifique occidental,2016,humain,type de prélèvement,789,262,non
+MT040743.1,hors périmètre,OXA-905,HORS-P041,36.47,Pseudomonas aeruginosa,France,Europe,2015,humain,hôte déclaré,789,262,non
+MT210600.1,hors périmètre,OXA-905,HORS-P041,36.47,Pseudomonas aeruginosa,Switzerland,Europe,,humain,hôte déclaré,789,262,non
+MT040744.1,hors périmètre,OXA-906,HORS-P259,36.47,Pseudomonas aeruginosa,France,Europe,2015,humain,hôte déclaré,789,262,non
+MT040745.1,hors périmètre,OXA-907,HORS-P264,36.84,Pseudomonas aeruginosa,France,Europe,2015,humain,hôte déclaré,789,262,non
+MT040746.1,hors périmètre,OXA-908,HORS-P270,36.84,Pseudomonas aeruginosa,France,Europe,2016,humain,hôte déclaré,789,262,non
+MT135194.1,hors périmètre,OXA-912,HORS-P430,25.09,Aeromonas veronii,France,Europe,2019,humain,hôte déclaré,795,264,non
+MT210601.1,hors périmètre,OXA-913,HORS-P296,36.47,Pseudomonas aeruginosa,Switzerland,Europe,,humain,hôte déclaré,789,262,non
+MT210602.1,hors périmètre,OXA-914,HORS-P337,36.09,Pseudomonas aeruginosa,Switzerland,Europe,,humain,hôte déclaré,789,262,non
+MT462583.1,hors périmètre,OXA-917,HORS-P425,26.32,Pseudomonas aeruginosa,non renseigné,non renseigné,,autre ou imprécis,non classable,795,264,non
+MT767688.1,hors périmètre,OXA-926,HORS-P057,26.03,Klebsiella pneumoniae,China,Pacifique occidental,2020,humain,hôte déclaré,807,268,non
+MT891151.1,hors périmètre,OXA-928,HORS-P190,45.86,Pseudomonas aeruginosa,non renseigné,non renseigné,,humain,type de prélèvement,786,261,non
+MW021506.1,hors périmètre,OXA-932,HORS-P209,45.35,Klebsiella ornithinolytica,Japan,Pacifique occidental,,environnement,type de prélèvement,801,266,non
+ON903194.1,hors périmètre,OXA-950,HORS-P426,24.65,Aeromonas hydrophila,Egypt,Méditerranée orientale,2022,environnement,type de prélèvement,795,264,non
+MZ126685.1,hors périmètre,OXA-957,HORS-P176,34.07,uncultured bacterium,non renseigné,non renseigné,,environnement,type de prélèvement,789,262,non
+MZ092816.1,hors périmètre,OXA-958,HORS-P431,25.35,Aeromonas allosaccharophila,Portugal,Europe,2019,animal,hôte déclaré,795,264,non
+MZ092817.1,hors périmètre,OXA-959,HORS-P429,24.3,Aeromonas allosaccharophila,Portugal,Europe,2019,animal,hôte déclaré,795,264,non
+KR061510.1,hors périmètre,non annotée,HORS-P478,33.46,Campylobacter coli,United Kingdom,Europe,,animal,hôte déclaré,776,257,non
+KR869142.1,hors périmètre,non annotée,HORS-P462,25.08,Burkholderia cenocepacia,non renseigné,non renseigné,,humain,type de prélèvement,807,268,non
+LC650580.1,hors périmètre,non annotée,HORS-P464,25.26,Aeromonas caviae,Japan,Pacifique occidental,2020,environnement,type de prélèvement,795,264,non
+LC732273.1,hors périmètre,non annotée,HORS-P473,24.91,Aeromonas taiwanensis,Japan,Pacifique occidental,2021,environnement,type de prélèvement,795,264,non
+LC732548.1,hors périmètre,non annotée,HORS-P466,25.61,Aeromonas caviae,Japan,Pacifique occidental,2021,environnement,type de prélèvement,795,264,non
+LC732549.1,hors périmètre,non annotée,HORS-P469,26.32,Aeromonas caviae,Japan,Pacifique occidental,2021,environnement,type de prélèvement,795,264,non
+LC732550.1,hors périmètre,non annotée,HORS-P463,25.96,Aeromonas caviae,Japan,Pacifique occidental,2021,environnement,type de prélèvement,795,264,non
+LC732551.1,hors périmètre,non annotée,HORS-P475,24.39,Aeromonas veronii bv. veronii,Japan,Pacifique occidental,2021,environnement,type de prélèvement,795,264,non
+LC732552.1,hors périmètre,non annotée,HORS-P471,25.96,Aeromonas caviae,Japan,Pacifique occidental,2021,environnement,type de prélèvement,795,264,non
+LC733697.1,hors périmètre,non annotée,HORS-P470,25.96,Aeromonas caviae,Japan,Pacifique occidental,2021,environnement,type de prélèvement,795,264,non
+LC733698.1,hors périmètre,non annotée,HORS-P468,25.96,Aeromonas caviae,Japan,Pacifique occidental,2021,environnement,type de prélèvement,795,264,non
+LC733699.1,hors périmètre,non annotée,HORS-P465,25.96,Aeromonas caviae,Japan,Pacifique occidental,2021,environnement,type de prélèvement,795,264,non
+LC733700.1,hors périmètre,non annotée,HORS-P474,24.74,Aeromonas veronii bv. veronii,Japan,Pacifique occidental,2021,environnement,type de prélèvement,795,264,non
+LC733701.1,hors périmètre,non annotée,HORS-P467,25.96,Aeromonas caviae,Japan,Pacifique occidental,2021,environnement,type de prélèvement,795,264,non

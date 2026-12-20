@@ -1,0 +1,17 @@
+{
+  "date_extraction": "2026-12-20",
+  "base": "NCBI Nucleotide",
+  "requetes": {
+    "NDM": {
+      "terme": "blaNDM[Gene Name] AND 780:850[SLEN]",
+      "resultats_annonces": 610,
+      "identifiants_recus": 610
+    },
+    "OXA-48-like": {
+      "terme": "blaOXA[Gene Name] AND 760:820[SLEN]",
+      "resultats_annonces": 1187,
+      "identifiants_recus": 1187
+    }
+  },
+  "enregistrements_ecrits": 1797
+}

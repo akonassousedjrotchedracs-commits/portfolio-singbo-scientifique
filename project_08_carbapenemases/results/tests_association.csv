@@ -1,0 +1,5 @@
+jeu,famille,variantes,regions_testees,regions_regroupees,sequences,khi2,ddl,p,p_permutation,v_cramer,effectifs_attendus_sous_5
+complet,NDM,NDM-1 vs NDM-5,Amériques; Méditerranée orientale; Asie du Sud-Est; Pacifique occidental; autres régions,Afrique,375,77.54,4,5.789851405706998e-16,9.999000099990002e-05,0.455,3
+complet,OXA-48-like,OXA-48 vs OXA-181 vs OXA-232,Asie du Sud-Est; autres régions,Méditerranée orientale; Europe; Pacifique occidental,123,41.56,2,9.447278459633973e-10,9.999000099990002e-05,0.581,2
+dégroupé,NDM,NDM-1 vs NDM-5,Méditerranée orientale; Asie du Sud-Est; autres régions,Afrique; Amériques; Pacifique occidental,35,3.16,2,0.2060860768492644,0.26687331266873315,0.3,2
+dégroupé,OXA-48-like,OXA-48 vs OXA-181 vs OXA-232,Asie du Sud-Est; autres régions,Méditerranée orientale; Europe; Pacifique occidental,14,3.82,2,0.14821506633752016,0.19768023197680232,0.522,4
