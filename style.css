@@ -733,3 +733,12 @@ body.profile-page .software-list span { border: 0; border-radius: 999px; backgro
 .why-box { margin: .8rem 0 .4rem; padding: .85rem 1rem; border-radius: 12px; background: linear-gradient(135deg, #eaf6f7, #f4fafa); border-left: 4px solid #087e8b; }
 .why-box strong { display: block; font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: #087e8b; margin-bottom: .3rem; }
 .why-box p { margin: 0; font-size: .9rem; line-height: 1.55; color: #12303d; }
+
+/* ---------- Appels de référence et bibliographie ---------- */
+.ref-call{font-size:.72em;line-height:0;vertical-align:super;margin-left:.1em}
+.ref-call a{text-decoration:none;color:var(--pp-accent,#0b6b5e);font-weight:600}
+.ref-call a:hover{text-decoration:underline}
+ol.references{font-size:.94rem;line-height:1.62;padding-left:1.4rem}
+ol.references li{margin-bottom:.55rem}
+ol.references li::marker{color:var(--pp-muted,#6b7280);font-variant-numeric:tabular-nums}
+ol.references em{font-style:italic}
