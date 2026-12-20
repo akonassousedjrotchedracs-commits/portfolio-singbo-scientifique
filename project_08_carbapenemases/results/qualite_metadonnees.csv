@@ -1,0 +1,4 @@
+famille,sequences,proteine_complete,proteine_complete_pct,avec_pays,avec_pays_pct,avec_annee,avec_annee_pct,avec_hote,avec_hote_pct,pays_distincts
+NDM,533,512,96.1,469,88.0,108,20.3,498,93.4,27
+OXA-48-like,214,173,80.8,183,85.5,47,22.0,200,93.5,22
+hors périmètre,391,0,0.0,363,92.8,258,66.0,380,97.2,32

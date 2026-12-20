@@ -1,0 +1,107 @@
+{
+  "sequences_retenues": 747,
+  "observations_degroupees": 236,
+  "par_famille": {
+    "NDM": 533,
+    "OXA-48-like": 214
+  },
+  "par_region": {
+    "Méditerranée orientale": 200,
+    "Asie du Sud-Est": 295,
+    "Pacifique occidental": 77,
+    "non renseigné": 95,
+    "Amériques": 41,
+    "Europe": 37,
+    "Afrique": 2
+  },
+  "part_afrique_pct": 0.27,
+  "proteines_incompletes": {
+    "NDM": {
+      "sequences": 21,
+      "part_pct": 3.9
+    },
+    "OXA-48-like": {
+      "sequences": 41,
+      "part_pct": 19.2
+    }
+  },
+  "pays_distincts": 38,
+  "tests": [
+    {
+      "famille": "NDM",
+      "variantes": "NDM-1 vs NDM-5",
+      "regions_testees": "Amériques; Méditerranée orientale; Asie du Sud-Est; Pacifique occidental; autres régions",
+      "regions_regroupees": "Afrique",
+      "sequences": 375,
+      "khi2": 77.54,
+      "ddl": 4,
+      "p": 5.789851405706998e-16,
+      "p_permutation": 9.999000099990002e-05,
+      "v_cramer": 0.455,
+      "effectifs_attendus_sous_5": 3
+    },
+    {
+      "famille": "OXA-48-like",
+      "variantes": "OXA-48 vs OXA-181 vs OXA-232",
+      "regions_testees": "Asie du Sud-Est; autres régions",
+      "regions_regroupees": "Méditerranée orientale; Europe; Pacifique occidental",
+      "sequences": 123,
+      "khi2": 41.56,
+      "ddl": 2,
+      "p": 9.447278459633973e-10,
+      "p_permutation": 9.999000099990002e-05,
+      "v_cramer": 0.581,
+      "effectifs_attendus_sous_5": 2
+    }
+  ],
+  "tests_degroupes": [
+    {
+      "famille": "NDM",
+      "variantes": "NDM-1 vs NDM-5",
+      "regions_testees": "Méditerranée orientale; Asie du Sud-Est; autres régions",
+      "regions_regroupees": "Afrique; Amériques; Pacifique occidental",
+      "sequences": 35,
+      "khi2": 3.16,
+      "ddl": 2,
+      "p": 0.2060860768492644,
+      "p_permutation": 0.26687331266873315,
+      "v_cramer": 0.3,
+      "effectifs_attendus_sous_5": 2,
+      "jeu": "dégroupé"
+    },
+    {
+      "famille": "OXA-48-like",
+      "variantes": "OXA-48 vs OXA-181 vs OXA-232",
+      "regions_testees": "Asie du Sud-Est; autres régions",
+      "regions_regroupees": "Méditerranée orientale; Europe; Pacifique occidental",
+      "sequences": 14,
+      "khi2": 3.82,
+      "ddl": 2,
+      "p": 0.14821506633752016,
+      "p_permutation": 0.19768023197680232,
+      "v_cramer": 0.522,
+      "effectifs_attendus_sous_5": 4,
+      "jeu": "dégroupé"
+    }
+  ],
+  "arbres": [
+    {
+      "famille": "NDM",
+      "proteines_affichees": 11,
+      "proteines_totales": 80,
+      "part_sequences_couvertes_pct": 86.5,
+      "colonnes": 270,
+      "branches_internes": 10,
+      "branches_soutenues_70": 0
+    },
+    {
+      "famille": "OXA-48-like",
+      "proteines_affichees": 9,
+      "proteines_totales": 60,
+      "part_sequences_couvertes_pct": 70.5,
+      "colonnes": 265,
+      "branches_internes": 8,
+      "branches_soutenues_70": 2
+    }
+  ]
+}
