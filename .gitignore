@@ -1,3 +1,8 @@
 __pycache__/
 *.pyc
 work_outputs/
+
+# Projet 09 : documents sources volumineux, retéléchargeables par
+# scripts/fetch_data.py et vérifiables par data/sources.json (SHA-256).
+project_09_acces_antibiotiques/data/lnme/
+project_09_acces_antibiotiques/data/nafdac_brut.json

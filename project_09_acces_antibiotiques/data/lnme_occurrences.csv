@@ -1,0 +1,601 @@
+pays,annee_liste,origine_texte,molecule,mentions,inscriptions_valides,inscriptions_tuberculose,ligne_exemple
+Bénin,2018,texte,amoxicilline,8,6,0,2 amoxicilinea clamoxil; hiconcil
+Bénin,2018,texte,benzylpénicilline,11,8,0,6 benzatine-benzil penicilinea x x x(d) x(d) x benzatine-benzilpeniciline
+Bénin,2018,texte,cloxacilline,7,5,0,"cloxaciline arow* ,"
+Bénin,2018,texte,gentamicine,5,3,0,1 gentamicinea inj : 40 mg/ml ampoule de 2 ml x x x x(d) - filco genta; gentaline
+Bénin,2018,texte,cotrimoxazole,4,3,0,cotrimoxazolea
+Bénin,2018,texte,métronidazole,5,4,0,"5 metronidazolea comp. vaginal : 100 mg et 500 mg x x x(cd) x(u) - flagil, flazol, amibazol"
+Bénin,2018,texte,nitrofurantoïne,2,1,0,"6 nitrofurantoinea comprime: 50 mg et 100 mg x x x x(d) - furadantine*, furadoine*"
+Bénin,2018,texte,doxycycline,3,1,0,2 doxiciclinea comprime: 100 mg et 200 mg x x x x x
+Bénin,2018,texte,clindamycine,2,1,0,clindamicinewa forme buvable: 75 mg/5 ml (sous forme de palmitate). x x x - - dalacine
+Bénin,2018,texte,ceftriaxone,3,2,0,"4 ceftriaxonewa injectable : 500 mg et 1000 mg x x x - acuzon, mesporin"
+Bénin,2018,texte,céfotaxime,3,2,0,3 cefotaximewa 1000 mg et 2000 mg inj x x x - cefotaxime milan*
+Bénin,2018,texte,ceftazidime,3,2,0,"5 ceftazidimewa injectable : 250 mg; 500 mg et 1000 mg x x - - betazidim, pretaxime"
+Bénin,2018,texte,céfépime,0,0,0,
+Bénin,2018,texte,ciprofloxacine,8,4,0,1 ciprofloxacinewa
+Bénin,2018,texte,lévofloxacine,2,0,1,16 levofloxacine 250 mg comp x - - - - levotop
+Bénin,2018,texte,amoxicilline-clavulanate,4,3,0,"3 amoxiciline + acide clavulaniquea sachet: 1g/125mg x x x x(d) x fleming, enhancin"
+Bénin,2018,texte,méropénème,2,1,0,meropenemwa inj 500mg 1g x x - - - menem meronia
+Bénin,2018,texte,imipénème,3,2,0,"6 imipeneme (+ clisatine sodique)wa x - - - - bacqur, tienam"
+Bénin,2018,texte,ertapénème,0,0,0,
+Bénin,2018,texte,pipéracilline-tazobactam,0,0,0,
+Bénin,2018,texte,amikacine,3,1,1,amicacinea injectable: 50mg x x x - - amiclin
+Bénin,2018,texte,fosfomycine,0,0,0,
+Bénin,2018,texte,témocilline,0,0,0,
+Bénin,2018,texte,ceftazidime-avibactam,0,0,0,
+Bénin,2018,texte,aztréonam,0,0,0,
+Bénin,2018,texte,céfidérocol,0,0,0,
+Bénin,2018,texte,ceftolozane-tazobactam,0,0,0,
+Bénin,2018,texte,méropénème-vaborbactam,0,0,0,
+Bénin,2018,texte,imipénème-relébactam,0,0,0,
+Bénin,2018,texte,colistine,0,0,0,
+Bénin,2018,texte,polymyxine B,0,0,0,
+Bénin,2018,texte,tigécycline,0,0,0,
+Bénin,2018,texte,minocycline,0,0,0,
+Bénin,2018,texte,ampicilline-sulbactam,0,0,0,
+Bénin,2018,texte,plazomicine,0,0,0,
+Bénin,2018,texte,éravacycline,0,0,0,
+Bénin,2018,texte,vancomycine,2,1,0,vancomicinewa chlorhidrate) en flacon. x x - - - vancomicine
+Bénin,2018,texte,téicoplanine,0,0,0,
+Bénin,2018,texte,linézolide,2,0,1,12 linezolide 600 mg comp x - - - 13 amicacinea 1g inj x - - - - amiclin*
+Bénin,2018,texte,daptomycine,0,0,0,
+Burkina Faso,2023,texte,amoxicilline,14,11,0,80. amoxiciline suspension buvable 125 mg/5ml ; x x x x
+Burkina Faso,2023,texte,benzylpénicilline,7,6,0,benzilpeniciline injectable
+Burkina Faso,2023,texte,cloxacilline,6,5,0,95. cloxaciline* gelule/ 250 mg ; 500 mg x x x x
+Burkina Faso,2023,texte,gentamicine,5,3,0,103. gentamicine injectable 20 mg/2ml ; non x x x
+Burkina Faso,2023,texte,cotrimoxazole,8,7,0,98. cotrimoxazole suspension buvable 240 mg/5 ml x x x x
+Burkina Faso,2023,texte,métronidazole,12,11,0,104. metronidazole comprime 250 mg ; 500 mg x x x x
+Burkina Faso,2023,texte,nitrofurantoïne,2,1,0,112. nitrofurantoine comprime 100 mg x x x x
+Burkina Faso,2023,texte,doxycycline,2,1,0,108. doxicicline comprime 100 mg x x x x
+Burkina Faso,2023,texte,clindamycine,4,3,0,93. clindamicine injectable 150 mg/ml ; 2 ml non non non x
+Burkina Faso,2023,texte,ceftriaxone,3,2,0,116. ceftriaxone*** poudre pour preparation 250 mg ; 500 mg; 1000 mg x x x x
+Burkina Faso,2023,texte,céfotaxime,2,1,0,114. cefotaxime** poudre pour preparation 250 mg ; 500 mg non x x x
+Burkina Faso,2023,texte,ceftazidime,2,2,0,115. ceftazidime poudre pour preparation 250 mg ; 500 mg non non non x
+Burkina Faso,2023,texte,céfépime,2,2,0,122. cefepime injectable 500 mg; 1g non non non x
+Burkina Faso,2023,texte,ciprofloxacine,5,4,0,117. ciprofloxacine comprime 250 mg ; 500 mg non non non x
+Burkina Faso,2023,texte,lévofloxacine,3,1,1,135. levofloxacine* comprime 100mg; 250 mg non non x x
+Burkina Faso,2023,texte,amoxicilline-clavulanate,7,5,0,clavulanique
+Burkina Faso,2023,texte,méropénème,3,2,0,124. meropenem poudre pour preparation 500 mg ; 1000 mg non non non x
+Burkina Faso,2023,texte,imipénème,3,2,0,123. imipeneme + cilastatine poudre pour preparation 250 mg ; 500 mg non non non x
+Burkina Faso,2023,texte,ertapénème,0,0,0,
+Burkina Faso,2023,texte,pipéracilline-tazobactam,1,1,0,130. piperaciline-tazobactam injectable 4 g/500 mg non non non x
+Burkina Faso,2023,texte,amikacine,3,2,0,109. amicacine* poudre pour preparation 250 mg ; 500 mg non non non x
+Burkina Faso,2023,texte,fosfomycine,1,1,0,124. fosfomicine trometamol granule pour 3g non x x x
+Burkina Faso,2023,texte,témocilline,0,0,0,
+Burkina Faso,2023,texte,ceftazidime-avibactam,0,0,0,
+Burkina Faso,2023,texte,aztréonam,0,0,0,
+Burkina Faso,2023,texte,céfidérocol,0,0,0,
+Burkina Faso,2023,texte,ceftolozane-tazobactam,0,0,0,
+Burkina Faso,2023,texte,méropénème-vaborbactam,0,0,0,
+Burkina Faso,2023,texte,imipénème-relébactam,0,0,0,
+Burkina Faso,2023,texte,colistine,0,0,0,
+Burkina Faso,2023,texte,polymyxine B,0,0,0,
+Burkina Faso,2023,texte,tigécycline,0,0,0,
+Burkina Faso,2023,texte,minocycline,0,0,0,
+Burkina Faso,2023,texte,ampicilline-sulbactam,0,0,0,
+Burkina Faso,2023,texte,plazomicine,0,0,0,
+Burkina Faso,2023,texte,éravacycline,0,0,0,
+Burkina Faso,2023,texte,vancomycine,3,2,0,121. vancomicine poudre pour solution de 125 mg ; 250 mg ; 500 mg ; non non non x
+Burkina Faso,2023,texte,téicoplanine,0,0,0,
+Burkina Faso,2023,texte,linézolide,3,1,1,136. linezolide comprime 150 mg; 600 mg non non x x
+Burkina Faso,2023,texte,daptomycine,0,0,0,
+Cabo Verde,2018,texte,amoxicilline,7,7,0,amoxicilina forma oral solida 500 mg
+Cabo Verde,2018,texte,benzylpénicilline,5,5,0,benzilpenicilina po para suspensao injetavel 2.400.000 ui
+Cabo Verde,2018,texte,cloxacilline,4,4,0,cloxacilina forma oral solida 500 mg
+Cabo Verde,2018,texte,gentamicine,7,2,1,gentamicina (sulfato) solucao injetavel 10 mg/ml h
+Cabo Verde,2018,texte,cotrimoxazole,6,6,0,sulfametoxazol + forma oral solida 400 mg + 80 mg
+Cabo Verde,2018,texte,métronidazole,10,10,0,metronidazol suspensao oral 40 mg/ml
+Cabo Verde,2018,texte,nitrofurantoïne,2,2,0,nitrofurantoina forma oral solida 100 mg
+Cabo Verde,2018,texte,doxycycline,4,4,0,doxiciclina (cloridrato forma oral solida 100 mg
+Cabo Verde,2018,texte,clindamycine,9,7,0,clindamicina forma oral solida 300 mg
+Cabo Verde,2018,texte,ceftriaxone,2,2,0,"ceftriaxona (sal po para solucao injetavel 250 mg h, j, r12"
+Cabo Verde,2018,texte,céfotaxime,1,1,0,"cefotaxima (sal po para solucao injetavel 250 mg h, j, r10"
+Cabo Verde,2018,texte,ceftazidime,2,2,0,"ceftazidima po para solucao injetavel 250 mg h, j, r11"
+Cabo Verde,2018,texte,céfépime,2,2,0,"cefepima (cloridrato) po para solucao injetavel 500 mg h, j, r7,"
+Cabo Verde,2018,texte,ciprofloxacine,3,3,0,ciprofloxacina forma oral solida 500 mg
+Cabo Verde,2018,texte,lévofloxacine,4,2,2,"levofloxacina forma oral solida 250 mg j, r16"
+Cabo Verde,2018,texte,amoxicilline-clavulanate,5,5,0,clavulanato de mg
+Cabo Verde,2018,texte,méropénème,1,1,0,"meropenem po para solucao injetavel 500 mg h, j, r7"
+Cabo Verde,2018,texte,imipénème,0,0,0,
+Cabo Verde,2018,texte,ertapénème,0,0,0,
+Cabo Verde,2018,texte,pipéracilline-tazobactam,2,2,0,"piperacilina (sal po para solucao injetavel 2000 mg + 250 h, j"
+Cabo Verde,2018,texte,amikacine,4,2,2,"amicacina (sulfato) solucao injetavel 50 mg/ml h, r13"
+Cabo Verde,2018,texte,fosfomycine,0,0,0,
+Cabo Verde,2018,texte,témocilline,0,0,0,
+Cabo Verde,2018,texte,ceftazidime-avibactam,0,0,0,
+Cabo Verde,2018,texte,aztréonam,0,0,0,
+Cabo Verde,2018,texte,céfidérocol,0,0,0,
+Cabo Verde,2018,texte,ceftolozane-tazobactam,0,0,0,
+Cabo Verde,2018,texte,méropénème-vaborbactam,0,0,0,
+Cabo Verde,2018,texte,imipénème-relébactam,0,0,0,
+Cabo Verde,2018,texte,colistine,0,0,0,
+Cabo Verde,2018,texte,polymyxine B,0,0,0,
+Cabo Verde,2018,texte,tigécycline,0,0,0,
+Cabo Verde,2018,texte,minocycline,0,0,0,
+Cabo Verde,2018,texte,ampicilline-sulbactam,0,0,0,
+Cabo Verde,2018,texte,plazomicine,0,0,0,
+Cabo Verde,2018,texte,éravacycline,0,0,0,
+Cabo Verde,2018,texte,vancomycine,1,1,0,"vancomicina po para solucao injetavel 250 mg h, j, r17"
+Cabo Verde,2018,texte,téicoplanine,0,0,0,
+Cabo Verde,2018,texte,linézolide,4,3,1,"linezolida po para solucao oral 100 mg/5ml j, r7, r13,"
+Cabo Verde,2018,texte,daptomycine,0,0,0,
+Côte d'Ivoire,2024,texte,amoxicilline,17,15,0,℗ amoxiciline 125 mg/5 ml orale poudre pour suspension abcd aces
+Côte d'Ivoire,2024,texte,benzylpénicilline,5,5,0,"℗ benzatine benzilpeniciline 1,2 mui parenterale poudre pour preparation abcd aces"
+Côte d'Ivoire,2024,texte,cloxacilline,10,10,0,℗ flucloxaciline 250 mg orale poudre pour suspension abcd aces
+Côte d'Ivoire,2024,texte,gentamicine,11,7,0,gentamicine 10 mg/ml parenterale solution injectable abc aces
+Côte d'Ivoire,2024,texte,cotrimoxazole,7,6,0,℗ sulfametoxazole + 100 mg+20 mg orale comprime abcd aces
+Côte d'Ivoire,2024,texte,métronidazole,6,6,0,metronidazole 250 mg orale comprime abcd
+Côte d'Ivoire,2024,texte,nitrofurantoïne,1,0,0,nitrofurantoine --- --- unite ab
+Côte d'Ivoire,2024,texte,doxycycline,4,3,0,doxicicline 100 mg orale comprime abc aces
+Côte d'Ivoire,2024,texte,clindamycine,4,3,0,clindamicine 300 mg orale gelule abc surveilance
+Côte d'Ivoire,2024,texte,ceftriaxone,4,3,0,ceftriaxone 1g parenterale poudre pour abc surveilance
+Côte d'Ivoire,2024,texte,céfotaxime,2,1,0,cefotaxime 1g parenterale poudre pour preparation ab surveilance
+Côte d'Ivoire,2024,texte,ceftazidime,2,2,0,ceftazidime 1g parenterale poudre pour solution ab surveilance
+Côte d'Ivoire,2024,texte,céfépime,1,0,0,cefepime --- --- unite ab
+Côte d'Ivoire,2024,texte,ciprofloxacine,4,3,0,ciprofloxacine 250 mg orale comprime abc surveilance
+Côte d'Ivoire,2024,texte,lévofloxacine,5,4,0,levofloxacine 500 mg orale comprime abc surveilance
+Côte d'Ivoire,2024,texte,amoxicilline-clavulanate,7,6,0,"℗ amoxiciline + acide clavulanique 100 mg + 12,5 orale poudre pour suspension abc aces"
+Côte d'Ivoire,2024,texte,méropénème,1,0,0,meropeneme --- --- unite ab
+Côte d'Ivoire,2024,texte,imipénème,2,1,0,imipeneme 500 mg parenterale poudre pour solution ab reserve
+Côte d'Ivoire,2024,texte,ertapénème,2,1,0,ertapeneme 1g parenterale poudre pour solution ab reserve
+Côte d'Ivoire,2024,texte,pipéracilline-tazobactam,0,0,0,
+Côte d'Ivoire,2024,texte,amikacine,4,3,0,amicacine 500 mg parenterale poudre pour a surveilance
+Côte d'Ivoire,2024,texte,fosfomycine,1,0,0,fosfomicine --- --- unite ab
+Côte d'Ivoire,2024,texte,témocilline,0,0,0,
+Côte d'Ivoire,2024,texte,ceftazidime-avibactam,0,0,0,
+Côte d'Ivoire,2024,texte,aztréonam,1,0,0,aztreonam --- --- unite ab
+Côte d'Ivoire,2024,texte,céfidérocol,0,0,0,
+Côte d'Ivoire,2024,texte,ceftolozane-tazobactam,0,0,0,
+Côte d'Ivoire,2024,texte,méropénème-vaborbactam,0,0,0,
+Côte d'Ivoire,2024,texte,imipénème-relébactam,0,0,0,
+Côte d'Ivoire,2024,texte,colistine,3,2,0,colistine 500 000 ui parenterale poudre pour a reserve
+Côte d'Ivoire,2024,texte,polymyxine B,0,0,0,
+Côte d'Ivoire,2024,texte,tigécycline,1,0,0,tigecicline --- --- unite ab
+Côte d'Ivoire,2024,texte,minocycline,1,0,0,minocicline --- --- unite ab
+Côte d'Ivoire,2024,texte,ampicilline-sulbactam,0,0,0,
+Côte d'Ivoire,2024,texte,plazomicine,0,0,0,
+Côte d'Ivoire,2024,texte,éravacycline,0,0,0,
+Côte d'Ivoire,2024,texte,vancomycine,2,1,0,vancomicine 125 mg parenterale poudre pour a reserve
+Côte d'Ivoire,2024,texte,téicoplanine,1,0,0,teicoplanine --- --- unite ab
+Côte d'Ivoire,2024,texte,linézolide,5,2,3,℗ linezolide 2 mg/ml parenterale solution injectable a
+Côte d'Ivoire,2024,texte,daptomycine,0,0,0,
+Gambie,2019,texte,amoxicilline,2,2,0,amoxicilin 250mg/ 500mg capsules
+Gambie,2019,texte,benzylpénicilline,1,1,0,benzilpenicilin 600mg/1 mu powder for injection
+Gambie,2019,texte,cloxacilline,5,5,0,cloxacilin 250mg tablets/capsules
+Gambie,2019,texte,gentamicine,3,3,0,gentamicin 40mg/ml injection
+Gambie,2019,texte,cotrimoxazole,0,0,0,
+Gambie,2019,texte,métronidazole,7,7,0,metronidazole 250mg/500mg tablets
+Gambie,2019,texte,nitrofurantoïne,1,1,0,nitrofurantoin 100mg tablets
+Gambie,2019,texte,doxycycline,0,0,0,
+Gambie,2019,texte,clindamycine,2,2,0,clindamicin 150mg inj
+Gambie,2019,texte,ceftriaxone,1,1,0,"ceftriaxone 1gm/ 500mg powder for injection, vial"
+Gambie,2019,texte,céfotaxime,0,0,0,
+Gambie,2019,texte,ceftazidime,1,1,0,ceftazidime 1 gm inj
+Gambie,2019,texte,céfépime,0,0,0,
+Gambie,2019,texte,ciprofloxacine,3,3,0,ciprofloxacin 250mg/500mg tablets
+Gambie,2019,texte,lévofloxacine,0,0,0,
+Gambie,2019,texte,amoxicilline-clavulanate,0,0,0,
+Gambie,2019,texte,méropénème,0,0,0,
+Gambie,2019,texte,imipénème,0,0,0,
+Gambie,2019,texte,ertapénème,0,0,0,
+Gambie,2019,texte,pipéracilline-tazobactam,0,0,0,
+Gambie,2019,texte,amikacine,1,0,1,"amicacin sulfate 250mg/ml, 2ml vial"
+Gambie,2019,texte,fosfomycine,0,0,0,
+Gambie,2019,texte,témocilline,0,0,0,
+Gambie,2019,texte,ceftazidime-avibactam,0,0,0,
+Gambie,2019,texte,aztréonam,0,0,0,
+Gambie,2019,texte,céfidérocol,0,0,0,
+Gambie,2019,texte,ceftolozane-tazobactam,0,0,0,
+Gambie,2019,texte,méropénème-vaborbactam,0,0,0,
+Gambie,2019,texte,imipénème-relébactam,0,0,0,
+Gambie,2019,texte,colistine,0,0,0,
+Gambie,2019,texte,polymyxine B,0,0,0,
+Gambie,2019,texte,tigécycline,0,0,0,
+Gambie,2019,texte,minocycline,0,0,0,
+Gambie,2019,texte,ampicilline-sulbactam,0,0,0,
+Gambie,2019,texte,plazomicine,0,0,0,
+Gambie,2019,texte,éravacycline,0,0,0,
+Gambie,2019,texte,vancomycine,2,2,0,vancomicin 125mg capsules
+Gambie,2019,texte,téicoplanine,0,0,0,
+Gambie,2019,texte,linézolide,0,0,0,
+Gambie,2019,texte,daptomycine,0,0,0,
+Ghana,2017,texte,amoxicilline,12,8,0,amoxicilin capsule 250 mg a r amoxica1
+Ghana,2017,texte,benzylpénicilline,5,0,0,benzilpenicilin
+Ghana,2017,texte,cloxacilline,7,4,0,cloxacilin injection 250 mg b1 r cloxacin1
+Ghana,2017,texte,gentamicine,5,1,0,gentamicin injection 40 mg/ml c r gentamin1
+Ghana,2017,texte,cotrimoxazole,1,0,0,ii sulfametoxazole + trimetoprim
+Ghana,2017,texte,métronidazole,9,7,0,metronidazole injection 5 mg/ml b1 r metronin1
+Ghana,2017,texte,nitrofurantoïne,3,1,0,nitrofurantoin tablet 100 mg b2 r nitrofta1
+Ghana,2017,texte,doxycycline,3,1,0,doxicicline tablet 100 mg b1 r doxicita1
+Ghana,2017,texte,clindamycine,9,6,0,clindamicin capsule 150 mg c r clindaca1
+Ghana,2017,texte,ceftriaxone,6,2,0,ceftriaxone injecton 1g d r ceftriin2
+Ghana,2017,texte,céfotaxime,5,2,0,cefotaxime injecton 500 mg c r cefotain1
+Ghana,2017,texte,ceftazidime,1,0,0,"ii 3rd-generation cefalosporins (wit or witout beta-lactamase in hibitor) e.g. cefixime, ceftriaxone, cefotaxime, ceftazidime"
+Ghana,2017,texte,céfépime,1,0,0,ii 4t generation cefalosporins e.g. cefepime
+Ghana,2017,texte,ciprofloxacine,8,4,0,ciprofloxacin infusion 2 mg/ml b2 r ciprofin1
+Ghana,2017,texte,lévofloxacine,5,2,1,levofloxacin injection 5 mg/ml d nr levoflin1
+Ghana,2017,texte,amoxicilline-clavulanate,7,5,0,amoxicilin + clavulanic injection 500 mg + 100 b2 r coamoxin1
+Ghana,2017,texte,méropénème,2,0,0,ii meropenem
+Ghana,2017,texte,imipénème,1,0,0,"ii carbapenems e.g. meropenem, imipenem + cilastatin"
+Ghana,2017,texte,ertapénème,0,0,0,
+Ghana,2017,texte,pipéracilline-tazobactam,1,0,0,ii piperacilin + tazobactam
+Ghana,2017,texte,amikacine,1,0,0,ii amicacin
+Ghana,2017,texte,fosfomycine,1,0,0,ii fosfomicin (iv)
+Ghana,2017,texte,témocilline,0,0,0,
+Ghana,2017,texte,ceftazidime-avibactam,0,0,0,
+Ghana,2017,texte,aztréonam,1,0,0,ii aztreonam
+Ghana,2017,texte,céfidérocol,0,0,0,
+Ghana,2017,texte,ceftolozane-tazobactam,0,0,0,
+Ghana,2017,texte,méropénème-vaborbactam,0,0,0,
+Ghana,2017,texte,imipénème-relébactam,0,0,0,
+Ghana,2017,texte,colistine,1,0,0,"ii polimixins e.g. polimixin b, colistin"
+Ghana,2017,texte,polymyxine B,1,0,0,"ii polimixins e.g. polimixin b, colistin"
+Ghana,2017,texte,tigécycline,1,0,0,ii tigecicline
+Ghana,2017,texte,minocycline,2,1,0,minocicline capsule 100 mg c r minocica1
+Ghana,2017,texte,ampicilline-sulbactam,0,0,0,
+Ghana,2017,texte,plazomicine,0,0,0,
+Ghana,2017,texte,éravacycline,0,0,0,
+Ghana,2017,texte,vancomycine,5,1,0,vancomicin injection 500 mg d r vancomin1
+Ghana,2017,texte,téicoplanine,1,0,0,"ii glicopeptides e.g. teicoplanin, vancomicin"
+Ghana,2017,texte,linézolide,1,0,0,ii oxazolidinones e.g. linezolid
+Ghana,2017,texte,daptomycine,1,0,0,ii daptomicin
+Guinée,2021,texte,amoxicilline,25,19,0,amoxiciline gelule 500mg ◘ ● ■ ▲
+Guinée,2021,texte,benzylpénicilline,2,1,0,"benzatine benzilpeniciline injectable 1,2 milion ui ◘ ● ■ ▲"
+Guinée,2021,texte,cloxacilline,11,9,0,cloxaciline gelule de 500mg ; 1g ◘ ● ■ ▲
+Guinée,2021,texte,gentamicine,14,10,0,"gentamicine injectable 40 mg/ml, ampoule2 ml ● ■ ▲"
+Guinée,2021,texte,cotrimoxazole,23,21,0,sulfametoxazole + trimetoprime comprime 400 mg/80 mg ; 800mg/160mg ◘ ● ■ ▲
+Guinée,2021,texte,métronidazole,27,23,0,metronidazole comprime 250 mg ; 500mg ◘ ● ■ ▲
+Guinée,2021,texte,nitrofurantoïne,0,0,0,
+Guinée,2021,texte,doxycycline,3,2,0,doxicicline comprime ou gelule100 mg ; 200mg ● ■ ▲
+Guinée,2021,texte,clindamycine,0,0,0,
+Guinée,2021,texte,ceftriaxone,9,6,1,*ceftriaxone injectable 1g ● ■ ▲
+Guinée,2021,texte,céfotaxime,5,3,0,*cefotaxime poudre injectable 1g ▲
+Guinée,2021,texte,ceftazidime,0,0,0,
+Guinée,2021,texte,céfépime,0,0,0,
+Guinée,2021,texte,ciprofloxacine,18,14,0,ciprofloxacine comprime 500 mg ● ■ ▲
+Guinée,2021,texte,lévofloxacine,5,1,3,levofloxacine comprime dispersible 100 mg
+Guinée,2021,texte,amoxicilline-clavulanate,8,6,0,"amoxiciline +acide clavulanique comprime 500mg/62,5mg ; ● ■ ▲"
+Guinée,2021,texte,méropénème,0,0,0,
+Guinée,2021,texte,imipénème,0,0,0,
+Guinée,2021,texte,ertapénème,0,0,0,
+Guinée,2021,texte,pipéracilline-tazobactam,0,0,0,
+Guinée,2021,texte,amikacine,5,0,3,amicacine injectable 1 g
+Guinée,2021,texte,fosfomycine,0,0,0,
+Guinée,2021,texte,témocilline,0,0,0,
+Guinée,2021,texte,ceftazidime-avibactam,0,0,0,
+Guinée,2021,texte,aztréonam,0,0,0,
+Guinée,2021,texte,céfidérocol,0,0,0,
+Guinée,2021,texte,ceftolozane-tazobactam,0,0,0,
+Guinée,2021,texte,méropénème-vaborbactam,0,0,0,
+Guinée,2021,texte,imipénème-relébactam,0,0,0,
+Guinée,2021,texte,colistine,0,0,0,
+Guinée,2021,texte,polymyxine B,4,0,0,neomicin dexametasone polimixin b solution ■ ▲
+Guinée,2021,texte,tigécycline,0,0,0,
+Guinée,2021,texte,minocycline,0,0,0,
+Guinée,2021,texte,ampicilline-sulbactam,0,0,0,
+Guinée,2021,texte,plazomicine,0,0,0,
+Guinée,2021,texte,éravacycline,0,0,0,
+Guinée,2021,texte,vancomycine,0,0,0,
+Guinée,2021,texte,téicoplanine,0,0,0,
+Guinée,2021,texte,linézolide,7,4,1,linezolide comprime 400 mg ; 600 mg
+Guinée,2021,texte,daptomycine,0,0,0,
+Guinée-Bissau,2024,texte,amoxicilline,2,2,0,amoxicilina (a) inj. 250mg inj. 250mg sim sim sim
+Guinée-Bissau,2024,texte,benzylpénicilline,0,0,0,
+Guinée-Bissau,2024,texte,cloxacilline,0,0,0,
+Guinée-Bissau,2024,texte,gentamicine,4,1,0,gentamicina (a)
+Guinée-Bissau,2024,texte,cotrimoxazole,2,2,0,sulfametoxazole + trimetoprim
+Guinée-Bissau,2024,texte,métronidazole,3,3,0,metronidazol (a)
+Guinée-Bissau,2024,texte,nitrofurantoïne,1,1,0,nitrofurantoina (a)
+Guinée-Bissau,2024,texte,doxycycline,3,3,0,doxiciclina (a)
+Guinée-Bissau,2024,texte,clindamycine,1,1,0,clindamicina (r) inj. 150mg/ml sim sim
+Guinée-Bissau,2024,texte,ceftriaxone,1,1,0,ceftriaxona (w) inj. 500mg inj. 500mg sim sim sim
+Guinée-Bissau,2024,texte,céfotaxime,1,1,0,cefotaxima (w)
+Guinée-Bissau,2024,texte,ceftazidime,2,2,0,ceftazidima (w)
+Guinée-Bissau,2024,texte,céfépime,1,1,0,cefepime (r) inj. 1g sim sim sim
+Guinée-Bissau,2024,texte,ciprofloxacine,3,1,0,ciprofloxacina (w) oral solido 250mg sim sim sim
+Guinée-Bissau,2024,texte,lévofloxacine,1,1,0,levofloxacina (r)
+Guinée-Bissau,2024,texte,amoxicilline-clavulanate,1,1,0,clavulanico (w) oral solido 250mg + 62.5mg oral solido 250mg + 62.5mg sim sim sim
+Guinée-Bissau,2024,texte,méropénème,2,2,0,meropenem (r)
+Guinée-Bissau,2024,texte,imipénème,0,0,0,
+Guinée-Bissau,2024,texte,ertapénème,0,0,0,
+Guinée-Bissau,2024,texte,pipéracilline-tazobactam,1,1,0,piperacilina + tazobactam (r)
+Guinée-Bissau,2024,texte,amikacine,2,2,0,amicacina (a)
+Guinée-Bissau,2024,texte,fosfomycine,0,0,0,
+Guinée-Bissau,2024,texte,témocilline,0,0,0,
+Guinée-Bissau,2024,texte,ceftazidime-avibactam,1,1,0,"ceftazidima + avibactam (r) inj. 2g + 0,5g sim sim sim"
+Guinée-Bissau,2024,texte,aztréonam,0,0,0,
+Guinée-Bissau,2024,texte,céfidérocol,0,0,0,
+Guinée-Bissau,2024,texte,ceftolozane-tazobactam,1,1,0,"ceftolozano + tazobactam (r) inj. 1g + 0,5g sim sim sim"
+Guinée-Bissau,2024,texte,méropénème-vaborbactam,1,1,0,meropenem + vaborbactam
+Guinée-Bissau,2024,texte,imipénème-relébactam,0,0,0,
+Guinée-Bissau,2024,texte,colistine,0,0,0,
+Guinée-Bissau,2024,texte,polymyxine B,0,0,0,
+Guinée-Bissau,2024,texte,tigécycline,0,0,0,
+Guinée-Bissau,2024,texte,minocycline,0,0,0,
+Guinée-Bissau,2024,texte,ampicilline-sulbactam,0,0,0,
+Guinée-Bissau,2024,texte,plazomicine,0,0,0,
+Guinée-Bissau,2024,texte,éravacycline,0,0,0,
+Guinée-Bissau,2024,texte,vancomycine,1,1,0,vancomicina (r) inj. 250mg inj. 250mg sim sim
+Guinée-Bissau,2024,texte,téicoplanine,0,0,0,
+Guinée-Bissau,2024,texte,linézolide,1,1,0,linezolida (r)
+Guinée-Bissau,2024,texte,daptomycine,0,0,0,
+Libéria,2023,texte,amoxicilline,11,9,0,24. amoxicilin powder for oral liquid 125mg/ml
+Libéria,2023,texte,benzylpénicilline,10,3,0,benzilpenicilin
+Libéria,2023,texte,cloxacilline,4,3,0,cloxacilin • bone and joint infections • sepsis in neonates and
+Libéria,2023,texte,gentamicine,4,2,0,gentamicin • severe comuniti acquired pneumonia • neiseria gonorhee
+Libéria,2023,texte,cotrimoxazole,10,9,0,cotrimoxazole • lower urinari tract infections • acute invasive
+Libéria,2023,texte,métronidazole,7,5,0,metronidazole iv infusion 5mg/ml x x x
+Libéria,2023,texte,nitrofurantoïne,3,2,0,nitrofurantoin • lower urinari tract infections •
+Libéria,2023,texte,doxycycline,5,3,1,doxicicline • chlamdia trachomatis • cholera in children
+Libéria,2023,texte,clindamycine,3,2,0,clindamicin • • bone and joint infections
+Libéria,2023,texte,ceftriaxone,3,2,0,ceftriaxone • acute bacterial meningitis • acute invasive bacterial
+Libéria,2023,texte,céfotaxime,0,0,0,
+Libéria,2023,texte,ceftazidime,1,1,0,ceftazidime + powder for
+Libéria,2023,texte,céfépime,0,0,0,
+Libéria,2023,texte,ciprofloxacine,6,3,0,ciprofloxacin • acute invasive bacterial • cholera
+Libéria,2023,texte,lévofloxacine,3,2,0,levofloxacin • second-line drugs for
+Libéria,2023,texte,amoxicilline-clavulanate,4,3,0,"clavulanic acid in children • mild, moderate and"
+Libéria,2023,texte,méropénème,3,2,0,meropenem • acute bacterial
+Libéria,2023,texte,imipénème,3,0,2,12. imipenem + cilastatin powder for injection 500mg + 500mg
+Libéria,2023,texte,ertapénème,0,0,0,
+Libéria,2023,texte,pipéracilline-tazobactam,1,1,0,"piperacilin + powder for 2g+250mg,"
+Libéria,2023,texte,amikacine,5,3,1,amicacin • severe pielonefritis or prostatitis • high-risc febrile
+Libéria,2023,texte,fosfomycine,0,0,0,
+Libéria,2023,texte,témocilline,0,0,0,
+Libéria,2023,texte,ceftazidime-avibactam,1,1,0,avibactam injection
+Libéria,2023,texte,aztréonam,0,0,0,
+Libéria,2023,texte,céfidérocol,0,0,0,
+Libéria,2023,texte,ceftolozane-tazobactam,0,0,0,
+Libéria,2023,texte,méropénème-vaborbactam,0,0,0,
+Libéria,2023,texte,imipénème-relébactam,0,0,0,
+Libéria,2023,texte,colistine,0,0,0,
+Libéria,2023,texte,polymyxine B,2,1,0,polimixin b
+Libéria,2023,texte,tigécycline,0,0,0,
+Libéria,2023,texte,minocycline,0,0,0,
+Libéria,2023,texte,ampicilline-sulbactam,0,0,0,
+Libéria,2023,texte,plazomicine,0,0,0,
+Libéria,2023,texte,éravacycline,0,0,0,
+Libéria,2023,texte,vancomycine,4,2,0,"vancomicin 125mg,"
+Libéria,2023,texte,téicoplanine,0,0,0,
+Libéria,2023,texte,linézolide,6,4,1,linezolid • second-line drugs for
+Libéria,2023,texte,daptomycine,0,0,0,
+Mali,2024,ocr,amoxicilline,2,2,0,amoxiciline | getule 500mg
+Mali,2024,ocr,benzylpénicilline,0,0,0,
+Mali,2024,ocr,cloxacilline,1,1,0,cloxaciline | gelutle ]500mg |+ |
+Mali,2024,ocr,gentamicine,1,0,0,gentamicine [core [om |: |
+Mali,2024,ocr,cotrimoxazole,1,1,0,cotrimoxazole | comprime 960mg +
+Mali,2024,ocr,métronidazole,2,2,0,metronidazole | comprime [250mg +
+Mali,2024,ocr,nitrofurantoïne,0,0,0,
+Mali,2024,ocr,doxycycline,1,1,0,doxicicline | comprime | 100mg t+
+Mali,2024,ocr,clindamycine,1,1,0,clindamicine | comprime [150mg + |
+Mali,2024,ocr,ceftriaxone,2,2,0,ceftriaxone | injectable 250mg |+ |
+Mali,2024,ocr,céfotaxime,0,0,0,
+Mali,2024,ocr,ceftazidime,0,0,0,
+Mali,2024,ocr,céfépime,0,0,0,
+Mali,2024,ocr,ciprofloxacine,1,1,0,ciprofloxacine | comprime [500mg +
+Mali,2024,ocr,lévofloxacine,1,1,0,levofloxacine | comprime 250mg +
+Mali,2024,ocr,amoxicilline-clavulanate,0,0,0,
+Mali,2024,ocr,méropénème,0,0,0,
+Mali,2024,ocr,imipénème,0,0,0,
+Mali,2024,ocr,ertapénème,0,0,0,
+Mali,2024,ocr,pipéracilline-tazobactam,0,0,0,
+Mali,2024,ocr,amikacine,0,0,0,
+Mali,2024,ocr,fosfomycine,0,0,0,
+Mali,2024,ocr,témocilline,0,0,0,
+Mali,2024,ocr,ceftazidime-avibactam,0,0,0,
+Mali,2024,ocr,aztréonam,0,0,0,
+Mali,2024,ocr,céfidérocol,0,0,0,
+Mali,2024,ocr,ceftolozane-tazobactam,0,0,0,
+Mali,2024,ocr,méropénème-vaborbactam,0,0,0,
+Mali,2024,ocr,imipénème-relébactam,0,0,0,
+Mali,2024,ocr,colistine,0,0,0,
+Mali,2024,ocr,polymyxine B,0,0,0,
+Mali,2024,ocr,tigécycline,0,0,0,
+Mali,2024,ocr,minocycline,0,0,0,
+Mali,2024,ocr,ampicilline-sulbactam,0,0,0,
+Mali,2024,ocr,plazomicine,0,0,0,
+Mali,2024,ocr,éravacycline,0,0,0,
+Mali,2024,ocr,vancomycine,0,0,0,
+Mali,2024,ocr,téicoplanine,0,0,0,
+Mali,2024,ocr,linézolide,0,0,0,
+Mali,2024,ocr,daptomycine,0,0,0,
+Mauritanie,2021,ocr,amoxicilline,2,0,0,|_| | |amoxiciline s cc*d tule /cp 500 mg; 1 g dispercible. | | x | x! x
+Mauritanie,2021,ocr,benzylpénicilline,1,0,0,"| | |__| benzatinebenzilpeniciline | prepinjo,6mui;1,2mui24muis5mi | | x | x | x |"
+Mauritanie,2021,ocr,cloxacilline,0,0,0,
+Mauritanie,2021,ocr,gentamicine,2,2,0,|_| | |gentamicine sol inf 40 mg ; 80 mg ; 160mg2mi ct sce x ct xi x |
+Mauritanie,2021,ocr,cotrimoxazole,1,1,0,|__| | | sulfametoxazole + trimetoprime cp 400 mg + 80 mg; 800 mg + 160 mg. aot oh e e
+Mauritanie,2021,ocr,métronidazole,0,0,0,
+Mauritanie,2021,ocr,nitrofurantoïne,0,0,0,
+Mauritanie,2021,ocr,doxycycline,0,0,0,
+Mauritanie,2021,ocr,clindamycine,0,0,0,
+Mauritanie,2021,ocr,ceftriaxone,0,0,0,
+Mauritanie,2021,ocr,céfotaxime,0,0,0,
+Mauritanie,2021,ocr,ceftazidime,0,0,0,
+Mauritanie,2021,ocr,céfépime,0,0,0,
+Mauritanie,2021,ocr,ciprofloxacine,0,0,0,
+Mauritanie,2021,ocr,lévofloxacine,0,0,0,
+Mauritanie,2021,ocr,amoxicilline-clavulanate,1,0,0,| | | [amoxiciline + acide clavulanique [cp 500 +125 mg (8/1) t xx
+Mauritanie,2021,ocr,méropénème,0,0,0,
+Mauritanie,2021,ocr,imipénème,1,0,0,| | | limipenem + cilastatine | prepin 800mg + 500mg | | xx cx
+Mauritanie,2021,ocr,ertapénème,0,0,0,
+Mauritanie,2021,ocr,pipéracilline-tazobactam,0,0,0,
+Mauritanie,2021,ocr,amikacine,0,0,0,
+Mauritanie,2021,ocr,fosfomycine,0,0,0,
+Mauritanie,2021,ocr,témocilline,0,0,0,
+Mauritanie,2021,ocr,ceftazidime-avibactam,0,0,0,
+Mauritanie,2021,ocr,aztréonam,0,0,0,
+Mauritanie,2021,ocr,céfidérocol,0,0,0,
+Mauritanie,2021,ocr,ceftolozane-tazobactam,0,0,0,
+Mauritanie,2021,ocr,méropénème-vaborbactam,0,0,0,
+Mauritanie,2021,ocr,imipénème-relébactam,0,0,0,
+Mauritanie,2021,ocr,colistine,0,0,0,
+Mauritanie,2021,ocr,polymyxine B,0,0,0,
+Mauritanie,2021,ocr,tigécycline,0,0,0,
+Mauritanie,2021,ocr,minocycline,0,0,0,
+Mauritanie,2021,ocr,ampicilline-sulbactam,0,0,0,
+Mauritanie,2021,ocr,plazomicine,0,0,0,
+Mauritanie,2021,ocr,éravacycline,0,0,0,
+Mauritanie,2021,ocr,vancomycine,0,0,0,
+Mauritanie,2021,ocr,téicoplanine,0,0,0,
+Mauritanie,2021,ocr,linézolide,0,0,0,
+Mauritanie,2021,ocr,daptomycine,0,0,0,
+Niger,2018,texte,amoxicilline,18,18,0,2. amoxiciline 250 mg comprime
+Niger,2018,texte,benzylpénicilline,0,0,0,
+Niger,2018,texte,cloxacilline,12,12,0,"4 cloxaciline 125mg/5ml, 250mg/5ml sirop"
+Niger,2018,texte,gentamicine,10,4,0,"11 gentamicine 160 mg/4ml 40mg/2ml, 80 mg / 2ml injectable"
+Niger,2018,texte,cotrimoxazole,9,9,0,16 sulfametoxazole- trimetoprime (cotrimoxazole) 200/40 sirop
+Niger,2018,texte,métronidazole,24,24,0,6 metronidazole 250 mg comprime
+Niger,2018,texte,nitrofurantoïne,0,0,0,
+Niger,2018,texte,doxycycline,3,3,0,"10 doxicicline 100 mg, 200mg comprime"
+Niger,2018,texte,clindamycine,1,1,0,"7 clindamicine 75mg, 150mg et 300mg gelule"
+Niger,2018,texte,ceftriaxone,3,3,0,"3 ceftriaxone 500mg, 1g injectable"
+Niger,2018,texte,céfotaxime,1,1,0,6 cefotaxime 500mg et 1g injectable
+Niger,2018,texte,ceftazidime,0,0,0,
+Niger,2018,texte,céfépime,0,0,0,
+Niger,2018,texte,ciprofloxacine,5,5,0,"4 ciprofloxacine 500mg comprime, gelule"
+Niger,2018,texte,lévofloxacine,1,0,1,13 levofloxacine 750mg comprime
+Niger,2018,texte,amoxicilline-clavulanate,7,7,0,1 amoxiciline + acide clavulanique 500mg/62.5mg comprime
+Niger,2018,texte,méropénème,0,0,0,
+Niger,2018,texte,imipénème,1,1,0,10 imipeneme 500mg injectable
+Niger,2018,texte,ertapénème,0,0,0,
+Niger,2018,texte,pipéracilline-tazobactam,0,0,0,
+Niger,2018,texte,amikacine,1,0,1,2 amicacine 500mg injectable
+Niger,2018,texte,fosfomycine,0,0,0,
+Niger,2018,texte,témocilline,0,0,0,
+Niger,2018,texte,ceftazidime-avibactam,0,0,0,
+Niger,2018,texte,aztréonam,0,0,0,
+Niger,2018,texte,céfidérocol,0,0,0,
+Niger,2018,texte,ceftolozane-tazobactam,0,0,0,
+Niger,2018,texte,méropénème-vaborbactam,0,0,0,
+Niger,2018,texte,imipénème-relébactam,0,0,0,
+Niger,2018,texte,colistine,0,0,0,
+Niger,2018,texte,polymyxine B,0,0,0,
+Niger,2018,texte,tigécycline,0,0,0,
+Niger,2018,texte,minocycline,0,0,0,
+Niger,2018,texte,ampicilline-sulbactam,0,0,0,
+Niger,2018,texte,plazomicine,0,0,0,
+Niger,2018,texte,éravacycline,0,0,0,
+Niger,2018,texte,vancomycine,0,0,0,
+Niger,2018,texte,téicoplanine,0,0,0,
+Niger,2018,texte,linézolide,1,1,0,14 linezolid 600mg comprime
+Niger,2018,texte,daptomycine,0,0,0,
+Nigeria,2020,texte,amoxicilline,9,4,0,amoxicilin capsule: 250 mg; 500 mg (trihidrate).
+Nigeria,2020,texte,benzylpénicilline,7,3,0,benzatine benzilpenicilin powder for injection: 900 mg benzilpenicilin (= 1.2 milion
+Nigeria,2020,texte,cloxacilline,4,2,0,cloxacilin capsule: 250 mg; 500 mg (sodium).
+Nigeria,2020,texte,gentamicine,8,1,0,gentamicin injection: 40 mg (sulfate)/ml in 2-ml ampoule.
+Nigeria,2020,texte,cotrimoxazole,7,4,0,sulfametoxazole + trimetoprim injection: 80 mg + 16 mg/ml in 5- ml ampoule;
+Nigeria,2020,texte,métronidazole,6,3,0,metronidazole oral liquid: 200 mg/5 ml.
+Nigeria,2020,texte,nitrofurantoïne,3,1,0,nitrofurantoin tablet: 50 mg; 100 mg.
+Nigeria,2020,texte,doxycycline,3,2,0,doxicicline capsule: 100 mg (hidrochloride).
+Nigeria,2020,texte,clindamycine,2,1,0,clindamicin capsule: 150 mg.
+Nigeria,2020,texte,ceftriaxone,2,1,0,ceftriaxone powder for injection: 250 mg; 1 g (sodium) in vial.
+Nigeria,2020,texte,céfotaxime,0,0,0,
+Nigeria,2020,texte,ceftazidime,2,1,0,ceftazidime powder for injection: 250 mg or 1 g (pentahidrate) in vial.
+Nigeria,2020,texte,céfépime,0,0,0,
+Nigeria,2020,texte,ciprofloxacine,3,1,0,ciprofloxacin injection (intravenous infusion): 2 mg (hiclate)/ml in 50 ml; 100-ml botle.
+Nigeria,2020,texte,lévofloxacine,4,1,0,levofloxacin injection: 5 mg/ml in 100-ml botle.
+Nigeria,2020,texte,amoxicilline-clavulanate,3,2,0,amoxicilin + clavulanic acid oral liquid: 125 mg amoxicilin + 31.25 mg clavulanic acid/5
+Nigeria,2020,texte,méropénème,3,2,0,meropenem** powder for injection: 500 mg (trihidrate); 1 g (trihidrate) in
+Nigeria,2020,texte,imipénème,1,1,0,**imipenem + cilastatin is an alternative except for acute
+Nigeria,2020,texte,ertapénème,0,0,0,
+Nigeria,2020,texte,pipéracilline-tazobactam,2,1,0,piperacilin + tazobactam powder for injection: 2 g (sodium) + 250 mg (sodium); 4 g
+Nigeria,2020,texte,amikacine,2,0,0,amicacin (am)
+Nigeria,2020,texte,fosfomycine,0,0,0,
+Nigeria,2020,texte,témocilline,0,0,0,
+Nigeria,2020,texte,ceftazidime-avibactam,0,0,0,
+Nigeria,2020,texte,aztréonam,0,0,0,
+Nigeria,2020,texte,céfidérocol,0,0,0,
+Nigeria,2020,texte,ceftolozane-tazobactam,0,0,0,
+Nigeria,2020,texte,méropénème-vaborbactam,0,0,0,
+Nigeria,2020,texte,imipénème-relébactam,0,0,0,
+Nigeria,2020,texte,colistine,0,0,0,
+Nigeria,2020,texte,polymyxine B,0,0,0,
+Nigeria,2020,texte,tigécycline,0,0,0,
+Nigeria,2020,texte,minocycline,0,0,0,
+Nigeria,2020,texte,ampicilline-sulbactam,0,0,0,
+Nigeria,2020,texte,plazomicine,0,0,0,
+Nigeria,2020,texte,éravacycline,0,0,0,
+Nigeria,2020,texte,vancomycine,2,1,0,vancomicin capsule: 125 mg; 250 mg (hidrochloride).
+Nigeria,2020,texte,téicoplanine,0,0,0,
+Nigeria,2020,texte,linézolide,2,0,0,linezolid (lzd)
+Nigeria,2020,texte,daptomycine,0,0,0,
+Sénégal,2022,texte,amoxicilline,7,7,0,2 amoxiciline 500mg gelule + + + clamoxil
+Sénégal,2022,texte,benzylpénicilline,3,3,0,"10 benzatine -benzilpeniciline 2,4mui injectable + + + extenliline"
+Sénégal,2022,texte,cloxacilline,3,3,0,26 flucloxaciline 250mg/5ml + + + + stafipen
+Sénégal,2022,texte,gentamicine,3,2,0,24 gentamicine 80mg/2ml injectable + + + + gentaline
+Sénégal,2022,texte,cotrimoxazole,3,3,0,sulfametoxazole +
+Sénégal,2022,texte,métronidazole,5,5,0,88 metronidazole 500mg comprime + + + + flagil
+Sénégal,2022,texte,nitrofurantoïne,0,0,0,
+Sénégal,2022,texte,doxycycline,1,1,0,22 doxicicline 100mg comprime + + + vibra
+Sénégal,2022,texte,clindamycine,0,0,0,
+Sénégal,2022,texte,ceftriaxone,1,1,0,17 ceftriaxone 1g injectable + + + + rocefine
+Sénégal,2022,texte,céfotaxime,1,1,0,16 cefotaxime 1g injectable + + + claforan
+Sénégal,2022,texte,ceftazidime,0,0,0,
+Sénégal,2022,texte,céfépime,0,0,0,
+Sénégal,2022,texte,ciprofloxacine,4,4,0,18 ciprofloxacine 250mg comprime + + + + cifran
+Sénégal,2022,texte,lévofloxacine,2,0,2,44 levofloxacine 250mg comprime + + + + tavanic
+Sénégal,2022,texte,amoxicilline-clavulanate,4,4,0,"6 amoxiciline+acide clavulanique 500mg/62,5mg sachet + + + + augmentin"
+Sénégal,2022,texte,méropénème,0,0,0,
+Sénégal,2022,texte,imipénème,2,2,0,29 imipenemes 500mg injectable + + +
+Sénégal,2022,texte,ertapénème,0,0,0,
+Sénégal,2022,texte,pipéracilline-tazobactam,0,0,0,
+Sénégal,2022,texte,amikacine,1,1,0,1 amicacine 500mg injectable + + + amiclin
+Sénégal,2022,texte,fosfomycine,0,0,0,
+Sénégal,2022,texte,témocilline,0,0,0,
+Sénégal,2022,texte,ceftazidime-avibactam,0,0,0,
+Sénégal,2022,texte,aztréonam,0,0,0,
+Sénégal,2022,texte,céfidérocol,0,0,0,
+Sénégal,2022,texte,ceftolozane-tazobactam,0,0,0,
+Sénégal,2022,texte,méropénème-vaborbactam,0,0,0,
+Sénégal,2022,texte,imipénème-relébactam,0,0,0,
+Sénégal,2022,texte,colistine,0,0,0,
+Sénégal,2022,texte,polymyxine B,0,0,0,
+Sénégal,2022,texte,tigécycline,0,0,0,
+Sénégal,2022,texte,minocycline,0,0,0,
+Sénégal,2022,texte,ampicilline-sulbactam,0,0,0,
+Sénégal,2022,texte,plazomicine,0,0,0,
+Sénégal,2022,texte,éravacycline,0,0,0,
+Sénégal,2022,texte,vancomycine,1,1,0,34 vancomicine 500mg injectable + + + vanco
+Sénégal,2022,texte,téicoplanine,0,0,0,
+Sénégal,2022,texte,linézolide,1,0,1,50 linezolide 600 mg comprime + + + + zivoxid
+Sénégal,2022,texte,daptomycine,0,0,0,
+Sierra Leone,2021,texte,amoxicilline,3,2,0,6.2.1 amoxicilin oral liquid 125mg/5ml t s chc chp
+Sierra Leone,2021,texte,benzylpénicilline,2,2,0,"benzilpenicilin powder for 600mg (≈ 1 milion iu), 3gm (≈5 milion"
+Sierra Leone,2021,texte,cloxacilline,3,2,0,6.2.9 cloxacilin suspension 125mg/5ml t s chc chp
+Sierra Leone,2021,texte,gentamicine,4,1,0,"6.3.1 gentamicin injection 20mg/ml, 40mg/ml, 80mg/2ml t s chc chp"
+Sierra Leone,2021,texte,cotrimoxazole,0,0,0,
+Sierra Leone,2021,texte,métronidazole,3,2,0,metronidazole mch
+Sierra Leone,2021,texte,nitrofurantoïne,2,1,0,6.3.3 nitrofurantoin tablet 100mg t s chc
+Sierra Leone,2021,texte,doxycycline,2,1,0,doxicicline capsule 100mg t s chc chp
+Sierra Leone,2021,texte,clindamycine,1,1,0,6.2.8 clindamicin
+Sierra Leone,2021,texte,ceftriaxone,2,1,0,"6.4.1 ceftriaxone injection 250mg, 1 gm (as sodium) t s"
+Sierra Leone,2021,texte,céfotaxime,1,1,0,6.4.0 cefotaxime injection 250mg/vial (as sodium) t s
+Sierra Leone,2021,texte,ceftazidime,0,0,0,
+Sierra Leone,2021,texte,céfépime,0,0,0,
+Sierra Leone,2021,texte,ciprofloxacine,3,1,0,6.4.3 ciprofloxacin
+Sierra Leone,2021,texte,lévofloxacine,3,1,1,"6.4.6 levofloxacin 250mg/50ml,500mg/100ml,750mg/150m t s"
+Sierra Leone,2021,texte,amoxicilline-clavulanate,1,1,0,6.2.2 amoxicilin + clavulanic acid oral solution t s chc
+Sierra Leone,2021,texte,méropénème,0,0,0,
+Sierra Leone,2021,texte,imipénème,0,0,0,
+Sierra Leone,2021,texte,ertapénème,0,0,0,
+Sierra Leone,2021,texte,pipéracilline-tazobactam,0,0,0,
+Sierra Leone,2021,texte,amikacine,3,2,0,6.2.3 amicacin sulfate injection 250mg/ml t s
+Sierra Leone,2021,texte,fosfomycine,0,0,0,
+Sierra Leone,2021,texte,témocilline,0,0,0,
+Sierra Leone,2021,texte,ceftazidime-avibactam,0,0,0,
+Sierra Leone,2021,texte,aztréonam,0,0,0,
+Sierra Leone,2021,texte,céfidérocol,0,0,0,
+Sierra Leone,2021,texte,ceftolozane-tazobactam,0,0,0,
+Sierra Leone,2021,texte,méropénème-vaborbactam,0,0,0,
+Sierra Leone,2021,texte,imipénème-relébactam,0,0,0,
+Sierra Leone,2021,texte,colistine,0,0,0,
+Sierra Leone,2021,texte,polymyxine B,1,1,0,polimixin b sulfate
+Sierra Leone,2021,texte,tigécycline,0,0,0,
+Sierra Leone,2021,texte,minocycline,0,0,0,
+Sierra Leone,2021,texte,ampicilline-sulbactam,0,0,0,
+Sierra Leone,2021,texte,plazomicine,0,0,0,
+Sierra Leone,2021,texte,éravacycline,0,0,0,
+Sierra Leone,2021,texte,vancomycine,0,0,0,
+Sierra Leone,2021,texte,téicoplanine,0,0,0,
+Sierra Leone,2021,texte,linézolide,1,0,1,6.6.3 linezolid tablet 600mg t s
+Sierra Leone,2021,texte,daptomycine,0,0,0,
