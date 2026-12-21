@@ -1,0 +1,13 @@
+{
+  "consulte_le": "2026-12-21",
+  "documents": [
+    {
+      "fichier": "data/source/pan-ram-benin-2019-2024.pdf",
+      "titre": "Plan d'Action National multisectoriel de lutte contre la Resistance aux Antimicrobiens en Republique du Benin, PAN-RAM Benin 2019-2024",
+      "auteurs": "Republique du Benin : Ministere de la Sante ; Ministere de l'Agriculture, de l'Elevage et de la Peche ; Ministere du Cadre de Vie et du Developpement Durable",
+      "url": "https://cdn.who.int/media/docs/default-source/antimicrobial-resistance/amr-spc-npm/nap-library/pan-ram-benin_2019-2024.pdf?sfvrsn=f8d14041_3&download=true",
+      "octets": 1900935,
+      "sha256": "c48094f6bc189c867d42f885c5d6f9709f1bc1520fb503a1036b1c347f662091"
+    }
+  ]
+}

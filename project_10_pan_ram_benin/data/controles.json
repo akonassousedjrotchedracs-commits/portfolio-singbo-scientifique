@@ -1,0 +1,1124 @@
+{
+  "pages_plan_operationnel": [
+    46,
+    83
+  ],
+  "activites": 227,
+  "activites_sans_code": [
+    {
+      "page": 65,
+      "action": "3.1.2.4",
+      "libelle": "Former les agents de santé sur l'utilisation des produits désinfectants et antiseptiques"
+    }
+  ],
+  "codes_repetes": [
+    {
+      "code": "3.1.2.4.3",
+      "occurrences": 2,
+      "pages": [
+        65,
+        65
+      ]
+    },
+    {
+      "code": "3.2.1.2.5",
+      "occurrences": 2,
+      "pages": [
+        70,
+        70
+      ]
+    },
+    {
+      "code": "4.2.1.1.3",
+      "occurrences": 2,
+      "pages": [
+        77,
+        77
+      ]
+    },
+    {
+      "code": "4.2.2.2.3",
+      "occurrences": 3,
+      "pages": [
+        80,
+        80,
+        80
+      ]
+    }
+  ],
+  "axes": 5,
+  "strategies": 12,
+  "interventions_planifiees": 27,
+  "actions": 65,
+  "budget_par_axe_activites": {
+    "1": 547000,
+    "2": 1423500,
+    "3": 2482500,
+    "4": 689000,
+    "5": 823000
+  },
+  "budget_par_annee": {
+    "1": 200000,
+    "2": 2052500,
+    "3": 1358500,
+    "4": 1204000,
+    "5": 1125000
+  },
+  "budget_total_activites": 5965000,
+  "budget_total_synthese": 6199000,
+  "budget_total_resume_executif": 5000000,
+  "ecart_synthese_resume": 1199000,
+  "ecart_activites_synthese": -234000,
+  "ecarts_par_axe": [
+    {
+      "axe": "1",
+      "synthese": 559000,
+      "somme_activites": 547000,
+      "ecart": -12000
+    },
+    {
+      "axe": "2",
+      "synthese": 1423500,
+      "somme_activites": 1423500,
+      "ecart": 0
+    },
+    {
+      "axe": "3",
+      "synthese": 2636500,
+      "somme_activites": 2482500,
+      "ecart": -154000
+    },
+    {
+      "axe": "4",
+      "synthese": 578000,
+      "somme_activites": 689000,
+      "ecart": 111000
+    },
+    {
+      "axe": "5",
+      "synthese": 1002000,
+      "somme_activites": 823000,
+      "ecart": -179000
+    }
+  ],
+  "activites_total_incoherent": [
+    {
+      "code": "2.3.1.1.2",
+      "page": 57,
+      "total_declare": 60000,
+      "somme_annees": 6000
+    },
+    {
+      "code": "3.1.2.3.3",
+      "page": 64,
+      "total_declare": 1000,
+      "somme_annees": 4000
+    },
+    {
+      "code": "3.3.1.1.3",
+      "page": 72,
+      "total_declare": 20000,
+      "somme_annees": 40000
+    },
+    {
+      "code": "5.2.2.2.2",
+      "page": 83,
+      "total_declare": 10000,
+      "somme_annees": 16000
+    }
+  ],
+  "activites_calendrier_hors_financement": [
+    {
+      "code": "1.1.1.1.2",
+      "page": 46,
+      "programmees": [
+        1
+      ],
+      "financees": [
+        2
+      ]
+    },
+    {
+      "code": "1.1.1.1.3",
+      "page": 46,
+      "programmees": [
+        1
+      ],
+      "financees": [
+        2
+      ]
+    },
+    {
+      "code": "1.1.1.2.1",
+      "page": 47,
+      "programmees": [
+        1,
+        2
+      ],
+      "financees": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "1.1.1.2.4",
+      "page": 47,
+      "programmees": [
+        2
+      ],
+      "financees": [
+        2,
+        4
+      ]
+    },
+    {
+      "code": "1.1.2.1.1",
+      "page": 47,
+      "programmees": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "1.2.2.1.1",
+      "page": 51,
+      "programmees": [
+        2,
+        3,
+        4
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "2.1.1.1.2",
+      "page": 52,
+      "programmees": [
+        1
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "2.1.1.1.4",
+      "page": 52,
+      "programmees": [
+        2,
+        4
+      ],
+      "financees": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "code": "2.1.1.2.2",
+      "page": 53,
+      "programmees": [
+        1
+      ],
+      "financees": [
+        2
+      ]
+    },
+    {
+      "code": "2.1.1.2.3",
+      "page": 53,
+      "programmees": [
+        2
+      ],
+      "financees": [
+        1,
+        2
+      ]
+    },
+    {
+      "code": "2.1.2.1.2",
+      "page": 54,
+      "programmees": [
+        2
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "2.1.2.1.5",
+      "page": 54,
+      "programmees": [
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "2.1.2.2.2",
+      "page": 54,
+      "programmees": [
+        2
+      ],
+      "financees": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "code": "2.1.2.3.4",
+      "page": 55,
+      "programmees": [
+        4,
+        5
+      ],
+      "financees": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "code": "2.2.2.1.2",
+      "page": 57,
+      "programmees": [
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "2.2.2.2.1",
+      "page": 57,
+      "programmees": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "2.2.2.2.2",
+      "page": 57,
+      "programmees": [
+        1
+      ],
+      "financees": [
+        2
+      ]
+    },
+    {
+      "code": "2.3.1.1.1",
+      "page": 57,
+      "programmees": [
+        5
+      ],
+      "financees": [
+        1,
+        2
+      ]
+    },
+    {
+      "code": "2.3.1.2.1",
+      "page": 58,
+      "programmees": [
+        5
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "2.3.1.2.2",
+      "page": 58,
+      "programmees": [
+        5
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "2.3.2.1.1",
+      "page": 58,
+      "programmees": [
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "2.3.2.1.2",
+      "page": 58,
+      "programmees": [
+        4,
+        5
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "2.3.2.2.1",
+      "page": 58,
+      "programmees": [
+        4,
+        5
+      ],
+      "financees": [
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "3.1.1.2.1",
+      "page": 59,
+      "programmees": [
+        1
+      ],
+      "financees": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "3.1.1.2.2",
+      "page": 59,
+      "programmees": [
+        1
+      ],
+      "financees": [
+        2
+      ]
+    },
+    {
+      "code": "3.1.1.2.3",
+      "page": 60,
+      "programmees": [
+        1
+      ],
+      "financees": [
+        2
+      ]
+    },
+    {
+      "code": "3.1.1.2.4",
+      "page": 60,
+      "programmees": [
+        1,
+        2
+      ],
+      "financees": [
+        2
+      ]
+    },
+    {
+      "code": "3.1.1.2.6",
+      "page": 60,
+      "programmees": [
+        2
+      ],
+      "financees": [
+        3,
+        5
+      ]
+    },
+    {
+      "code": "3.1.1.3.4",
+      "page": 61,
+      "programmees": [
+        1
+      ],
+      "financees": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "code": "3.1.1.3.5",
+      "page": 61,
+      "programmees": [
+        1
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "3.1.2.1.1",
+      "page": 61,
+      "programmees": [
+        2
+      ],
+      "financees": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "3.1.2.1.2",
+      "page": 61,
+      "programmees": [
+        2
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "3.1.2.1.3",
+      "page": 62,
+      "programmees": [
+        2
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "3.1.2.1.5",
+      "page": 62,
+      "programmees": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        3,
+        4
+      ]
+    },
+    {
+      "code": "3.1.2.2.1",
+      "page": 62,
+      "programmees": [
+        1,
+        2
+      ],
+      "financees": [
+        3
+      ]
+    },
+    {
+      "code": "3.1.2.2.2",
+      "page": 62,
+      "programmees": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "code": "3.1.2.2.3",
+      "page": 63,
+      "programmees": [
+        2,
+        3,
+        4
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "3.1.2.2.4",
+      "page": 63,
+      "programmees": [
+        2
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "3.1.2.2.5",
+      "page": 63,
+      "programmees": [
+        2,
+        3,
+        4
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "3.1.3.1.1",
+      "page": 65,
+      "programmees": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        3
+      ]
+    },
+    {
+      "code": "3.1.4.2.1",
+      "page": 67,
+      "programmees": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "3.1.4.3.4",
+      "page": 68,
+      "programmees": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "3.2.1.1.2",
+      "page": 68,
+      "programmees": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "code": "3.2.1.1.3",
+      "page": 68,
+      "programmees": [
+        2
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "3.2.1.1.4",
+      "page": 69,
+      "programmees": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "code": "3.2.1.1.5",
+      "page": 69,
+      "programmees": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "code": "3.2.1.2.2",
+      "page": 69,
+      "programmees": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "code": "3.2.1.2.3",
+      "page": 70,
+      "programmees": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "code": "3.2.1.2.5",
+      "page": 70,
+      "programmees": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "3.2.2.1.1",
+      "page": 70,
+      "programmees": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        2
+      ]
+    },
+    {
+      "code": "3.2.2.1.2",
+      "page": 70,
+      "programmees": [
+        3,
+        4
+      ],
+      "financees": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "code": "3.2.2.1.3",
+      "page": 71,
+      "programmees": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "code": "3.2.2.2.1",
+      "page": 71,
+      "programmees": [
+        1
+      ],
+      "financees": [
+        2
+      ]
+    },
+    {
+      "code": "3.2.2.2.4",
+      "page": 71,
+      "programmees": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "3.3.2.1.1",
+      "page": 73,
+      "programmees": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "4.1.1.1.4",
+      "page": 74,
+      "programmees": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "4.1.1.2.1",
+      "page": 75,
+      "programmees": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        3,
+        4
+      ]
+    },
+    {
+      "code": "4.1.1.3.1",
+      "page": 75,
+      "programmees": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "4.1.2.1.4",
+      "page": 75,
+      "programmees": [
+        2
+      ],
+      "financees": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "code": "4.1.2.1.5",
+      "page": 76,
+      "programmees": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "4.1.2.1.6",
+      "page": 76,
+      "programmees": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "4.2.1.3.1",
+      "page": 78,
+      "programmees": [
+        2
+      ],
+      "financees": [
+        3
+      ]
+    },
+    {
+      "code": "4.2.1.3.2",
+      "page": 78,
+      "programmees": [
+        2,
+        3,
+        4
+      ],
+      "financees": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "5.1.1.2.2",
+      "page": 81,
+      "programmees": [
+        1
+      ],
+      "financees": [
+        1,
+        2
+      ]
+    },
+    {
+      "code": "5.1.2.1.1",
+      "page": 81,
+      "programmees": [
+        1
+      ],
+      "financees": [
+        1,
+        2
+      ]
+    },
+    {
+      "code": "5.1.2.2.4",
+      "page": 82,
+      "programmees": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "5.2.1.2.2",
+      "page": 83,
+      "programmees": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "financees": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "5.2.2.2.1",
+      "page": 83,
+      "programmees": [
+        1
+      ],
+      "financees": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "motifs_discordance_calendrier": {
+    "annees financees plus nombreuses que programmees": 34,
+    "annees financees moins nombreuses que programmees": 24,
+    "financement decale d'un an": 10
+  },
+  "activites_sans_calendrier": [
+    "2.2.1.2.2",
+    "2.3.2.2.2"
+  ],
+  "activites_sans_budget": [
+    "2.2.1.2.2",
+    "2.3.2.2.2"
+  ],
+  "financement_par_combinaison": {
+    "BN+PTF": 212,
+    "BN+FC+PTF": 11,
+    "(non renseigne)": 4
+  },
+  "budget_par_combinaison": {
+    "BN+PTF": 5354000,
+    "BN+FC+PTF": 583000,
+    "(non renseigne)": 28000
+  },
+  "responsables": {
+    "DNSP": 78,
+    "GTT": 27,
+    "DNH": 24,
+    "DPMED": 17,
+    "Direction de l’Élevage": 17,
+    "(non renseigne)": 13,
+    "CNLS-TP": 8,
+    "GCM-RAM": 7,
+    "Laboratoire national": 5,
+    "DRFMT": 4,
+    "MAEP": 4,
+    "MS/MAEP": 3,
+    "DE/DA": 2,
+    "DNH, DSIO": 2,
+    "DE": 2,
+    "PFn-RAM": 2,
+    "DGEC": 1,
+    "CCOM Ministère": 1,
+    "MS": 1,
+    "MS, MAEP, MCV": 1,
+    "Direction des Pêches": 1,
+    "ABSSA": 1,
+    "DPP/MS": 1,
+    "CAME": 1,
+    "CGM": 1,
+    "Ordres des pharmaciens": 1,
+    "DDS": 1,
+    "MCVDD": 1
+  },
+  "familles_indicateurs_activites": {
+    "existence": 119,
+    "absent": 99,
+    "denombrement": 5,
+    "proportion": 4
+  },
+  "familles_indicateurs_suivi": {
+    "existence": 9,
+    "denombrement": 8,
+    "proportion": 8,
+    "autre": 1
+  },
+  "indicateurs_suivi": 26,
+  "interventions_suivies": 26,
+  "interventions_sans_indicateur": [
+    "1.1.1"
+  ],
+  "indicateurs_avec_valeur": 0,
+  "indicateurs_avec_reference": 0,
+  "indicateurs_source_generique": 26,
+  "indicateurs_composites": 5
+}
