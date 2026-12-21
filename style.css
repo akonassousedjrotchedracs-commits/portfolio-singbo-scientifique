@@ -742,3 +742,12 @@ ol.references{font-size:.94rem;line-height:1.62;padding-left:1.4rem}
 ol.references li{margin-bottom:.55rem}
 ol.references li::marker{color:var(--pp-muted,#6b7280);font-variant-numeric:tabular-nums}
 ol.references em{font-style:italic}
+
+/* ---------- Résumé structuré d'article ---------- */
+.abstract{margin:1.6rem 0 .6rem;padding:1.15rem 1.35rem;border:1px solid #d8e3e6;border-left:4px solid #0b6b5e;border-radius:12px;background:#fbfdfd}
+.abstract h2{margin:0 0 .65rem;font-size:1.05rem;letter-spacing:.04em;text-transform:uppercase;color:#0b6b5e;border:0;padding:0}
+.abstract p{margin:0 0 .6rem;font-size:.93rem;line-height:1.62;color:#12303d}
+.abstract p:last-child{margin-bottom:0}
+.abstract .label{color:#0b6b5e;font-weight:700}
+.abstract .keywords{font-size:.86rem;color:#4a5b63;border-top:1px solid #e3ecee;padding-top:.6rem;margin-top:.8rem}
+.project-hero .hero-sous-titre{font-weight:600;font-size:1.02rem;margin:.1rem 0 .55rem;opacity:.95}

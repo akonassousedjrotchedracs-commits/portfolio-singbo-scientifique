@@ -14,7 +14,7 @@ Analyste biomédical (inspecteur d’actions sanitaires, IAS/ABM) au laboratoire
 | 05 | [Mémoire : inflammation et dysfonctionnement de la prostate](project_05_memoire_soutenance_prostate/README.md) | 81 patients, PSA, CRP et NFS ; note 17,67/20. |
 | 06 | [Santé publique au Bénin, 2000–2024](project_06_sante_publique/README.md) | Paludisme, mortalité infantile et vaccination sur données OMS, UNICEF et Banque mondiale. |
 | 08 | [Carbapénémases NDM et OXA-48](project_08_carbapenemases/README.md) | 747 séquences réelles du NCBI : phylogénie, qualité des dépôts publics, tests d’association. |
-| 09 | [Antibiotiques de recours en Afrique de l’Ouest](project_09_acces_antibiotiques/README.md) | 14 listes nationales de médicaments essentiels et 8 884 autorisations de mise sur le marché : la disponibilité varie à l’inverse du besoin clinique. |
+| 09 | [Besoin thérapeutique et disponibilité réglementaire des antibiotiques de recours](project_09_acces_antibiotiques/README.md) | Analyse transversale de 14 listes nationales de médicaments essentiels et de 8 884 autorisations de mise sur le marché, en Afrique de l’Ouest. |
 
 ### Démonstrations techniques (données synthétiques)
 
