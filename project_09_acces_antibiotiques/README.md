@@ -1,11 +1,54 @@
-# Projet 09 — Antibiotiques de recours en Afrique de l'Ouest : ce que la résistance exige, ce que les listes nationales autorisent
+# Projet 09 — Besoin thérapeutique et disponibilité réglementaire des antibiotiques de recours en Afrique de l'Ouest
 
-Confrontation, dans 14 pays, entre les molécules qu'exige le traitement de sept
-phénotypes de résistance documentés et celles réellement inscrites aux listes
-nationales de médicaments essentiels — complétée par les 8 884 produits du
-registre nigérian des autorisations de mise sur le marché.
+*Analyse transversale de 14 listes nationales de médicaments essentiels et de
+8 884 autorisations de mise sur le marché.*
 
 **Page du projet :** <https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/project_09_acces_antibiotiques/>
+
+## Résumé
+
+**Contexte.** La résistance bactérienne est associée au taux de mortalité
+attribuable le plus élevé du monde en Afrique de l'Ouest subsaharienne — 27,3
+décès pour 100 000 habitants (PMID 35065702). Le traitement des principaux
+phénotypes de résistance repose sur des molécules nommément identifiées par la
+littérature (PMID 36150216, 38183224), dont la prescription en routine suppose
+l'inscription à une liste nationale de médicaments essentiels et l'existence
+d'une autorisation de mise sur le marché.
+
+**Objectif.** Mesurer, phénotype par phénotype et pays par pays, l'écart entre
+le besoin thérapeutique documenté et la disponibilité réglementaire des
+molécules correspondantes.
+
+**Méthodes.** Analyse transversale de documents réglementaires nationaux,
+conduite le 20 décembre 2026. Quinze listes nationales de médicaments essentiels
+d'Afrique de l'Ouest (millésimes 2017–2024, année médiane 2021) ont été
+extraites, dont 14 exploitables après validation par quatre molécules témoins.
+Une table reliant sept phénotypes de résistance à 40 molécules, requises ou
+d'appoint, a été construite à partir de la littérature de traitement, chaque
+ligne portant ses références. Une occurrence n'a été comptée comme inscription
+que si une forme galénique et un dosage figuraient dans une fenêtre de deux
+lignes. Les résultats ont été confrontés aux 8 884 produits du registre nigérian
+des autorisations de mise sur le marché.
+
+**Résultats.** La part moyenne des pays inscrivant une molécule décroît de
+85,7 % pour la première ligne à 72,4 % pour les molécules à large spectre,
+27,6 % pour les recours contre les bêta-lactamases à spectre étendu et 5,4 %
+pour les recours contre les carbapénémases. Aucun des 14 pays ne réunit les
+molécules requises contre les métallo-bêta-lactamases NDM ; dix ne disposent
+d'aucune option, même d'appoint, contre *Acinetobacter baumannii* résistant aux
+carbapénèmes. Neuf molécules sont absentes à la fois des 14 listes et du
+registre nigérian. Le seul phénotype couvert dans une majorité de pays est
+*Staphylococcus aureus* résistant à la méticilline (10 sur 14).
+
+**Conclusion.** Dans les pays étudiés, la disponibilité réglementaire des
+antibiotiques varie à l'inverse de la sévérité du phénotype de résistance
+qu'ils traitent. L'inscription et l'autorisation étant des conditions
+nécessaires mais non suffisantes de la prescription, ces résultats constituent
+un plancher de l'écart réel.
+
+**Mots-clés :** résistance aux antimicrobiens ; accès aux médicaments ; liste
+nationale de médicaments essentiels ; autorisation de mise sur le marché ;
+carbapénémase ; Afrique de l'Ouest.
 
 ## Question de recherche
 
@@ -63,6 +106,12 @@ de l'agence ghanéenne (injoignable après deux tentatives).
 
 ## Méthode
 
+Plan : analyse transversale descriptive de documents réglementaires publics, sans
+intervention ni donnée individuelle. Unité d'analyse : le couple phénotype × pays
+pour le critère principal — le statut de couverture — et le couple molécule ×
+pays pour le critère secondaire. L'analyse n'a pas fait l'objet d'un protocole
+enregistré au préalable.
+
 - `scripts/panel.py` — table phénotype → traitement : 40 molécules,
   7 phénotypes, molécules **requises** et molécules d'**appoint**, chaque ligne
   portant les PMID des travaux qui la fondent.
@@ -109,7 +158,8 @@ peut pas être prescrit en routine, tandis que ce qui l'est peut encore manquer.
 
 ## Citer
 
-> Singbo A. S. T. (2026). *Antibiotiques de recours en Afrique de l'Ouest : ce
-> que la résistance exige, ce que les listes nationales autorisent*. Portfolio
-> scientifique.
+> Singbo A. S. T. (2026). *Besoin thérapeutique et disponibilité réglementaire
+> des antibiotiques de recours en Afrique de l'Ouest : analyse transversale de
+> 14 listes nationales de médicaments essentiels et de 8 884 autorisations de
+> mise sur le marché*. Portfolio scientifique.
 > <https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/project_09_acces_antibiotiques/>
