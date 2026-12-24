@@ -1,0 +1,17 @@
+{
+  "enregistrements": 1138,
+  "avec_bioproject": 13,
+  "avec_biosample": 26,
+  "bioprojects_distincts": 9,
+  "biosamples_distincts": 26,
+  "support": {
+    "plasmide": 29,
+    "chromosome": 0,
+    "non precise": 1109
+  },
+  "plasmides_nommes": 5,
+  "pays_recuperes_via_biosample": 0,
+  "pays_absents_apres_recuperation": 123,
+  "lots_de_soumission_distincts": 304,
+  "sans_lot_de_soumission": 0
+}

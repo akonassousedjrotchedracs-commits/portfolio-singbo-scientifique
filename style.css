@@ -261,6 +261,15 @@ li { margin: 0.3rem 0; }
   margin: 0;
 }
 
+/* Provenance d'une valeur citee dans un tableau */
+.data-table .source-ref {
+  display: inline-block;
+  margin-top: 0.25rem;
+  font-size: 0.82em;
+  line-height: 1.35;
+  color: var(--pp-muted, #5a646c);
+}
+
 /* Cartes de navigation, si présentes */
 .card {
   background: #fff;
@@ -751,3 +760,16 @@ ol.references em{font-style:italic}
 .abstract .label{color:#0b6b5e;font-weight:700}
 .abstract .keywords{font-size:.86rem;color:#4a5b63;border-top:1px solid #e3ecee;padding-top:.6rem;margin-top:.8rem}
 .project-hero .hero-sous-titre{font-weight:600;font-size:1.02rem;margin:.1rem 0 .55rem;opacity:.95}
+
+/* Titre de tableau lu par les lecteurs d'ecran uniquement */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
