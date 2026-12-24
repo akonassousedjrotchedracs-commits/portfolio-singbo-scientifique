@@ -39,8 +39,10 @@ La charge de la résistance bactérienne est maximale en **Afrique de l'Ouest su
 - **La requête par nom de gène ramène 391 séquences hors sujet** (OXA-1, OXA-23, OXA-51) : seule l'identité protéique permet de les écarter.
 - **92,5 % des séquences correspondent exactement à un allèle du catalogue de référence du NCBI** ; le catalogue corrige une variante mal nommée (NDM-16 → NDM-16b), nomme deux séquences laissées sans nom, et laisse 13 protéines complètes sans correspondance exacte.
 - **Parmi les 707 enregistrements génomiques longs où le réplicon porteur de blaNDM est identifié, 100 % sont des plasmides et aucun n'est un chromosome** ; le gène est retrouvé chez 82 espèces bactériennes distinctes.
-- **L'association variante × région passe de p < 0,001 sur données brutes à p = 0,048 une fois comptés les 304 lots de soumission GenBank** : elle est vraisemblable, mais tient à la limite de la significativité.
-- **Sous modèle d'évolution LG + Γ, une seule des 77 branches internes de l'arbre NDM atteint 70 % de soutien** ; chez OXA-48-like, un groupe de onze variantes divergentes se détache à 93–100 %, mais le noyau OXA-48 / OXA-181 / OXA-232 reste non résolu. L'alignement NDM ne compte que 11 positions réellement informatives sur 270.
+- **Les éléments mobiles relevés dans les 10 kb entourant le gène séparent entièrement les deux familles** : gène de résistance à la bléomycine dans 76,6 % des enregistrements de NDM et ISAba125 dans 46,5 %, tous deux absents d'OXA-48-like ; IS1999 dans 29,9 % et Tn1999 dans 23,9 % des enregistrements d'OXA-48-like, tous deux absents de NDM. Une transposase est présente dans 91,3 % des enregistrements de NDM.
+- **L'association variante × région, testée par permutation au niveau des lots de soumission sur l'ensemble des 371 séquences, est établie pour NDM (p = 0,011)** ; elle ne l'est pas pour OXA-48-like (p = 0,082, table dégénérée). La corrélation intra-lot vaut 0,505 pour NDM : les 533 séquences équivalent à 219 observations indépendantes.
+- **L'absence de résolution de l'arbre NDM ne dépend pas de l'unité d'analyse** : reprise sur l'ADN, avec alignement guidé par les codons et modèle GTR + Γ, elle est inchangée (15 positions informatives sur 810 colonnes, 1 branche soutenue sur 83), alors que la même opération fait passer OXA-48-like de 3 à 7 branches soutenues. Chez NDM, 85,8 % des positions variables de l'ADN ne sont portées que par une seule séquence, contre 25,8 % chez OXA-48-like.
+- **Aucun des dix protéotypes complets absents du catalogue n'a été déposé par plus d'une équipe** : chacun provient d'un seul lot de soumission, deux d'entre eux du même envoi.
 
 ## Portée et applications
 
@@ -65,6 +67,9 @@ python scripts/densite.py       # dépôts rapportés à la population de chaque
 python scripts/phylogenie.py    # arbres de maximum de vraisemblance et soutien des branches
 python scripts/arbre_ml.py      # figure des arbres de vraisemblance
 python scripts/approfondir.py   # tests aux trois unités d'indépendance, figures de synthèse
+python scripts/environnement.py # éléments mobiles dans les 10 kb entourant le gène
+python scripts/robustesse.py    # redondance des dépôts, permutation au niveau des lots
+python scripts/phylo_nucleotides.py  # phylogénie de l'ADN, alignement guidé par codons
 ```
 
 Le téléchargement est idempotent : `fetch_data.py` ne retélécharge rien si `data/ncbi_brut.jsonl` existe. La graine du rééchantillonnage est fixée, les figures sont donc identiques d'une exécution à l'autre.
@@ -78,20 +83,25 @@ Le téléchargement est idempotent : `fetch_data.py` ne retélécharge rien si `
 | Variante | Identité exacte au NCBI Reference Gene Catalog, version 2026-10-29.1 (PMID 34135355) ; annotation du déposant conservée pour comparaison |
 | Complétude | Longueur de la protéine égale à celle de la référence |
 | Contexte génétique | Enregistrements ≥ 5 000 pb portant le même allèle : réplicon, plasmide nommé, espèce hôte |
-| Phylogénie | MAFFT L-INS-i (PMID 23329690), maximum de vraisemblance LG + Γ (PMID 18367465) par FastTree 2 (PMID 20224823), 100 à 200 rééchantillonnages |
+| Environnement génétique | Tables de caractéristiques du NCBI ; gène localisé par nom de produit ou par longueur de la séquence codante (repère validé à 99,8 %) ; éléments annotés dans ± 10 kb |
+| Phylogénie protéique | MAFFT L-INS-i (PMID 23329690), maximum de vraisemblance LG + Γ (PMID 18367465) par FastTree 2 (PMID 20224823), 100 à 200 rééchantillonnages |
+| Phylogénie nucléotidique | Séquence codante retrouvée par traduction des six cadres, alignement threadé sur l'alignement protéique, modèle GTR + Γ, rééchantillonnage des codons |
 | Tests | Khi-deux, test de permutation (10 000 tirages), V de Cramér |
 | Unités d'indépendance | Toutes les séquences ; protéotype × pays × année ; lot de soumission GenBank |
+| Test retenu | Permutation de la région entre les lots de soumission, 20 000 tirages, toutes les séquences conservées ; redondance mesurée par la corrélation intra-lot et l'effet de grappe (PMID 15209195) |
 | Densité de dépôt | Séquences par habitant, régions de l'OMS (GHO) et population (Banque mondiale, SP.POP.TOTL) |
 
 ## Limites
 
-**Levées par rapport à la première version :** le biais d'échantillonnage est désormais chiffré (rapport de 158 pour 1 entre régions, à population égale) ; le contexte génétique a été établi sur 955 enregistrements longs ; l'arbre repose sur un modèle d'évolution ajusté ; la nomenclature ne dépend plus de l'annotation des déposants.
+**Levées par rapport à la première version :** le biais d'échantillonnage est chiffré (rapport de 158 pour 1 entre régions, à population égale) ; le contexte génétique a été établi sur 955 enregistrements longs ; l'arbre repose sur un modèle d'évolution ajusté ; la nomenclature ne dépend plus de l'annotation des déposants.
 
-**Qui demeurent :** le lot de soumission GenBank reste une approximation de l'unité d'étude — seuls 13 des 1 138 enregistrements portent un identifiant de projet et 26 un identifiant d'échantillon biologique. Le clone hôte n'est pas typé et l'arbre n'est pas daté, faute de dates de collecte dans quatre dépôts sur cinq. Les dépôts publics ne suivent aucun plan d'échantillonnage : aucune proportion calculée ici ne mesure une prévalence réelle. Avec deux séquences africaines — et aucun pays récupéré pour les 7 enregistrements sans origine qui portaient un identifiant d'échantillon — aucune conclusion régionale n'est possible : ce travail documente l'absence de données, il ne la comble pas.
+**Levées au second tour :** le résultat négatif sur l'arbre NDM ne dépend plus de l'unité d'analyse (reprise sur l'ADN) ; la correction de la non-indépendance n'impose plus d'écarter 80 % des données (permutation au niveau des lots) ; le support du gène est caractérisé et non plus seulement localisé (éléments mobiles) ; les protéotypes candidats sont éprouvés par la réplication ; les 82 espèces hôtes sont triées selon la solidité de leur appui (73 adossées à un réplicon identifié).
+
+**Qui demeurent :** le lot de soumission GenBank reste une approximation de l'unité d'étude — seuls 13 des 1 138 enregistrements portent un identifiant de projet et 26 un identifiant d'échantillon biologique. Le clone hôte n'est pas typé et l'arbre n'est pas daté, faute de dates de collecte dans quatre dépôts sur cinq. Le relevé des éléments mobiles repose sur les annotations des déposants, non sur une recherche de similarité menée de novo : les parts rapportées sont des planchers. La densité de dépôt est rapportée à la population faute d'un dénombrement des isolats séquencés par région, ce qui ne permet pas de séparer un déficit de séquençage d'un déficit de dépôt. Les dépôts publics ne suivent aucun plan d'échantillonnage : aucune proportion calculée ici ne mesure une prévalence réelle. Avec deux séquences africaines — et aucun pays récupéré pour les 7 enregistrements sans origine qui portaient un identifiant d'échantillon — aucune conclusion régionale n'est possible : ce travail documente l'absence de données, il ne la comble pas.
 
 ## Références
 
-Les vingt-quatre références de la page du projet ont été vérifiées une par une dans PubMed (auteurs, revue, année, identifiant). Les principales :
+Les vingt-huit références de la page du projet ont été vérifiées une par une dans PubMed (auteurs, revue, année, identifiant). Les principales :
 
 - Antimicrobial Resistance Collaborators. *Lancet* 2022;399:629–655. [PMID 35065702](https://pubmed.ncbi.nlm.nih.gov/35065702/)
 - Poirel L, et al. *Antimicrob Agents Chemother* 2004;48:15–22. [PMID 14693513](https://pubmed.ncbi.nlm.nih.gov/14693513/)
@@ -102,3 +112,7 @@ Les vingt-quatre références de la page du projet ont été vérifiées une par
 - Tamma PD, et al. *Clin Infect Dis* 2026 (IDSA 2026 guidance). [PMID 42570093](https://pubmed.ncbi.nlm.nih.gov/42570093/)
 - Feldgarden M, et al. *Sci Rep* 2021;11:12728 (AMRFinderPlus, Reference Gene Catalog). [PMID 34135355](https://pubmed.ncbi.nlm.nih.gov/34135355/)
 - Price MN, et al. *PLoS One* 2010;5:e9490 (FastTree 2). [PMID 20224823](https://pubmed.ncbi.nlm.nih.gov/20224823/)
+- Poirel L, et al. *Antimicrob Agents Chemother* 2011;55:5403–5407 (contexte génétique de blaNDM-1). [PMID 21859933](https://pubmed.ncbi.nlm.nih.gov/21859933/)
+- Toleman MA, et al. *Antimicrob Agents Chemother* 2012;56:2773–2776 (origine chimérique de blaNDM-1). [PMID 22314529](https://pubmed.ncbi.nlm.nih.gov/22314529/)
+- Poirel L, et al. *Antimicrob Agents Chemother* 2012;56:559–562 (plasmide et Tn1999 d'OXA-48). [PMID 22083465](https://pubmed.ncbi.nlm.nih.gov/22083465/)
+- Killip S, et al. *Ann Fam Med* 2004;2:204–208 (corrélation intra-grappe). [PMID 15209195](https://pubmed.ncbi.nlm.nih.gov/15209195/)

@@ -304,14 +304,14 @@
     "NDM": {
       "sequences": 80,
       "colonnes": 270,
-      "colonnes_variables": 76,
-      "colonnes_informatives": 11
+      "colonnes_variables": 65,
+      "colonnes_informatives": 10
     },
     "OXA_48_like": {
       "sequences": 60,
       "colonnes": 265,
-      "colonnes_variables": 73,
-      "colonnes_informatives": 37
+      "colonnes_variables": 65,
+      "colonnes_informatives": 33
     }
   },
   "tests_par_unite": [
