@@ -394,7 +394,10 @@ def main():
         "nomenclature": {
             "catalogue": nomenclature["catalogue"],
             "accord_par_enregistrement": nomenclature["accord_par_enregistrement"],
-            "part_concordante_pct": nomenclature["part_concordante_pct"],
+            "part_annotation_deposant_exacte_pct":
+                nomenclature["part_annotation_deposant_exacte_pct"],
+            "part_nommee_avec_exactitude_pct":
+                nomenclature["part_nommee_avec_exactitude_pct"],
             "corrections": nomenclature["corrections"],
             "candidats_complets_hors_catalogue": [
                 c for c in nomenclature["candidats_hors_catalogue"]

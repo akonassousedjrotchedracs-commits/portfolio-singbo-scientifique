@@ -1,409 +1,410 @@
 {
-  "sequences": 747,
-  "lots_de_soumission": 304,
-  "observations_par_lot": 278,
-  "observations_par_proteotype_pays_annee": 236,
-  "densite_depots": {
-    "region_la_plus_dense": "Méditerranée orientale",
-    "densite_haute": 23.78,
-    "region_la_moins_dense": "Afrique",
-    "densite_basse": 0.15,
-    "rapport": 158.5
+ "sequences": 747,
+ "lots_de_soumission": 304,
+ "observations_par_lot": 278,
+ "observations_par_proteotype_pays_annee": 236,
+ "densite_depots": {
+  "region_la_plus_dense": "Méditerranée orientale",
+  "densite_haute": 23.78,
+  "region_la_moins_dense": "Afrique",
+  "densite_basse": 0.15,
+  "rapport": 158.5
+ },
+ "densite_par_region": [
+  {
+   "region": "Méditerranée orientale",
+   "code": "EMR",
+   "territoires": 22,
+   "population": 841219744,
+   "sequences": 200,
+   "lots_de_soumission": 25,
+   "sequences_par_100M_habitants": 23.78,
+   "lots_par_100M_habitants": 2.97
   },
-  "densite_par_region": [
-    {
-      "region": "Méditerranée orientale",
-      "code": "EMR",
-      "territoires": 22,
-      "population": 841219744,
-      "sequences": 200,
-      "lots_de_soumission": 25,
-      "sequences_par_100M_habitants": 23.78,
-      "lots_par_100M_habitants": 2.97
-    },
-    {
-      "region": "Asie du Sud-Est",
-      "code": "SEAR",
-      "territoires": 10,
-      "population": 1846712964,
-      "sequences": 295,
-      "lots_de_soumission": 49,
-      "sequences_par_100M_habitants": 15.97,
-      "lots_par_100M_habitants": 2.65
-    },
-    {
-      "region": "Europe",
-      "code": "EUR",
-      "territoires": 58,
-      "population": 942392920,
-      "sequences": 37,
-      "lots_de_soumission": 31,
-      "sequences_par_100M_habitants": 3.93,
-      "lots_par_100M_habitants": 3.29
-    },
-    {
-      "region": "Amériques",
-      "code": "AMR",
-      "territoires": 44,
-      "population": 1050070251,
-      "sequences": 41,
-      "lots_de_soumission": 15,
-      "sequences_par_100M_habitants": 3.9,
-      "lots_par_100M_habitants": 1.43
-    },
-    {
-      "region": "Pacifique occidental",
-      "code": "WPR",
-      "territoires": 31,
-      "population": 2204882788,
-      "sequences": 77,
-      "lots_de_soumission": 34,
-      "sequences_par_100M_habitants": 3.49,
-      "lots_par_100M_habitants": 1.54
-    },
-    {
-      "region": "Afrique",
-      "code": "AFR",
-      "territoires": 47,
-      "population": 1297772643,
-      "sequences": 2,
-      "lots_de_soumission": 2,
-      "sequences_par_100M_habitants": 0.15,
-      "lots_par_100M_habitants": 0.15
-    }
-  ],
-  "contexte_genetique": {
-    "NDM": {
-      "enregistrements_longs": 885,
-      "support": {
-        "plasmide": 707,
-        "contig non attribue": 178
-      },
-      "part_plasmide_parmi_attribues_pct": 100.0,
-      "plasmides_nommes_distincts": 695,
-      "especes_distinctes": 82,
-      "especes_les_plus_frequentes": [
-        [
-          "Escherichia coli",
-          303
-        ],
-        [
-          "Klebsiella pneumoniae",
-          274
-        ],
-        [
-          "Enterobacter hormaechei",
-          58
-        ],
-        [
-          "Enterobacter cloacae",
-          28
-        ],
-        [
-          "Acinetobacter baumannii",
-          28
-        ],
-        [
-          "Citrobacter freundii",
-          21
-        ]
-      ],
-      "pays_distincts": 35,
-      "sans_pays": 300,
-      "mediane_longueur_nt": 76840
-    },
-    "OXA-48-like": {
-      "enregistrements_longs": 70,
-      "support": {
-        "contig non attribue": 17,
-        "plasmide": 52,
-        "chromosome": 1
-      },
-      "part_plasmide_parmi_attribues_pct": 98.1,
-      "plasmides_nommes_distincts": 52,
-      "especes_distinctes": 13,
-      "especes_les_plus_frequentes": [
-        [
-          "Klebsiella pneumoniae",
-          37
-        ],
-        [
-          "Escherichia coli",
-          21
-        ],
-        [
-          "Enterobacter cloacae",
-          3
-        ],
-        [
-          "Enterobacter hormaechei",
-          2
-        ],
-        [
-          "Pseudocitrobacter faecalis",
-          1
-        ],
-        [
-          "Salmonella enterica",
-          1
-        ]
-      ],
-      "pays_distincts": 16,
-      "sans_pays": 36,
-      "mediane_longueur_nt": 51479
-    }
+  {
+   "region": "Asie du Sud-Est",
+   "code": "SEAR",
+   "territoires": 10,
+   "population": 1846712964,
+   "sequences": 295,
+   "lots_de_soumission": 49,
+   "sequences_par_100M_habitants": 15.97,
+   "lots_par_100M_habitants": 2.65
   },
-  "contexte_du_jeu_principal": {
-    "enregistrements": 1138,
-    "support_non_precise": 1109,
-    "avec_biosample": 26,
-    "avec_bioproject": 13
+  {
+   "region": "Europe",
+   "code": "EUR",
+   "territoires": 58,
+   "population": 942392920,
+   "sequences": 37,
+   "lots_de_soumission": 31,
+   "sequences_par_100M_habitants": 3.93,
+   "lots_par_100M_habitants": 3.29
   },
-  "nomenclature": {
-    "catalogue": {
-      "source": "NCBI Pathogen Detection, Reference Gene Catalog (AMRFinderPlus)",
-      "version": "2026-10-29.1",
-      "octets": 4732322,
-      "sha256": "c60040cddf242e012601cc50beb295bcb4e721d290b8d9fe9e1992034902319f",
-      "alleles_de_reference_des_deux_familles": 189
-    },
-    "accord_par_enregistrement": {
-      "concordant": 687,
-      "corrigee": 2,
-      "non attribuable": 56,
-      "nommee par le catalogue": 2
-    },
-    "part_concordante_pct": 92.0,
-    "corrections": [
-      {
-        "proteotype": "NDM-P024",
-        "famille": "NDM",
-        "annotation": "NDM-16",
-        "catalogue": "NDM-16b"
-      }
+  {
+   "region": "Amériques",
+   "code": "AMR",
+   "territoires": 44,
+   "population": 1050070251,
+   "sequences": 41,
+   "lots_de_soumission": 15,
+   "sequences_par_100M_habitants": 3.9,
+   "lots_par_100M_habitants": 1.43
+  },
+  {
+   "region": "Pacifique occidental",
+   "code": "WPR",
+   "territoires": 31,
+   "population": 2204882788,
+   "sequences": 77,
+   "lots_de_soumission": 34,
+   "sequences_par_100M_habitants": 3.49,
+   "lots_par_100M_habitants": 1.54
+  },
+  {
+   "region": "Afrique",
+   "code": "AFR",
+   "territoires": 47,
+   "population": 1297772643,
+   "sequences": 2,
+   "lots_de_soumission": 2,
+   "sequences_par_100M_habitants": 0.15,
+   "lots_par_100M_habitants": 0.15
+  }
+ ],
+ "contexte_genetique": {
+  "NDM": {
+   "enregistrements_longs": 885,
+   "support": {
+    "plasmide": 707,
+    "contig non attribue": 178
+   },
+   "part_plasmide_parmi_attribues_pct": 100.0,
+   "plasmides_nommes_distincts": 695,
+   "especes_distinctes": 82,
+   "especes_les_plus_frequentes": [
+    [
+     "Escherichia coli",
+     303
     ],
-    "candidats_complets_hors_catalogue": [
-      {
-        "proteotype": "NDM-P012",
-        "famille": "NDM",
-        "plus_proche": "NDM-5",
-        "identite_pct": 99.63,
-        "proteine_complete": "oui"
-      },
-      {
-        "proteotype": "NDM-P458",
-        "famille": "NDM",
-        "plus_proche": "NDM-1",
-        "identite_pct": 99.63,
-        "proteine_complete": "oui"
-      },
-      {
-        "proteotype": "NDM-P459",
-        "famille": "NDM",
-        "plus_proche": "NDM-1",
-        "identite_pct": 99.63,
-        "proteine_complete": "oui"
-      },
-      {
-        "proteotype": "OXA-48-like-P407",
-        "famille": "OXA-48-like",
-        "plus_proche": "OXA-48",
-        "identite_pct": 99.62,
-        "proteine_complete": "oui"
-      },
-      {
-        "proteotype": "OXA-48-like-P405",
-        "famille": "OXA-48-like",
-        "plus_proche": "OXA-244",
-        "identite_pct": 99.62,
-        "proteine_complete": "oui"
-      },
-      {
-        "proteotype": "OXA-48-like-P414",
-        "famille": "OXA-48-like",
-        "plus_proche": "OXA-204",
-        "identite_pct": 99.62,
-        "proteine_complete": "oui"
-      },
-      {
-        "proteotype": "NDM-P460",
-        "famille": "NDM",
-        "plus_proche": "NDM-1",
-        "identite_pct": 99.26,
-        "proteine_complete": "oui"
-      },
-      {
-        "proteotype": "OXA-48-like-P472",
-        "famille": "OXA-48-like",
-        "plus_proche": "OXA-48",
-        "identite_pct": 96.98,
-        "proteine_complete": "oui"
-      },
-      {
-        "proteotype": "NDM-P449",
-        "famille": "NDM",
-        "plus_proche": "NDM-5",
-        "identite_pct": 95.93,
-        "proteine_complete": "oui"
-      },
-      {
-        "proteotype": "NDM-P448",
-        "famille": "NDM",
-        "plus_proche": "NDM-1",
-        "identite_pct": 95.56,
-        "proteine_complete": "oui"
-      }
+    [
+     "Klebsiella pneumoniae",
+     274
+    ],
+    [
+     "Enterobacter hormaechei",
+     58
+    ],
+    [
+     "Enterobacter cloacae",
+     28
+    ],
+    [
+     "Acinetobacter baumannii",
+     28
+    ],
+    [
+     "Citrobacter freundii",
+     21
     ]
+   ],
+   "pays_distincts": 35,
+   "sans_pays": 300,
+   "mediane_longueur_nt": 76840
   },
-  "phylogenie": {
-    "modele": "LG + gamma (FastTree 2)",
-    "replicats": 100,
-    "familles": {
-      "NDM": {
-        "proteines": 80,
-        "colonnes_alignees": 270,
-        "branches_internes": 77,
-        "branches_soutenues_70": 1,
-        "branches_soutenues_90": 0,
-        "soutien_median": 1.0,
-        "soutien_maximal": 85.0
-      },
-      "OXA-48-like": {
-        "proteines": 60,
-        "colonnes_alignees": 265,
-        "branches_internes": 57,
-        "branches_soutenues_70": 3,
-        "branches_soutenues_90": 3,
-        "soutien_median": 8.0,
-        "soutien_maximal": 100.0
-      }
-    },
-    "arbres_recurrents": [
-      {
-        "famille": "NDM",
-        "proteines_affichees": 11,
-        "proteines_totales": 80,
-        "part_sequences_couvertes_pct": 86.5,
-        "branches_internes": 8,
-        "branches_soutenues_70": 0,
-        "soutien_maximal": 44.5
-      },
-      {
-        "famille": "OXA-48-like",
-        "proteines_affichees": 9,
-        "proteines_totales": 60,
-        "part_sequences_couvertes_pct": 70.5,
-        "branches_internes": 6,
-        "branches_soutenues_70": 2,
-        "soutien_maximal": 100.0
-      }
+  "OXA-48-like": {
+   "enregistrements_longs": 70,
+   "support": {
+    "contig non attribue": 17,
+    "plasmide": 52,
+    "chromosome": 1
+   },
+   "part_plasmide_parmi_attribues_pct": 98.1,
+   "plasmides_nommes_distincts": 52,
+   "especes_distinctes": 13,
+   "especes_les_plus_frequentes": [
+    [
+     "Klebsiella pneumoniae",
+     37
     ],
-    "replicats_arbres_recurrents": 200
+    [
+     "Escherichia coli",
+     21
+    ],
+    [
+     "Enterobacter cloacae",
+     3
+    ],
+    [
+     "Enterobacter hormaechei",
+     2
+    ],
+    [
+     "Pseudocitrobacter faecalis",
+     1
+    ],
+    [
+     "Salmonella enterica",
+     1
+    ]
+   ],
+   "pays_distincts": 16,
+   "sans_pays": 36,
+   "mediane_longueur_nt": 51479
+  }
+ },
+ "contexte_du_jeu_principal": {
+  "enregistrements": 1138,
+  "support_non_precise": 1109,
+  "avec_biosample": 26,
+  "avec_bioproject": 13
+ },
+ "nomenclature": {
+  "catalogue": {
+   "source": "NCBI Pathogen Detection, Reference Gene Catalog (AMRFinderPlus)",
+   "version": "2026-10-29.1",
+   "octets": 4732322,
+   "sha256": "c60040cddf242e012601cc50beb295bcb4e721d290b8d9fe9e1992034902319f",
+   "alleles_de_reference_des_deux_familles": 189
   },
-  "alignements": {
-    "NDM": {
-      "sequences": 80,
-      "colonnes": 270,
-      "colonnes_variables": 65,
-      "colonnes_informatives": 10
-    },
-    "OXA_48_like": {
-      "sequences": 60,
-      "colonnes": 265,
-      "colonnes_variables": 65,
-      "colonnes_informatives": 33
-    }
+  "accord_par_enregistrement": {
+   "concordant": 687,
+   "corrigee": 2,
+   "non attribuable": 56,
+   "nommee par le catalogue": 2
   },
-  "tests_par_unite": [
-    {
-      "famille": "NDM",
-      "variantes": "NDM-1 vs NDM-5",
-      "regions_testees": "Amériques; Méditerranée orientale; Asie du Sud-Est; Pacifique occidental; autres régions",
-      "regions_regroupees": "Afrique",
-      "sequences": 371,
-      "khi2": 73.68,
-      "ddl": 4,
-      "p": 3.784366044738171e-15,
-      "p_permutation": 9.999000099990002e-05,
-      "v_cramer": 0.446,
-      "effectifs_attendus_sous_5": 3,
-      "unite": "toutes les séquences",
-      "observations_du_jeu": 747
-    },
-    {
-      "famille": "OXA-48-like",
-      "variantes": "OXA-48 vs OXA-181 vs OXA-232",
-      "regions_testees": "Asie du Sud-Est; autres régions",
-      "regions_regroupees": "Europe; Pacifique occidental",
-      "sequences": 105,
-      "khi2": 105.0,
-      "ddl": 2,
-      "p": 1.583214286159633e-23,
-      "p_permutation": 9.999000099990002e-05,
-      "v_cramer": 1.0,
-      "effectifs_attendus_sous_5": 4,
-      "unite": "toutes les séquences",
-      "observations_du_jeu": 747
-    },
-    {
-      "famille": "NDM",
-      "variantes": "NDM-1 vs NDM-5",
-      "regions_testees": "Méditerranée orientale; Asie du Sud-Est; autres régions",
-      "regions_regroupees": "Afrique; Amériques; Pacifique occidental",
-      "sequences": 34,
-      "khi2": 2.78,
-      "ddl": 2,
-      "p": 0.24940220922003575,
-      "p_permutation": 0.3511648835116488,
-      "v_cramer": 0.286,
-      "effectifs_attendus_sous_5": 2,
-      "unite": "protéotype × pays × année",
-      "observations_du_jeu": 236
-    },
-    {
-      "famille": "OXA-48-like",
-      "variantes": "OXA-48 vs OXA-181 vs OXA-232",
-      "regions_testees": "autres régions",
-      "regions_regroupees": "Europe; Asie du Sud-Est; Pacifique occidental",
-      "sequences": 5,
-      "khi2": "",
-      "ddl": "",
-      "p": "",
-      "p_permutation": "",
-      "v_cramer": "",
-      "effectifs_attendus_sous_5": "",
-      "unite": "protéotype × pays × année",
-      "observations_du_jeu": 236
-    },
-    {
-      "famille": "NDM",
-      "variantes": "NDM-1 vs NDM-5",
-      "regions_testees": "Méditerranée orientale; Asie du Sud-Est; Pacifique occidental; autres régions",
-      "regions_regroupees": "Afrique; Amériques",
-      "sequences": 69,
-      "khi2": 7.91,
-      "ddl": 3,
-      "p": 0.04799165649071053,
-      "p_permutation": 0.0438956104389561,
-      "v_cramer": 0.338,
-      "effectifs_attendus_sous_5": 4,
-      "unite": "lot de soumission",
-      "observations_du_jeu": 278
-    },
-    {
-      "famille": "OXA-48-like",
-      "variantes": "OXA-48 vs OXA-181 vs OXA-232",
-      "regions_testees": "Asie du Sud-Est; autres régions",
-      "regions_regroupees": "Europe; Pacifique occidental",
-      "sequences": 9,
-      "khi2": 9.0,
-      "ddl": 2,
-      "p": 0.011108996538242308,
-      "p_permutation": 0.0365963403659634,
-      "v_cramer": 1.0,
-      "effectifs_attendus_sous_5": 6,
-      "unite": "lot de soumission",
-      "observations_du_jeu": 278
-    }
-  ]
+  "corrections": [
+   {
+    "proteotype": "NDM-P024",
+    "famille": "NDM",
+    "annotation": "NDM-16",
+    "catalogue": "NDM-16b"
+   }
+  ],
+  "candidats_complets_hors_catalogue": [
+   {
+    "proteotype": "NDM-P012",
+    "famille": "NDM",
+    "plus_proche": "NDM-5",
+    "identite_pct": 99.63,
+    "proteine_complete": "oui"
+   },
+   {
+    "proteotype": "NDM-P458",
+    "famille": "NDM",
+    "plus_proche": "NDM-1",
+    "identite_pct": 99.63,
+    "proteine_complete": "oui"
+   },
+   {
+    "proteotype": "NDM-P459",
+    "famille": "NDM",
+    "plus_proche": "NDM-1",
+    "identite_pct": 99.63,
+    "proteine_complete": "oui"
+   },
+   {
+    "proteotype": "OXA-48-like-P407",
+    "famille": "OXA-48-like",
+    "plus_proche": "OXA-48",
+    "identite_pct": 99.62,
+    "proteine_complete": "oui"
+   },
+   {
+    "proteotype": "OXA-48-like-P405",
+    "famille": "OXA-48-like",
+    "plus_proche": "OXA-244",
+    "identite_pct": 99.62,
+    "proteine_complete": "oui"
+   },
+   {
+    "proteotype": "OXA-48-like-P414",
+    "famille": "OXA-48-like",
+    "plus_proche": "OXA-204",
+    "identite_pct": 99.62,
+    "proteine_complete": "oui"
+   },
+   {
+    "proteotype": "NDM-P460",
+    "famille": "NDM",
+    "plus_proche": "NDM-1",
+    "identite_pct": 99.26,
+    "proteine_complete": "oui"
+   },
+   {
+    "proteotype": "OXA-48-like-P472",
+    "famille": "OXA-48-like",
+    "plus_proche": "OXA-48",
+    "identite_pct": 96.98,
+    "proteine_complete": "oui"
+   },
+   {
+    "proteotype": "NDM-P449",
+    "famille": "NDM",
+    "plus_proche": "NDM-5",
+    "identite_pct": 95.93,
+    "proteine_complete": "oui"
+   },
+   {
+    "proteotype": "NDM-P448",
+    "famille": "NDM",
+    "plus_proche": "NDM-1",
+    "identite_pct": 95.56,
+    "proteine_complete": "oui"
+   }
+  ],
+  "part_annotation_deposant_exacte_pct": 92.0,
+  "part_nommee_avec_exactitude_pct": 92.5
+ },
+ "phylogenie": {
+  "modele": "LG + gamma (FastTree 2)",
+  "replicats": 100,
+  "familles": {
+   "NDM": {
+    "proteines": 80,
+    "colonnes_alignees": 270,
+    "branches_internes": 77,
+    "branches_soutenues_70": 1,
+    "branches_soutenues_90": 0,
+    "soutien_median": 1.0,
+    "soutien_maximal": 85.0
+   },
+   "OXA-48-like": {
+    "proteines": 60,
+    "colonnes_alignees": 265,
+    "branches_internes": 57,
+    "branches_soutenues_70": 3,
+    "branches_soutenues_90": 3,
+    "soutien_median": 8.0,
+    "soutien_maximal": 100.0
+   }
+  },
+  "arbres_recurrents": [
+   {
+    "famille": "NDM",
+    "proteines_affichees": 11,
+    "proteines_totales": 80,
+    "part_sequences_couvertes_pct": 86.5,
+    "branches_internes": 8,
+    "branches_soutenues_70": 0,
+    "soutien_maximal": 44.5
+   },
+   {
+    "famille": "OXA-48-like",
+    "proteines_affichees": 9,
+    "proteines_totales": 60,
+    "part_sequences_couvertes_pct": 70.5,
+    "branches_internes": 6,
+    "branches_soutenues_70": 2,
+    "soutien_maximal": 100.0
+   }
+  ],
+  "replicats_arbres_recurrents": 200
+ },
+ "alignements": {
+  "NDM": {
+   "sequences": 80,
+   "colonnes": 270,
+   "colonnes_variables": 65,
+   "colonnes_informatives": 10
+  },
+  "OXA_48_like": {
+   "sequences": 60,
+   "colonnes": 265,
+   "colonnes_variables": 65,
+   "colonnes_informatives": 33
+  }
+ },
+ "tests_par_unite": [
+  {
+   "famille": "NDM",
+   "variantes": "NDM-1 vs NDM-5",
+   "regions_testees": "Amériques; Méditerranée orientale; Asie du Sud-Est; Pacifique occidental; autres régions",
+   "regions_regroupees": "Afrique",
+   "sequences": 371,
+   "khi2": 73.68,
+   "ddl": 4,
+   "p": 3.784366044738171e-15,
+   "p_permutation": 9.999000099990002e-05,
+   "v_cramer": 0.446,
+   "effectifs_attendus_sous_5": 3,
+   "unite": "toutes les séquences",
+   "observations_du_jeu": 747
+  },
+  {
+   "famille": "OXA-48-like",
+   "variantes": "OXA-48 vs OXA-181 vs OXA-232",
+   "regions_testees": "Asie du Sud-Est; autres régions",
+   "regions_regroupees": "Europe; Pacifique occidental",
+   "sequences": 105,
+   "khi2": 105.0,
+   "ddl": 2,
+   "p": 1.583214286159633e-23,
+   "p_permutation": 9.999000099990002e-05,
+   "v_cramer": 1.0,
+   "effectifs_attendus_sous_5": 4,
+   "unite": "toutes les séquences",
+   "observations_du_jeu": 747
+  },
+  {
+   "famille": "NDM",
+   "variantes": "NDM-1 vs NDM-5",
+   "regions_testees": "Méditerranée orientale; Asie du Sud-Est; autres régions",
+   "regions_regroupees": "Afrique; Amériques; Pacifique occidental",
+   "sequences": 34,
+   "khi2": 2.78,
+   "ddl": 2,
+   "p": 0.24940220922003575,
+   "p_permutation": 0.3511648835116488,
+   "v_cramer": 0.286,
+   "effectifs_attendus_sous_5": 2,
+   "unite": "protéotype × pays × année",
+   "observations_du_jeu": 236
+  },
+  {
+   "famille": "OXA-48-like",
+   "variantes": "OXA-48 vs OXA-181 vs OXA-232",
+   "regions_testees": "autres régions",
+   "regions_regroupees": "Europe; Asie du Sud-Est; Pacifique occidental",
+   "sequences": 5,
+   "khi2": "",
+   "ddl": "",
+   "p": "",
+   "p_permutation": "",
+   "v_cramer": "",
+   "effectifs_attendus_sous_5": "",
+   "unite": "protéotype × pays × année",
+   "observations_du_jeu": 236
+  },
+  {
+   "famille": "NDM",
+   "variantes": "NDM-1 vs NDM-5",
+   "regions_testees": "Méditerranée orientale; Asie du Sud-Est; Pacifique occidental; autres régions",
+   "regions_regroupees": "Afrique; Amériques",
+   "sequences": 69,
+   "khi2": 7.91,
+   "ddl": 3,
+   "p": 0.04799165649071053,
+   "p_permutation": 0.0438956104389561,
+   "v_cramer": 0.338,
+   "effectifs_attendus_sous_5": 4,
+   "unite": "lot de soumission",
+   "observations_du_jeu": 278
+  },
+  {
+   "famille": "OXA-48-like",
+   "variantes": "OXA-48 vs OXA-181 vs OXA-232",
+   "regions_testees": "Asie du Sud-Est; autres régions",
+   "regions_regroupees": "Europe; Pacifique occidental",
+   "sequences": 9,
+   "khi2": 9.0,
+   "ddl": 2,
+   "p": 0.011108996538242308,
+   "p_permutation": 0.0365963403659634,
+   "v_cramer": 1.0,
+   "effectifs_attendus_sous_5": 6,
+   "unite": "lot de soumission",
+   "observations_du_jeu": 278
+  }
+ ]
 }
