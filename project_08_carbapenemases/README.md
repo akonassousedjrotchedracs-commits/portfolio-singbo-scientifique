@@ -10,7 +10,7 @@ Les entérobactéries — surtout *Escherichia coli* et *Klebsiella pneumoniae* 
 
 Les deux familles étudiées relèvent de mécanismes sans parenté : **NDM** est une métallo-bêta-lactamase de classe B dépendante du zinc (PMID 19770275), **OXA-48** une oxacillinase de classe D à sérine (PMID 14693513).
 
-**Cette distinction commande le traitement.** Contre OXA-48, la meilleure option disponible est la ceftazidime-avibactam ; contre NDM, l'avibactam est inopérant et le traitement reste un besoin non couvert — association ceftazidime-avibactam + aztréonam, ou céfidérocol (PMID 36150216, 38183224). Savoir quelle enzyme circule détermine donc l'antibiothérapie probabiliste et les choix d'approvisionnement d'un hôpital.
+**Cette distinction a une portée thérapeutique importante.** Les recommandations distinguent les infections dues à des bactéries productrices d’OXA-48 de celles dues à des productrices de NDM. La ceftazidime-avibactam peut être une option contre OXA-48 ; contre NDM, l’avibactam seul est inopérant et des stratégies spécifiques, comme l’association ceftazidime-avibactam + aztréonam ou le céfidérocol, peuvent être envisagées selon le contexte (PMID 36150216, 38183224). L’identification de l’enzyme contribue donc à orienter l’interprétation microbiologique et les options thérapeutiques à examiner. Elle ne détermine pas, à elle seule, l’antibiothérapie : celle-ci dépend également de l’espèce bactérienne, de l’antibiogramme, du site infectieux, du contexte clinique, de la disponibilité des molécules et des recommandations en vigueur.
 
 ## De quelles maladies parle-t-on
 

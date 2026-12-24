@@ -640,6 +640,9 @@ body.home-page .home-photo { border-radius: 18px; border: 4px solid rgba(255, 25
 
 /* Projets phares */
 .featured-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.1rem; }
+/* V10 — Quatre projets phares : deux colonnes au-dela du telephone, pour
+   eviter qu'une carte reste seule sur une rangee. */
+@media (min-width: 720px) { .featured-grid { grid-template-columns: repeat(2, 1fr); } }
 body.home-page .featured-card { display: flex; flex-direction: column; background: #fff; border-radius: 16px; overflow: hidden; box-shadow: var(--pp-shadow); text-decoration: none; color: var(--pp-text); transition: transform .2s, box-shadow .2s; }
 body.home-page .featured-card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(18, 48, 61, .15); }
 .featured-card img, .featured-visual { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: left top; background: #fff; border-bottom: 1px solid var(--pp-line); }
