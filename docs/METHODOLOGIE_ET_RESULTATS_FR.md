@@ -2,7 +2,7 @@
 
 ## Périmètre et principe de traçabilité
 
-Ce document résume les méthodes décrites dans les fiches publiques et les résultats présents dans les fichiers livrés. Les scripts sont inclus dans les neuf dossiers de projets et peuvent être exécutés avec Python standard, à l'exception des projets 01 et 02, qui requièrent des outils de phylogénie externes nommés dans leurs fiches.
+Ce document résume les méthodes décrites dans les fiches publiques et les résultats présents dans les fichiers livrés. Les scripts sont inclus dans les huit dossiers de projets et peuvent être exécutés avec Python standard, à l'exception des projets 01 et 02, qui requièrent des outils de phylogénie externes nommés dans leurs fiches.
 
 Les projets se répartissent en deux ensembles qu'il importe de ne pas confondre. Les jeux des **projets 05 à 08 sont synthétiques** : leurs résultats sont des sorties de calcul sur une fixture, non des estimations de fréquence clinique ou de surveillance réelle. Les **projets 01 à 04 portent sur des données réelles** : résultats agrégés d'un mémoire soutenu (05), indicateurs publics d'organisations internationales (06), collaboration de recherche en cours sans résultat publié (07), dépôts de séquences publics (08), documents réglementaires publics (09).
 
