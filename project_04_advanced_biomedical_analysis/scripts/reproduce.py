@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild the Project 09 data audit, Wilson intervals, and SVG with stdlib."""
+"""Rebuild the Project 08 data audit, Wilson intervals, and SVG with stdlib."""
 from __future__ import annotations
 
 import argparse

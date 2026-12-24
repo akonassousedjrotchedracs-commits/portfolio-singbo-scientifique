@@ -1,4 +1,4 @@
-# Project 05 — Public health in Benin (2000–2024)
+# Project 04 — Public health in Benin (2000–2024)
 
 Descriptive analysis of four public indicators — malaria incidence, under-five
 mortality, DTP3 coverage and measles coverage — for Benin, four neighbouring

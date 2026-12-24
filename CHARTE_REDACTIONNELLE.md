@@ -23,7 +23,7 @@ Toute affirmation relève de l'un des trois niveaux, et le niveau doit être ide
 | **Interprétation** | ce que l'observation permet de dire, avec sa portée | « Cette proportion suggère une nomenclature globalement stable sur le jeu analysé. » |
 | **Hypothèse** | ce qui reste à établir, énoncé comme tel | « Une homogénéisation des pratiques de dépôt pourrait expliquer cette stabilité ; les données disponibles ne permettent pas de le vérifier. » |
 
-Les projets 07 et 08 portent déjà cette structure. Elle doit être étendue aux autres fiches.
+Les projets 01 et 02 portent déjà cette structure. Elle doit être étendue aux autres fiches.
 
 ## 3. Verbes et modalisation
 

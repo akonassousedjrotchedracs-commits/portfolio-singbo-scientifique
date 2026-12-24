@@ -1,4 +1,4 @@
-# Projet 07 — Contrôle qualité de séquences bactériennes
+# Projet 06 — Contrôle qualité de séquences bactériennes
 
 Contrôle exploratoire de trois séquences FASTA synthétiques : longueur, fraction GC, bases ambiguës et recherche simple d’ORF sur le brin avant. Aucun résultat n’identifie un organisme ou n’annote un gène.
 

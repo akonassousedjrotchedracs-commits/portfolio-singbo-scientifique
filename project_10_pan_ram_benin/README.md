@@ -1,10 +1,11 @@
 # Matériau d'analyse — Plan d'action national RAM du Bénin, 2019-2024
 
-**Ce dossier n'est pas un projet du portfolio.** C'est le matériau d'analyse
-qui appuie la proposition n° 5 de la
-[note technique](../project_09_acces_antibiotiques/note_technique/) adressée
-aux autorités sanitaires : inscrire les actions du prochain plan national avec
-une valeur de départ chiffrée et une cible datée.
+**Ce dossier n'est pas un projet du portfolio.** C'est le dépouillement du
+plan d'action national RAM 2019-2024 du Bénin, activité par activité. Il a été
+constitué pour appuyer une proposition adressée aux autorités sanitaires :
+inscrire les actions du prochain plan avec une valeur de départ chiffrée et une
+cible datée. La fiche qui portait cette note technique ne fait plus partie du
+portfolio ; le matériau est conservé ici pour lui-même.
 
 ## Éléments établis
 

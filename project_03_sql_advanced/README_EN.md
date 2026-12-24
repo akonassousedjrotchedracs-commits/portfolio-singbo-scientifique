@@ -1,4 +1,4 @@
-# Project 08 — SQL Modelling and ETL Pipeline
+# Project 07 — SQL Modelling and ETL Pipeline
 
 **Scientific context:** this demonstration uses Python and SQL on a synthetic dataset. This is a reproducible demonstration on synthetic microbiological observations, not a tool reported as used at CHU-MEL.
 

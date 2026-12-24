@@ -4,7 +4,7 @@
 
 Ce document résume les méthodes décrites dans les fiches publiques et les résultats présents dans les fichiers livrés. Les scripts sont inclus dans les neuf dossiers de projets et peuvent être exécutés avec Python standard, à l'exception des projets 01 et 02, qui requièrent des outils de phylogénie externes nommés dans leurs fiches.
 
-Les projets se répartissent en deux ensembles qu'il importe de ne pas confondre. Les jeux des **projets 06 à 09 sont synthétiques** : leurs résultats sont des sorties de calcul sur une fixture, non des estimations de fréquence clinique ou de surveillance réelle. Les **projets 01 à 05 portent sur des données réelles** : résultats agrégés d'un mémoire soutenu (05), indicateurs publics d'organisations internationales (06), collaboration de recherche en cours sans résultat publié (07), dépôts de séquences publics (08), documents réglementaires publics (09).
+Les projets se répartissent en deux ensembles qu'il importe de ne pas confondre. Les jeux des **projets 05 à 08 sont synthétiques** : leurs résultats sont des sorties de calcul sur une fixture, non des estimations de fréquence clinique ou de surveillance réelle. Les **projets 01 à 04 portent sur des données réelles** : résultats agrégés d'un mémoire soutenu (05), indicateurs publics d'organisations internationales (06), collaboration de recherche en cours sans résultat publié (07), dépôts de séquences publics (08), documents réglementaires publics (09).
 
 ## Projet 01 — Génomique évolutive des transporteurs de manganèse
 
@@ -36,35 +36,7 @@ Les projets se répartissent en deux ensembles qu'il importe de ne pas confondre
 
 **Interprétation.** Les dépôts publics établissent le support génétique des deux gènes, leur circulation entre espèces et leur nomenclature. Ils n'établissent pas leur distribution géographique : à population égale, la densité de dépôt varie d'un facteur considérable entre pays, ce qui mesure la capacité de séquençage avant la circulation des souches. L'année de prélèvement n'est renseignée que pour 20,3 % des séquences de NDM et 22,0 % de celles d'OXA-48-like, ce qui interdit toute lecture temporelle. Aucun modèle d'évolution ne hiérarchise les variantes de NDM, parce que 86 % de la variation observée n'est portée que par une seule séquence.
 
-## Projet 03 — Besoin thérapeutique et disponibilité réglementaire des antibiotiques de recours
-
-**Question.** Quel écart sépare, phénotype de résistance par phénotype, le besoin thérapeutique documenté par la littérature de traitement et la disponibilité réglementaire des molécules correspondantes en Afrique de l'Ouest ?
-
-**Nature des données.** Données réelles publiques : documents réglementaires nationaux.
-
-**Corpus.** 15 listes nationales de médicaments essentiels recherchées, dont 14 exploitables. 40 molécules du panel, 7 phénotypes de résistance appariés au traitement par la littérature internationale. Un seul registre d'autorisations de mise sur le marché a pu être interrogé, le registre nigérian (NAFDAC Green Book), le registre ghanéen s'étant révélé injoignable.
-
-**Chaîne d'extraction du registre nigérian.** Le registre compte 8 884 produits toutes classes thérapeutiques confondues. Les 67 termes de recherche y ont renvoyé 1 411 occurrences, soit 1 132 produits distincts, 278 produits étant renvoyés par plusieurs termes. Après filtre de catégorie, de présence effective du terme, de voie systémique et de composants exigés, puis dédoublonnage par numéro d'enregistrement, 1 029 produits ont été retenus pour le panel, dont 604 actifs et 980 porteurs d'un code ATC d'anti-infectieux. **Les effectifs de disponibilité rapportés portent sur ces 1 029 produits, non sur les 8 884 enregistrements du registre, qui n'en constituent que le cadre d'interrogation.**
-
-**Résultats.** La part moyenne des pays inscrivant une molécule décroît de 85,7 % pour la première ligne à 72,4 % pour les molécules à large spectre et 5,4 % pour les recours contre les carbapénémases. Aucun des 14 pays ne réunit les molécules requises contre les métallo-bêta-lactamases NDM. Dix pays n'ont aucune option contre *A. baumannii* résistant aux carbapénèmes. Neuf molécules sont absentes des deux instruments étudiés, dont l'aztréonam, la témocilline et la téicoplanine, anciennes et tombées dans le domaine public.
-
-**Interprétation.** Trois notions distinctes doivent être tenues séparées. L'inscription à une liste nationale de médicaments essentiels est mesurée, sur 14 pays. L'autorisation de mise sur le marché est mesurée, sur un seul pays. La disponibilité physique et financière au chevet du malade **n'est pas mesurée** par ce travail. Une molécule non inscrite est hors d'atteinte ; une molécule inscrite n'est que potentiellement accessible. L'écart mesuré est donc un minorant de l'écart réel. Les absences constatées sur le registre nigérian reposent par ailleurs sur l'exhaustivité des 67 termes de recherche, qui n'interrogent que le nom du produit et non la classe thérapeutique : l'exhaustivité ne peut pas être démontrée. Les effectifs de produits autorisés sont des sommes de comptages par molécule, non des nombres de produits distincts.
-
-## Artefacts disponibles dans le dépôt public
-
-Les scripts, tableaux CSV, figures et manifestes référencés dans les fiches sont inclus dans le dépôt. Les jeux synthétiques des projets 06 à 09 ne sont ni des données du CHU-MEL ni des données de patients. Aucune fiche du portfolio ne porte de donnée issue du CHU-MEL.
-
-## Contrôles à refaire avant toute analyse de données réelles
-
-1. Conserver le fichier source original en lecture seule et calculer son SHA-256.
-2. Noter l’URL, la date de téléchargement, la requête, les conditions d’utilisation, le dictionnaire de données et la version des seuils S/I/R.
-3. Documenter les exclusions et leurs raisons, au lieu de les supprimer silencieusement.
-4. Définir l’unité d’analyse et vérifier les isolats répétés.
-5. Vérifier que les dénominateurs correspondent aux tests réellement effectués.
-6. Comparer manuellement un échantillon de lignes source et de lignes curées.
-7. Refaire les tests sur les fichiers réels et archiver les versions logicielles.
-
-## Projet 04 — Mémoire : biomarqueurs inflammatoires et dysfonctionnement prostatique
+## Projet 03 — Mémoire : biomarqueurs inflammatoires et dysfonctionnement prostatique
 
 **Question.** Les marqueurs biologiques associés à l'inflammation varient-ils selon le niveau de PSA total chez des patients présentant des troubles prostatiques ?
 
@@ -76,7 +48,7 @@ Les scripts, tableaux CSV, figures et manifestes référencés dans les fiches s
 
 **Interprétation.** Une différence de moyenne lymphocytaire d'environ 0,25 G/L est une association d'amplitude modeste. Quatre marqueurs sont comparés sans correction pour comparaisons multiples : avec quatre tests indépendants au seuil de 5 %, la probabilité d'au moins un résultat significatif par le seul effet du hasard avoisine 18 %. L'absence de confirmation histologique fait que la population confond hypertrophie bénigne, prostatite et cancer. Le plan transversal établit une association, non une implication causale. Les moyennes, erreurs standards et valeurs de p ne sont pas vérifiables de façon indépendante, les données individuelles n'étant pas publiées.
 
-## Projet 05 — Indicateurs de santé publique au Bénin (2000–2024)
+## Projet 04 — Indicateurs de santé publique au Bénin (2000–2024)
 
 **Question.** Comment ont évolué l'incidence du paludisme, la mortalité des moins de cinq ans et la couverture vaccinale au Bénin, comparativement à quatre pays voisins et à l'Afrique subsaharienne ?
 
@@ -88,7 +60,7 @@ Les scripts, tableaux CSV, figures et manifestes référencés dans les fiches s
 
 **Interprétation.** Deux précautions conditionnent la lecture. La couverture vaccinale est une estimation modélisée réconciliant données administratives et enquêtes, non un décompte d'enfants vaccinés : une variation annuelle peut refléter une révision des sources ou du modèle autant qu'un changement réel. L'écart entre couverture DTC3 et couverture rougeole est un signal descriptif agrégé au niveau national, qui ne suit aucun enfant d'une dose à l'autre et ne mesure donc aucun abandon individuel du calendrier vaccinal. L'analyse est descriptive et écologique ; elle n'établit aucune causalité et aucune série n'est accompagnée d'un intervalle d'incertitude dans l'interface interrogée.
 
-## Projet 06 — Résistance aux antimicrobiens
+## Projet 05 — Résistance aux antimicrobiens
 
 **Question.** Comment calculer des résumés descriptifs par organisme et antibiotique tout en gardant séparées les catégories S, I et R ?
 
@@ -100,7 +72,7 @@ Les scripts, tableaux CSV, figures et manifestes référencés dans les fiches s
 
 **Interprétation.** Le script démontre l’agrégation et le maintien de S/I/R. Il ne peut établir une prévalence sans plan d’échantillonnage, ni harmoniser des référentiels de seuils non documentés. Les catégories doivent correspondre au référentiel et à la méthode de laboratoire d’origine.
 
-## Projet 07 — Contrôle qualité des séquences
+## Projet 06 — Contrôle qualité des séquences
 
 **Outils.** Python 3 standard, FASTA, FASTQ, CSV, JSON et SVG. Les scripts n’importent ni Biopython ni pandas.
 
@@ -110,7 +82,7 @@ Les scripts, tableaux CSV, figures et manifestes référencés dans les fiches s
 
 **Interprétation.** Le contrôle repère une séquence contenant un taux notable de caractères ambigus et vérifie la génération des métriques. Le scan ORF est volontairement simple ; il n’est pas une annotation, ne cherche pas les ORF inversés et ne permet aucune identification taxonomique ou conclusion sur la résistance.
 
-## Projet 08 — SQL et ETL
+## Projet 07 — SQL et ETL
 
 **Outils.** Python 3 standard, `sqlite3`, SQL, JSON et SHA-256 pour l’empreinte du fichier source. Le script ne dépend pas de pandas.
 
@@ -120,7 +92,7 @@ Les scripts, tableaux CSV, figures et manifestes référencés dans les fiches s
 
 **Interprétation.** L’empreinte permet de reconnaître le fichier utilisé lors d’une exécution, mais ne certifie pas sa provenance biologique. Le moteur testé est SQLite ; une migration vers PostgreSQL, MySQL ou DuckDB demanderait une adaptation et une nouvelle série de tests. La présence d’une dépendance DuckDB dans `requirements.txt` ne signifie pas que le chargeur vérifié a utilisé DuckDB : la sortie d’exécution indique SQLite.
 
-## Projet 09 — Proportions et intervalles de Wilson
+## Projet 08 — Proportions et intervalles de Wilson
 
 **Outils.** Python 3 standard, formule de Wilson implémentée dans le script, CSV/JSON et SVG généré directement.
 
@@ -129,3 +101,17 @@ Les scripts, tableaux CSV, figures et manifestes référencés dans les fiches s
 **Résultats.** Les six groupes contiennent chacun 50 lignes. Les proportions R sont respectivement 32 %, 48 %, 24 %, 60 %, 16 % et 40 %. Les bornes Wilson à 95 % sont calculées à la volée à partir des comptes R et n dans le script et sont exportées dans le CSV. Les résultats sont synthétiques et non cliniques.
 
 **Interprétation.** Les intervalles de Wilson sont adaptés à une proportion binomiale et se comportent mieux que l’approximation normale simple pour de petits n, mais ils ne corrigent ni biais de sélection, ni dépendance entre isolats, ni erreur de classification. Les tendances temporelles ne sont comparables que si les procédures et populations sont suffisamment comparables.
+
+## Artefacts disponibles dans le dépôt public
+
+Les scripts, tableaux CSV, figures et manifestes référencés dans les fiches sont inclus dans le dépôt. Les jeux synthétiques des projets 05 à 08 ne sont ni des données du CHU-MEL ni des données de patients. Aucune fiche du portfolio ne porte de donnée issue du CHU-MEL.
+
+## Contrôles à refaire avant toute analyse de données réelles
+
+1. Conserver le fichier source original en lecture seule et calculer son SHA-256.
+2. Noter l’URL, la date de téléchargement, la requête, les conditions d’utilisation, le dictionnaire de données et la version des seuils S/I/R.
+3. Documenter les exclusions et leurs raisons, au lieu de les supprimer silencieusement.
+4. Définir l’unité d’analyse et vérifier les isolats répétés.
+5. Vérifier que les dénominateurs correspondent aux tests réellement effectués.
+6. Comparer manuellement un échantillon de lignes source et de lignes curées.
+7. Refaire les tests sur les fichiers réels et archiver les versions logicielles.

@@ -7,13 +7,8 @@ Sigles, abréviations et termes techniques employés dans le portfolio. Chaque s
 | Sigle | Développement | Précision |
 |---|---|---|
 | **RAM** | Résistance aux antimicrobiens | *AMR* en anglais, pour *antimicrobial resistance*. |
-| **BLSE** | Bêta-lactamase à spectre étendu | Enzyme bactérienne qui hydrolyse les céphalosporines de troisième génération. |
 | **NDM** | New Delhi metallo-bêta-lactamase | Carbapénémase de classe B, dépendante du zinc. NDM-1 est le premier variant décrit, NDM-5 l'un des plus répandus. |
 | **OXA-48** | Oxacillinase 48 | Carbapénémase de classe D. Le terme *OXA-48-like* désigne la famille des variants proches, dont OXA-181 et OXA-232. |
-| **ABRC** | *Acinetobacter baumannii* résistant aux carbapénèmes | Phénotype retenu dans le projet 03. |
-| **PADR** | *Pseudomonas aeruginosa* à résistance difficile à traiter | Phénotype retenu dans le projet 03. |
-| **SARM** | *Staphylococcus aureus* résistant à la méticilline | Phénotype retenu dans le projet 03. |
-| **ERV** | Entérocoques résistants à la vancomycine | Phénotype retenu dans le projet 03. |
 | **S / I / R** | Sensible, intermédiaire, résistant | Catégorisation clinique d'un résultat d'antibiogramme. |
 | **CMI** | Concentration minimale inhibitrice | Plus faible concentration d'antibiotique inhibant la croissance visible. |
 | **EUCAST** | *European Committee on Antimicrobial Susceptibility Testing* | Référentiel européen d'interprétation des antibiogrammes. |
@@ -50,10 +45,6 @@ Sigles, abréviations et termes techniques employés dans le portfolio. Chaque s
 
 | Sigle | Développement | Précision |
 |---|---|---|
-| **LNME** | Liste nationale des médicaments essentiels | Document ministériel national. L'inscription à une LNME **n'est ni une autorisation de mise sur le marché ni une garantie de disponibilité**. |
-| **AMM** | Autorisation de mise sur le marché | Autorisation réglementaire de commercialisation dans un pays donné. |
-| **NAFDAC** | *National Agency for Food and Drug Administration and Control* | Agence réglementaire du Nigeria, dont le registre public *Greenbook* a été interrogé pour le projet 03. |
-| **ATC** | Classification anatomique, thérapeutique et chimique | Nomenclature de l'OMS classant les substances actives ; les anti-infectieux systémiques relèvent du groupe J. |
 | **DTC3** | Troisième dose du vaccin diphtérie-tétanos-coqueluche | Indicateur de couverture vaccinale complète du nourrisson. |
 | **WUENIC** | *WHO/UNICEF Estimates of National Immunization Coverage* | Estimations conjointes de couverture vaccinale. **Ce sont des estimations, non des décomptes.** |
 | **IGME** | *UN Inter-agency Group for Child Mortality Estimation* | Groupe inter-agences des Nations unies pour l'estimation de la mortalité infantile. |

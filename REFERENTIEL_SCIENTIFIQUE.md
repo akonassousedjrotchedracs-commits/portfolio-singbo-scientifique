@@ -30,9 +30,9 @@ Trois dimensions, dans cet ordre :
 
 > 9 fiches de projet : 5 travaux sur données réelles, dont une collaboration en cours, et 4 démonstrations techniques sur données synthétiques.
 
-Répartition : données réelles → projets 05, 06, 07, 08, 09. Données synthétiques → projets 01, 02, 03, 04. Le dossier `project_10_pan_ram_benin` n'est pas un projet du portfolio et ne doit pas être compté.
+Répartition : données réelles → projets 03, 06, 07, 08, 09. Données synthétiques → projets 05, 02, 03, 04. Le dossier `project_10_pan_ram_benin` n'est pas un projet du portfolio et ne doit pas être compté.
 
-## 4. Mémoire de licence (projet 05)
+## 4. Mémoire de licence (projet 03)
 
 | Élément | Valeur |
 |---|---|
@@ -49,20 +49,13 @@ Répartition : données réelles → projets 05, 06, 07, 08, 09. Données synth�
 
 ## 5. Chiffres des travaux sur données réelles
 
-### Projet 06 — indicateurs de santé publique
+### Projet 02 — carbapénémases NDM et OXA-48
+747 séquences retenues · 955 enregistrements longs (885 NDM + 70 OXA-48-like) · 60 protéines OXA-48-like · 13 scripts · rapport de densité de dépôt 158,5 · p = 0,011 · 92,5 % de séquences nommées exactement (691 / 747) · 92,0 % de concordance stricte (687 / 747).
+
+### Projet 04 — indicateurs de santé publique
 600 valeurs publiques · 4 indicateurs (`SH.DYN.MORT`, `SH.IMM.IDPT`, `SH.IMM.MEAS`, `SH.MLR.INCD.P3`) · Bénin, 4 pays voisins et Afrique subsaharienne · 2000–2024 · source : API de la Banque mondiale, qui diffuse les estimations OMS, UNICEF et IGME.
 
 Deux précautions à énoncer : la couverture vaccinale est une **estimation** (WUENIC) et non un décompte ; l'écart DTC3 / rougeole est un **signal descriptif** et non une mesure d'abandon individuel.
-
-### Projet 08 — carbapénémases NDM et OXA-48
-747 séquences retenues · 955 enregistrements longs (885 NDM + 70 OXA-48-like) · 60 protéines OXA-48-like · 13 scripts · rapport de densité de dépôt 158,5 · p = 0,011 · 92,5 % de séquences nommées exactement (691 / 747) · 92,0 % de concordance stricte (687 / 747).
-
-### Projet 09 — accès aux antibiotiques de recours
-14 pays analysés · Togo sans liste retrouvée · Mauritanie écartée · 40 molécules au panel · année médiane des listes 2021 · 8 884 produits au registre nigérian des autorisations de mise sur le marché · 9 molécules introuvables dans les 14 pays · 7 phénotypes de résistance.
-
-Caveat à faire figurer au résumé **et** à la conclusion : un seul registre d'autorisations a pu être interrogé, celui du Nigeria ; la lecture en matière de disponibilité ne vaut strictement que pour ce pays.
-
-Trois notions à ne jamais confondre : **inscription** à une liste nationale de médicaments essentiels ≠ **autorisation de mise sur le marché** ≠ **disponibilité physique et financière**.
 
 ## 6. Chiffres des démonstrations techniques
 
@@ -75,7 +68,7 @@ Trois notions à ne jamais confondre : **inscription** à une liste nationale de
 
 Chaque fiche doit porter la mention que les données sont synthétiques et qu'elles ne décrivent aucun patient, ni le CHU-MEL, ni aucun établissement réel.
 
-## 7. Collaboration en génomique évolutive (projet 07)
+## 7. Collaboration en génomique évolutive (projet 01)
 
 **Ce qu'elle est** : une collaboration de recherche en cours.
 **Ce qu'elle n'est pas** : un emploi ; une inscription universitaire ; une affiliation institutionnelle.
@@ -97,4 +90,4 @@ Ne jamais supprimer une limite méthodologique déjà énoncée.
 
 ## 9. Vérification des références bibliographiques
 
-Toute référence doit être contrôlée avant publication par l'API `esummary` du NCBI (`db=pubmed`, `retmode=json`) et le titre retourné comparé au titre cité. Trois références fausses ont déjà été interceptées par ce contrôle au cours de la constitution du projet 07 : les identifiants 20418140, 26206567 et 12007400 renvoyaient à des articles sans rapport avec le sujet. Le contrôle est obligatoire, pas facultatif.
+Toute référence doit être contrôlée avant publication par l'API `esummary` du NCBI (`db=pubmed`, `retmode=json`) et le titre retourné comparé au titre cité. Trois références fausses ont déjà été interceptées par ce contrôle au cours de la constitution du projet 01 : les identifiants 20418140, 26206567 et 12007400 renvoyaient à des articles sans rapport avec le sujet. Le contrôle est obligatoire, pas facultatif.

@@ -1,4 +1,4 @@
-# Project 07 — Bacterial Sequence Quality Control
+# Project 06 — Bacterial Sequence Quality Control
 
 **Positioning:** a complementary bioinformatics exercise in the portfolio. This is a technical exercise, not hospital experience or a clinical result.
 
