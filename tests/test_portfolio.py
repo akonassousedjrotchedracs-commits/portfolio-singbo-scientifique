@@ -541,5 +541,43 @@ class HuitProjetsTests(unittest.TestCase):
                 manquants.append(f"{dossier} ne déclare pas ses données comme synthétiques")
         self.assertEqual(manquants, [], f"{manquants}")
 
+    def test_26_pas_de_retour_des_formulations_categoriques(self):
+        """Garde-fou sur les tournures retirées après revue scientifique.
+
+        Il ne s'agit pas d'interdire un vocabulaire, mais d'empêcher le retour
+        de formulations précises qui présentaient une décision clinique comme
+        déterminée, ou une interprétation comme établie.
+        """
+        RETIREES = [
+            # Portée d'une identification enzymatique
+            "commande le traitement",
+            "conditionne donc l'antibiothérapie",
+            "conditionne donc l’antibiothérapie",
+            "conséquence thérapeutique directe",
+            "Il faut recourir à l",
+            "n’y répond pas et exige",
+            "impose un traitement intraveineux",
+            "impose des reprises chirurgicales",
+            "conditionne donc le choix du traitement",
+            # Interprétation présentée comme établie
+            "établit que la méthode détecte",
+            "est donc établie sur l’ensemble des données",
+            "reflète la perte de puissance",
+            # Généralisation au-delà de ce qui est montré
+            "applicable à toute famille de gènes",
+            # Lecture fautive du recouvrement d'intervalles
+            "Des pourcentages différents peuvent avoir des intervalles qui se recouvrent",
+        ]
+        fautifs = []
+        for fichier in self._documents_courants():
+            if fichier.suffix not in (".html", ".md"):
+                continue
+            texte = fichier.read_text(encoding="utf-8")
+            for tournure in RETIREES:
+                if tournure in texte:
+                    fautifs.append(f"{fichier.relative_to(ROOT)} : « {tournure} »")
+        self.assertEqual(fautifs, [],
+                         f"formulation catégorique réintroduite : {fautifs}")
+
 if __name__ == "__main__":
     unittest.main()

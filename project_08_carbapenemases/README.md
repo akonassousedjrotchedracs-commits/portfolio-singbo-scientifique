@@ -14,7 +14,7 @@ Les deux familles étudiées relèvent de mécanismes sans parenté : **NDM** es
 
 ## De quelles maladies parle-t-on
 
-Une carbapénémase ne définit pas une maladie : elle retire le dernier recours thérapeutique dans des tableaux déjà connus — bactériémies et sepsis (dont le sepsis néonatal, où *K. pneumoniae* est la première cause dans les pays à revenu faible ou intermédiaire, PMID 33782558), infections urinaires compliquées, pneumonies nosocomiales et pneumonies acquises sous ventilation, infections intra-abdominales, infections du site opératoire et sur cathéter, méningites après neurochirurgie. Le portage digestif asymptomatique, beaucoup plus fréquent que l'infection, entretient la transmission. La recommandation américaine de référence, mise à jour en 2026, traite séparément les souches productrices d'OXA-48 et celles produisant une métallo-bêta-lactamase comme NDM (PMID 42570093).
+Une carbapénémase ne définit pas une maladie : elle retire le dernier recours thérapeutique dans des tableaux déjà connus — bactériémies et sepsis (dont le sepsis néonatal, où *K. pneumoniae* est la première cause dans les pays à revenu faible ou intermédiaire, PMID 33782558), infections urinaires compliquées, pneumonies nosocomiales et pneumonies acquises sous ventilation, infections intra-abdominales, infections du site opératoire et sur cathéter, méningites après neurochirurgie. La littérature décrit un portage digestif asymptomatique plus fréquent que l'infection, qui entretient la transmission. La recommandation américaine de référence, mise à jour en 2026, traite séparément les souches productrices d'OXA-48 et celles produisant une métallo-bêta-lactamase comme NDM (PMID 42570093).
 
 ## Lacune identifiée et question de recherche
 
@@ -51,7 +51,7 @@ La charge de la résistance bactérienne est maximale en **Afrique de l'Ouest su
 
 ## Portée et applications
 
-- Un **protocole de contrôle en quatre points** — rattachement par identité protéique, contrôle de complétude, confrontation annotation/traduction, dégroupage avant tout test — applicable à toute famille de gènes de résistance.
+- Un **protocole de contrôle en quatre points** — rattachement par identité protéique, contrôle de complétude, confrontation annotation/traduction, dégroupage avant tout test — transposable à d’autres familles de gènes de résistance.
 - Un **chiffrage de l'angle mort africain**, argument mesuré en faveur d'un investissement dans la capacité de séquençage régionale.
 - Un rappel opérationnel pour le **bon usage des antibiotiques** (PMID 31445209) : la carte mondiale des enzymes circulantes ne peut pas remplacer une surveillance locale.
 
