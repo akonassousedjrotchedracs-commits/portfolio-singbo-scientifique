@@ -1,6 +1,6 @@
-# Projet 08 · Carbapénémases NDM et OXA-48 : diversité moléculaire et qualité des données de surveillance
+# Projet 08 · Épidémiologie génomique des carbapénémases NDM et OXA-48-like : diversité allélique, contexte génétique et biais de représentativité des bases publiques
 
-Analyse de 747 séquences réelles téléchargées depuis le NCBI, complétée par 955 enregistrements génomiques longs et par le catalogue de référence du NCBI : attribution de famille par identité protéique, nomenclature par le catalogue, contexte plasmidique, phylogénie de maximum de vraisemblance, contrôle de la qualité des métadonnées et tests d'association à trois unités d'indépendance.
+747 séquences téléchargées depuis le NCBI et 955 enregistrements génomiques longs portant les mêmes allèles. Trois axes : la diversité allélique, nommée par identité exacte au catalogue de référence du NCBI et reconstruite par maximum de vraisemblance sur la protéine puis sur l'ADN ; le contexte génétique, du réplicon porteur aux éléments mobiles qui flanquent le gène ; et la représentativité des dépôts, mesurée par région et corrigée de la redondance des envois.
 
 **Page du projet :** <https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/project_08_carbapenemases/>
 
