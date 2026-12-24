@@ -63,7 +63,7 @@ and `results/synthese_approfondie.json`. The differences in counts (375 against
 371, 35 against 34) come from the nomenclature correction. **The values reported
 on the project page are those of the second set.**
 
-## What this work establishes, and what it does not
+## Scope of the results
 
 Public repositories establish the genetic support of both genes, their
 circulation across species and their nomenclature. They do **not** establish
