@@ -2,77 +2,11 @@
 
 ## Périmètre et principe de traçabilité
 
-Ce document résume les méthodes décrites dans les fiches publiques et les résultats présents dans les fichiers livrés. Les scripts sont inclus dans les neuf dossiers de projets et peuvent être exécutés avec Python standard, à l'exception des projets 07 et 08, qui requièrent des outils de phylogénie externes nommés dans leurs fiches.
+Ce document résume les méthodes décrites dans les fiches publiques et les résultats présents dans les fichiers livrés. Les scripts sont inclus dans les neuf dossiers de projets et peuvent être exécutés avec Python standard, à l'exception des projets 01 et 02, qui requièrent des outils de phylogénie externes nommés dans leurs fiches.
 
-Les projets se répartissent en deux ensembles qu'il importe de ne pas confondre. Les jeux des **projets 01 à 04 sont synthétiques** : leurs résultats sont des sorties de calcul sur une fixture, non des estimations de fréquence clinique ou de surveillance réelle. Les **projets 05 à 09 portent sur des données réelles** : résultats agrégés d'un mémoire soutenu (05), indicateurs publics d'organisations internationales (06), collaboration de recherche en cours sans résultat publié (07), dépôts de séquences publics (08), documents réglementaires publics (09).
+Les projets se répartissent en deux ensembles qu'il importe de ne pas confondre. Les jeux des **projets 06 à 09 sont synthétiques** : leurs résultats sont des sorties de calcul sur une fixture, non des estimations de fréquence clinique ou de surveillance réelle. Les **projets 01 à 05 portent sur des données réelles** : résultats agrégés d'un mémoire soutenu (05), indicateurs publics d'organisations internationales (06), collaboration de recherche en cours sans résultat publié (07), dépôts de séquences publics (08), documents réglementaires publics (09).
 
-## Projet 1 — Résistance aux antimicrobiens
-
-**Question.** Comment calculer des résumés descriptifs par organisme et antibiotique tout en gardant séparées les catégories S, I et R ?
-
-**Outils.** Python 3 standard (`csv`, `collections`, `pathlib`), CSV et SVG généré directement. Le script livré n’utilise pas pandas ni Matplotlib.
-
-**Étapes exécutées.** Lecture du CSV ; vérification des quatre champs obligatoires ; conversion des champs en chaînes et retrait des espaces ; passage des résultats en majuscules ; contrôle des catégories S/I/R ; arrêt si doublons dans la clé isolat-organisme-antibiotique ; calcul des nombres S/I/R et de la proportion R ; export des tableaux et de la figure.
-
-**Résultats observés dans le CSV publié.** Le jeu contient 100 observations synthétiques, réparties sur dix couples organisme–antibiotique (10 tests par couple). Les proportions R par groupe sont 20 %, 10 %, 30 %, 10 %, 40 %, 30 %, 40 %, 30 %, 20 % et 50 % (dans l’ordre du CSV de synthèse). Ce sont des résultats de calcul sur la fixture, pas des fréquences cliniques.
-
-**Interprétation.** Le script démontre l’agrégation et le maintien de S/I/R. Il ne peut établir une prévalence sans plan d’échantillonnage, ni harmoniser des référentiels de seuils non documentés. Les catégories doivent correspondre au référentiel et à la méthode de laboratoire d’origine.
-
-## Projet 2 — Contrôle qualité des séquences
-
-**Outils.** Python 3 standard, FASTA, FASTQ, CSV, JSON et SVG. Les scripts n’importent ni Biopython ni pandas.
-
-**Étapes exécutées.** Lecture des enregistrements FASTA ; mesure de longueur ; calcul de la fraction GC ; décompte des bases ambiguës ; scan exploratoire des trois cadres sur le brin direct à partir d’ATG jusqu’à un codon stop TAA/TAG/TGA ; export des métriques.
-
-**Résultats observés.** seq01 : 64 nt, GC 50 %, 0 base ambiguë, ORF candidat 12 nt. seq02 : 63 nt, GC 49,21 %, 0 base ambiguë, aucun ORF détecté. seq03 : 64 nt, GC 42,86 %, 8 bases ambiguës sur 64 (12,5 %), aucun ORF détecté.
-
-**Interprétation.** Le contrôle repère une séquence contenant un taux notable de caractères ambigus et vérifie la génération des métriques. Le scan ORF est volontairement simple ; il n’est pas une annotation, ne cherche pas les ORF inversés et ne permet aucune identification taxonomique ou conclusion sur la résistance.
-
-## Projet 3 — SQL et ETL
-
-**Outils.** Python 3 standard, `sqlite3`, SQL, JSON et SHA-256 pour l’empreinte du fichier source. Le script ne dépend pas de pandas.
-
-**Étapes exécutées.** Lecture de CSV normalisé ; contrôle de schéma ; normalisation des espaces et de la casse ; contrôle des valeurs obligatoires, catégories S/I/R et doublons ; calcul d’empreinte SHA-256 ; génération de données curées, journal de qualité, manifeste de provenance et résumés SQL.
-
-**Résultats observés.** Le CSV synthétique utilisé par le pipeline ETL contient 191 lignes synthétiques, 191 identifiants générés et 2 espèces. L’exécution s’est terminée avec le statut `SUCCESS` et a généré les agrégats SQL, le classement par fonction fenêtre, l’audit de couverture et les rapports. Les requêtes sont reproductibles sur le fichier fourni.
-
-**Interprétation.** L’empreinte permet de reconnaître le fichier utilisé lors d’une exécution, mais ne certifie pas sa provenance biologique. Le moteur testé est SQLite ; une migration vers PostgreSQL, MySQL ou DuckDB demanderait une adaptation et une nouvelle série de tests. La présence d’une dépendance DuckDB dans `requirements.txt` ne signifie pas que le chargeur vérifié a utilisé DuckDB : la sortie d’exécution indique SQLite.
-
-## Projet 4 — Proportions et intervalles de Wilson
-
-**Outils.** Python 3 standard, formule de Wilson implémentée dans le script, CSV/JSON et SVG généré directement.
-
-**Méthode.** Après contrôle de schéma, valeurs manquantes, catégories et doublons isolat–antibiotique, le script calcule pour chaque groupe le nombre de résultats valides S/I/R, le nombre R, R/n et l’intervalle de Wilson à 95 % (z=1,96). La catégorie I reste dans le dénominateur et demeure distincte; cette convention descriptive ne remplace pas le référentiel et la question scientifique applicables.
-
-**Résultats.** Les six groupes contiennent chacun 50 lignes. Les proportions R sont respectivement 32 %, 48 %, 24 %, 60 %, 16 % et 40 %. Les bornes Wilson à 95 % sont calculées à la volée à partir des comptes R et n dans le script et sont exportées dans le CSV. Les résultats sont synthétiques et non cliniques.
-
-**Interprétation.** Les intervalles de Wilson sont adaptés à une proportion binomiale et se comportent mieux que l’approximation normale simple pour de petits n, mais ils ne corrigent ni biais de sélection, ni dépendance entre isolats, ni erreur de classification. Les tendances temporelles ne sont comparables que si les procédures et populations sont suffisamment comparables.
-
-## Projet 5 — Mémoire : inflammation et dysfonctionnement prostatique
-
-**Question.** Les marqueurs biologiques associés à l'inflammation varient-ils selon le niveau de PSA total chez des patients présentant des troubles prostatiques ?
-
-**Nature des données.** Données réelles, rapportées sous forme agrégée uniquement. Le mémoire porte sur 81 patients âgés de 40 ans et plus au CHUD Ouémé-Plateau : 61 dossiers rétrospectifs (1er janvier 2023 – 20 mars 2024) et 20 participants prospectifs (25 mars – 22 juin 2024), ces derniers suivis en dialyse. Les données individuelles ne sont pas publiées, par confidentialité.
-
-**Méthodes rapportées.** Dosage du PSA total, de la CRP et numération formule sanguine. Résultats présentés en moyenne ± erreur standard de la moyenne, comparaison par test de Mann–Whitney, seuil de signification de 5 %. Aucune mesure de cytokines n'est rapportée.
-
-**Résultats rapportés.** 69 patients (85,2 %) à PSA normal, 12 (14,8 %) à PSA anormal. Lymphocytes : 2,12 contre 1,87 G/L, différence significative au seuil de 5 %. Leucocytes (5,61 contre 5,39), neutrophiles (2,94 contre 2,73) et CRP (4,48 contre 4,61) : aucune différence significative. La figure est produite par `tools/make_figures.py`, fonction `project_05()`, à partir de ces valeurs agrégées.
-
-**Interprétation.** Une différence de moyenne lymphocytaire d'environ 0,25 G/L est une association d'amplitude modeste. Quatre marqueurs sont comparés sans correction pour comparaisons multiples : avec quatre tests indépendants au seuil de 5 %, la probabilité d'au moins un résultat significatif par le seul effet du hasard avoisine 18 %. L'absence de confirmation histologique fait que la population confond hypertrophie bénigne, prostatite et cancer. Le plan transversal établit une association, non une implication causale. Les moyennes, erreurs standards et valeurs de p ne sont pas vérifiables de façon indépendante, les données individuelles n'étant pas publiées.
-
-## Projet 6 — Indicateurs de santé publique au Bénin (2000–2024)
-
-**Question.** Comment ont évolué l'incidence du paludisme, la mortalité des moins de cinq ans et la couverture vaccinale au Bénin, comparativement à quatre pays voisins et à l'Afrique subsaharienne ?
-
-**Nature des données.** Données réelles publiques. API de la Banque mondiale, indicateurs SH.MLR.INCD.P3, SH.DYN.MORT, SH.IMM.IDPT et SH.IMM.MEAS. La Banque mondiale diffuse ces estimations sans les produire : les producteurs sont l'OMS (incidence du paludisme, Rapport mondial sur le paludisme), l'IGME (mortalité des moins de cinq ans) et l'OMS conjointement avec l'UNICEF (couverture vaccinale, estimations WUENIC). Extraction du 27 octobre 2026 : 600 valeurs, 6 zones, 25 années, aucune valeur manquante.
-
-**Méthode.** `scripts/fetch_data.py` télécharge les séries et les enregistre dans `data/indicateurs_bm.csv` ; `scripts/analyse.py` produit le tableau de synthèse et trois figures. Indicateurs dérivés : variation 2000–2024, variation annuelle moyenne 2015–2024 par pente d'une régression log-linéaire, rapport Bénin / Afrique subsaharienne.
-
-**Résultats.** La couverture vaccinale estimée contre la rougeole au Bénin passe de 70 % en 2000 à un maximum de 74 % en 2012, puis recule : 68 % en 2016, 58 % en 2019, 54 % en 2020, 52 % en 2022 et 2023, 44 % en 2024. L'incidence du paludisme et la mortalité des moins de cinq ans reculent sur la même période.
-
-**Interprétation.** Deux précautions conditionnent la lecture. La couverture vaccinale est une estimation modélisée réconciliant données administratives et enquêtes, non un décompte d'enfants vaccinés : une variation annuelle peut refléter une révision des sources ou du modèle autant qu'un changement réel. L'écart entre couverture DTC3 et couverture rougeole est un signal descriptif agrégé au niveau national, qui ne suit aucun enfant d'une dose à l'autre et ne mesure donc aucun abandon individuel du calendrier vaccinal. L'analyse est descriptive et écologique ; elle n'établit aucune causalité et aucune série n'est accompagnée d'un intervalle d'incertitude dans l'interface interrogée.
-
-## Projet 7 — Génomique évolutive des transporteurs de manganèse
+## Projet 01 — Génomique évolutive des transporteurs de manganèse
 
 **Question.** Comment les transporteurs de manganèse ont-ils évolué chez les bactéries lactiques, et que révèle leur distribution sur l'adaptation de ces bactéries à leur niche ?
 
@@ -82,7 +16,7 @@ Les projets se répartissent en deux ensembles qu'il importe de ne pas confondre
 
 **Interprétation.** Aucune. Une fiche sans résultat ne permet aucune interprétation, et c'est délibéré : publier un résultat partiel d'un travail collaboratif non achevé engagerait l'équipe qui le conduit.
 
-## Projet 8 — Épidémiologie génomique des carbapénémases NDM et OXA-48-like
+## Projet 02 — Épidémiologie génomique des carbapénémases NDM et OXA-48-like
 
 **Question.** Que les dépôts publics de séquences permettent-ils d'établir sur la diversité allélique, le contexte génétique et la distribution des carbapénémases NDM et OXA-48-like — et que ne permettent-ils pas d'établir ?
 
@@ -102,7 +36,7 @@ Les projets se répartissent en deux ensembles qu'il importe de ne pas confondre
 
 **Interprétation.** Les dépôts publics établissent le support génétique des deux gènes, leur circulation entre espèces et leur nomenclature. Ils n'établissent pas leur distribution géographique : à population égale, la densité de dépôt varie d'un facteur considérable entre pays, ce qui mesure la capacité de séquençage avant la circulation des souches. L'année de prélèvement n'est renseignée que pour 20,3 % des séquences de NDM et 22,0 % de celles d'OXA-48-like, ce qui interdit toute lecture temporelle. Aucun modèle d'évolution ne hiérarchise les variantes de NDM, parce que 86 % de la variation observée n'est portée que par une seule séquence.
 
-## Projet 9 — Besoin thérapeutique et disponibilité réglementaire des antibiotiques de recours
+## Projet 03 — Besoin thérapeutique et disponibilité réglementaire des antibiotiques de recours
 
 **Question.** Quel écart sépare, phénotype de résistance par phénotype, le besoin thérapeutique documenté par la littérature de traitement et la disponibilité réglementaire des molécules correspondantes en Afrique de l'Ouest ?
 
@@ -118,7 +52,7 @@ Les projets se répartissent en deux ensembles qu'il importe de ne pas confondre
 
 ## Artefacts disponibles dans le dépôt public
 
-Les scripts, tableaux CSV, figures et manifestes référencés dans les fiches sont inclus dans le dépôt. Les jeux synthétiques des projets 01 à 04 ne sont ni des données du CHU-MEL ni des données de patients. Aucune fiche du portfolio ne porte de donnée issue du CHU-MEL.
+Les scripts, tableaux CSV, figures et manifestes référencés dans les fiches sont inclus dans le dépôt. Les jeux synthétiques des projets 06 à 09 ne sont ni des données du CHU-MEL ni des données de patients. Aucune fiche du portfolio ne porte de donnée issue du CHU-MEL.
 
 ## Contrôles à refaire avant toute analyse de données réelles
 
@@ -129,3 +63,69 @@ Les scripts, tableaux CSV, figures et manifestes référencés dans les fiches s
 5. Vérifier que les dénominateurs correspondent aux tests réellement effectués.
 6. Comparer manuellement un échantillon de lignes source et de lignes curées.
 7. Refaire les tests sur les fichiers réels et archiver les versions logicielles.
+
+## Projet 04 — Mémoire : biomarqueurs inflammatoires et dysfonctionnement prostatique
+
+**Question.** Les marqueurs biologiques associés à l'inflammation varient-ils selon le niveau de PSA total chez des patients présentant des troubles prostatiques ?
+
+**Nature des données.** Données réelles, rapportées sous forme agrégée uniquement. Le mémoire porte sur 81 patients âgés de 40 ans et plus au CHUD Ouémé-Plateau : 61 dossiers rétrospectifs (1er janvier 2023 – 20 mars 2024) et 20 participants prospectifs (25 mars – 22 juin 2024), ces derniers suivis en dialyse. Les données individuelles ne sont pas publiées, par confidentialité.
+
+**Méthodes rapportées.** Dosage du PSA total, de la CRP et numération formule sanguine. Résultats présentés en moyenne ± erreur standard de la moyenne, comparaison par test de Mann–Whitney, seuil de signification de 5 %. Aucune mesure de cytokines n'est rapportée.
+
+**Résultats rapportés.** 69 patients (85,2 %) à PSA normal, 12 (14,8 %) à PSA anormal. Lymphocytes : 2,12 contre 1,87 G/L, différence significative au seuil de 5 %. Leucocytes (5,61 contre 5,39), neutrophiles (2,94 contre 2,73) et CRP (4,48 contre 4,61) : aucune différence significative. La figure est produite par `tools/make_figures.py`, fonction `project_05()`, à partir de ces valeurs agrégées.
+
+**Interprétation.** Une différence de moyenne lymphocytaire d'environ 0,25 G/L est une association d'amplitude modeste. Quatre marqueurs sont comparés sans correction pour comparaisons multiples : avec quatre tests indépendants au seuil de 5 %, la probabilité d'au moins un résultat significatif par le seul effet du hasard avoisine 18 %. L'absence de confirmation histologique fait que la population confond hypertrophie bénigne, prostatite et cancer. Le plan transversal établit une association, non une implication causale. Les moyennes, erreurs standards et valeurs de p ne sont pas vérifiables de façon indépendante, les données individuelles n'étant pas publiées.
+
+## Projet 05 — Indicateurs de santé publique au Bénin (2000–2024)
+
+**Question.** Comment ont évolué l'incidence du paludisme, la mortalité des moins de cinq ans et la couverture vaccinale au Bénin, comparativement à quatre pays voisins et à l'Afrique subsaharienne ?
+
+**Nature des données.** Données réelles publiques. API de la Banque mondiale, indicateurs SH.MLR.INCD.P3, SH.DYN.MORT, SH.IMM.IDPT et SH.IMM.MEAS. La Banque mondiale diffuse ces estimations sans les produire : les producteurs sont l'OMS (incidence du paludisme, Rapport mondial sur le paludisme), l'IGME (mortalité des moins de cinq ans) et l'OMS conjointement avec l'UNICEF (couverture vaccinale, estimations WUENIC). Extraction du 27 octobre 2026 : 600 valeurs, 6 zones, 25 années, aucune valeur manquante.
+
+**Méthode.** `scripts/fetch_data.py` télécharge les séries et les enregistre dans `data/indicateurs_bm.csv` ; `scripts/analyse.py` produit le tableau de synthèse et trois figures. Indicateurs dérivés : variation 2000–2024, variation annuelle moyenne 2015–2024 par pente d'une régression log-linéaire, rapport Bénin / Afrique subsaharienne.
+
+**Résultats.** La couverture vaccinale estimée contre la rougeole au Bénin passe de 70 % en 2000 à un maximum de 74 % en 2012, puis recule : 68 % en 2016, 58 % en 2019, 54 % en 2020, 52 % en 2022 et 2023, 44 % en 2024. L'incidence du paludisme et la mortalité des moins de cinq ans reculent sur la même période.
+
+**Interprétation.** Deux précautions conditionnent la lecture. La couverture vaccinale est une estimation modélisée réconciliant données administratives et enquêtes, non un décompte d'enfants vaccinés : une variation annuelle peut refléter une révision des sources ou du modèle autant qu'un changement réel. L'écart entre couverture DTC3 et couverture rougeole est un signal descriptif agrégé au niveau national, qui ne suit aucun enfant d'une dose à l'autre et ne mesure donc aucun abandon individuel du calendrier vaccinal. L'analyse est descriptive et écologique ; elle n'établit aucune causalité et aucune série n'est accompagnée d'un intervalle d'incertitude dans l'interface interrogée.
+
+## Projet 06 — Résistance aux antimicrobiens
+
+**Question.** Comment calculer des résumés descriptifs par organisme et antibiotique tout en gardant séparées les catégories S, I et R ?
+
+**Outils.** Python 3 standard (`csv`, `collections`, `pathlib`), CSV et SVG généré directement. Le script livré n’utilise pas pandas ni Matplotlib.
+
+**Étapes exécutées.** Lecture du CSV ; vérification des quatre champs obligatoires ; conversion des champs en chaînes et retrait des espaces ; passage des résultats en majuscules ; contrôle des catégories S/I/R ; arrêt si doublons dans la clé isolat-organisme-antibiotique ; calcul des nombres S/I/R et de la proportion R ; export des tableaux et de la figure.
+
+**Résultats observés dans le CSV publié.** Le jeu contient 100 observations synthétiques, réparties sur dix couples organisme–antibiotique (10 tests par couple). Les proportions R par groupe sont 20 %, 10 %, 30 %, 10 %, 40 %, 30 %, 40 %, 30 %, 20 % et 50 % (dans l’ordre du CSV de synthèse). Ce sont des résultats de calcul sur la fixture, pas des fréquences cliniques.
+
+**Interprétation.** Le script démontre l’agrégation et le maintien de S/I/R. Il ne peut établir une prévalence sans plan d’échantillonnage, ni harmoniser des référentiels de seuils non documentés. Les catégories doivent correspondre au référentiel et à la méthode de laboratoire d’origine.
+
+## Projet 07 — Contrôle qualité des séquences
+
+**Outils.** Python 3 standard, FASTA, FASTQ, CSV, JSON et SVG. Les scripts n’importent ni Biopython ni pandas.
+
+**Étapes exécutées.** Lecture des enregistrements FASTA ; mesure de longueur ; calcul de la fraction GC ; décompte des bases ambiguës ; scan exploratoire des trois cadres sur le brin direct à partir d’ATG jusqu’à un codon stop TAA/TAG/TGA ; export des métriques.
+
+**Résultats observés.** seq01 : 64 nt, GC 50 %, 0 base ambiguë, ORF candidat 12 nt. seq02 : 63 nt, GC 49,21 %, 0 base ambiguë, aucun ORF détecté. seq03 : 64 nt, GC 42,86 %, 8 bases ambiguës sur 64 (12,5 %), aucun ORF détecté.
+
+**Interprétation.** Le contrôle repère une séquence contenant un taux notable de caractères ambigus et vérifie la génération des métriques. Le scan ORF est volontairement simple ; il n’est pas une annotation, ne cherche pas les ORF inversés et ne permet aucune identification taxonomique ou conclusion sur la résistance.
+
+## Projet 08 — SQL et ETL
+
+**Outils.** Python 3 standard, `sqlite3`, SQL, JSON et SHA-256 pour l’empreinte du fichier source. Le script ne dépend pas de pandas.
+
+**Étapes exécutées.** Lecture de CSV normalisé ; contrôle de schéma ; normalisation des espaces et de la casse ; contrôle des valeurs obligatoires, catégories S/I/R et doublons ; calcul d’empreinte SHA-256 ; génération de données curées, journal de qualité, manifeste de provenance et résumés SQL.
+
+**Résultats observés.** Le CSV synthétique utilisé par le pipeline ETL contient 191 lignes synthétiques, 191 identifiants générés et 2 espèces. L’exécution s’est terminée avec le statut `SUCCESS` et a généré les agrégats SQL, le classement par fonction fenêtre, l’audit de couverture et les rapports. Les requêtes sont reproductibles sur le fichier fourni.
+
+**Interprétation.** L’empreinte permet de reconnaître le fichier utilisé lors d’une exécution, mais ne certifie pas sa provenance biologique. Le moteur testé est SQLite ; une migration vers PostgreSQL, MySQL ou DuckDB demanderait une adaptation et une nouvelle série de tests. La présence d’une dépendance DuckDB dans `requirements.txt` ne signifie pas que le chargeur vérifié a utilisé DuckDB : la sortie d’exécution indique SQLite.
+
+## Projet 09 — Proportions et intervalles de Wilson
+
+**Outils.** Python 3 standard, formule de Wilson implémentée dans le script, CSV/JSON et SVG généré directement.
+
+**Méthode.** Après contrôle de schéma, valeurs manquantes, catégories et doublons isolat–antibiotique, le script calcule pour chaque groupe le nombre de résultats valides S/I/R, le nombre R, R/n et l’intervalle de Wilson à 95 % (z=1,96). La catégorie I reste dans le dénominateur et demeure distincte; cette convention descriptive ne remplace pas le référentiel et la question scientifique applicables.
+
+**Résultats.** Les six groupes contiennent chacun 50 lignes. Les proportions R sont respectivement 32 %, 48 %, 24 %, 60 %, 16 % et 40 %. Les bornes Wilson à 95 % sont calculées à la volée à partir des comptes R et n dans le script et sont exportées dans le CSV. Les résultats sont synthétiques et non cliniques.
+
+**Interprétation.** Les intervalles de Wilson sont adaptés à une proportion binomiale et se comportent mieux que l’approximation normale simple pour de petits n, mais ils ne corrigent ni biais de sélection, ni dépendance entre isolats, ni erreur de classification. Les tendances temporelles ne sont comparables que si les procédures et populations sont suffisamment comparables.

@@ -1,4 +1,4 @@
-# Projet 07 · Génomique évolutive d'une famille de transporteurs de manganèse chez les bactéries lactiques
+# Projet 01 · Génomique évolutive d'une famille de transporteurs de manganèse chez les bactéries lactiques
 
 **Collaboration de recherche en cours, à distance, avec une équipe de l'Institut national de la recherche scientifique (INRS, Québec), depuis novembre 2026.**
 
@@ -44,7 +44,7 @@ Retracer l'histoire évolutive d'une famille de transporteurs de métaux chez le
 | Évolution moléculaire | En cours |
 | Écologie des streptocoques associés aux insectes | À venir |
 
-## Ce que cette fiche établit
+## Portée de cette fiche
 
 - **Observé :** rien n'est rapporté ici — les résultats relèvent de travaux non publiés.
 - **Interprété :** rien — aucune conclusion scientifique n'est avancée.

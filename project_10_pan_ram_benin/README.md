@@ -6,7 +6,7 @@ qui appuie la proposition n° 5 de la
 aux autorités sanitaires : inscrire les actions du prochain plan national avec
 une valeur de départ chiffrée et une cible datée.
 
-## Ce qui a été établi
+## Éléments établis
 
 Le plan national 2019-2024 est arrivé à échéance sans successeur publié. Son
 dépouillement intégral, activité par activité, donne :
@@ -29,7 +29,7 @@ réponse possible, faute que le plan dise ce qu'atteindre un objectif
 signifierait. L'évaluation nationale conduite en 2024 a dû construire une
 échelle de notation après coup pour pouvoir conclure quoi que ce soit.
 
-## Ce qui est proposé
+## Propositions
 
 `results/grille_indicateurs.csv` contient 13 indicateurs de remplacement, tous
 des proportions avec dénominateur explicite, dont 5 portent une valeur de

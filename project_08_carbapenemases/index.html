@@ -4,7 +4,7 @@
 <body class="project-page">
 <aside class="portfolio-context"><strong>Lien avec le parcours :</strong> ce projet applique sur données publiques réelles les méthodes de génomique comparative que j’emploie dans ma collaboration de recherche en cours. Aucune donnée du Centre Hospitalier Universitaire de la Mère et de l’Enfant Lagune (CHU-MEL) n’y figure.</aside>
 <main><p class="page-back"><a href="../index.html">Retour au portfolio</a></p>
-<header class="project-hero"><span class="eyebrow">Projet 08 · résistance aux antimicrobiens</span><h1>Épidémiologie génomique des carbapénémases NDM et OXA-48-like : diversité allélique, contexte génétique et représentativité des données publiques</h1><p>747 séquences téléchargées du National Center for Biotechnology Information (NCBI) et 955 enregistrements génomiques longs portant les mêmes allèles. Trois axes : la diversité allélique, nommée par le catalogue de référence et reconstruite par maximum de vraisemblance sur la protéine puis sur l’ADN ; le contexte génétique, du réplicon porteur aux éléments mobiles qui flanquent le gène ; et la représentativité des dépôts, mesurée par région et corrigée de la redondance des envois.</p><span class="study-badge">Données publiques réelles · analyse reproductible</span></header>
+<header class="project-hero"><span class="eyebrow">Projet 02 · résistance aux antimicrobiens</span><h1>Épidémiologie génomique des carbapénémases NDM et OXA-48-like : diversité allélique, contexte génétique et représentativité des données publiques</h1><p>747 séquences téléchargées du National Center for Biotechnology Information (NCBI) et 955 enregistrements génomiques longs portant les mêmes allèles. Trois axes : la diversité allélique, nommée par le catalogue de référence et reconstruite par maximum de vraisemblance sur la protéine puis sur l’ADN ; le contexte génétique, du réplicon porteur aux éléments mobiles qui flanquent le gène ; et la représentativité des dépôts, mesurée par région et corrigée de la redondance des envois.</p><span class="study-badge">Données publiques réelles · analyse reproductible</span></header>
 <dl class="project-brief" aria-label="En bref"><div><dt>Objectif</dt><dd>Évaluer la qualité, la représentativité et la fiabilité des séquences publiques de carbapénémases NDM et OXA-48-like, puis déterminer dans quelle mesure la prise en compte de leur structure de dépendance influence les conclusions relatives à leur distribution géographique et à leur diversité moléculaire.</dd></div><div><dt>Données &amp; méthodes</dt><dd>1 797 enregistrements NCBI, 955 enregistrements génomiques longs, les tables de caractéristiques correspondantes et le catalogue de référence du NCBI ; famille attribuée par identité protéique ; maximum de vraisemblance sur la protéine (LG + Γ) et sur l’ADN guidé par codons (GTR + Γ) ; association testée par permutation au niveau des lots de soumission.</dd></div><div><dt>Résultat clé</dt><dd>À population égale, la région africaine dépose 158 fois moins de séquences que la région la plus active. Le gène est porté par un plasmide chez 82 espèces hôtes et flanqué d’une transposase dans 91 % des enregistrements. L’association entre variante et région, testée par permutation au niveau des lots de soumission, est établie pour NDM (p = 0,011).</dd></div><div><dt>Reproductibilité</dt><dd>Treize scripts, numéros d’accession et version datée du catalogue de référence enregistrés, graines fixées pour tous les rééchantillonnages et toutes les permutations.</dd></div></dl>
 
 <div class="why-box"><strong>Portée clinique et de santé publique</strong><p>Les carbapénèmes sont les antibiotiques de dernier recours contre les entérobactéries multirésistantes, et l’OMS place ces bactéries au plus haut niveau de priorité mondiale<sup class="ref-call"><a href="#references">[15]</a></sup>. Mais toutes les carbapénémases ne se traitent pas de la même façon : une souche productrice d’OXA-48 répond à la ceftazidime-avibactam, une productrice de NDM n’y répond pas et exige des molécules plus rares et plus chères. Savoir quelle enzyme circule conditionne donc l’antibiothérapie probabiliste et les choix d’approvisionnement d’un hôpital. Faute de surveillance de terrain dans la plupart des pays d’Afrique de l’Ouest, cette information vient des bases publiques de séquences : il faut donc savoir ce qu’elles contiennent réellement, et ce qu’elles ignorent.</p></div>
@@ -70,7 +70,7 @@
 <h3>6.1. Densité de dépôt rapportée à la population, par région</h3>
 <p>Les 747 séquences proviennent de 38 pays. Deux régions en fournissent les deux tiers : l’Asie du Sud-Est (295 séquences) et la Méditerranée orientale (200). L’Afrique en compte <strong>2</strong>, soit 0,27 % du total. Mise en regard du taux de mortalité attribuable le plus élevé du monde relevé en Afrique de l’Ouest subsaharienne, cette part dessine un défaut d’observation, non une absence de circulation. Le Bénin ne figure dans aucun des deux jeux.</p>
 <figure class="figure-card"><img src="results/fig_repartition_geographique.png" alt="Répartition des séquences de carbapénémases par région de l’OMS : l’Afrique n’en compte que deux" loading="lazy"><figcaption class="figure-meta">Figure produite par <code>scripts/analyse.py</code>. Ce déséquilibre mesure l’effort de séquençage, pas la circulation réelle des gènes.</figcaption></figure>
-<p><strong>Rapportée à la population, la densité de dépôt varie d’un facteur 158.</strong> Dire d’un échantillon qu’il est « de commodité » ne dit pas de combien il penche. En rapportant les dépôts à la population de chaque région, l’écart devient mesurable : la région de la Méditerranée orientale dépose 23,78 séquences pour 100 millions d’habitants, la région africaine 0,15 — un rapport de 158 pour 1. Le même déséquilibre se lit sur le nombre de pays : 2 des 47 territoires de la région africaine ont déposé au moins une séquence de ces deux familles.</p>
+<p><strong>Rapportée à la population, la densité de dépôt varie d’un facteur 158.</strong> Qualifier l’échantillon de « commodité » n’en indique pas l’amplitude. Rapportés à la population de chaque région, les dépôts rendent l’écart mesurable : la région de la Méditerranée orientale dépose 23,78 séquences pour 100 millions d’habitants, la région africaine 0,15 — un rapport de 158 pour 1. Le même déséquilibre se lit sur le nombre de pays : 2 des 47 territoires de la région africaine ont déposé au moins une séquence de ces deux familles.</p>
 <figure class="figure-card"><img src="results/fig_biais_depot.png" alt="Séquences déposées pour 100 millions d’habitants et nombre de pays déposants, par région de l’OMS" loading="lazy"><figcaption class="figure-meta">Composition des régions : Observatoire mondial de la santé. Population : Banque mondiale, indicateur SP.POP.TOTL. Figure produite par <code>scripts/densite.py</code> et <code>scripts/approfondir.py</code>.</figcaption></figure>
 
 <h3>6.2. Complétude des séquences codantes déposées</h3>
@@ -88,14 +88,14 @@
 
 <h3>6.5. Nomenclature des variantes par le catalogue de référence</h3>
 <p>Nommer une variante d’après l’annotation majoritaire de ses déposants a une faiblesse évidente : une variante systématiquement mal annotée resterait mal nommée. Chaque protéine a donc été confrontée au <em>Reference Gene Catalog</em> du NCBI, version 2026-10-29.1, qui fait autorité pour la nomenclature des bêta-lactamases.<sup class="ref-call"><a href="#references">[19]</a></sup></p>
-<p><strong>691 séquences sur 747 (92,5 %) correspondent exactement, acide aminé par acide aminé, à un allèle de référence.</strong> L’annotation du déposant était juste dans 687 cas ; le catalogue a nommé 2 séquences que leur déposant avait laissées sans nom, et corrigé 2 séquences : le protéotype NDM-P024, annoté <code>NDM-16</code>, code en réalité <code>NDM-16b</code>. La nomenclature du jeu ne dépend donc plus du soin des déposants. Deux proportions distinctes se déduisent de ces comptages et le fichier de résultats les publie séparément : l’annotation du déposant était exacte pour 687 séquences sur 747, soit 92,0 %, tandis que le nom de variante est établi avec exactitude pour 691 séquences sur 747, soit 92,5 %, en comptant les corrections et les attributions du catalogue. La seconde proportion est celle retenue dans cette fiche, puisqu’elle décrit l’état du jeu après confrontation au catalogue et non la qualité initiale des dépôts.</p>
+<p><strong>691 séquences sur 747 (92,5 %) correspondent exactement, acide aminé par acide aminé, à un allèle de référence.</strong> L’annotation du déposant était juste dans 687 cas ; le catalogue a nommé 2 séquences que leur déposant avait laissées sans nom, et corrigé 2 séquences : le protéotype NDM-P024, annoté <code>NDM-16</code>, code <code>NDM-16b</code>. La nomenclature du jeu est donc établie indépendamment des annotations déposées. Deux proportions distinctes se déduisent de ces comptages et le fichier de résultats les publie séparément : l’annotation du déposant était exacte pour 687 séquences sur 747, soit 92,0 %, tandis que le nom de variante est établi avec exactitude pour 691 séquences sur 747, soit 92,5 %, en comptant les corrections et les attributions du catalogue. La seconde proportion est celle retenue dans cette fiche, puisqu’elle décrit l’état du jeu après confrontation au catalogue et non la qualité initiale des dépôts.</p>
 <p>Les 56 séquences restantes ne correspondent à aucun allèle de référence. <strong>43 d’entre elles sont les protéines tronquées déjà repérées au point 6.2</strong> : leur non-correspondance est attendue, et le catalogue le confirme indépendamment du contrôle de longueur. Les 13 autres, réparties en 10 protéotypes distincts, codent une protéine complète qui diffère de l’allèle nommé le plus proche par un à douze acides aminés. Trois portent des numéros d’allèle (<code>OXA-1481</code>, <code>OXA-1482</code>, <code>OXA-1485</code>) plus récents que la version du catalogue utilisée : le système de nomenclature lui-même avance par à-coups. Un quatrième, <code>NDM-P012</code>, est annoté NDM-5 par ses quatre déposants indiens alors qu’il en diffère d’un acide aminé. Les six derniers n’ont jamais été nommés — variantes non encore déclarées, ou erreurs de séquençage non détectées. Les départager exigerait de reprendre les lectures brutes, qui ne sont pas déposées.</p>
 <div class="data-table"><table><thead><tr><th>Protéotype</th><th>Famille</th><th>Allèle nommé le plus proche</th><th>Identité</th></tr></thead><tbody><tr><td>NDM-P012</td><td>NDM</td><td>NDM-5</td><td>99,63 %</td></tr><tr><td>NDM-P458</td><td>NDM</td><td>NDM-1</td><td>99,63 %</td></tr><tr><td>NDM-P459</td><td>NDM</td><td>NDM-1</td><td>99,63 %</td></tr><tr><td>OXA-48-like-P407</td><td>OXA-48-like</td><td>OXA-48</td><td>99,62 %</td></tr><tr><td>OXA-48-like-P405</td><td>OXA-48-like</td><td>OXA-244</td><td>99,62 %</td></tr><tr><td>OXA-48-like-P414</td><td>OXA-48-like</td><td>OXA-204</td><td>99,62 %</td></tr><tr><td>NDM-P460</td><td>NDM</td><td>NDM-1</td><td>99,26 %</td></tr><tr><td>OXA-48-like-P472</td><td>OXA-48-like</td><td>OXA-48</td><td>96,98 %</td></tr><tr><td>NDM-P449</td><td>NDM</td><td>NDM-5</td><td>95,93 %</td></tr><tr><td>NDM-P448</td><td>NDM</td><td>NDM-1</td><td>95,56 %</td></tr></tbody></table></div>
 <p class="note">Protéines complètes sans correspondance exacte dans le catalogue (version 2026-10-29.1, empreinte SHA-256 <code>c60040cddf242e01…</code>). Le fichier complet est <code>data/nomenclature.csv</code>.</p>
 <p><strong>Réplication indépendante des dix protéotypes candidats.</strong> Une variante réelle doit pouvoir être retrouvée par une autre équipe. Chacun des dix protéotypes a donc été rapporté à son lot de soumission&nbsp;: <strong>les dix proviennent d’un seul lot chacun</strong>, et deux d’entre eux — NDM-P448 et NDM-P449 — du même envoi, déposé le même jour par le même laboratoire. Aucun n’a été observé deux fois indépendamment. En l’état, aucun ne peut être distingué d’une erreur de séquençage par la seule réplication&nbsp;; seul NDM-P012, déposé en quatre exemplaires par une même équipe indienne, atteint un effectif qui justifierait une vérification au laboratoire.</p>
 
 <h3>6.6. Phylogénie des variantes sous modèle d’évolution</h3>
-<p>La première version de ce travail mesurait la parenté par une distance simple entre protéines. Cette mesure ne tient compte ni de la fréquence inégale des substitutions entre acides aminés, ni de l’hétérogénéité des vitesses d’évolution entre positions. L’arbre a donc été refait par <strong>maximum de vraisemblance sous le modèle LG avec vitesses hétérogènes entre sites</strong><sup class="ref-call"><a href="#references">[21]</a></sup><sup class="ref-call"><a href="#references">[20]</a></sup>, chacun des 100 rééchantillonnages des colonnes donnant lieu à une nouvelle estimation de vraisemblance.</p>
+<p>Une distance simple entre protéines, et les méthodes de proximité qui en dérivent<sup class="ref-call"><a href="#references">[14]</a></sup>, ne tiennent compte ni de la fréquence inégale des substitutions entre acides aminés, ni de l’hétérogénéité des vitesses d’évolution entre positions. La parenté est donc estimée par <strong>maximum de vraisemblance sous le modèle LG avec vitesses hétérogènes entre sites</strong><sup class="ref-call"><a href="#references">[21]</a></sup><sup class="ref-call"><a href="#references">[20]</a></sup>, chacun des 100 rééchantillonnages des colonnes donnant lieu à une nouvelle estimation de vraisemblance.</p>
 <p><strong>Le résultat diffère selon la famille.</strong> Chez OXA-48-like, un groupe de onze variantes divergentes — OXA-1435 à OXA-1443 et OXA-731 — se détache du noyau OXA-48 / OXA-181 / OXA-232 avec un soutien de 93 à 100 %. Ce groupe constitue une sous-lignée distincte. Mais à l’intérieur du noyau, rien n’est résolu, et chez NDM rien ne l’est nulle part : 1 branche sur 77 atteint 70 % de soutien, aucune n’atteint 90 %, et le soutien médian est de 1 %. Pour OXA-48-like, 3 branches sur 57, toutes situées dans ce même groupe divergent.</p>
 <p><strong>Le nombre de positions informatives rend compte de cette différence.</strong> L’alignement NDM compte 270 colonnes, dont 65 variables, mais seulement <strong>10 informatives</strong> pour une reconstruction : les autres portent une substitution vue une seule fois. Pour OXA-48-like, 33 colonnes informatives sur 265 — et elles distinguent justement le groupe divergent. Un modèle plus riche ne crée pas de signal là où les séquences n’en portent pas : les variantes courantes de NDM ne peuvent pas être hiérarchisées sur la seule séquence protéique, et une figure qui les hiérarchiserait surinterpréterait les données.</p>
 <p><strong>L’analyse protéique ignore les substitutions synonymes.</strong> Les substitutions qui changent le codon sans changer l’acide aminé sont invisibles au niveau protéique, alors qu’elles portent du signal phylogénétique et sont souvent les plus nombreuses. Le résultat négatif obtenu sur la protéine pourrait donc dépendre de l’unité d’analyse plutôt que du gène. L’analyse a été reprise à l’échelle du nucléotide. Pour chaque séquence retenue, la séquence codante a été retrouvée dans l’enregistrement par traduction des six cadres de lecture et correspondance exacte avec la protéine déposée&nbsp;— 685 séquences codantes extraites, sans échec. L’alignement est guidé par les codons, pour qu’aucune colonne ne se décale d’un tiers de codon&nbsp;; le modèle est GTR avec vitesses hétérogènes entre sites, et le rééchantillonnage porte sur les codons entiers, les trois bases d’un codon n’étant pas indépendantes.</p>
@@ -172,23 +172,22 @@
 <p>Les limites qui bornent ces usages sont exposées en section 9.</p>
 
 <h2>9. Limites</h2>
-<p>La première version de ce travail énonçait six limites&nbsp;; quatre ont été levées. Les analyses qui les ont levées en ont fait apparaître d’autres, qui ont été traitées à leur tour. Les limites qui subsistent sont énoncées ci-dessous, avec la mesure de ce qui les rend infranchissables en l’état des données.</p>
-<h3>9.1. Limites de la première version, levées</h3>
+<p>Cette section distingue les points qu’une analyse dédiée permet de contrôler, avec la mesure de ce qu’elle établit, de ceux que les données publiques ne permettent pas de trancher. Les seconds conditionnent la portée des résultats de la section 7.</p>
+<h3>9.1. Points contrôlés par une analyse dédiée</h3>
 <ul>
-<li><strong>Le biais d’échantillonnage est maintenant mesuré.</strong> Il ne suffisait pas de qualifier l’échantillon de « commodité » : rapporté à la population, l’écart entre régions atteint 158 pour 1, et 2 des 47 territoires de la région africaine ont déposé au moins une séquence. Le biais reste entier, mais il est quantifié et peut être discuté.</li>
-<li><strong>Le contexte génétique a été établi.</strong> Il était absent du jeu principal — 1 109 des 1 138 enregistrements ne déclarent aucun réplicon. Il a été reconstitué sur 955 enregistrements longs portant les mêmes allèles : support plasmidique quasi exclusif, 82 espèces hôtes pour blaNDM. Le clone hôte, lui, n’est toujours pas analysé : il exigerait un typage par génome entier, hors de portée de dépôts de gène isolé.</li>
-<li><strong>L’arbre repose désormais sur un modèle d’évolution.</strong> La distance simple et l’arbre de proximité<sup class="ref-call"><a href="#references">[14]</a></sup> ont été remplacés par un maximum de vraisemblance sous modèle LG avec vitesses hétérogènes. Le gain est réel : chez OXA-48-like, le modèle fait apparaître un groupe de onze variantes divergentes soutenu à 93–100 %, que la distance simple ne distinguait pas aussi nettement. Chez NDM en revanche, la conclusion est inchangée, ce qui la renforce : l’absence de résolution vient des données, pas de la méthode.</li>
-<li><strong>La nomenclature ne dépend plus des déposants.</strong> Chaque protéine est nommée par identité exacte au catalogue de référence du NCBI (version 2026-10-29.1). 2 séquences ont été renommées et 2 nommées pour la première fois. Une variante systématiquement mal annotée ne peut plus passer inaperçue.</li>
+<li><strong>Le biais d’échantillonnage est quantifié.</strong> Qualifier l’échantillon de « commodité » n’en indique pas l’amplitude. Rapporté à la population, l’écart de densité de dépôt entre régions atteint 158 pour 1, et 2 des 47 territoires de la région africaine ont déposé au moins une séquence. Le biais demeure entier ; il est mesuré, donc discutable.</li>
+<li><strong>Le contexte génétique est établi sur un second jeu.</strong> Il est absent du jeu principal : 1 109 des 1 138 enregistrements ne déclarent aucun réplicon. Il est reconstitué sur les 955 enregistrements longs portant les mêmes allèles — support plasmidique quasi exclusif, 82 espèces hôtes pour <em>bla</em>NDM.</li>
+<li><strong>La parenté est estimée sous modèle d’évolution.</strong> Chez OXA-48-like, le maximum de vraisemblance fait apparaître un groupe de onze variantes divergentes soutenu à 93–100 %. Chez NDM, aucune hiérarchie ne se dégage. Le contraste entre les deux familles établit que la méthode détecte du signal là où il existe : l’absence de résolution chez NDM tient aux données, non à la méthode.</li>
+<li><strong>Le résultat négatif sur NDM ne dépend pas de l’unité analysée.</strong> Les substitutions synonymes, invisibles sur la protéine, pourraient porter un signal que l’analyse protéique manquerait. L’analyse conduite sur l’ADN, alignée par codons sous modèle GTR + Γ, donne le même résultat pour NDM et une résolution nettement meilleure pour OXA-48-like.</li>
+<li><strong>La nomenclature est indépendante des annotations des déposants.</strong> Chaque protéine est nommée par identité exacte au catalogue de référence du NCBI, version 2026-10-29.1. Deux séquences sont renommées et deux nommées pour la première fois. Une variante systématiquement mal annotée par les déposants ne passerait pas inaperçue.</li>
+<li><strong>La non-indépendance des dépôts est corrigée sans perte de données.</strong> Le dégroupage par lot de soumission écarte 80 % des séquences pour ne retenir que 69 observations. La permutation du label au niveau des lots conserve les 371 séquences, préserve exactement la structure de grappe et fournit un test valide : p = 0,011, contre p = 0,048 après dégroupage. La redondance est mesurée et non supposée : corrélation intra-lot de 0,505 pour NDM, effet de grappe de 2,43.</li>
+<li><strong>Le support du gène est caractérisé, et non seulement localisé.</strong> La localisation plasmidique n’indique pas le mécanisme qui a porté le gène sur le plasmide. Le relevé des 10 kb entourant le gène sur 856 enregistrements identifie les éléments mobiles qui l’accompagnent — ISAba125 et <em>ble</em>MBL pour <em>bla</em>NDM, IS1999 et Tn1999 pour <em>bla</em>OXA-48 — et la séparation entre les deux familles est totale.</li>
+<li><strong>Les variantes candidates sont éprouvées par la réplication.</strong> Les 10 protéotypes complets absents du catalogue proviennent chacun d’un seul lot de soumission : aucun n’est confirmé par une seconde équipe. Ils sont qualifiés en conséquence.</li>
+<li><strong>Les 82 espèces hôtes sont triées selon la solidité de leur appui.</strong> Une espèce déclarée sur un seul contig d’assemblage peut résulter d’une contamination. 73 des 82 espèces de <em>bla</em>NDM s’appuient sur au moins un enregistrement dont le réplicon est identifié ; les 9 autres sont signalées comme telles.</li>
 </ul>
-<h3>9.2. Limites apparues en cours d’analyse, levées</h3>
-<p><strong>Le résultat négatif sur l’arbre de NDM ne dépend plus de l’unité choisie.</strong> Conclure à l’absence de structure à partir de la seule protéine prêtait le flanc à une objection simple&nbsp;: les substitutions synonymes, invisibles sur la protéine, auraient pu porter le signal manquant. L’analyse a été refaite sur l’ADN, alignée par codons, sous modèle GTR + Γ. Le résultat ne bouge pas pour NDM et s’améliore nettement pour OXA-48-like, ce qui montre que la méthode était capable de détecter du signal là où il y en avait. L’objection est levée.</p>
-<p><strong>Corriger la non-indépendance n’oblige plus à jeter les données.</strong> Le dégroupage par lot de soumission écartait 80 % des séquences pour obtenir 69 observations. La permutation au niveau des lots conserve les 371 séquences, préserve exactement la structure de grappe et donne un test valide&nbsp;: p = 0,011 au lieu de p = 0,048. La redondance est en outre mesurée et non plus seulement invoquée&nbsp;: corrélation intra-lot de 0,505 pour NDM, effet de grappe de 2,43.</p>
-<p><strong>Le support du gène est caractérisé, et non plus seulement localisé.</strong> Dire qu’un gène est plasmidique ne dit pas ce qui l’y a mis. Le relevé des 10 kb entourant le gène sur 856 enregistrements identifie les éléments mobiles qui l’accompagnent — ISAba125 et bleMBL pour blaNDM, IS1999 et Tn1999 pour blaOXA-48 — et montre que la séparation entre les deux familles est totale.</p>
-<p><strong>Les variantes candidates sont désormais éprouvées par la réplication.</strong> Les 10 protéotypes complets absents du catalogue étaient présentés comme candidats. Rapportés à leur lot de soumission, les dix proviennent chacun d’un seul envoi&nbsp;: aucun n’est confirmé par une seconde équipe. Ils sont requalifiés en conséquence.</p>
-<p><strong>Les 82 espèces hôtes sont triées selon la solidité de leur appui.</strong> Une espèce déclarée sur un seul contig d’assemblage peut être une contamination. 73 des 82 espèces de blaNDM s’appuient sur au moins un enregistrement dont le réplicon est identifié&nbsp;; les 9 autres sont signalées comme telles.</p>
+<h3>9.2. Limites qui demeurent</h3>
 
-<h3>9.3. Limites qui demeurent</h3>
-<p><strong>Le lot de soumission n’est toujours pas un identifiant d’étude.</strong> Il est bien meilleur que le regroupement protéotype × pays × année, et la permutation qui s’appuie sur lui est valide, mais seuls 13 des 1 138 enregistrements portent un identifiant de projet et 26 un identifiant d’échantillon biologique. Une équipe qui dépose deux études le même jour est comptée une fois&nbsp;; une équipe qui étale une étude sur deux envois est comptée deux fois. Cette limite ne peut pas être levée avec ce que les dépôts contiennent.</p>
+<p><strong>Le lot de soumission n’est toujours pas un identifiant d’étude.</strong> Il est bien meilleur que le regroupement protéotype × pays × année, et la permutation qui s’appuie sur lui est valide, mais seuls 13 des 1 138 enregistrements portent un identifiant de projet et 26 un identifiant d’échantillon biologique. Une équipe qui dépose deux études le même jour est comptée une fois&nbsp;; une équipe qui étale une étude sur deux envois est comptée deux fois. Les dépôts publics ne portent pas l’information qui permettrait de corriger ce point.</p>
 <p><strong>L’origine géographique manquante n’a pas pu être reconstituée.</strong> La récupération du pays par les échantillons biologiques a été tentée&nbsp;: sur les 7 enregistrements sans pays qui portaient un identifiant d’échantillon, aucun n’a permis de retrouver une origine géographique, et 123 enregistrements restent sans pays. Aucune conclusion régionale ne peut être tirée pour le Bénin&nbsp;: ce travail documente l’absence de données, il ne la comble pas. C’est, en l’état, le principal argument en faveur d’une capacité de séquençage locale.</p>
 <p><strong>La densité de dépôt est rapportée à la population, faute de mieux.</strong> Le rapport de 158 pour 1 compare des séquences par habitant. Il mêle donc deux choses qu’on ne peut pas séparer ici&nbsp;: moins de séquençage, et moins de dépôt de ce qui est séquencé. Le dénominateur juste serait le nombre d’isolats effectivement séquencés dans chaque région, qui n’est pas disponible. La conclusion — l’Afrique est sous-représentée dans les bases — n’en est pas affectée&nbsp;; l’attribution de la cause, si.</p>
 <p><strong>Le relevé des éléments mobiles dépend des annotations des déposants.</strong> Il ne s’agit pas d’une recherche de similarité menée de novo contre une base de séquences d’insertion&nbsp;: un enregistrement dont l’annotation est pauvre compte comme négatif. Les parts rapportées sont donc des planchers. Une version complète de cette analyse demanderait de réannoter les 955 enregistrements avec un outil dédié, ce qui dépasse ce que permettent les tables de caractéristiques publiques.</p>
@@ -197,7 +196,7 @@
 <p><strong>Le catalogue de référence a une date.</strong> La nomenclature s’appuie sur la version 2026-10-29.1. Un allèle nommé après cette date compte ici comme absent du catalogue. L’empreinte SHA-256 du fichier utilisé est publiée pour que la comparaison reste vérifiable&nbsp;; elle devra être refaite à chaque nouvelle version.</p>
 <p><strong>Plusieurs tests portent sur le même jeu.</strong> L’association variante–région a été évaluée sous quatre unités d’indépendance et pour deux familles. Aucune correction pour comparaisons multiples n’a été appliquée, parce que ces tests ne sont pas des hypothèses concurrentes mais la même hypothèse sous des hypothèses de dépendance différentes&nbsp;; le résultat retenu est annoncé d’avance comme étant celui de la permutation au niveau des lots. Les valeurs obtenues sous chaque hypothèse sont rapportées.</p>
 <p><strong>L’année de prélèvement est trop incomplète pour autoriser une lecture temporelle.</strong> Elle n’est renseignée que pour 20,3 % des séquences de NDM et 22,0 % de celles d’OXA-48-like. Aucune tendance chronologique n’est donc rapportée ici, et aucune ne pourrait l’être à partir de ce jeu : une date absente dans quatre enregistrements sur cinq ne se remplace pas par la date de dépôt, qui mesure la diligence du déposant et non l’époque de l’isolat.</p>
-<p>La section 10 résume ce que ce travail établit, compte tenu de ces limites.</p>
+<p>La conclusion, en section 10, énonce les résultats que ce travail établit compte tenu de ces limites.</p>
 
 <h2>10. Conclusion et prolongements</h2>
 <p>Deux familles d’enzymes sans parenté structurale confèrent la même résistance et appellent des traitements différents. Les dépôts publics permettent d’établir leur support génétique, leur circulation entre espèces et leur nomenclature. Ils ne permettent pas d’établir leur distribution géographique.</p>
@@ -217,7 +216,7 @@
 <details><summary>Qualité des métadonnées · 3 lignes</summary><div class="data-table"><table><thead><tr><th>Famille</th><th>Séquences</th><th>% complètes</th><th>% avec pays</th><th>% avec année</th><th>% avec origine</th><th>Pays distincts</th></tr></thead><tbody><tr><td>NDM</td><td>533</td><td>96.1</td><td>88.0</td><td>20.3</td><td>93.4</td><td>27</td></tr><tr><td>OXA-48-like</td><td>214</td><td>80.8</td><td>85.5</td><td>22.0</td><td>93.5</td><td>22</td></tr><tr><td>hors périmètre</td><td>391</td><td>0.0</td><td>92.8</td><td>66.0</td><td>97.2</td><td>32</td></tr></tbody></table></div></details>
 <details><summary>Séquences écartées de la famille · 268 lignes</summary><div class="data-table"><table><thead><tr><th>Gène annoté</th><th>Séquences</th></tr></thead><tbody><tr><td>OXA-51</td><td>53</td></tr><tr><td>OXA-23</td><td>19</td></tr><tr><td>non annotée</td><td>14</td></tr><tr><td>OXA-366</td><td>7</td></tr><tr><td>OXA-61</td><td>6</td></tr><tr><td>OXA-50</td><td>5</td></tr><tr><td>OXA-1</td><td>5</td></tr><tr><td>OXA-24</td><td>5</td></tr><tr><td>OXA-1255</td><td>3</td></tr><tr><td>OXA-1041</td><td>3</td></tr><tr><td>OXA-904</td><td>3</td></tr><tr><td>OXA-1387</td><td>2</td></tr><tr><td>OXA-1351</td><td>2</td></tr><tr><td>OXA-1352</td><td>2</td></tr><tr><td>OXA-1284</td><td>2</td></tr><tr><td>OXA-1054</td><td>2</td></tr><tr><td>OXA-1246</td><td>2</td></tr><tr><td>OXA-1087</td><td>2</td></tr><tr><td>OXA-1035</td><td>2</td></tr><tr><td>OXA-905</td><td>2</td></tr><tr><td>OXA-461</td><td>2</td></tr><tr><td>OXA-577</td><td>2</td></tr><tr><td>OXA-1483</td><td>1</td></tr><tr><td>OXA-1479</td><td>1</td></tr><tr><td>OXA-1453</td><td>1</td></tr><tr><td>OXA-1447</td><td>1</td></tr><tr><td>OXA-1433</td><td>1</td></tr><tr><td>OXA-1210</td><td>1</td></tr><tr><td>OXA-1209</td><td>1</td></tr><tr><td>OXA-1427</td><td>1</td></tr><tr><td>OXA-1425</td><td>1</td></tr><tr><td>OXA-1386</td><td>1</td></tr><tr><td>OXA-1395</td><td>1</td></tr><tr><td>OXA-1394</td><td>1</td></tr><tr><td>OXA-1393</td><td>1</td></tr><tr><td>OXA-1392</td><td>1</td></tr><tr><td>OXA-1379</td><td>1</td></tr><tr><td>OXA-1372</td><td>1</td></tr><tr><td>OXA-1365</td><td>1</td></tr><tr><td>OXA-1364</td><td>1</td></tr><tr><td>OXA-1363</td><td>1</td></tr><tr><td>OXA-1362</td><td>1</td></tr><tr><td>OXA-1361</td><td>1</td></tr><tr><td>OXA-1360</td><td>1</td></tr><tr><td>OXA-1359</td><td>1</td></tr><tr><td>OXA-1358</td><td>1</td></tr><tr><td>OXA-1357</td><td>1</td></tr><tr><td>OXA-1356</td><td>1</td></tr><tr><td>OXA-1355</td><td>1</td></tr><tr><td>OXA-1354</td><td>1</td></tr><tr><td>OXA-1353</td><td>1</td></tr><tr><td>OXA-1350</td><td>1</td></tr><tr><td>OXA-1349</td><td>1</td></tr><tr><td>OXA-1334</td><td>1</td></tr><tr><td>OXA-1332</td><td>1</td></tr><tr><td>OXA-1256</td><td>1</td></tr><tr><td>OXA-1254</td><td>1</td></tr><tr><td>OXA-1253</td><td>1</td></tr><tr><td>OXA-1252</td><td>1</td></tr><tr><td>OXA-1250</td><td>1</td></tr><tr><td>OXA-1302</td><td>1</td></tr><tr><td>OXA-1301</td><td>1</td></tr><tr><td>OXA-1300</td><td>1</td></tr><tr><td>OXA-1299</td><td>1</td></tr><tr><td>OXA-1298</td><td>1</td></tr><tr><td>OXA-1297</td><td>1</td></tr><tr><td>OXA-1296</td><td>1</td></tr><tr><td>OXA-1295</td><td>1</td></tr><tr><td>OXA-1294</td><td>1</td></tr><tr><td>OXA-1293</td><td>1</td></tr><tr><td>OXA-1292</td><td>1</td></tr><tr><td>OXA-1291</td><td>1</td></tr><tr><td>OXA-1290</td><td>1</td></tr><tr><td>OXA-1289</td><td>1</td></tr><tr><td>OXA-1288</td><td>1</td></tr><tr><td>OXA-1287</td><td>1</td></tr><tr><td>OXA-1286</td><td>1</td></tr><tr><td>OXA-1285</td><td>1</td></tr><tr><td>OXA-1283</td><td>1</td></tr><tr><td>OXA-1282</td><td>1</td></tr><tr><td>OXA-1281</td><td>1</td></tr><tr><td>OXA-1280</td><td>1</td></tr><tr><td>OXA-1279</td><td>1</td></tr><tr><td>OXA-1278</td><td>1</td></tr><tr><td>OXA-1277</td><td>1</td></tr><tr><td>OXA-1276</td><td>1</td></tr><tr><td>OXA-1275</td><td>1</td></tr><tr><td>OXA-1274</td><td>1</td></tr><tr><td>OXA-1273</td><td>1</td></tr><tr><td>OXA-1272</td><td>1</td></tr><tr><td>OXA-1271</td><td>1</td></tr><tr><td>OXA-1270</td><td>1</td></tr><tr><td>OXA-1269</td><td>1</td></tr><tr><td>OXA-1268</td><td>1</td></tr><tr><td>OXA-1267</td><td>1</td></tr><tr><td>OXA-1204</td><td>1</td></tr><tr><td>OXA-1257</td><td>1</td></tr><tr><td>OXA-1248</td><td>1</td></tr><tr><td>OXA-1247</td><td>1</td></tr><tr><td>OXA-1245</td><td>1</td></tr><tr><td>OXA-1244</td><td>1</td></tr><tr><td>OXA-1233</td><td>1</td></tr><tr><td>OXA-1232</td><td>1</td></tr><tr><td>OXA-1231</td><td>1</td></tr><tr><td>OXA-48</td><td>1</td></tr><tr><td>OXA-1202</td><td>1</td></tr><tr><td>OXA-1199</td><td>1</td></tr><tr><td>OXA-1198</td><td>1</td></tr><tr><td>OXA-1186</td><td>1</td></tr><tr><td>OXA-950</td><td>1</td></tr><tr><td>OXA-1088</td><td>1</td></tr><tr><td>OXA-957</td><td>1</td></tr><tr><td>OXA-1174</td><td>1</td></tr><tr><td>OXA-1171</td><td>1</td></tr><tr><td>OXA-1170</td><td>1</td></tr><tr><td>OXA-1169</td><td>1</td></tr><tr><td>OXA-1168</td><td>1</td></tr><tr><td>OXA-958</td><td>1</td></tr><tr><td>OXA-1147</td><td>1</td></tr><tr><td>OXA-1143</td><td>1</td></tr><tr><td>OXA-1142</td><td>1</td></tr><tr><td>OXA-1141</td><td>1</td></tr><tr><td>OXA-1140</td><td>1</td></tr><tr><td>OXA-1135</td><td>1</td></tr><tr><td>OXA-1134</td><td>1</td></tr><tr><td>OXA-1133</td><td>1</td></tr><tr><td>OXA-1132</td><td>1</td></tr><tr><td>OXA-1131</td><td>1</td></tr><tr><td>OXA-1130</td><td>1</td></tr><tr><td>OXA-1129</td><td>1</td></tr><tr><td>OXA-1128</td><td>1</td></tr><tr><td>OXA-1127</td><td>1</td></tr><tr><td>OXA-1126</td><td>1</td></tr><tr><td>OXA-1125</td><td>1</td></tr><tr><td>OXA-1124</td><td>1</td></tr><tr><td>OXA-1122</td><td>1</td></tr><tr><td>OXA-1120</td><td>1</td></tr><tr><td>OXA-1108</td><td>1</td></tr><tr><td>OXA-1107</td><td>1</td></tr><tr><td>OXA-1106</td><td>1</td></tr><tr><td>OXA-1105</td><td>1</td></tr><tr><td>OXA-1104</td><td>1</td></tr><tr><td>OXA-1103</td><td>1</td></tr><tr><td>OXA-1102</td><td>1</td></tr><tr><td>OXA-1101</td><td>1</td></tr><tr><td>OXA-1100</td><td>1</td></tr><tr><td>OXA-1099</td><td>1</td></tr><tr><td>OXA-1086</td><td>1</td></tr><tr><td>OXA-1085</td><td>1</td></tr><tr><td>OXA-1057</td><td>1</td></tr><tr><td>OXA-1056</td><td>1</td></tr><tr><td>OXA-1046</td><td>1</td></tr><tr><td>OXA-1034</td><td>1</td></tr><tr><td>OXA-1033</td><td>1</td></tr><tr><td>OXA-1032</td><td>1</td></tr><tr><td>OXA-1031</td><td>1</td></tr><tr><td>OXA-1030</td><td>1</td></tr><tr><td>OXA-1029</td><td>1</td></tr><tr><td>OXA-1028</td><td>1</td></tr><tr><td>OXA-1027</td><td>1</td></tr><tr><td>OXA-1026</td><td>1</td></tr><tr><td>OXA-1025</td><td>1</td></tr><tr><td>OXA-1024</td><td>1</td></tr><tr><td>OXA-1023</td><td>1</td></tr><tr><td>OXA-1022</td><td>1</td></tr><tr><td>OXA-1021</td><td>1</td></tr><tr><td>OXA-1020</td><td>1</td></tr><tr><td>OXA-1019</td><td>1</td></tr><tr><td>OXA-1018</td><td>1</td></tr><tr><td>OXA-1016</td><td>1</td></tr><tr><td>OXA-1015</td><td>1</td></tr><tr><td>OXA-1014</td><td>1</td></tr><tr><td>OXA-959</td><td>1</td></tr><tr><td>OXA-10</td><td>1</td></tr><tr><td>OXA-932</td><td>1</td></tr><tr><td>OXA-928</td><td>1</td></tr><tr><td>OXA-900</td><td>1</td></tr><tr><td>OXA-926</td><td>1</td></tr><tr><td>OXA-917</td><td>1</td></tr><tr><td>OXA-914</td><td>1</td></tr><tr><td>OXA-913</td><td>1</td></tr><tr><td>OXA-912</td><td>1</td></tr><tr><td>OXA-908</td><td>1</td></tr><tr><td>OXA-907</td><td>1</td></tr><tr><td>OXA-906</td><td>1</td></tr><tr><td>OXA-903</td><td>1</td></tr><tr><td>OXA-902</td><td>1</td></tr><tr><td>OXA-901</td><td>1</td></tr><tr><td>OXA-898</td><td>1</td></tr><tr><td>OXA-830</td><td>1</td></tr><tr><td>OXA-851</td><td>1</td></tr><tr><td>OXA-850</td><td>1</td></tr><tr><td>OXA-849</td><td>1</td></tr><tr><td>OXA-848</td><td>1</td></tr><tr><td>OXA-847</td><td>1</td></tr><tr><td>OXA-846</td><td>1</td></tr><tr><td>OXA-836</td><td>1</td></tr><tr><td>OXA-835</td><td>1</td></tr><tr><td>OXA-827</td><td>1</td></tr><tr><td>OXA-824</td><td>1</td></tr><tr><td>OXA-823</td><td>1</td></tr><tr><td>OXA-795</td><td>1</td></tr><tr><td>OXA-794</td><td>1</td></tr><tr><td>OXA-784</td><td>1</td></tr><tr><td>OXA-669</td><td>1</td></tr><tr><td>OXA-736</td><td>1</td></tr><tr><td>OXA-779</td><td>1</td></tr><tr><td>OXA-677</td><td>1</td></tr><tr><td>OXA-676</td><td>1</td></tr><tr><td>OXA-621</td><td>1</td></tr><tr><td>OXA-615</td><td>1</td></tr><tr><td>OXA-624</td><td>1</td></tr><tr><td>OXA-617</td><td>1</td></tr><tr><td>OXA-618</td><td>1</td></tr><tr><td>OXA-622</td><td>1</td></tr><tr><td>OXA-614</td><td>1</td></tr><tr><td>OXA-605</td><td>1</td></tr><tr><td>OXA-582</td><td>1</td></tr><tr><td>OXA-606</td><td>1</td></tr><tr><td>OXA-602</td><td>1</td></tr><tr><td>OXA-604</td><td>1</td></tr><tr><td>OXA-590</td><td>1</td></tr><tr><td>OXA-598</td><td>1</td></tr><tr><td>OXA-612</td><td>1</td></tr><tr><td>OXA-610</td><td>1</td></tr><tr><td>OXA-599</td><td>1</td></tr><tr><td>OXA-593</td><td>1</td></tr><tr><td>OXA-589</td><td>1</td></tr><tr><td>OXA-588</td><td>1</td></tr><tr><td>OXA-600</td><td>1</td></tr><tr><td>OXA-596</td><td>1</td></tr><tr><td>OXA-587</td><td>1</td></tr><tr><td>OXA-586</td><td>1</td></tr><tr><td>OXA-585</td><td>1</td></tr><tr><td>OXA-584</td><td>1</td></tr><tr><td>OXA-601</td><td>1</td></tr><tr><td>OXA-597</td><td>1</td></tr><tr><td>OXA-583</td><td>1</td></tr><tr><td>OXA-609</td><td>1</td></tr><tr><td>OXA-581</td><td>1</td></tr><tr><td>OXA-580</td><td>1</td></tr><tr><td>OXA-592</td><td>1</td></tr><tr><td>OXA-579</td><td>1</td></tr><tr><td>OXA-595</td><td>1</td></tr><tr><td>OXA-578</td><td>1</td></tr><tr><td>OXA-591</td><td>1</td></tr><tr><td>OXA-611</td><td>1</td></tr><tr><td>OXA-608</td><td>1</td></tr><tr><td>OXA-594</td><td>1</td></tr><tr><td>OXA-603</td><td>1</td></tr><tr><td>OXA-620</td><td>1</td></tr><tr><td>OXA-619</td><td>1</td></tr><tr><td>OXA-641</td><td>1</td></tr><tr><td>OXA-573</td><td>1</td></tr><tr><td>OXA-571</td><td>1</td></tr><tr><td>OXA-570</td><td>1</td></tr><tr><td>OXA-489</td><td>1</td></tr><tr><td>OXA-491</td><td>1</td></tr><tr><td>OXA-490</td><td>1</td></tr><tr><td>OXA-464</td><td>1</td></tr><tr><td>OXA-520</td><td>1</td></tr><tr><td>OXA-460</td><td>1</td></tr><tr><td>OXA-453</td><td>1</td></tr><tr><td>OXA-452</td><td>1</td></tr><tr><td>OXA-451</td><td>1</td></tr><tr><td>OXA-193</td><td>1</td></tr><tr><td>OXA-450</td><td>1</td></tr><tr><td>OXA-447</td><td>1</td></tr></tbody></table></div></details>
 <details><summary>Tests d’association aux trois unités d’indépendance · 6 lignes</summary><div class="data-table"><table><thead><tr><th>Unité</th><th>Famille</th><th>n</th><th>Khi-deux</th><th>ddl</th><th>p</th><th>p (permutation)</th><th>V de Cramér</th><th>Effectifs attendus &lt; 5</th></tr></thead><tbody><tr><td>toutes les séquences</td><td>NDM</td><td>371</td><td>73,68</td><td>4</td><td>&lt; 0,001</td><td>&lt; 0,001</td><td>0,446</td><td>3</td></tr><tr><td>toutes les séquences</td><td>OXA-48-like</td><td>105</td><td>105,00</td><td>2</td><td>&lt; 0,001</td><td>&lt; 0,001</td><td>1,000</td><td>4</td></tr><tr><td>protéotype × pays × année</td><td>NDM</td><td>34</td><td>2,78</td><td>2</td><td>0,249</td><td>0,351</td><td>0,286</td><td>2</td></tr><tr><td>protéotype × pays × année</td><td>OXA-48-like</td><td>5</td><td colspan="5">une seule région testable : test impossible</td></tr><tr><td>lot de soumission</td><td>NDM</td><td>69</td><td>7,91</td><td>3</td><td>0,048</td><td>0,044</td><td>0,338</td><td>4</td></tr><tr><td>lot de soumission</td><td>OXA-48-like</td><td>9</td><td>9,00</td><td>2</td><td>0,011</td><td>0,037</td><td>1,000</td><td>6</td></tr></tbody></table></div></details>
-<details><summary>Script de téléchargement · fetch_data.py · 139 lignes</summary><pre><code>&quot;&quot;&quot;Télécharge depuis le NCBI les séquences codantes de deux familles de carbapénémases.
+<details><summary>Script de téléchargement · fetch_data.py · 138 lignes</summary><pre><code>&quot;&quot;&quot;Télécharge depuis le NCBI les séquences codantes de deux familles de carbapénémases.
 
 Usage : python scripts/fetch_data.py
 Écrit data/ncbi_brut.jsonl (un enregistrement par ligne) et data/requetes.json.
@@ -247,6 +246,7 @@ LOT = 200
 # NDM-1 : séquence RefSeq. OXA-48 : entrée de la publication d&#x27;origine (Poirel et al., 2004).
 REFERENCES = {&quot;NDM&quot;: &quot;WP_004201164.1&quot;, &quot;OXA-48-like&quot;: &quot;AAP70012.1&quot;}
 
+
 def appel(url, essais=5):
     for i in range(essais):
         try:
@@ -258,15 +258,18 @@ def appel(url, essais=5):
             print(f&quot;    nouvel essai ({erreur})&quot;)
             time.sleep(5 * (i + 1))
 
+
 def rechercher(terme):
     url = EUTILS + &quot;esearch.fcgi?&quot; + urllib.parse.urlencode(
         {&quot;db&quot;: &quot;nuccore&quot;, &quot;retmode&quot;: &quot;json&quot;, &quot;retmax&quot;: 5000, &quot;term&quot;: terme})
     resultat = json.loads(appel(url))[&quot;esearchresult&quot;]
     return resultat[&quot;idlist&quot;], int(resultat[&quot;count&quot;])
 
+
 def champ(motif, texte, defaut=&quot;&quot;):
     trouve = re.search(motif, texte, re.S | re.M)
     return re.sub(r&quot;\s+&quot;, &quot; &quot;, trouve.group(1)).strip() if trouve else defaut
+
 
 def lire_genbank(bloc):
     &quot;&quot;&quot;Extrait d&#x27;un enregistrement GenBank ses métadonnées et la traduction de ses CDS.&quot;&quot;&quot;
@@ -293,6 +296,7 @@ def lire_genbank(bloc):
         &quot;sequence&quot;: sequence,
     }
 
+
 def telecharger_references():
     &quot;&quot;&quot;Récupère les protéines de référence qui définissent chaque famille.&quot;&quot;&quot;
     cible = DATA / &quot;references.fasta&quot;
@@ -307,6 +311,7 @@ def telecharger_references():
         print(f&quot;référence {famille} : {accession}, {len(sequence)} acides aminés&quot;)
         time.sleep(1)
     cible.write_text(&quot;&quot;.join(morceaux), encoding=&quot;utf-8&quot;)
+
 
 def main():
     DATA.mkdir(exist_ok=True)
@@ -346,10 +351,11 @@ def main():
         json.dumps(journal, ensure_ascii=False, indent=2), encoding=&quot;utf-8&quot;)
     print(f&quot;{total} enregistrements écrits dans {sortie.name}&quot;)
 
+
 if __name__ == &quot;__main__&quot;:
     main()
 </code></pre></details>
-<details><summary>Script de curation · curate.py · 252 lignes</summary><pre><code>&quot;&quot;&quot;Cure les enregistrements NCBI : famille, variante, métadonnées géographiques et temporelles.
+<details><summary>Script de curation · curate.py · 251 lignes</summary><pre><code>&quot;&quot;&quot;Cure les enregistrements NCBI : famille, variante, métadonnées géographiques et temporelles.
 
 Usage : python scripts/curate.py
 Lit data/ncbi_brut.jsonl et data/references.fasta.
@@ -409,6 +415,7 @@ PRELEVEMENTS_CLINIQUES = (&quot;urine&quot;, &quot;pus&quot;, &quot;blood&quot;,
                           &quot;catheter&quot;, &quot;abscess&quot;, &quot;bile&quot;, &quot;peritoneal&quot;, &quot;nicu&quot;, &quot;icu&quot;,
                           &quot;aspirate&quot;, &quot;secretion&quot;, &quot;pleural&quot;, &quot;ascites&quot;, &quot;drain&quot;, &quot;throat&quot;)
 
+
 def lire_references():
     references, nom = {}, None
     for ligne in (DATA / &quot;references.fasta&quot;).read_text(encoding=&quot;utf-8&quot;).splitlines():
@@ -419,6 +426,7 @@ def lire_references():
             references[nom] += ligne.strip()
     return references
 
+
 def identite(aligneur, proteine, reference):
     &quot;&quot;&quot;Pourcentage de positions identiques dans le meilleur alignement global.&quot;&quot;&quot;
     alignement = aligneur.align(proteine, reference)[0]
@@ -426,12 +434,14 @@ def identite(aligneur, proteine, reference):
     identiques = sum(1 for a, b in zip(gauche, droite) if a == b and a != &quot;-&quot;)
     return 100.0 * identiques / max(len(gauche), 1)
 
+
 def etiquette_annotation(enregistrement):
     &quot;&quot;&quot;Nom de variante lisible dans l&#x27;annotation, par exemple « NDM-5 » ; sinon une chaîne vide.&quot;&quot;&quot;
     texte = &quot; &quot;.join(enregistrement[&quot;alleles&quot;] + enregistrement[&quot;genes&quot;]
                      + enregistrement[&quot;produits&quot;] + [enregistrement[&quot;titre&quot;]])
     trouves = re.findall(r&quot;(?:bla)?((?:NDM|OXA)-\d+)&quot;, texte, re.I)
     return trouves[0].upper() if trouves else &quot;&quot;
+
 
 def categorie_hote(hote, source):
     &quot;&quot;&quot;Renvoie la catégorie d&#x27;origine et la façon dont elle a été obtenue.
@@ -457,10 +467,12 @@ def categorie_hote(hote, source):
         return &quot;autre ou imprécis&quot;, &quot;non classable&quot;
     return &quot;non renseigné&quot;, &quot;aucune information&quot;
 
+
 def annee(date_brute):
     annees = [int(a) for a in re.findall(r&quot;\b(\d{4})\b&quot;, date_brute)]
     valides = [a for a in annees if ANNEE_MIN &lt;= a &lt;= ANNEE_MAX]
     return valides[0] if valides else &quot;&quot;
+
 
 def main():
     RESULTATS.mkdir(exist_ok=True)
@@ -591,6 +603,7 @@ def main():
         print(f&quot;  {conflit[&#x27;proteotype&#x27;]} : {conflit[&#x27;etiquette_retenue&#x27;]} &quot;
               f&quot;x{conflit[&#x27;effectif_retenu&#x27;]} contre {conflit[&#x27;etiquettes_minoritaires&#x27;]}&quot;)
 
+
 if __name__ == &quot;__main__&quot;:
     main()
 </code></pre></details>
@@ -634,21 +647,25 @@ plt.rcParams.update({
     &quot;axes.spines.top&quot;: False, &quot;axes.spines.right&quot;: False, &quot;figure.dpi&quot;: 100,
 })
 
+
 def charger():
     with (DATA / &quot;sequences_curees.csv&quot;).open(encoding=&quot;utf-8&quot;) as fichier:
         lignes = list(csv.DictReader(fichier))
     return [l for l in lignes if l[&quot;famille&quot;] != &quot;hors périmètre&quot;]
+
 
 def enregistrer(figure, nom):
     figure.savefig(RESULTATS / nom, dpi=160, bbox_inches=&quot;tight&quot;, facecolor=&quot;white&quot;)
     plt.close(figure)
     print(&quot;écrit&quot;, nom)
 
+
 def v_de_cramer(tableau):
     &quot;&quot;&quot;Taille d&#x27;effet d&#x27;une association, entre 0 (aucune) et 1 (totale).&quot;&quot;&quot;
     khi2 = stats.chi2_contingency(tableau)[0]
     n = tableau.sum()
     return math.sqrt(khi2 / (n * (min(tableau.shape) - 1)))
+
 
 def tableau_variante_region(lignes, famille, variantes):
     &quot;&quot;&quot;Table de contingence variantes x régions, limitée aux régions renseignées.&quot;&quot;&quot;
@@ -660,6 +677,7 @@ def tableau_variante_region(lignes, famille, variantes):
         if l[&quot;famille&quot;] == famille and l[&quot;variante&quot;] in variantes)
     tableau = np.array([[compte[(r, v)] for v in variantes] for r in regions])
     return regions, tableau
+
 
 def p_permutation(tableau, tirages=10000, graine=2027):
     &quot;&quot;&quot;Probabilité critique obtenue en rebattant les étiquettes de région.
@@ -683,6 +701,7 @@ def p_permutation(tableau, tirages=10000, graine=2027):
         except ValueError:
             au_moins_aussi_extreme += 1
     return (au_moins_aussi_extreme + 1) / (tirages + 1)
+
 
 def test_association(lignes, famille, variantes, effectif_min=10, tirages=10000):
     &quot;&quot;&quot;Teste l&#x27;indépendance entre variante et région de l&#x27;OMS.
@@ -720,6 +739,7 @@ def test_association(lignes, famille, variantes, effectif_min=10, tirages=10000)
     })
     return resultat, noms, reduit
 
+
 def deduplication(lignes):
     &quot;&quot;&quot;Garde un enregistrement par combinaison protéotype x pays x année.
 
@@ -734,6 +754,7 @@ def deduplication(lignes):
             vus.add(cle)
             sortie.append(ligne)
     return sortie
+
 
 def figure_geographie(lignes):
     familles = [&quot;NDM&quot;, &quot;OXA-48-like&quot;]
@@ -756,13 +777,15 @@ def figure_geographie(lignes):
     axe.set_axisbelow(True)
     axe.legend(frameon=False, loc=&quot;lower right&quot;)
     part = 100 * sum(1 for l in lignes if l[&quot;region_oms&quot;] == &quot;Afrique&quot;) / len(lignes)
-    axe.set_title(&quot;Où sont séquencées les carbapénémases publiées&quot;, loc=&quot;left&quot;,
+    axe.set_title(&quot;Répartition géographique des séquences&quot;, loc=&quot;left&quot;,
                   color=ENCRE, fontweight=&quot;bold&quot;)
     part_texte = f&quot;{part:.1f}&quot;.replace(&quot;.&quot;, &quot;,&quot;)
-    figure.suptitle(f&quot;L’Afrique représente {part_texte} % des {len(lignes)} séquences, &quot;
-                    &quot;alors qu’elle porte une part majeure du fardeau de la résistance&quot;,
+    figure.suptitle(f&quot;Part de chaque région dans les {len(lignes)} séquences &quot;
+                    f&quot;analysées ; la région africaine en représente &quot;
+                    f&quot;{part_texte} %&quot;,
                     x=0.01, ha=&quot;left&quot;, color=ESTOMPE, fontsize=9.5, y=1.02)
     enregistrer(figure, &quot;fig_repartition_geographique.png&quot;)
+
 
 def figure_variantes(lignes, tests):
     figure, axes = plt.subplots(1, 2, figsize=(13, 4.4))
@@ -793,10 +816,11 @@ def figure_variantes(lignes, tests):
                       loc=&quot;left&quot;, color=ENCRE, fontweight=&quot;bold&quot;, fontsize=11)
         axe.legend(frameon=False, ncol=len(variantes), fontsize=8.5,
                    loc=&quot;lower center&quot;, bbox_to_anchor=(.5, 1.12))
-    figure.suptitle(&quot;La variante dominante change d’une région à l’autre&quot;, x=0.01, ha=&quot;left&quot;,
+    figure.suptitle(&quot;Composition en variantes de chaque région, par famille&quot;, x=0.01, ha=&quot;left&quot;,
                     color=ESTOMPE, fontsize=9.5, y=1.08)
     figure.tight_layout()
     enregistrer(figure, &quot;fig_variantes_par_region.png&quot;)
+
 
 def figure_qualite(lignes):
     champs = [(&quot;pays&quot;, lambda l: l[&quot;pays&quot;] != &quot;non renseigné&quot;),
@@ -820,9 +844,10 @@ def figure_qualite(lignes):
     axe.yaxis.grid(True, color=TRAIT)
     axe.set_axisbelow(True)
     axe.legend(frameon=False, fontsize=9)
-    axe.set_title(&quot;Ce que les dépôts publics documentent vraiment&quot;, loc=&quot;left&quot;,
+    axe.set_title(&quot;Complétude des métadonnées déposées&quot;, loc=&quot;left&quot;,
                   color=ENCRE, fontweight=&quot;bold&quot;)
     enregistrer(figure, &quot;fig_qualite_metadonnees.png&quot;)
+
 
 def matrice_distances(noms, grille, colonnes=None):
     &quot;&quot;&quot;Distance p : proportion de positions où deux protéines diffèrent.
@@ -836,6 +861,7 @@ def matrice_distances(noms, grille, colonnes=None):
     distances = (differe &amp; comparable).sum(axis=2) / np.maximum(comparable.sum(axis=2), 1)
     triangle = [[float(distances[i, j]) for j in range(i + 1)] for i in range(len(noms))]
     return DistanceMatrix(names=list(noms), matrix=triangle)
+
 
 def arbre(famille, lignes, reechantillons=100, occurrences_min=2):
     &quot;&quot;&quot;Aligne les protéines récurrentes et reconstruit un arbre de proximité.
@@ -933,6 +959,7 @@ def arbre(famille, lignes, reechantillons=100, occurrences_min=2):
             &quot;colonnes&quot;: colonnes, &quot;branches_internes&quot;: len(arbre_principal.get_nonterminals()),
             &quot;branches_soutenues_70&quot;: soutenues}
 
+
 def main():
     RESULTATS.mkdir(exist_ok=True)
     lignes = charger()
@@ -1000,6 +1027,7 @@ def main():
     (RESULTATS / &quot;synthese.json&quot;).write_text(
         json.dumps(synthese, ensure_ascii=False, indent=2), encoding=&quot;utf-8&quot;)
     print(&quot;\nsynthese.json écrit&quot;)
+
 
 if __name__ == &quot;__main__&quot;:
     main()

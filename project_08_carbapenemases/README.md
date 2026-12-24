@@ -1,4 +1,4 @@
-# Projet 08 · Épidémiologie génomique des carbapénémases NDM et OXA-48-like : diversité allélique, contexte génétique et représentativité des données publiques
+# Projet 02 · Épidémiologie génomique des carbapénémases NDM et OXA-48-like : diversité allélique, contexte génétique et représentativité des données publiques
 
 747 séquences téléchargées depuis le NCBI et 955 enregistrements génomiques longs portant les mêmes allèles. Trois axes : la diversité allélique, nommée par identité exacte au catalogue de référence du NCBI et reconstruite par maximum de vraisemblance sur la protéine puis sur l'ADN ; le contexte génétique, du réplicon porteur aux éléments mobiles qui flanquent le gène ; et la représentativité des dépôts, mesurée par région et corrigée de la redondance des envois.
 

@@ -1,7 +1,7 @@
 # Note technique — antibiotiques de recours au Bénin
 
 Note adressée aux autorités sanitaires béninoises, tirée des résultats du
-projet 09. Elle expose ce que l'analyse établit, ce que cela implique, et
+projet 03. Elle expose ce que l'analyse établit, ce que cela implique, et
 cinq propositions dont chacune est assortie de la manière dont sa réalisation
 se vérifie.
 

@@ -1,4 +1,4 @@
-# Project 01 — Antimicrobial Resistance
+# Project 06 — Antimicrobial Resistance
 
 **Scientific context:** this is a portfolio demonstration separate from hospital laboratory activity. This is a separate portfolio exercise using synthetic data.
 

@@ -1,4 +1,4 @@
-# Projet 09 — Besoin thérapeutique et disponibilité réglementaire des antibiotiques de recours en Afrique de l'Ouest
+# Projet 03 — Besoin thérapeutique et disponibilité réglementaire des antibiotiques de recours en Afrique de l'Ouest
 
 *Analyse transversale de 14 listes nationales de médicaments essentiels et d'un
 registre national de 8 884 autorisations de mise sur le marché.*
@@ -64,7 +64,7 @@ figurent-elles dans les listes nationales de médicaments essentiels et dans les
 registres d'autorisation — et l'écart constaté suit-il la hiérarchie du besoin
 clinique ou celle du marché ?
 
-Ce projet prolonge le projet 08. Celui-ci montrait qu'on ignore quelle
+Ce projet prolonge le projet 02. Celui-ci montrait qu'on ignore quelle
 carbapénémase circule en Afrique de l'Ouest ; celui-ci demande si, même
 informé, on pourrait traiter.
 

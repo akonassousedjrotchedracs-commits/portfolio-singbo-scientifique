@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Télécharge les sources du projet 09.
+"""Télécharge les sources du projet 03.
 
 Deux sources, toutes deux publiques et citables :
 

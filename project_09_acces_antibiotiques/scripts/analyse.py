@@ -190,7 +190,7 @@ def figure_contraste(pays: list[str], etat: dict) -> dict:
     ax.spines[["top", "right"]].set_visible(False)
     ax.grid(axis="y", color="#e6ebed", lw=0.8)
     ax.set_axisbelow(True)
-    ax.set_title(f"Ce que les listes nationales contiennent, par usage\n"
+    ax.set_title(f"Part moyenne des molécules inscrites, par groupe d'usage\n"
                  f"moyenne sur {len(pays)} pays d'Afrique de l'Ouest", pad=12)
     fig.savefig(RESULTATS / "fig_contraste_usages.png")
     plt.close(fig)

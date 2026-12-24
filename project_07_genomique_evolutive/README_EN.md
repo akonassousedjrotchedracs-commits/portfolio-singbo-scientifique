@@ -1,4 +1,4 @@
-# Project 07 — Evolutionary genomics of manganese transporters in lactic acid bacteria
+# Project 01 — Evolutionary genomics of manganese transporters in lactic acid bacteria
 
 Ongoing research collaboration with a team at the Institut national de la
 recherche scientifique (INRS), Québec, Canada.
