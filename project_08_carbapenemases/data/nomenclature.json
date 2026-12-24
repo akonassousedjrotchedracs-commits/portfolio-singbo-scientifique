@@ -20,7 +20,6 @@
     "non attribuable": 32,
     "nommee par le catalogue": 2
   },
-  "part_concordante_pct": 92.0,
   "corrections": [
     {
       "proteotype": "NDM-P024",
@@ -254,5 +253,7 @@
       "identite_pct": 91.85,
       "proteine_complete": "non"
     }
-  ]
+  ],
+  "part_annotation_deposant_exacte_pct": 92.0,
+  "part_nommee_avec_exactitude_pct": 92.5
 }

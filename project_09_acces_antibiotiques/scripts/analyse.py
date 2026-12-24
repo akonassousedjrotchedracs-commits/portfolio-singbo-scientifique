@@ -287,7 +287,12 @@ def main() -> None:
         "molecules_panel": len(MOLECULES),
         "inscriptions_par_molecule": inscrits,
         "marche_nigeria": marche,
-        "produits_nigeria_total": sources["registre_nigerian"]["produits_dans_la_base"],
+        # Deux grandeurs distinctes, a ne pas confondre : la taille du registre interroge,
+        # toutes classes therapeutiques confondues, et le nombre de produits retenus pour
+        # les molecules du panel apres filtrage. Les effectifs de disponibilite portent sur
+        # la seconde.
+        "produits_dans_le_registre_toutes_classes": sources["registre_nigerian"]["produits_dans_la_base"],
+        "produits_retenus_pour_le_panel": sum(marche.values()),
         "contraste_usages": contraste,
         "introuvables_partout": introuvables,
         "couverture": couv,

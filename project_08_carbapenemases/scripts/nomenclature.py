@@ -211,8 +211,18 @@ def main():
         "proteotypes": len(par_proteotype),
         "accord_par_enregistrement": dict(accords),
         "accord_par_proteotype": dict(accords_proteotypes),
-        "part_concordante_pct": round(
+        # Deux indicateurs distincts, volontairement nommes separement :
+        # - l'annotation du deposant etait deja exacte ;
+        # - le nom de variante est etabli avec exactitude, que ce soit par
+        #   l'annotation du deposant, par correction ou par attribution du
+        #   catalogue a une sequence laissee sans nom.
+        "part_annotation_deposant_exacte_pct": round(
             100 * accords["concordant"] / len(lignes), 1),
+        "part_nommee_avec_exactitude_pct": round(
+            100 * (accords["concordant"]
+                   + accords.get("corrigee", 0)
+                   + accords.get("nommee par le catalogue", 0))
+            / len(lignes), 1),
         "corrections": [
             {"proteotype": p, "famille": f, "annotation": a, "catalogue": c}
             for p, f, a, c in corrections],

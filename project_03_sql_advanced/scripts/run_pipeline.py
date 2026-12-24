@@ -40,6 +40,15 @@ def write_svg(path: Path, rows: list[dict[str, object]]) -> None:
     path.parent.mkdir(parents=True,exist_ok=True); path.write_text("\n".join(out),encoding="utf-8")
 
 
+def _relative_name(chemin: Path) -> str:
+    """Chemin relatif a la racine du projet, ou nom de fichier si le fichier est ailleurs."""
+    absolu = chemin.resolve()
+    try:
+        return absolu.relative_to(ROOT.resolve()).as_posix()
+    except ValueError:
+        return absolu.name
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, default=ROOT / "data" / "DEMO_SYNTHETIC_amr_sql.csv")
@@ -109,7 +118,7 @@ def main() -> None:
         output_rows = [dict(zip([col[0] for col in cursor.description], row)) for row in cursor.fetchall()]
         write_csv(args.output_dir / filename, list(output_rows[0]) if output_rows else [col[0] for col in cursor.description], output_rows)
     write_svg(args.output_dir / "sql_amr_summary.svg", summary_rows)
-    manifest = {"pipeline": "AMR CSV ETL", "status": "SUCCESS", "input_filename": args.input.relative_to(ROOT).as_posix(),
+    manifest = {"pipeline": "AMR CSV ETL", "status": "SUCCESS", "input_filename": _relative_name(args.input),
                 "input_sha256": hashlib.sha256(raw_bytes).hexdigest(), "rows_received": len(records), "rows_curated": inserted,
                 "unique_isolates": len(organism_by_isolate), "organisms": sorted(set(organism_by_isolate.values())),
                 "source_url": "NOT_APPLICABLE_SYNTHETIC_FIXTURE", "source_query": "Synthetic fixture bundled with this project",

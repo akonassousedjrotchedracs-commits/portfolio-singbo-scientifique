@@ -109,7 +109,8 @@
   "linézolide": 0,
   "daptomycine": 0
  },
- "produits_nigeria_total": 8884,
+ "produits_dans_le_registre_toutes_classes": 8884,
+ "produits_retenus_pour_le_panel": 1029,
  "contraste_usages": {
   "Première ligne": 85.7,
   "Large spectre (sélectionne la résistance)": 72.4,

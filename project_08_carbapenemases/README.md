@@ -1,4 +1,4 @@
-# Projet 08 · Épidémiologie génomique des carbapénémases NDM et OXA-48-like : diversité allélique, contexte génétique et biais de représentativité des bases publiques
+# Projet 08 · Épidémiologie génomique des carbapénémases NDM et OXA-48-like : diversité allélique, contexte génétique et représentativité des données publiques
 
 747 séquences téléchargées depuis le NCBI et 955 enregistrements génomiques longs portant les mêmes allèles. Trois axes : la diversité allélique, nommée par identité exacte au catalogue de référence du NCBI et reconstruite par maximum de vraisemblance sur la protéine puis sur l'ADN ; le contexte génétique, du réplicon porteur aux éléments mobiles qui flanquent le gène ; et la représentativité des dépôts, mesurée par région et corrigée de la redondance des envois.
 
@@ -42,7 +42,7 @@ La charge de la résistance bactérienne est maximale en **Afrique de l'Ouest su
 - **À population égale, la région africaine dépose 158 fois moins de séquences que la région la plus active** : 0,15 séquence pour 100 millions d'habitants contre 23,78 pour la Méditerranée orientale, et 2 des 47 territoires de la région africaine ont déposé au moins une séquence.
 - **19,2 % des séquences OXA-48 déposées sont des séquences codantes incomplètes**, ce qui gonfle de moitié la diversité apparente de la famille (90 protéines distinctes au lieu de 60).
 - **La requête par nom de gène ramène 391 séquences hors sujet** (OXA-1, OXA-23, OXA-51) : seule l'identité protéique permet de les écarter.
-- **92,5 % des séquences correspondent exactement à un allèle du catalogue de référence du NCBI** ; le catalogue corrige une variante mal nommée (NDM-16 → NDM-16b), nomme deux séquences laissées sans nom, et laisse 13 protéines complètes sans correspondance exacte.
+- **Le nom de variante est établi avec exactitude pour 691 séquences sur 747, soit 92,5 %**, après confrontation au Reference Gene Catalog du NCBI ; l’annotation du déposant était elle-même exacte pour 687 séquences, soit 92,0 %. Le catalogue corrige une variante mal nommée (NDM-16 → NDM-16b) et nomme deux séquences laissées sans nom par leur déposant. Treize protéines complètes restent sans correspondance exacte dans le catalogue.
 - **Parmi les 707 enregistrements génomiques longs où le réplicon porteur de blaNDM est identifié, 100 % sont des plasmides et aucun n'est un chromosome** ; le gène est retrouvé chez 82 espèces bactériennes distinctes.
 - **Les éléments mobiles relevés dans les 10 kb entourant le gène séparent entièrement les deux familles** : gène de résistance à la bléomycine dans 76,6 % des enregistrements de NDM et ISAba125 dans 46,5 %, tous deux absents d'OXA-48-like ; IS1999 dans 29,9 % et Tn1999 dans 23,9 % des enregistrements d'OXA-48-like, tous deux absents de NDM. Une transposase est présente dans 91,3 % des enregistrements de NDM.
 - **L'association variante × région, testée par permutation au niveau des lots de soumission sur l'ensemble des 371 séquences, est établie pour NDM (p = 0,011)** ; elle ne l'est pas pour OXA-48-like (p = 0,082, table dégénérée). La corrélation intra-lot vaut 0,505 pour NDM : les 533 séquences équivalent à 219 observations indépendantes.
@@ -121,3 +121,5 @@ Les vingt-huit références de la page du projet ont été vérifiées une par u
 - Toleman MA, et al. *Antimicrob Agents Chemother* 2012;56:2773–2776 (origine chimérique de blaNDM-1). [PMID 22314529](https://pubmed.ncbi.nlm.nih.gov/22314529/)
 - Poirel L, et al. *Antimicrob Agents Chemother* 2012;56:559–562 (plasmide et Tn1999 d'OXA-48). [PMID 22083465](https://pubmed.ncbi.nlm.nih.gov/22083465/)
 - Killip S, et al. *Ann Fam Med* 2004;2:204–208 (corrélation intra-grappe). [PMID 15209195](https://pubmed.ncbi.nlm.nih.gov/15209195/)
+
+[English version](README_EN.md)

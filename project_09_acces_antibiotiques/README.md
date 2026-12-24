@@ -1,7 +1,7 @@
 # Projet 09 — Besoin thérapeutique et disponibilité réglementaire des antibiotiques de recours en Afrique de l'Ouest
 
-*Analyse transversale de 14 listes nationales de médicaments essentiels et de
-8 884 autorisations de mise sur le marché.*
+*Analyse transversale de 14 listes nationales de médicaments essentiels et d'un
+registre national de 8 884 autorisations de mise sur le marché.*
 
 **Page du projet :** <https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/project_09_acces_antibiotiques/>
 
@@ -27,8 +27,14 @@ Une table reliant sept phénotypes de résistance à 40 molécules, requises ou
 d'appoint, a été construite à partir de la littérature de traitement, chaque
 ligne portant ses références. Une occurrence n'a été comptée comme inscription
 que si une forme galénique et un dosage figuraient dans une fenêtre de deux
-lignes. Les résultats ont été confrontés aux 8 884 produits du registre nigérian
-des autorisations de mise sur le marché.
+lignes. La lecture en matière de mise sur le marché ne porte que sur un seul pays :
+le registre ghanéen s'étant révélé injoignable, seul celui du Nigeria a pu être
+interrogé. Ce registre compte 8 884 produits toutes classes thérapeutiques
+confondues ; les 67 termes de recherche y ont renvoyé 1 411 occurrences, soit
+1 132 produits distincts, dont 1 029 ont été retenus pour les 40 molécules du
+panel après filtre de catégorie, de voie systémique et de composants. Les
+effectifs de disponibilité portent sur ces 1 029 produits, non sur les 8 884
+enregistrements du registre, qui n'en constituent que le cadre d'interrogation.
 
 **Résultats.** La part moyenne des pays inscrivant une molécule décroît de
 85,7 % pour la première ligne à 72,4 % pour les molécules à large spectre,
@@ -80,7 +86,8 @@ informé, on pourrait traiter.
 - **Cinq pays** n'inscrivent aucun carbapénème : Gambie, Ghana, Guinée, Mali,
   Sierra Leone.
 - **Neuf molécules** sont introuvables à la fois dans les 14 listes et parmi les
-  8 884 produits autorisés au Nigeria — dont l'aztréonam, monobactame des
+  produits autorisés au Nigeria que les 67 termes de recherche ont permis de
+  retrouver — dont l'aztréonam, monobactame des
   années 1980 tombée dans le domaine public, indispensable au traitement des
   métallo-enzymes.
 - Seul phénotype largement couvert : *S. aureus* résistant à la méticilline
@@ -97,8 +104,9 @@ informé, on pourrait traiter.
    internationales. Adresse, taille et empreinte SHA-256 de chaque fichier dans
    `data/sources.json`.
 2. **Registre nigérian des autorisations de mise sur le marché** (NAFDAC Green
-   Book) — 8 884 produits, interrogé par 67 termes de recherche (dénominations
-   communes et noms de marque).
+   Book) — registre de 8 884 produits toutes classes confondues, interrogé par
+   67 termes de recherche (dénominations communes et noms de marque) ;
+   1 132 produits distincts renvoyés, 1 029 retenus pour le panel.
 
 Écartés et signalés comme tels : la liste mauritanienne (océrisation à
 2 témoins sur 4, non exploitable), le Togo (aucune liste trouvée), le registre
@@ -160,6 +168,8 @@ peut pas être prescrit en routine, tandis que ce qui l'est peut encore manquer.
 
 > Singbo A. S. T. (2026). *Besoin thérapeutique et disponibilité réglementaire
 > des antibiotiques de recours en Afrique de l'Ouest : analyse transversale de
-> 14 listes nationales de médicaments essentiels et de 8 884 autorisations de
-> mise sur le marché*. Portfolio scientifique.
+> 14 listes nationales de médicaments essentiels et d'un registre national de
+> 8 884 autorisations de mise sur le marché*. Portfolio scientifique.
 > <https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/project_09_acces_antibiotiques/>
+
+[English version](README_EN.md)

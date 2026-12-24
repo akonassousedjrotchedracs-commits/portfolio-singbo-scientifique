@@ -2,7 +2,9 @@
 
 ## Périmètre et principe de traçabilité
 
-Ce document résume les méthodes décrites dans les fiches publiques et les résultats présents dans les fichiers de démonstration livrés. Les scripts sont inclus dans les cinq dossiers de projets et peuvent être exécutés avec Python standard. Les jeux des projets 01 à 04 sont synthétiques; leurs résultats ne sont pas des estimations de fréquence clinique ou de surveillance réelle.
+Ce document résume les méthodes décrites dans les fiches publiques et les résultats présents dans les fichiers livrés. Les scripts sont inclus dans les neuf dossiers de projets et peuvent être exécutés avec Python standard, à l'exception des projets 07 et 08, qui requièrent des outils de phylogénie externes nommés dans leurs fiches.
+
+Les projets se répartissent en deux ensembles qu'il importe de ne pas confondre. Les jeux des **projets 01 à 04 sont synthétiques** : leurs résultats sont des sorties de calcul sur une fixture, non des estimations de fréquence clinique ou de surveillance réelle. Les **projets 05 à 09 portent sur des données réelles** : résultats agrégés d'un mémoire soutenu (05), indicateurs publics d'organisations internationales (06), collaboration de recherche en cours sans résultat publié (07), dépôts de séquences publics (08), documents réglementaires publics (09).
 
 ## Projet 1 — Résistance aux antimicrobiens
 
@@ -46,9 +48,77 @@ Ce document résume les méthodes décrites dans les fiches publiques et les ré
 
 **Interprétation.** Les intervalles de Wilson sont adaptés à une proportion binomiale et se comportent mieux que l’approximation normale simple pour de petits n, mais ils ne corrigent ni biais de sélection, ni dépendance entre isolats, ni erreur de classification. Les tendances temporelles ne sont comparables que si les procédures et populations sont suffisamment comparables.
 
+## Projet 5 — Mémoire : inflammation et dysfonctionnement prostatique
+
+**Question.** Les marqueurs biologiques associés à l'inflammation varient-ils selon le niveau de PSA total chez des patients présentant des troubles prostatiques ?
+
+**Nature des données.** Données réelles, rapportées sous forme agrégée uniquement. Le mémoire porte sur 81 patients âgés de 40 ans et plus au CHUD Ouémé-Plateau : 61 dossiers rétrospectifs (1er janvier 2023 – 20 mars 2024) et 20 participants prospectifs (25 mars – 22 juin 2024), ces derniers suivis en dialyse. Les données individuelles ne sont pas publiées, par confidentialité.
+
+**Méthodes rapportées.** Dosage du PSA total, de la CRP et numération formule sanguine. Résultats présentés en moyenne ± erreur standard de la moyenne, comparaison par test de Mann–Whitney, seuil de signification de 5 %. Aucune mesure de cytokines n'est rapportée.
+
+**Résultats rapportés.** 69 patients (85,2 %) à PSA normal, 12 (14,8 %) à PSA anormal. Lymphocytes : 2,12 contre 1,87 G/L, différence significative au seuil de 5 %. Leucocytes (5,61 contre 5,39), neutrophiles (2,94 contre 2,73) et CRP (4,48 contre 4,61) : aucune différence significative. La figure est produite par `tools/make_figures.py`, fonction `project_05()`, à partir de ces valeurs agrégées.
+
+**Interprétation.** Une différence de moyenne lymphocytaire d'environ 0,25 G/L est une association d'amplitude modeste. Quatre marqueurs sont comparés sans correction pour comparaisons multiples : avec quatre tests indépendants au seuil de 5 %, la probabilité d'au moins un résultat significatif par le seul effet du hasard avoisine 18 %. L'absence de confirmation histologique fait que la population confond hypertrophie bénigne, prostatite et cancer. Le plan transversal établit une association, non une implication causale. Les moyennes, erreurs standards et valeurs de p ne sont pas vérifiables de façon indépendante, les données individuelles n'étant pas publiées.
+
+## Projet 6 — Indicateurs de santé publique au Bénin (2000–2024)
+
+**Question.** Comment ont évolué l'incidence du paludisme, la mortalité des moins de cinq ans et la couverture vaccinale au Bénin, comparativement à quatre pays voisins et à l'Afrique subsaharienne ?
+
+**Nature des données.** Données réelles publiques. API de la Banque mondiale, indicateurs SH.MLR.INCD.P3, SH.DYN.MORT, SH.IMM.IDPT et SH.IMM.MEAS. La Banque mondiale diffuse ces estimations sans les produire : les producteurs sont l'OMS (incidence du paludisme, Rapport mondial sur le paludisme), l'IGME (mortalité des moins de cinq ans) et l'OMS conjointement avec l'UNICEF (couverture vaccinale, estimations WUENIC). Extraction du 27 octobre 2026 : 600 valeurs, 6 zones, 25 années, aucune valeur manquante.
+
+**Méthode.** `scripts/fetch_data.py` télécharge les séries et les enregistre dans `data/indicateurs_bm.csv` ; `scripts/analyse.py` produit le tableau de synthèse et trois figures. Indicateurs dérivés : variation 2000–2024, variation annuelle moyenne 2015–2024 par pente d'une régression log-linéaire, rapport Bénin / Afrique subsaharienne.
+
+**Résultats.** La couverture vaccinale estimée contre la rougeole au Bénin passe de 70 % en 2000 à un maximum de 74 % en 2012, puis recule : 68 % en 2016, 58 % en 2019, 54 % en 2020, 52 % en 2022 et 2023, 44 % en 2024. L'incidence du paludisme et la mortalité des moins de cinq ans reculent sur la même période.
+
+**Interprétation.** Deux précautions conditionnent la lecture. La couverture vaccinale est une estimation modélisée réconciliant données administratives et enquêtes, non un décompte d'enfants vaccinés : une variation annuelle peut refléter une révision des sources ou du modèle autant qu'un changement réel. L'écart entre couverture DTC3 et couverture rougeole est un signal descriptif agrégé au niveau national, qui ne suit aucun enfant d'une dose à l'autre et ne mesure donc aucun abandon individuel du calendrier vaccinal. L'analyse est descriptive et écologique ; elle n'établit aucune causalité et aucune série n'est accompagnée d'un intervalle d'incertitude dans l'interface interrogée.
+
+## Projet 7 — Génomique évolutive des transporteurs de manganèse
+
+**Question.** Comment les transporteurs de manganèse ont-ils évolué chez les bactéries lactiques, et que révèle leur distribution sur l'adaptation de ces bactéries à leur niche ?
+
+**Nature des travaux.** Collaboration de recherche en cours avec une équipe de l'INRS (Québec, Canada). **Les travaux ne sont pas publiés et la fiche ne porte aucun résultat chiffré.** Elle expose la question, le cadre, les méthodes employées et les tâches réalisées.
+
+**Méthodes employées.** Phylogénomique, génomique comparative, criblage métagénomique et modélisation structurale.
+
+**Interprétation.** Aucune. Une fiche sans résultat ne permet aucune interprétation, et c'est délibéré : publier un résultat partiel d'un travail collaboratif non achevé engagerait l'équipe qui le conduit.
+
+## Projet 8 — Épidémiologie génomique des carbapénémases NDM et OXA-48-like
+
+**Question.** Que les dépôts publics de séquences permettent-ils d'établir sur la diversité allélique, le contexte génétique et la distribution des carbapénémases NDM et OXA-48-like — et que ne permettent-ils pas d'établir ?
+
+**Nature des données.** Données réelles publiques, téléchargées du NCBI.
+
+**Chaîne de données.** 1 797 enregistrements téléchargés ; 1 138 retenus après filtre de séquence codante unique de 700 à 900 paires de bases ; 747 retenus après attribution de famille — 533 pour NDM et 214 pour OXA-48-like, 391 enregistrements étant hors périmètre. En parallèle, 955 enregistrements génomiques longs portent les mêmes allèles : 885 pour NDM, dont 707 plasmides et 178 contigs, et 70 pour OXA-48-like, dont 52 plasmides, 1 chromosome et 17 contigs.
+
+**Nomenclature.** Sur les 747 séquences, 687 portent une annotation de déposant exacte, soit 92,0 %. Deux annotations sont corrigées et deux séquences non nommées reçoivent un nom du catalogue de référence, ce qui porte à 691, soit 92,5 %, la part des noms établis avec exactitude. Treize protéines complètes restent sans correspondance exacte dans le catalogue.
+
+**Tests d'association.** Quatre traitements de l'association variante–région sont publiés. Les trois premiers figurent dans `results/tests_par_unite.csv`, le quatrième dans `results/robustesse_lots.json`. Sans correction : 371 séquences, χ² = 73,68, p = 3,8 × 10⁻¹⁵, V de Cramér = 0,446. Par protéotype × pays × année : 34 séquences, χ² = 2,78, p = 0,249, V = 0,286. Une séquence par lot de soumission : 69 séquences, χ² = 7,91, p = 0,048, V = 0,338. Permutation du label entre lots de soumission, 20 000 tirages, graine 2027, sur 60 lots : 371 séquences, χ² = 73,68, p = 0,01075 — arrondi à 0,011 dans la fiche —, V = 0,446 (`results/robustesse_lots.json`). Ce dernier traitement est celui retenu, annoncé d'avance. Pour OXA-48-like, p = 0,0821 : aucune association n'est établie, et la fiche le dit.
+
+**Redondance mesurée.** Corrélation intra-classe de 0,505 pour NDM, effet de grappe de 2,43, soit 219 observations effectives sur 371 ; 0,975 pour OXA-48-like, effet de grappe de 2,73, soit 78,3 observations effectives.
+
+**Phylogénie.** Modèle LG + Γ sur les protéines, GTR + Γ guidé par les codons sur l'ADN, FastTree 2, 100 à 200 rééchantillonnages.
+
+**Deux jeux de tests.** `scripts/analyse.py` teste sur les annotations des déposants et produit `results/tests_association.csv` et `results/synthese.json` ; `scripts/approfondir.py` intervient après l'étape de nomenclature et teste sur les noms confirmés par le catalogue, produisant `results/tests_par_unite.csv` et `results/synthese_approfondie.json`. Les écarts d'effectif — 375 contre 371, 35 contre 34 — viennent de la correction de nomenclature. Les valeurs rapportées dans la fiche sont celles du second jeu.
+
+**Interprétation.** Les dépôts publics établissent le support génétique des deux gènes, leur circulation entre espèces et leur nomenclature. Ils n'établissent pas leur distribution géographique : à population égale, la densité de dépôt varie d'un facteur considérable entre pays, ce qui mesure la capacité de séquençage avant la circulation des souches. L'année de prélèvement n'est renseignée que pour 20,3 % des séquences de NDM et 22,0 % de celles d'OXA-48-like, ce qui interdit toute lecture temporelle. Aucun modèle d'évolution ne hiérarchise les variantes de NDM, parce que 86 % de la variation observée n'est portée que par une seule séquence.
+
+## Projet 9 — Besoin thérapeutique et disponibilité réglementaire des antibiotiques de recours
+
+**Question.** Quel écart sépare, phénotype de résistance par phénotype, le besoin thérapeutique documenté par la littérature de traitement et la disponibilité réglementaire des molécules correspondantes en Afrique de l'Ouest ?
+
+**Nature des données.** Données réelles publiques : documents réglementaires nationaux.
+
+**Corpus.** 15 listes nationales de médicaments essentiels recherchées, dont 14 exploitables. 40 molécules du panel, 7 phénotypes de résistance appariés au traitement par la littérature internationale. Un seul registre d'autorisations de mise sur le marché a pu être interrogé, le registre nigérian (NAFDAC Green Book), le registre ghanéen s'étant révélé injoignable.
+
+**Chaîne d'extraction du registre nigérian.** Le registre compte 8 884 produits toutes classes thérapeutiques confondues. Les 67 termes de recherche y ont renvoyé 1 411 occurrences, soit 1 132 produits distincts, 278 produits étant renvoyés par plusieurs termes. Après filtre de catégorie, de présence effective du terme, de voie systémique et de composants exigés, puis dédoublonnage par numéro d'enregistrement, 1 029 produits ont été retenus pour le panel, dont 604 actifs et 980 porteurs d'un code ATC d'anti-infectieux. **Les effectifs de disponibilité rapportés portent sur ces 1 029 produits, non sur les 8 884 enregistrements du registre, qui n'en constituent que le cadre d'interrogation.**
+
+**Résultats.** La part moyenne des pays inscrivant une molécule décroît de 85,7 % pour la première ligne à 72,4 % pour les molécules à large spectre et 5,4 % pour les recours contre les carbapénémases. Aucun des 14 pays ne réunit les molécules requises contre les métallo-bêta-lactamases NDM. Dix pays n'ont aucune option contre *A. baumannii* résistant aux carbapénèmes. Neuf molécules sont absentes des deux instruments étudiés, dont l'aztréonam, la témocilline et la téicoplanine, anciennes et tombées dans le domaine public.
+
+**Interprétation.** Trois notions distinctes doivent être tenues séparées. L'inscription à une liste nationale de médicaments essentiels est mesurée, sur 14 pays. L'autorisation de mise sur le marché est mesurée, sur un seul pays. La disponibilité physique et financière au chevet du malade **n'est pas mesurée** par ce travail. Une molécule non inscrite est hors d'atteinte ; une molécule inscrite n'est que potentiellement accessible. L'écart mesuré est donc un minorant de l'écart réel. Les absences constatées sur le registre nigérian reposent par ailleurs sur l'exhaustivité des 67 termes de recherche, qui n'interrogent que le nom du produit et non la classe thérapeutique : l'exhaustivité ne peut pas être démontrée. Les effectifs de produits autorisés sont des sommes de comptages par molécule, non des nombres de produits distincts.
+
 ## Artefacts disponibles dans le dépôt public
 
-Les scripts, tableaux CSV, figures et manifestes référencés dans les fiches sont inclus dans le dépôt. Les quatre pipelines ont été exécutés pendant l’audit. Les jeux synthétiques ne sont ni des données du CHU-MEL ni des données de patients.
+Les scripts, tableaux CSV, figures et manifestes référencés dans les fiches sont inclus dans le dépôt. Les jeux synthétiques des projets 01 à 04 ne sont ni des données du CHU-MEL ni des données de patients. Aucune fiche du portfolio ne porte de donnée issue du CHU-MEL.
 
 ## Contrôles à refaire avant toute analyse de données réelles
 

@@ -2,7 +2,7 @@
 
 **🌐 Site : [akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique](https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/)**
 
-Analyste biomédical (inspecteur d’actions sanitaires, IAS/ABM) au laboratoire du CHU de la Mère et de l’Enfant-Lagune (CHU-MEL), Cotonou, Bénin. Recherche in silico en génomique bactérienne avec une équipe de l’INRS (Québec). Licence professionnelle en Biotechnologie médicale (ENSBBA–UNSTIM, 2024).
+Inspecteur d’actions sanitaires en analyse biomédicale (IAS/ABM) au laboratoire du CHU de la Mère et de l’Enfant-Lagune (CHU-MEL), Cotonou, Bénin. Recherche in silico en génomique bactérienne avec une équipe de l’INRS (Québec). Licence en Biotechnologie médicale (2021–2024), ENSBBA–UNSTIM, Dassa-Zoumè, Bénin.
 
 ## Projets
 
@@ -10,11 +10,11 @@ Analyste biomédical (inspecteur d’actions sanitaires, IAS/ABM) au laboratoire
 
 | | Projet | En bref |
 |---|---|---|
-| 07 | Collaboration de recherche en génomique bactérienne (INRS, en cours) | Phylogénie, curation de génomes et modélisation structurale ; résultats non publiés, non détaillés ici. |
+| 07 | [Génomique évolutive des transporteurs de manganèse chez les bactéries lactiques](project_07_genomique_evolutive/README.md) | Collaboration en cours avec une équipe de l'INRS (Québec) : phylogénomique, génomique comparative, criblage métagénomique et modélisation structurale. Travaux non publiés : la fiche expose la question, le cadre, les méthodes et l'avancement, sans résultat chiffré. |
 | 05 | [Mémoire : inflammation et dysfonctionnement de la prostate](project_05_memoire_soutenance_prostate/README.md) | 81 patients, PSA, CRP et NFS ; note 17,67/20. |
 | 06 | [Santé publique au Bénin, 2000–2024](project_06_sante_publique/README.md) | Paludisme, mortalité infantile et vaccination sur données OMS, UNICEF et Banque mondiale. |
 | 08 | [Épidémiologie génomique des carbapénémases NDM et OXA-48-like](project_08_carbapenemases/README.md) | 747 séquences du NCBI et 955 enregistrements génomiques longs : diversité allélique, contexte génétique, biais de représentativité. |
-| 09 | [Besoin thérapeutique et disponibilité réglementaire des antibiotiques de recours](project_09_acces_antibiotiques/README.md) | Analyse transversale de 14 listes nationales de médicaments essentiels et de 8 884 autorisations de mise sur le marché, en Afrique de l’Ouest. |
+| 09 | [Besoin thérapeutique et disponibilité réglementaire des antibiotiques de recours](project_09_acces_antibiotiques/README.md) | Analyse transversale de 14 listes nationales de médicaments essentiels et d’un registre national de 8 884 autorisations de mise sur le marché, en Afrique de l’Ouest ; 1 029 produits retenus pour le panel de 40 molécules. |
 
 ### Démonstrations techniques (données synthétiques)
 
