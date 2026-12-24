@@ -336,9 +336,6 @@ def figure_robustesse(tests, phylogenie):
                      "rééchantillonnages", loc="left", color=ENCRE,
                      fontweight="bold", fontsize=11)
 
-    figure.suptitle(
-        "Robustesse : taille de l’association selon l’unité comptée, et "
-        "soutien des branches de l’arbre", fontsize=11.5, color=ENCRE, x=0.008, ha="left")
     analyse.enregistrer(figure, "fig_robustesse.png")
 
 
