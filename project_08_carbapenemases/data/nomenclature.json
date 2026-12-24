@@ -1,0 +1,258 @@
+{
+  "catalogue": {
+    "source": "NCBI Pathogen Detection, Reference Gene Catalog (AMRFinderPlus)",
+    "version": "2026-10-29.1",
+    "octets": 4732322,
+    "sha256": "c60040cddf242e012601cc50beb295bcb4e721d290b8d9fe9e1992034902319f",
+    "alleles_de_reference_des_deux_familles": 189
+  },
+  "enregistrements": 747,
+  "proteotypes": 179,
+  "accord_par_enregistrement": {
+    "concordant": 687,
+    "corrigee": 2,
+    "non attribuable": 56,
+    "nommee par le catalogue": 2
+  },
+  "accord_par_proteotype": {
+    "concordant": 144,
+    "corrigee": 1,
+    "non attribuable": 32,
+    "nommee par le catalogue": 2
+  },
+  "part_concordante_pct": 92.0,
+  "corrections": [
+    {
+      "proteotype": "NDM-P024",
+      "famille": "NDM",
+      "annotation": "NDM-16",
+      "catalogue": "NDM-16b"
+    }
+  ],
+  "candidats_hors_catalogue": [
+    {
+      "proteotype": "NDM-P012",
+      "famille": "NDM",
+      "plus_proche": "NDM-5",
+      "identite_pct": 99.63,
+      "proteine_complete": "oui"
+    },
+    {
+      "proteotype": "NDM-P457",
+      "famille": "NDM",
+      "plus_proche": "NDM-1",
+      "identite_pct": 99.63,
+      "proteine_complete": "non"
+    },
+    {
+      "proteotype": "NDM-P458",
+      "famille": "NDM",
+      "plus_proche": "NDM-1",
+      "identite_pct": 99.63,
+      "proteine_complete": "oui"
+    },
+    {
+      "proteotype": "NDM-P459",
+      "famille": "NDM",
+      "plus_proche": "NDM-1",
+      "identite_pct": 99.63,
+      "proteine_complete": "oui"
+    },
+    {
+      "proteotype": "OXA-48-like-P407",
+      "famille": "OXA-48-like",
+      "plus_proche": "OXA-48",
+      "identite_pct": 99.62,
+      "proteine_complete": "oui"
+    },
+    {
+      "proteotype": "OXA-48-like-P370",
+      "famille": "OXA-48-like",
+      "plus_proche": "OXA-181",
+      "identite_pct": 99.62,
+      "proteine_complete": "non"
+    },
+    {
+      "proteotype": "OXA-48-like-P405",
+      "famille": "OXA-48-like",
+      "plus_proche": "OXA-244",
+      "identite_pct": 99.62,
+      "proteine_complete": "oui"
+    },
+    {
+      "proteotype": "OXA-48-like-P414",
+      "famille": "OXA-48-like",
+      "plus_proche": "OXA-204",
+      "identite_pct": 99.62,
+      "proteine_complete": "oui"
+    },
+    {
+      "proteotype": "NDM-P456",
+      "famille": "NDM",
+      "plus_proche": "NDM-1",
+      "identite_pct": 99.26,
+      "proteine_complete": "non"
+    },
+    {
+      "proteotype": "NDM-P460",
+      "famille": "NDM",
+      "plus_proche": "NDM-1",
+      "identite_pct": 99.26,
+      "proteine_complete": "oui"
+    },
+    {
+      "proteotype": "OXA-48-like-P443",
+      "famille": "OXA-48-like",
+      "plus_proche": "OXA-181",
+      "identite_pct": 99.25,
+      "proteine_complete": "non"
+    },
+    {
+      "proteotype": "OXA-48-like-P445",
+      "famille": "OXA-48-like",
+      "plus_proche": "OXA-232",
+      "identite_pct": 98.87,
+      "proteine_complete": "non"
+    },
+    {
+      "proteotype": "OXA-48-like-P008",
+      "famille": "OXA-48-like",
+      "plus_proche": "OXA-181",
+      "identite_pct": 98.87,
+      "proteine_complete": "non"
+    },
+    {
+      "proteotype": "OXA-48-like-P444",
+      "famille": "OXA-48-like",
+      "plus_proche": "OXA-232",
+      "identite_pct": 98.49,
+      "proteine_complete": "non"
+    },
+    {
+      "proteotype": "OXA-48-like-P045",
+      "famille": "OXA-48-like",
+      "plus_proche": "OXA-181",
+      "identite_pct": 98.11,
+      "proteine_complete": "non"
+    },
+    {
+      "proteotype": "OXA-48-like-P051",
+      "famille": "OXA-48-like",
+      "plus_proche": "OXA-48",
+      "identite_pct": 97.74,
+      "proteine_complete": "non"
+    },
+    {
+      "proteotype": "OXA-48-like-P389",
+      "famille": "OXA-48-like",
+      "plus_proche": "OXA-48",
+      "identite_pct": 97.36,
+      "proteine_complete": "non"
+    },
+    {
+      "proteotype": "OXA-48-like-P472",
+      "famille": "OXA-48-like",
+      "plus_proche": "OXA-48",
+      "identite_pct": 96.98,
+      "proteine_complete": "oui"
+    },
+    {
+      "proteotype": "OXA-48-like-P446",
+      "famille": "OXA-48-like",
+      "plus_proche": "OXA-232",
+      "identite_pct": 96.98,
+      "proteine_complete": "non"
+    },
+    {
+      "proteotype": "NDM-P454",
+      "famille": "NDM",
+      "plus_proche": "NDM-4",
+      "identite_pct": 96.3,
+      "proteine_complete": "non"
+    },
+    {
+      "proteotype": "NDM-P455",
+      "famille": "NDM",
+      "plus_proche": "NDM-1",
+      "identite_pct": 96.3,
+      "proteine_complete": "non"
+    },
+    {
+      "proteotype": "NDM-P451",
+      "famille": "NDM",
+      "plus_proche": "NDM-5",
+      "identite_pct": 96.3,
+      "proteine_complete": "non"
+    },
+    {
+      "proteotype": "OXA-48-like-P477",
+      "famille": "OXA-48-like",
+      "plus_proche": "OXA-48",
+      "identite_pct": 96.23,
+      "proteine_complete": "non"
+    },
+    {
+      "proteotype": "OXA-48-like-P044",
+      "famille": "OXA-48-like",
+      "plus_proche": "OXA-181",
+      "identite_pct": 96.23,
+      "proteine_complete": "non"
+    },
+    {
+      "proteotype": "OXA-48-like-P447",
+      "famille": "OXA-48-like",
+      "plus_proche": "OXA-48",
+      "identite_pct": 96.23,
+      "proteine_complete": "non"
+    },
+    {
+      "proteotype": "NDM-P449",
+      "famille": "NDM",
+      "plus_proche": "NDM-5",
+      "identite_pct": 95.93,
+      "proteine_complete": "oui"
+    },
+    {
+      "proteotype": "OXA-48-like-P369",
+      "famille": "OXA-48-like",
+      "plus_proche": "OXA-181",
+      "identite_pct": 95.85,
+      "proteine_complete": "non"
+    },
+    {
+      "proteotype": "OXA-48-like-P476",
+      "famille": "OXA-48-like",
+      "plus_proche": "OXA-48",
+      "identite_pct": 95.85,
+      "proteine_complete": "non"
+    },
+    {
+      "proteotype": "NDM-P461",
+      "famille": "NDM",
+      "plus_proche": "NDM-4",
+      "identite_pct": 95.56,
+      "proteine_complete": "non"
+    },
+    {
+      "proteotype": "NDM-P448",
+      "famille": "NDM",
+      "plus_proche": "NDM-1",
+      "identite_pct": 95.56,
+      "proteine_complete": "oui"
+    },
+    {
+      "proteotype": "OXA-48-like-P388",
+      "famille": "OXA-48-like",
+      "plus_proche": "OXA-48",
+      "identite_pct": 93.58,
+      "proteine_complete": "non"
+    },
+    {
+      "proteotype": "NDM-P453",
+      "famille": "NDM",
+      "plus_proche": "NDM-5",
+      "identite_pct": 91.85,
+      "proteine_complete": "non"
+    }
+  ]
+}

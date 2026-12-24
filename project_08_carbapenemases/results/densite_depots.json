@@ -1,0 +1,77 @@
+{
+  "sources": {
+    "composition_des_regions": "OMS, Global Health Observatory, dimension COUNTRY",
+    "population": "Banque mondiale, SP.POP.TOTL, dernière année disponible dans 2020-2025"
+  },
+  "population_couverte": 8183051310,
+  "regions": [
+    {
+      "region": "Méditerranée orientale",
+      "code": "EMR",
+      "territoires": 22,
+      "population": 841219744,
+      "sequences": 200,
+      "lots_de_soumission": 25,
+      "sequences_par_100M_habitants": 23.78,
+      "lots_par_100M_habitants": 2.97
+    },
+    {
+      "region": "Asie du Sud-Est",
+      "code": "SEAR",
+      "territoires": 10,
+      "population": 1846712964,
+      "sequences": 295,
+      "lots_de_soumission": 49,
+      "sequences_par_100M_habitants": 15.97,
+      "lots_par_100M_habitants": 2.65
+    },
+    {
+      "region": "Europe",
+      "code": "EUR",
+      "territoires": 58,
+      "population": 942392920,
+      "sequences": 37,
+      "lots_de_soumission": 31,
+      "sequences_par_100M_habitants": 3.93,
+      "lots_par_100M_habitants": 3.29
+    },
+    {
+      "region": "Amériques",
+      "code": "AMR",
+      "territoires": 44,
+      "population": 1050070251,
+      "sequences": 41,
+      "lots_de_soumission": 15,
+      "sequences_par_100M_habitants": 3.9,
+      "lots_par_100M_habitants": 1.43
+    },
+    {
+      "region": "Pacifique occidental",
+      "code": "WPR",
+      "territoires": 31,
+      "population": 2204882788,
+      "sequences": 77,
+      "lots_de_soumission": 34,
+      "sequences_par_100M_habitants": 3.49,
+      "lots_par_100M_habitants": 1.54
+    },
+    {
+      "region": "Afrique",
+      "code": "AFR",
+      "territoires": 47,
+      "population": 1297772643,
+      "sequences": 2,
+      "lots_de_soumission": 2,
+      "sequences_par_100M_habitants": 0.15,
+      "lots_par_100M_habitants": 0.15
+    }
+  ],
+  "sequences_sans_region": 95,
+  "ecart_extremes": {
+    "region_la_plus_dense": "Méditerranée orientale",
+    "densite_haute": 23.78,
+    "region_la_moins_dense": "Afrique",
+    "densite_basse": 0.15,
+    "rapport": 158.5
+  }
+}

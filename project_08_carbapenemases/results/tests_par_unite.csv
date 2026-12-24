@@ -1,0 +1,7 @@
+unite,observations_du_jeu,famille,variantes,regions_testees,regions_regroupees,sequences,khi2,ddl,p,p_permutation,v_cramer,effectifs_attendus_sous_5
+toutes les séquences,747,NDM,NDM-1 vs NDM-5,Amériques; Méditerranée orientale; Asie du Sud-Est; Pacifique occidental; autres régions,Afrique,371,73.68,4,3.784366044738171e-15,9.999000099990002e-05,0.446,3
+toutes les séquences,747,OXA-48-like,OXA-48 vs OXA-181 vs OXA-232,Asie du Sud-Est; autres régions,Europe; Pacifique occidental,105,105.0,2,1.583214286159633e-23,9.999000099990002e-05,1.0,4
+protéotype × pays × année,236,NDM,NDM-1 vs NDM-5,Méditerranée orientale; Asie du Sud-Est; autres régions,Afrique; Amériques; Pacifique occidental,34,2.78,2,0.24940220922003575,0.3511648835116488,0.286,2
+protéotype × pays × année,236,OXA-48-like,OXA-48 vs OXA-181 vs OXA-232,autres régions,Europe; Asie du Sud-Est; Pacifique occidental,5,,,,,,
+lot de soumission,278,NDM,NDM-1 vs NDM-5,Méditerranée orientale; Asie du Sud-Est; Pacifique occidental; autres régions,Afrique; Amériques,69,7.91,3,0.04799165649071053,0.0438956104389561,0.338,4
+lot de soumission,278,OXA-48-like,OXA-48 vs OXA-181 vs OXA-232,Asie du Sud-Est; autres régions,Europe; Pacifique occidental,9,9.0,2,0.011108996538242308,0.0365963403659634,1.0,6

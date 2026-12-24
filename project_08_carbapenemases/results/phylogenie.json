@@ -1,0 +1,45 @@
+{
+  "modele": "LG + gamma (FastTree 2)",
+  "replicats": 100,
+  "familles": {
+    "NDM": {
+      "proteines": 80,
+      "colonnes_alignees": 270,
+      "branches_internes": 77,
+      "branches_soutenues_70": 1,
+      "branches_soutenues_90": 0,
+      "soutien_median": 1.0,
+      "soutien_maximal": 85.0
+    },
+    "OXA-48-like": {
+      "proteines": 60,
+      "colonnes_alignees": 265,
+      "branches_internes": 57,
+      "branches_soutenues_70": 3,
+      "branches_soutenues_90": 3,
+      "soutien_median": 8.0,
+      "soutien_maximal": 100.0
+    }
+  },
+  "arbres_recurrents": [
+    {
+      "famille": "NDM",
+      "proteines_affichees": 11,
+      "proteines_totales": 80,
+      "part_sequences_couvertes_pct": 86.5,
+      "branches_internes": 8,
+      "branches_soutenues_70": 0,
+      "soutien_maximal": 44.5
+    },
+    {
+      "famille": "OXA-48-like",
+      "proteines_affichees": 9,
+      "proteines_totales": 60,
+      "part_sequences_couvertes_pct": 70.5,
+      "branches_internes": 6,
+      "branches_soutenues_70": 2,
+      "soutien_maximal": 100.0
+    }
+  ],
+  "replicats_arbres_recurrents": 200
+}

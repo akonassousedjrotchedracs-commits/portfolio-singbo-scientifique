@@ -1,0 +1,84 @@
+{
+  "familles": {
+    "NDM": {
+      "enregistrements_longs": 885,
+      "support": {
+        "plasmide": 707,
+        "contig non attribue": 178
+      },
+      "part_plasmide_parmi_attribues_pct": 100.0,
+      "plasmides_nommes_distincts": 695,
+      "especes_distinctes": 82,
+      "especes_les_plus_frequentes": [
+        [
+          "Escherichia coli",
+          303
+        ],
+        [
+          "Klebsiella pneumoniae",
+          274
+        ],
+        [
+          "Enterobacter hormaechei",
+          58
+        ],
+        [
+          "Enterobacter cloacae",
+          28
+        ],
+        [
+          "Acinetobacter baumannii",
+          28
+        ],
+        [
+          "Citrobacter freundii",
+          21
+        ]
+      ],
+      "pays_distincts": 35,
+      "sans_pays": 300,
+      "mediane_longueur_nt": 76840
+    },
+    "OXA-48-like": {
+      "enregistrements_longs": 70,
+      "support": {
+        "contig non attribue": 17,
+        "plasmide": 52,
+        "chromosome": 1
+      },
+      "part_plasmide_parmi_attribues_pct": 98.1,
+      "plasmides_nommes_distincts": 52,
+      "especes_distinctes": 13,
+      "especes_les_plus_frequentes": [
+        [
+          "Klebsiella pneumoniae",
+          37
+        ],
+        [
+          "Escherichia coli",
+          21
+        ],
+        [
+          "Enterobacter cloacae",
+          3
+        ],
+        [
+          "Enterobacter hormaechei",
+          2
+        ],
+        [
+          "Pseudocitrobacter faecalis",
+          1
+        ],
+        [
+          "Salmonella enterica",
+          1
+        ]
+      ],
+      "pays_distincts": 16,
+      "sans_pays": 36,
+      "mediane_longueur_nt": 51479
+    }
+  },
+  "enregistrements_portant_les_deux_familles": 1
+}
