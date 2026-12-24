@@ -1,0 +1,857 @@
+accession,famille,repere_par,produit_cible,voisin_amont,distance_amont_nt,voisin_aval,distance_aval_nt,traits_dans_10kb,presence_ISAba125,presence_IS26,presence_IS5,presence_IS1999,presence_Tn125,presence_Tn1999,presence_IS3000,presence_intégrase d’intégron,presence_transposase,presence_recombinase,presence_bleomycine (bleMBL)
+AB759690.1,NDM,nom du produit,NDM_carbapenemase,insertion sequence:ISAba125,94,bleomycin resistance protein,4,48,oui,non,oui,non,non,non,non,oui,oui,non,oui
+AB824738.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,16S rRNA methylase RmtC,558,bleomycin resistance protein,4,19,non,non,non,non,non,non,non,non,oui,non,oui
+AB828598.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,,,bleomycin resistance protein,4,10,non,non,non,non,non,non,non,non,oui,non,oui
+AB898038.1,NDM,nom du produit,metallo-beta-lactamase NDM-3,insertion sequence:ISAba125,101,bleomycine resistance protein,4,18,oui,non,non,non,non,non,non,non,oui,non,oui
+AP012055.1,NDM,nom du produit,New Delhi metallo-beta-lactamase-1,putative glyoxalase/bleomycin resistance protein,4,inverted repeat,353,23,non,non,non,non,non,non,non,oui,oui,oui,oui
+AP012208.1,NDM,nom du produit,transposase InsC3 for insertion sequence ISEc9 ; This gene is truncated by insertion of NDM-1_Dok01_pNDM-1_090 of putati,type IV conjugative transfer system protein TraA,285,putative transposase,112,31,non,non,non,non,non,non,non,non,oui,non,non
+AP019670.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-5 ; similar to AA sequence:ResFinder Database:blaNDM-5:1:JN104597:1frame,bleomycin resistance protein,4,transposase InsH for insertion sequence element IS5H,235,24,oui,oui,non,non,non,non,non,non,oui,oui,oui
+AP019679.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-5 ; similar to AA sequence:ResFinder Database:blaNDM-5:1:JN104597:1frame,bleomycin resistance protein,4,transposase InsH for insertion sequence element IS5H,235,29,oui,oui,non,non,non,non,non,non,oui,oui,oui
+AP019804.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-5 ; similar to AA sequence:ResFinder Database:blaNDM-5:1:JN104597:1frame,bleomycin binding protein BleMBL,4,transposase IS26,559,34,non,oui,non,non,non,non,non,oui,oui,oui,oui
+AP022249.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-5 ; similar to AA sequence:Bacterial Antimicrobial Resistance Reference Gene Data,transposase InsH for insertion sequence element IS5H,235,hypothetical protein,109,30,non,non,non,non,non,non,non,non,oui,oui,non
+AP022269.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-5 ; similar to AA sequence:Bacterial Antimicrobial Resistance Reference Gene Data,transposase InsH for insertion sequence element IS5H,235,bleomycin binding protein Ble-MBL ; similar to AA sequence:Bacterial Antimicrobial Resistance Reference Gene D,4,24,non,non,non,non,non,non,non,non,oui,oui,oui
+AP023051.1,NDM,nom du produit,NDM-type metallo-beta-lactamase,IS91 family transposase,326,bleomycin resistance protein,4,26,non,non,oui,non,non,non,non,oui,oui,oui,oui
+AP023194.1,NDM,longueur de la séquence codante,beta-lactamase,bleomycin resistance protein,4,transposase InsH for insertion sequence element IS5H,307,24,non,non,oui,non,non,non,non,non,oui,oui,oui
+AP023202.1,NDM,longueur de la séquence codante,beta-lactamase,transposase InsH for insertion sequence element IS5H,235,bleomycin resistance protein,4,21,non,non,non,non,non,non,non,non,oui,non,oui
+AP023210.1,NDM,longueur de la séquence codante,beta-lactamase,transposase InsH for insertion sequence element IS5H,307,bleomycin resistance protein,4,29,non,non,non,non,non,non,non,non,oui,oui,oui
+AP024688.1,NDM,nom du produit,NDM-5 metallo-beta-lactamase,bleomycin resistance protein,4,hypothetical protein,101,37,non,non,non,non,non,non,non,oui,oui,non,oui
+AP025336.1,NDM,longueur de la séquence codante,metallo-beta-lactamase,bleomycin resistance protein,4,type B chloramphenicol O-acetyltransferase,411,41,non,non,oui,non,non,non,non,oui,oui,non,oui
+AP028043.1,NDM,longueur de la séquence codante,metallo-beta-lactamase,bleomycin resistance protein,4,type B chloramphenicol O-acetyltransferase,411,40,non,oui,oui,non,non,non,non,oui,oui,non,oui
+AP028048.1,NDM,longueur de la séquence codante,metallo-beta-lactamase,bleomycin resistance protein,4,type B chloramphenicol O-acetyltransferase,411,40,non,oui,oui,non,non,non,non,oui,oui,non,oui
+AP028052.1,NDM,longueur de la séquence codante,metallo-beta-lactamase,bleomycin resistance protein,4,type B chloramphenicol O-acetyltransferase,411,40,non,oui,oui,non,non,non,non,oui,oui,non,oui
+AP048867.1,NDM,nom du produit,NDM-5 beta-lactamase ; similar to NDM-5 in CARD:ARO:3000467,Bleomycin resistant protein ; similar to BRP(MBL) in CARD:ARO:3001205,4,IS5-like element IS5 family transposase,199,23,non,oui,oui,non,non,non,non,non,oui,non,oui
+CAAGSI010000027.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,CL990 resistance protein,109,IS5 transposase and trans-activator,235,23,non,non,oui,non,non,non,non,non,oui,non,non
+CAHPQT010000091.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,CL990 resistance protein,4,"Transposase and inactivated derivatives, IS30 family",101,12,non,non,non,non,non,non,non,non,oui,non,non
+CAHPQY010000093.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,CL990 resistance protein,4,"Transposase and inactivated derivatives, IS30 family",101,11,non,non,non,non,non,non,non,non,oui,non,non
+CAHPQZ010000067.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,"Transposase and inactivated derivatives, IS30 family",101,Beta-lactamase precursor,733,19,non,non,non,non,non,non,non,non,oui,non,non
+CAHPRA010000081.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,CL990 resistance protein,4,"Transposase and inactivated derivatives, IS30 family",101,11,non,non,non,non,non,non,non,non,oui,non,non
+CAHPRB010000027.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,CL990 resistance protein,4,"Transposase and inactivated derivatives, IS30 family",101,27,non,non,non,non,non,non,non,non,oui,non,non
+CAHPRC010000085.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,"Transposase and inactivated derivatives, IS30 family",101,CL990 resistance protein,4,12,non,non,non,non,non,non,non,non,oui,non,non
+CAHPRF010000186.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,"Transposase and inactivated derivatives, IS30 family",101,CL990 resistance protein,4,12,non,non,non,non,non,non,non,non,oui,non,non
+CAHPRG010000104.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,"Transposase and inactivated derivatives, IS30 family",101,CL990 resistance protein,4,11,non,non,non,non,non,non,non,non,oui,non,non
+CAHPRI010000088.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,"Transposase and inactivated derivatives, IS30 family",101,CL990 resistance protein,4,12,non,non,non,non,non,non,non,non,oui,non,non
+CAHPRJ010000079.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,CL990 resistance protein,4,"Transposase and inactivated derivatives, IS30 family",101,11,non,non,non,non,non,non,non,non,oui,non,non
+CAHPRK010000071.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,CL990 resistance protein,4,"Transposase and inactivated derivatives, IS30 family",101,11,non,non,non,non,non,non,non,non,oui,non,non
+CAHPRP010000083.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,CL990 resistance protein,4,"Transposase and inactivated derivatives, IS30 family",101,11,non,non,non,non,non,non,non,non,oui,non,non
+CAHPRV010000009.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,Beta-lactamase precursor,733,"Transposase and inactivated derivatives, IS30 family",101,30,non,non,non,non,non,non,non,non,oui,non,non
+CAHPSF010000016.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,"Transposase and inactivated derivatives, IS30 family",101,Beta-lactamase precursor,733,30,non,non,non,non,non,non,non,non,oui,non,non
+CAIITD010000006.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,"Transposase and inactivated derivatives, IS30 family",101,CL990 resistance protein,4,17,non,non,non,non,non,non,non,non,oui,non,non
+CAIITF010000009.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,CL990 resistance protein,4,"Transposase and inactivated derivatives, IS30 family",101,18,non,non,non,non,non,non,non,non,oui,non,non
+CAIITH010000002.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,"Transposase and inactivated derivatives, IS30 family",101,Beta-lactamase precursor,733,27,non,non,non,non,non,non,non,non,oui,non,non
+CAIITJ010000003.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,CL990 resistance protein,4,"Transposase and inactivated derivatives, IS30 family",101,32,non,non,non,non,non,non,non,non,oui,non,non
+CAIITL010000007.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,"Transposase and inactivated derivatives, IS30 family",101,CL990 resistance protein,4,18,non,non,non,non,non,non,non,non,oui,non,non
+CAIITO010000004.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,CL990 resistance protein,4,"Transposase and inactivated derivatives, IS30 family",101,37,non,non,non,non,non,non,non,non,oui,oui,non
+CAIITP010000004.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,CL990 resistance protein,4,"Transposase and inactivated derivatives, IS30 family",101,37,non,non,non,non,non,non,non,non,oui,oui,non
+CAIITR010000004.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,CL990 resistance protein,4,"Transposase and inactivated derivatives, IS30 family",101,37,non,non,non,non,non,non,non,non,oui,oui,non
+CAIITW010000004.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,CL990 resistance protein,4,"Transposase and inactivated derivatives, IS30 family",101,37,non,non,non,non,non,non,non,non,oui,oui,non
+CAIIUA010000004.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,CL990 resistance protein,4,"Transposase and inactivated derivatives, IS30 family",101,37,non,non,non,non,non,non,non,non,oui,oui,non
+CAIIUG010000002.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,"Transposase and inactivated derivatives, IS30 family",101,Beta-lactamase precursor,733,30,non,non,non,non,non,non,non,non,oui,non,non
+CAIIUI010000004.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,CL990 resistance protein,4,"Transposase and inactivated derivatives, IS30 family",101,37,non,non,non,non,non,non,non,non,oui,oui,non
+CAIIUL010000002.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,Beta-lactamase precursor,733,"Transposase and inactivated derivatives, IS30 family",101,30,non,non,non,non,non,non,non,non,oui,non,non
+CAIIUQ010000004.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,CL990 resistance protein,4,"Transposase and inactivated derivatives, IS30 family",101,37,non,non,non,non,non,non,non,non,oui,oui,non
+CAIIUS010000009.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,CL990 resistance protein,4,"Transposase and inactivated derivatives, IS30 family",101,18,non,non,non,non,non,non,non,non,oui,non,non
+CAOKTH010000007.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin binding protein Ble-MBL,4,IS630 family ISSpu2 transposase,215,29,non,oui,non,non,non,non,oui,non,oui,oui,oui
+CAOKTS010000006.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-5,bleomycin binding protein Ble-MBL,4,IS630 family ISSpu2 transposase,215,35,non,oui,non,non,non,non,non,non,oui,oui,oui
+CAOKTT010000011.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-5,bleomycin binding protein Ble-MBL,4,IS630 family ISSpu2 transposase,215,35,non,oui,non,non,non,non,non,non,oui,oui,oui
+CAOPJJ010000013.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin binding protein Ble-MBL,109,IS630 family ISSpu2 transposase,215,31,non,oui,non,non,non,non,non,non,oui,oui,oui
+CATQIX010000011.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,hypothetical protein,1111,IS30-like element ISAba125 family transposase,101,22,oui,non,non,non,non,non,non,non,oui,non,oui
+CAXHTK010000007.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-5,bleomycin binding protein Ble-MBL,4,IS630 family ISSpu2 transposase,215,35,non,oui,non,non,non,non,non,non,oui,oui,oui
+CAXHTL010000006.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-5,bleomycin binding protein Ble-MBL,4,IS630 family ISSpu2 transposase,215,35,non,oui,non,non,non,non,non,non,oui,oui,oui
+CAYEPE010000059.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,sulfonamide-resistant dihydropteroate synthase Sul1,300,IS30-like element ISAba125 family transposase,101,21,oui,non,oui,non,non,non,non,non,oui,non,non
+CAYERF010000003.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,IS30-like element ISAba125 family transposase,101,IS6 family IS1008 transposase,558,39,oui,non,oui,non,non,non,non,non,oui,oui,non
+CAYERM010000018.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,IS30-like element ISAba125 family transposase,101,"Cytochrome c-type biogenesis protein DsbD, protein-disulfide reductase",1023,27,oui,non,non,non,non,non,non,non,oui,non,non
+CBCYCK010000104.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-5,IS30 family ISAba125 transposase,101,bleomycin binding protein Ble-MBL,109,20,oui,non,non,non,non,non,non,oui,oui,non,oui
+CBCYDS010000089.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,IS30-like element ISAba125 family transposase,101,bleomycin binding protein Ble-MBL,4,17,oui,non,non,non,non,non,non,non,oui,non,oui
+CBYG010000041.1,NDM,nom du produit,"Beta-lactamase NDM-1 ; Confers resistance to many beta-lactam antibiotics, including some carbapenems. Does not confer r",oxidoreductase domain protein ; High confidence in function and specificity,1023,,,6,non,non,non,non,non,non,non,non,non,non,non
+CDQG01000062.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,,,CL990 resistance protein,4,12,non,non,non,non,non,non,non,non,non,non,non
+CEWPKL010000002.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,IS630 family ISSpu2 transposase,215,bleomycin binding protein Ble-MBL,4,31,oui,non,non,non,non,non,non,non,oui,non,oui
+CP012902.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,insertion sequence:ISAba125-delta,94,Bleomycin resistance protein,109,49,oui,oui,non,non,non,non,non,oui,oui,non,oui
+CP012903.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,insertion sequence:IS3000,353,Bleomycin resistance protein,4,42,oui,oui,non,non,non,non,oui,non,oui,non,oui
+CP015835.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,truncated ISAba125 ; insertion sequence:ISAba125,94,Bleomycin resistance protein,4,44,oui,non,non,non,oui,non,non,oui,oui,oui,oui
+CP017672.1,NDM,nom du produit,"Beta-lactamase NDM-1 precursor,Metallo-beta-lactamase superfamily",bleomycin resistance protein,4,putative; belongs to IS30 Family ; insertion sequence:ISAba125 truncated,94,53,oui,non,non,non,oui,non,non,non,oui,oui,oui
+CP022612.1,NDM,nom du produit,Metallo beta-lactamase NDM-1,hypothetical protein,215,Bleomycin resistance protein,4,31,non,non,non,non,non,non,non,non,non,non,oui
+CP029118.1,NDM,nom du produit,beta-lactamase NDM-1,bleomycin resistance protein,4,putative transposase,381,25,non,non,non,non,non,non,non,non,oui,non,oui
+CP030329.1,NDM,nom du produit,beta-lactamase NDM-1,bleomycin resistance protein,4,putative transposase for insertion sequence element IS1086 domain protein,101,26,non,non,non,non,non,non,non,non,oui,oui,oui
+CP030345.1,NDM,nom du produit,beta-lactamase NDM-1,dihydropteroate synthase,577,bleomycin resistance protein,4,20,non,non,non,non,non,non,non,oui,oui,non,oui
+CP047406.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,truncated 5'end; 287 bp fragment ; insertion sequence:ISAba125 (partial),94,Bleomycin resistance protein,109,56,oui,oui,non,non,non,non,non,non,oui,oui,oui
+CP054941.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,truncated 5-prime end; 287 bp fragment ; insertion sequence:ISAba125 (partial),94,Bleomycin resistance protein,4,54,oui,oui,non,non,non,non,non,non,oui,oui,oui
+CP072906.1,NDM,nom du produit,NDM-1 metallo-beta-lactamase,Bleomycin resistance protein,4,insertion sequence:delta ISAba125,94,47,oui,non,oui,non,non,non,non,non,oui,oui,oui
+CP077964.1,NDM,nom du produit,Metallo-beta-lactamase NDM-1,ISAba125 ; insertion sequence,94,truncated IS4321 ; insertion sequence,215,43,oui,non,non,non,non,non,non,oui,oui,oui,non
+CTBD01000091.1,NDM,nom du produit,New Delhi metallo-beta-lactamase-1,bleomycin resistance protein,4,Streptomycin 3''-O-adenylyltransferase @ Spectinomycin 9-O-adenylyltransferase,381,38,oui,non,non,non,non,non,non,oui,oui,non,oui
+HF546976.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,IS30 family transposase,101,Sul1 protein,213,45,oui,non,non,non,non,non,non,oui,oui,non,non
+HG003695.1,NDM,nom du produit,NDM-1,TnpA IS26 protein,559,BleMBL protein,4,30,oui,oui,non,non,non,non,non,oui,non,non,non
+HQ416416.1,NDM,nom du produit,NDM-1,truncated TrpF,374,transposase IS4 family protein,199,16,non,non,non,non,non,non,non,non,oui,non,non
+HQ451074.1,NDM,nom du produit,New Delhi metallo-beta-lactamase,insertion sequence:IS26,257,phosphoribosylanthranilate isomerase,374,39,non,oui,non,non,non,non,non,non,oui,non,non
+HQ857107.1,NDM,longueur de la séquence codante,metallo-beta-lactamase,insertion sequence:ISAba125,101,GroL,2928,19,oui,non,non,non,non,non,non,non,oui,non,non
+JF503991.1,NDM,nom du produit,NDM-1 metallo-beta-lactamase,IR-R; defines right end of ISAb125,94,bleomycin resistance protein,4,55,non,oui,non,non,non,non,non,non,oui,oui,oui
+JF714412.2,NDM,nom du produit,NDM-1 metallo-beta-lactamase,insertion sequence:ISAb125,94,bleomycin resistance protein,4,52,non,oui,non,non,non,non,non,non,oui,oui,oui
+JF785549.1,NDM,longueur de la séquence codante,metallo-beta-lactamase ; involved in carbapenem resistance; carbapenemase ; tnpA ; disrupted by ISAba125 insertion,bleomycin resistance protein ; involved in resistance to bleomycin,4,transposase ISEc33 ; tnpA ; disrupted by ISAba125 insertion,296,21,oui,non,non,non,non,non,non,non,oui,non,oui
+JN377410.2,NDM,longueur de la séquence codante,metallo-beta-lactamase,transposase,101,bleomycin resistance protein,4,21,non,non,non,non,non,non,non,non,oui,oui,oui
+JN616388.1,NDM,longueur de la séquence codante,metallo-beta-lactamase,insertion sequence:ISAba125,101,phosphoribosylanthranilate isomerase ; TrpF,374,13,oui,non,non,non,non,non,non,non,oui,non,non
+JN861072.1,NDM,nom du produit,NDM-1 metallo-beta-lactamase,3' end of insertion sequence ; insertion sequence:ISAb125,94,Ble bleomycin resistance protein,4,52,non,non,non,non,non,non,non,oui,oui,oui,oui
+JN872328.1,NDM,nom du produit,NDM-2 ; encodes carbapenemase,TnpA ISAba125,101,BleMBL,4,28,oui,non,non,non,non,non,non,non,non,non,non
+JN872329.1,NDM,nom du produit,NDM-1 ; carbapenemase,TnpA ISAba125,101,BleMBL,4,25,oui,non,non,non,oui,non,non,non,non,non,non
+JQ001791.1,NDM,nom du produit,beta-lactamase NDM-1,transposase,101,bleomycin resistance protein,4,25,non,non,non,non,non,non,non,non,oui,oui,oui
+JQ060896.1,NDM,nom du produit,beta-lactamase NDM-1,transposase,101,bleomycin resistance protein,4,23,non,non,non,non,non,non,non,non,oui,oui,oui
+JQ080305.2,NDM,longueur de la séquence codante,beta-lactamase,insertion sequence:ISAba125,94,bleomycin resistance protein,4,26,oui,non,non,non,non,non,non,non,oui,oui,oui
+JQ349085.2,NDM,nom du produit,NDM-1,bleomycin resistance protein,4,IR of ISAba125,104,41,oui,non,non,non,non,non,non,non,non,non,oui
+JQ349086.2,NDM,nom du produit,NDM-1,bleomycin resistance protein,4,IR of ISAba125,103,41,oui,non,non,non,non,non,non,non,non,non,oui
+JQ362415.1,NDM,longueur de la séquence codante,metallo-beta-lactamase ; involved in carbapenem resistance; carbapenemase,insertion sequence:IS5,269,bleomycin resistance protein ; involved in resistance to bleomycin,4,20,oui,oui,oui,non,non,non,oui,non,oui,non,oui
+JQ364967.1,NDM,nom du produit,NDM-1,BleMBL,4,TnpA IS26 (2),541,50,oui,oui,non,non,non,non,non,oui,oui,non,non
+JQ739157.2,NDM,longueur de la séquence codante,metallo-beta-lactamase,insertion sequence:ISAba125,97,bleomycin resistance protein,4,13,oui,non,non,non,non,non,non,non,oui,non,oui
+JX104760.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-1",bleomycin resistance protein,4,disrupted by IS5 ; insertion sequence:ISAba125,94,32,oui,oui,oui,non,non,non,non,non,oui,non,oui
+JX254913.2,NDM,nom du produit,metallo-beta-lactamase NDM-1,bleomycin resistance protein,4,truncated by IS5 ; insertion sequence:ISAba125,101,33,oui,oui,oui,non,non,non,non,non,oui,non,oui
+JX296013.1,NDM,nom du produit,beta-lactamase NDM-1,insertion sequence:ISAb125,94,bleomycin resistance protein,4,30,non,oui,non,non,non,non,non,non,oui,non,oui
+JX441323.1,NDM,nom du produit,NDM-1 metallo-beta-lactamase,insertion sequence:ISAba125,94,bleomycin resistance protein,4,30,oui,non,non,non,non,non,non,non,oui,oui,oui
+JX988621.1,NDM,nom du produit,NDM-1,TnpA IS26-2,309,bleMBL ; trpF,4,32,non,oui,non,non,non,non,non,non,non,non,non
+KC149525.1,NDM,nom du produit,metallo beta lactamase NDM-1,truncated 3' end ; insertion sequence:ISAba125,94,bleomycin resistance protein,4,9,oui,non,non,non,non,non,oui,non,oui,non,oui
+KC311431.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-1",bleomycin resistance protein,4,IS5 transposase and trans-activator,414,30,non,oui,oui,non,non,non,non,non,oui,non,oui
+KC503911.1,NDM,nom du produit,beta-lactamase NDM-1,TnpA,101,bleomycin resistance protein,4,31,oui,non,non,non,non,non,non,non,oui,oui,oui
+KC567147.1,NDM,nom du produit,NDM-7 metallo-beta-lactamase,truncated ISAba125 ; insertion sequence:ISAba125,94,bleomycin resistance protein,4,16,oui,non,oui,non,non,non,non,non,oui,non,oui
+KC876051.1,NDM,nom du produit,metallo-beta-lactamase NDM-1 ; involved in carbapenem resistance; carbapenemase,insertion sequence:truncated ISAba125,101,bleomycin resistance protein ; involved in resistance to bleomycin,4,25,oui,non,oui,non,non,non,non,non,oui,non,oui
+KC887917.2,NDM,nom du produit,NDM-1,truncated by IS903-like element ; insertion sequence:ISAba125,94,bleomycin resistance protein,4,55,oui,non,oui,non,non,non,non,non,oui,oui,oui
+KC999035.4,NDM,nom du produit,NDM-3 metallo-beta-lactamase,interrupted by ISKpn25 ; insertion sequence:ISAba125,94,Bleomycin resistance protein ; label: ble,4,38,oui,non,non,non,non,non,non,non,oui,non,oui
+KF016990.1,NDM,nom du produit,New Delhi metallo-beta-lactamase NDM-1,IRR,103,bleomycin resistance protein,4,28,oui,non,non,non,non,non,non,non,oui,non,oui
+KF031315.1,NDM,nom du produit,NDM-1 ; tnpA ; tnpA of ISAba125; disrupted by ISEc33,bleomycin resistance protein,4,IR of ISAba125,103,21,oui,non,non,non,non,non,non,non,oui,non,oui
+KF208467.1,NDM,nom du produit,beta-lactamase NDM-1,"ISAba125,IS30 family transposase",101,bleomycin resistance protein,4,17,oui,non,non,non,non,non,non,non,oui,oui,oui
+KF220657.1,NDM,nom du produit,New Delhi Metallo carbapenemase protein,bleomycin resistance protein,4,insertion sequence:truncated ISAba125,94,49,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+KF295828.1,NDM,longueur de la séquence codante,metallo beta-lactamase,member of the IS30 family ; insertion sequence:ISAb125,94,glyoxalase/bleomycin resistance protein,4,40,oui,oui,oui,non,non,non,non,non,oui,oui,oui
+KF295829.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,insertion sequence:IS3000,353,glyoxalase/bleomycin resistance protein/dioxygenase,4,35,non,non,non,non,non,non,oui,oui,oui,oui,oui
+KF613994.1,NDM,longueur de la séquence codante,metallo-beta-lactamase,,,bleomycin resistance protein,4,11,non,non,non,non,non,non,non,non,non,non,oui
+KF702385.1,NDM,longueur de la séquence codante,New Delhi metal-beta-lactamase enzyme ; similar to INSD accession AFB35395.1; smart00849 ; ble ; tat,insertion sequence:ISAba125,93,periplasmic divalent cation tolerance protein ; similar to INSD accession AFB35399.1; COG1324,761,27,oui,non,non,non,oui,non,non,non,oui,oui,non
+KF702386.1,NDM,longueur de la séquence codante,New Delhi metal-beta-lactamase enzyme ; similar to INSD accession AEK25608.1; smart00849,ISAba125 transposase ; similar to INSD accession AEK25607.1; COG2826,101,bleomycin resistance protein ; similar to INSD accession AFB35396.1; cd08350,4,17,oui,oui,non,non,non,non,non,non,oui,non,oui
+KF702387.1,NDM,longueur de la séquence codante,New Delhi metal-beta-lactamase enzyme ; similar to INSD accession AEK25608.1; smart00849,insertion sequence:ISAba125,94,bleomycin resistance protein ; similar to INSD accession AFB35396.1; cd08350,4,20,oui,oui,non,non,non,non,non,non,oui,non,oui
+KF727591.2,NDM,nom du produit,metallo-beta-lactamase NDM-1,bleomycin resistance protein,4,truncated ISAba125,101,15,oui,non,non,non,non,non,non,non,non,non,oui
+KF856624.1,NDM,nom du produit,NDM-1,transposase ; ISAba125,101,bleMBL,4,45,oui,non,non,non,non,non,non,non,oui,non,non
+KF976405.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,bleomycin resistance protein,4,disrupted by IS5; disrupted by IS5 mobile element ; insertion sequence:IS5,94,32,oui,oui,oui,non,non,non,non,non,oui,non,oui
+KF985036.1,NDM,longueur de la séquence codante,metallo-beta-lactamase,insertion sequence:ISAba125,94,bleomycin resistance protein,4,14,oui,non,non,non,non,non,non,non,oui,non,oui
+KF992018.2,NDM,nom du produit,NDM-1 ; NDM-1 metallo-beta-lactamase,IRR of ISAba125,94,BRP ; bleomycin-resistance protein; BRP(MBL),4,45,oui,non,non,non,non,non,non,oui,oui,oui,oui
+KJ003839.1,NDM,nom du produit,"metal-beta lactamase,NDM-1",ISAba125 transposase,101,bleomycin resistance protein,4,24,oui,non,non,non,non,non,non,non,oui,oui,oui
+KJ018154.1,NDM,longueur de la séquence codante,metallo-beta-lactamase,transposase,101,bleomycin resistance protein,4,22,oui,non,non,non,non,non,non,non,oui,non,oui
+KJ413946.1,NDM,nom du produit,NDM-1,bleomycin resistance protein,4,IRR of ISAba125,94,54,oui,non,non,non,non,non,non,non,oui,non,oui
+KJ547696.1,NDM,nom du produit,Metallo-beta-lactamase NDM-1 ; orf_00009,insertion sequence:ISAba125,94,bleomycin resistance protein ; orf_00010,4,43,oui,non,non,non,non,non,non,non,oui,oui,oui
+KJ588779.1,NDM,nom du produit,Metallo-beta-lactamase NDM-1,fragment ; insertion sequence:ISAba125,94,BleMBL protein,4,51,oui,non,non,non,non,non,non,non,oui,oui,non
+KJ921649.1,NDM,nom du produit,NDM-1 ; New Delhi metallo-beta-lactamase,insertion sequence:ISKPn14,183,bleomycin-resistance protein,4,31,non,non,non,non,non,non,non,non,oui,non,oui
+KM210088.1,NDM,longueur de la séquence codante,Beta-lactamase,transposase,101,bleomycin resistance protein,4,30,non,non,non,non,non,non,non,non,oui,oui,oui
+KM400601.1,NDM,nom du produit,NDM-4,BRP(MBL),4,ISAba125,94,52,oui,oui,oui,non,non,non,non,non,non,non,non
+KM923969.1,NDM,nom du produit,Metallo-beta-lactamase NDM-1,insertion sequence:ISAba125,94,bleomycin resistance protein,4,45,oui,non,non,non,non,non,non,non,oui,oui,oui
+KP009590.1,NDM,nom du produit,beta-lactamase NDM-1,AphA6,1278,Ble,4,11,non,non,non,non,non,non,non,non,oui,non,non
+KP009591.1,NDM,nom du produit,beta-lactamase NDM-1,,,Ble,4,9,non,non,non,non,non,non,non,non,non,non,non
+KP027046.1,NDM,nom du produit,NDM-1,,,Ble,4,9,non,non,non,non,non,non,non,non,non,non,non
+KP282691.1,NDM,nom du produit,NDM-1,transposase,101,bleomycin resistance protein,4,16,non,non,non,non,non,non,non,non,oui,oui,oui
+KP347609.1,NDM,nom du produit,New Delhi metallo-beta-lactamase 1,ISAba125 transposase,101,bleomycin resistance protein,4,14,oui,non,non,non,non,non,non,non,oui,non,oui
+KP742988.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,bleomycin-resistance protein,4,transposase,541,26,oui,non,non,non,non,non,non,non,oui,oui,oui
+KP770023.1,NDM,nom du produit,metallo-beta-lactamase NDM-1 ; NDM-1,fragment ; insertion sequence:ISAba125,172,bleomycin resistance protein ; MBL,4,11,oui,non,non,non,non,non,non,non,non,non,oui
+KP770024.1,NDM,nom du produit,metallo-beta-lactamase ; NDM-1,fragment ; insertion sequence:ISAba125,94,bleomycin resistance protein ; BleMBL,4,26,oui,non,non,non,non,non,non,non,oui,non,oui
+KP770025.1,NDM,nom du produit,metallo-beta-lactamase NDM-1 ; NDM-1,insertion sequence:ISAba125,91,bleomycin resistance protein ; BleMBL,4,21,oui,non,non,non,non,non,non,non,oui,non,oui
+KP770026.1,NDM,nom du produit,metallo-beta-lactamase ; NDM-1,fragment ; insertion sequence:ISAba125,94,bleomycin resistance protein ; BleMBL,4,23,oui,non,non,non,non,non,non,non,oui,non,oui
+KP770028.1,NDM,nom du produit,metallo-beta-lactamase ; NDM-1,fragment ; insertion sequence:ISAba125,101,bleomycin resistance protein ; bleMBL,4,22,oui,non,non,non,non,non,non,non,oui,non,oui
+KP770032.1,NDM,nom du produit,metallo-beta-lactamase NDM-1 ; NDM-1,insertion sequence:ISAba125,91,bleomycin resistance protein ; BleMBL,4,30,oui,non,non,non,non,non,oui,non,oui,non,oui
+KP770033.1,NDM,nom du produit,metallo-beta-lactamase NDM-1 ; NDM-1,fragment ; insertion sequence:ISAba125,172,bleomycin resistance protein ; BleMBL,4,16,oui,non,non,non,non,non,non,non,oui,non,oui
+KP776609.1,NDM,nom du produit,NDM-7,bleomycin resistance protein,4,TnpA,199,22,non,non,non,non,non,non,non,non,oui,oui,oui
+KP826702.1,NDM,nom du produit,NDM-1,insertion sequence:ISAba125,94,BleMBL,4,17,oui,oui,non,non,non,non,non,non,non,non,non
+KP826703.1,NDM,nom du produit,NDM-1,Right end of ISAba125,94,bleMBL,4,40,oui,non,non,non,non,non,non,non,non,non,non
+KP826704.1,NDM,nom du produit,NDM-1,insertion sequence:ISAba125,94,BleMBL,4,36,oui,non,non,non,non,non,non,non,non,non,non
+KP826705.1,NDM,nom du produit,NDM-7,Imperfect DR ; insertion sequence:IS5,159,BleMBL,4,19,oui,oui,oui,non,non,non,oui,non,non,non,non
+KP826706.1,NDM,nom du produit,NDM-1,insertion sequence:ISAba125,94,BleMBL,4,24,oui,non,non,non,non,non,non,non,non,non,non
+KP826710.1,NDM,nom du produit,NDM-1,Disrupted by MITE ; insertion sequence:ISAba125,94,BleMBL,4,32,oui,non,oui,non,non,non,non,non,non,non,non
+KP826711.1,NDM,nom du produit,NDM-4,insertion sequence:ISAba125,94,BleMBL,4,35,oui,oui,non,non,non,non,non,non,non,non,non
+KP826712.1,NDM,nom du produit,NDM-1,insertion sequence:ISAba125,94,bleMBL,4,26,oui,non,non,non,non,non,non,non,non,non,non
+KP868647.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,truncated by MITE ; insertion sequence:ISAba125,94,CL990 resistance protein,4,36,oui,non,oui,non,non,non,non,non,oui,non,non
+KP900015.1,NDM,nom du produit,Beta-lactamase NDM-1,ISAba125 ; insertion sequence:ISAba125,94,Bleomycin resistance protein,4,46,oui,non,non,non,oui,non,non,non,oui,oui,oui
+KP900016.1,NDM,nom du produit,Beta-lactamase NDM-1,truncated ISAba125 ; insertion sequence:ISAba125,94,Bleomycin resistance protein,4,54,oui,non,oui,non,non,non,non,non,oui,non,oui
+KP900017.1,NDM,nom du produit,Beta-lactamase NDM-1,Bleomycin resistance protein,4,ISAba125 ; insertion sequence:ISAba125,94,60,oui,non,non,non,non,non,non,non,oui,oui,oui
+KP987216.1,NDM,nom du produit,beta-lactamase NDM-1,bleomycin resistance protein,4,ISAba125 ; insertion sequence:ISaba125,94,53,oui,oui,oui,non,non,non,oui,non,oui,non,oui
+KR059864.1,NDM,nom du produit,NDM-1,Bleo,4,,,13,non,non,non,non,non,non,non,non,non,non,non
+KR059865.1,NDM,nom du produit,"metallo-beta-lactamase,NDM-1",bleomycin resistance protein,4,transposase,414,34,oui,oui,non,non,non,non,non,non,oui,non,oui
+KR153289.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,transposase,101,bleomycin resistance protein,4,21,oui,non,non,non,non,non,non,non,oui,non,oui
+KR733543.1,NDM,longueur de la séquence codante,metallo-beta-lactamase,transposase,309,bleomycin resistance protein,4,16,non,non,non,non,non,non,non,non,oui,non,oui
+KR822246.1,NDM,nom du produit,Beta-lactamase NDM-1,bleomycin resistance protein,4,IRR_ISAba125,94,33,oui,non,non,non,non,non,oui,non,oui,non,oui
+KR822247.1,NDM,longueur de la séquence codante,Beta-lactamase,bleomycin resistance protein,4,IRR-ISAba125,94,42,oui,oui,non,non,non,non,oui,non,oui,non,oui
+KT164808.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,transposase ; similar to transposase from IS5,414,bleomycin resistance protein,4,26,oui,non,oui,non,non,non,non,non,oui,non,oui
+KT164809.1,NDM,nom du produit,NDM-1 metallo-beta-lactamase,chloramphenicol acetyltransferase,297,bleomycin resistance protein bleMBL,4,14,non,non,non,non,non,non,non,non,oui,non,oui
+KT725788.1,NDM,nom du produit,NDM-5,IS26 transposase,559,BleMBL,4,44,oui,oui,non,non,non,non,non,oui,oui,oui,non
+KT725789.1,NDM,nom du produit,NDM-5,IS26 transposase,559,BleMBL,4,44,oui,oui,non,non,non,non,non,oui,oui,oui,non
+KT965092.1,NDM,nom du produit,Beta-lactamase NDM-1,transposase ; ISAba125 Transposase,101,bleomycin resistance protein,4,37,oui,non,non,non,non,non,non,non,oui,oui,oui
+KT965093.1,NDM,nom du produit,Beta-lactamase NDM-1,transposase ; ISAba125 transposase,101,Bleomycin resistance protein,4,18,oui,non,non,non,non,non,non,non,oui,non,oui
+KU167608.1,NDM,nom du produit,NDM-5 metallo-beta-lactamase,bleomycin binding protein,4,IS5 transposase,199,43,non,oui,oui,non,non,non,non,non,oui,oui,oui
+KU167609.1,NDM,nom du produit,NDM-5 metallo-beta-lactamase,bleomycin binding protein,4,IS5 transposase,199,43,non,oui,oui,non,non,non,non,non,oui,oui,oui
+KU647721.2,NDM,nom du produit,New Delhi Metallo carbapenemase protein ; carbapenem-hydrolysing beta-lactamase,bleomycin resistance protein,4,insertion sequence:truncated ISAba125,94,50,oui,oui,oui,non,non,non,non,non,oui,non,oui
+KU726616.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,Bleomycin resistance protein,4,IS1 transposase,198,42,non,non,non,non,non,non,non,non,oui,oui,oui
+KU764665.1,NDM,nom du produit,NDM-1 ; Beta-lactamase,bleomycin resistance protein,4,aminoglycoside 3`-phosphotransferase,1278,26,non,non,non,non,non,non,non,non,non,non,oui
+KX023261.1,NDM,nom du produit,NDM-1 ; carbapenem-hydrolysing beta-lactamase,BleMLB ; bleomycin resistance protein,4,insertion sequence:IS5,167,26,oui,non,oui,non,non,non,non,non,oui,oui,oui
+KX470734.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-4",bleomycin resistance protein,4,disrupted by IS5 ; insertion sequence:ISAba125,94,28,oui,oui,oui,non,non,non,non,non,oui,non,oui
+KX786648.1,NDM,nom du produit,Beta-lactamase NDM-1,insertion sequence:Truncated ISAba125,94,Bleomycin resistance protein,4,67,oui,non,non,non,oui,non,non,oui,oui,oui,oui
+KX832927.1,NDM,nom du produit,Beta-lactamase NDM-1,putative; belongs to IS30 Family ; insertion sequence:ISAba125,94,bleomycin resistance protein,4,60,oui,oui,non,non,oui,non,non,non,oui,non,oui
+KX832928.1,NDM,nom du produit,Beta-lactamase NDM-1,putative; belongs to IS30 Family ; insertion sequence:ISAba125,94,bleomycin resistance protein,4,42,oui,non,non,non,oui,non,non,non,oui,oui,oui
+KX833071.1,NDM,nom du produit,NDM-17,BRP(MBL),4,ISAba125,94,58,oui,oui,oui,non,non,non,non,non,oui,oui,non
+KX960110.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,hypothetical protein,235,36,non,non,non,non,non,non,non,non,non,oui,oui
+KY041843.1,NDM,nom du produit,New Delhi Metallo carbapenemase protein,bleomycin resistance protein,4,IS5 transposase and trans-activator,199,25,oui,non,oui,non,non,non,non,non,oui,non,oui
+KY091260.1,NDM,nom du produit,NDM-7 metallo-beta-lactamase,target site duplication,0,bleomycin resistant protein,4,28,oui,oui,oui,non,non,non,non,non,oui,oui,oui
+KY123849.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,bleomycin resistance protein,4,IS5 transposase and trans-activator,414,13,non,non,oui,non,non,non,non,non,oui,non,oui
+KY123850.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,bleomycin resistance protein,4,IS5 transposase and trans-activator,414,13,non,non,oui,non,non,non,non,non,oui,non,oui
+KY123851.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,bleomycin resistance protein,4,IS5 transposase and trans-activator,414,13,non,non,oui,non,non,non,non,non,oui,non,oui
+KY123852.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,bleomycin resistance protein,4,IS5 transposase and trans-activator,414,13,non,non,oui,non,non,non,non,non,oui,non,oui
+KY130431.1,NDM,longueur de la séquence codante,metallo-beta-lactamase,transposase ; similar to IS26 transposase,559,bleomycin resistance protein,4,39,oui,oui,non,non,non,non,non,oui,oui,oui,oui
+KY288024.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,Integrase core domain protein,559,Bleomycin resistance protein,57,38,non,non,non,non,non,non,non,non,oui,oui,oui
+KY399974.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,truncated by MITE ; insertion sequence:ISAba125,94,Bleomycin resistance protein,4,37,oui,non,oui,non,non,non,non,non,oui,non,oui
+KY399975.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,truncated by MITE ; insertion sequence:ISAba125,94,Bleomycin resistance protein,4,37,oui,non,oui,non,non,non,non,non,oui,non,oui
+KY435936.1,NDM,nom du produit,beta-lactamase NDM-5,N-(5'-phosphoribosyl)anthranilate isomerase,542,insertion sequence:ISAba125,94,47,oui,oui,oui,non,non,non,oui,non,oui,non,non
+KY978629.1,NDM,nom du produit,Beta-lactamase NDM-1,Bleomycin resistance protein,4,ISAba125 ; insertion sequence:Truncated ISAba125,94,57,oui,oui,oui,non,oui,non,oui,non,oui,non,oui
+LC000627.1,NDM,nom du produit,New Delhi Metallo carbapenemase protein,insertion sequence:truncated ISAba125,94,bleomycin resistance protein,4,12,oui,non,oui,non,non,non,oui,non,oui,non,oui
+LC032101.1,NDM,nom du produit,NDM-1 metallo-beta-lactamase,transposase,101,bleomycin resistance protein,4,17,oui,non,non,non,non,non,non,non,oui,non,oui
+LC218099.1,NDM,nom du produit,metallo-beta-lactamase NDM-7 ; transposase for ISAba125 (destroyed by insertion of IS5),bleomycin resistance protein,4,inverted repeat of IS5,167,45,oui,oui,oui,non,non,non,non,non,oui,oui,oui
+LC459615.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,IS91 family transposase,404,IS91 family transposase,90,12,non,non,non,non,non,non,non,non,oui,non,non
+LC459616.1,NDM,nom du produit,metallo-beta-lactamase NDM-1 ; tnp ; IS91 family transposase,IS91 family transposase,418,peptide-methionine (R)-S-oxide reductase,2005,18,non,non,non,non,non,non,non,non,oui,non,non
+LC460196.1,NDM,nom du produit,metallo-beta-lactamase NDM-1 ; tnp ; IS91 family transposase,IS91 family transposase,418,peptide-methionine (R)-S-oxide reductase,2005,18,non,non,non,non,non,non,non,non,oui,non,non
+LC460197.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,IS91 family transposase,451,bleomycin binding protein Ble-MBL ; trpF ; phosphoribosylanthranilate isomerase,4,14,non,non,non,non,non,non,non,non,oui,non,oui
+LC460198.1,NDM,nom du produit,metallo-beta-lactamase NDM-1 ; tnp ; IS91 family transposase,IS91 family transposase,418,peptide-methionine (R)-S-oxide reductase,2003,18,non,non,non,non,non,non,non,non,oui,non,non
+LC460200.1,NDM,nom du produit,metallo-beta-lactamase NDM-1 ; tnp ; IS91 family transposase,IS91 family transposase,418,peptide-methionine (R)-S-oxide reductase,2001,18,non,non,non,non,non,non,non,non,oui,non,non
+LC460201.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,hypothetical protein ; tnp ; IS91 family transposase,1172,bleomycin binding protein Ble-MBL,4,15,non,non,non,non,non,non,non,non,oui,non,oui
+LC483156.1,NDM,longueur de la séquence codante,beta-lactamase,bleomycin resistance protein,4,IS30 family transposase,101,31,non,non,non,non,non,non,non,non,oui,non,oui
+LC500837.1,NDM,nom du produit,class B metallo-beta-lactamase NDM-5,hypothetical protein,101,bleomycin binding protein,4,21,non,oui,non,non,non,non,non,non,oui,non,oui
+LC500838.1,NDM,nom du produit,class B metallo-beta-lactamase NDM-1,hypothetical protein,101,bleomycin binding protein,4,20,non,oui,non,non,non,non,non,non,oui,non,oui
+LC506716.1,NDM,nom du produit,class B beta-lactamase NDM-5,hypothetical protein,101,bleomycin resistance protein,4,36,non,non,non,non,non,non,non,non,oui,non,oui
+LC506717.1,NDM,nom du produit,class B beta-lactamase NDM-5,hypothetical protein,101,bleomycin resistance protein,4,36,non,non,non,non,non,non,non,non,oui,non,oui
+LC506718.1,NDM,nom du produit,class B beta-lactamase NDM-5,hypothetical protein,101,bleomycin resistance protein,4,36,non,non,non,non,non,non,non,non,oui,non,oui
+LC506719.1,NDM,nom du produit,class B beta-lactamase NDM-5,hypothetical protein,101,bleomycin resistance protein,4,31,non,non,non,non,non,non,non,oui,oui,non,oui
+LC506720.1,NDM,nom du produit,class B beta-lactamase NDM-5,hypothetical protein,101,bleomycin resistance protein,4,36,non,non,non,non,non,non,non,non,oui,non,oui
+LC537594.1,NDM,longueur de la séquence codante,beta-lactamase,bleomycin resistance protein,4,IS30 family transposase,101,31,non,non,non,non,non,non,non,non,oui,non,oui
+LC542971.1,NDM,nom du produit,NDM-type metallo-beta-lactamase ; pIOMTU413_151,hypothetical protein ; pIOMTU413_150,147,bleomycin resistance protein ; pIOMTU413_152,4,28,non,non,non,non,non,non,non,non,oui,non,oui
+LC591943.1,NDM,longueur de la séquence codante,beta-lactamase,bleomycin resistance protein,4,IS30 family transposase,101,19,non,non,non,non,non,non,non,non,oui,non,oui
+LC633285.1,NDM,longueur de la séquence codante,"beta-lactamase ; MGA_26;~Q6HFY5 beta-lactamase ([Bacillus thuringiensis] serovar konkukian str. 97-27) [pid:32.1%, q_cov",IS6 family transposase ; MGA_25;~VNECNUVK5_0250;~WP_001067858.1 IS6 family transposase (Enterobacter cloacae s,279,bleomycin resistance protein ; MGA_27;~VNECNUVK5_0270;~WP_010920626.1 bleomycin resistance protein (Caulobacte,4,32,non,non,oui,non,non,non,non,non,oui,non,oui
+LC635759.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,IS91 family transposase,373,IS91 family transposase,501,22,non,non,non,non,non,non,non,non,oui,non,oui
+LC636065.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,IS91 family transposase,439,IS91 family transposase,458,14,non,non,non,non,non,non,non,non,oui,non,non
+LC716358.1,NDM,longueur de la séquence codante,metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,hypothetical protein,235,30,non,non,non,non,non,non,non,non,non,non,non
+LC765518.1,NDM,longueur de la séquence codante,beta-lactamase ; pMyNCGM088-2_047,bleomycin resistance protein ; pMyNCGM088-2_046,4,IS6 family transposase ; pMyNCGM088-2_048,309,39,non,non,non,non,non,non,non,non,oui,oui,oui
+LC771430.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin resistance protein,4,ISAba125 IRR-inverted repeat right,94,40,oui,non,non,non,non,non,non,non,oui,non,oui
+LC771431.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin resistance protein,4,ISAba125 IRL-inverted repeat left,94,32,oui,non,non,non,non,non,non,non,oui,non,oui
+LC888899.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-5,bleomycin resistance protein,4,Pseudo IS30 family transposase,101,34,non,oui,non,non,non,non,non,oui,oui,non,oui
+LN611576.1,NDM,nom du produit,beta-lactamase NDM-1 ; New Delhi metallo-beta-lactamse 1,bleomycin resistance protein ; glyoxalase family protein,4,insertion sequence:ISAba125,94,14,oui,non,non,non,non,non,non,non,oui,non,oui
+LN831184.1,NDM,nom du produit,New Delhi metallo-beta-lactamase-1,Streptomycin 3''-O-adenylyltransferase @ Spectinomycin 9-O-adenylyltransferase,381,bleomycin resistance protein,4,36,oui,oui,non,non,non,non,non,oui,oui,oui,oui
+LN831185.1,NDM,nom du produit,New Delhi metallo-beta-lactamase-1,bleomycin resistance protein,4,transposase ; transposase of IS26,309,45,non,oui,non,non,non,non,non,non,oui,non,oui
+LN833432.1,NDM,nom du produit,NDM-1 metallo-beta-lactamase,Mobile element protein,101,bleomycin resistance protein,4,43,non,oui,non,non,non,non,non,non,oui,non,oui
+LS992188.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,CL990 resistance protein,109,Integrase core domain protein,559,40,non,non,non,non,non,non,non,non,oui,oui,non
+MF072961.1,NDM,nom du produit,Carbapenemase NDM-1,Bleomycin resistance protein,4,insertion sequence:Truncated ISAba125,94,57,oui,oui,oui,non,oui,non,oui,non,oui,non,oui
+MF156713.1,NDM,nom du produit,Beta-lactamase NDM-5,Bleomycin resistance protein,4,insertion sequence:truncated ISAba125,94,73,oui,oui,non,non,oui,non,non,oui,oui,oui,oui
+MF288916.1,NDM,longueur de la séquence codante,metallo-beta-lactamase,bleomycin resistance protein,4,insertion sequence:ISAba125 ; insertion sequence:IS26,94,7,oui,oui,non,non,non,non,non,non,non,non,oui
+MF327270.1,NDM,longueur de la séquence codante,metallo-beta-lactamase,,,bleomycin resistance protein,4,6,non,oui,non,non,non,non,non,non,non,non,oui
+MF383355.1,NDM,nom du produit,New Delhi metallo-beta-lactamase NDM-1,truncated by IS26 ; insertion sequence:ISAba125,94,bleomycin resistance protein,4,17,oui,oui,non,non,non,non,non,non,oui,non,oui
+MF415608.1,NDM,longueur de la séquence codante,Beta-lactamase,bleomycin resistance protein,4,hypothetical protein,101,38,non,non,non,non,non,non,non,non,oui,non,oui
+MF458176.1,NDM,nom du produit,NDM-17,BRP(MBL),4,TnpA,199,37,oui,oui,oui,non,non,non,oui,non,oui,oui,non
+MF511773.1,NDM,nom du produit,"Class B carbapenemase ; metallo-beta-lactamase, NDM-1",IS125-family transposase ; ISAba125,236,Bleomycin resistance protein,4,34,oui,oui,non,non,non,non,non,non,oui,non,oui
+MF547507.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-1",bleomycin resistance protein,4,IS5 transposase and trans-activator,199,36,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MF547508.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-1",bleomycin resistance protein,4,IS5 transposase and trans-activator,199,36,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MF547509.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-1",bleomycin resistance protein,4,IS5 transposase and trans-activator,199,36,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MF547510.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-1",bleomycin resistance protein,4,IS5 transposase and trans-activator,199,36,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MF547511.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-1",bleomycin resistance protein,4,IS5 transposase and trans-activator,199,38,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MF774792.1,NDM,longueur de la séquence codante,metallo-beta-lactamase,IS3000 transposase,429,bleomycin resistance protein ; trpF ; anthranylate isomerase,4,6,oui,non,non,non,non,non,oui,non,oui,non,oui
+MF774795.1,NDM,longueur de la séquence codante,metallo-beta-lactamase,IS3000 transposase,429,bleomycin resistance protein,4,8,oui,non,non,non,non,non,oui,non,oui,non,oui
+MF927777.1,NDM,nom du produit,NDM-1,TnpA,296,bleomycin resistance protein,4,7,non,non,non,non,non,non,non,non,non,non,oui
+MG196293.1,NDM,longueur de la séquence codante,Subclass B1 metallo-beta-lactamase,delta ISAba125 ; insertion sequence:ISAba125,101,bleomycin resistance protein,4,54,oui,oui,non,non,non,non,non,oui,oui,non,oui
+MG515250.1,NDM,nom du produit,NDM-5,,,BleMBL protein,4,21,oui,oui,non,non,non,non,non,oui,non,non,non
+MG545911.1,NDM,nom du produit,NDM-5 metallo-beta-lactamase,bleomycin resistance protein,4,IS5 transposase,199,31,non,non,oui,non,non,non,non,non,oui,oui,oui
+MG591703.2,NDM,nom du produit,New Delhi Metallo carbapenemase protein,bleomycin resistance protein,4,transposase,235,22,oui,non,non,non,non,non,non,non,oui,non,oui
+MG825368.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,hypothetical protein,235,N-(5'-phosphoribosyl)anthranilate isomerase,542,18,non,non,non,non,non,non,non,non,non,non,non
+MG825370.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,hypothetical protein,235,Bleomycin resistance protein,109,33,non,non,non,non,non,non,non,non,non,non,oui
+MG825375.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,hypothetical protein,295,40,non,non,non,non,non,non,non,non,non,oui,oui
+MG825381.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,hypothetical protein,559,32,non,non,non,non,non,non,non,non,non,oui,oui
+MG825382.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,hypothetical protein,235,N-(5'-phosphoribosyl)anthranilate isomerase,542,18,non,non,non,non,non,non,non,non,non,non,non
+MG825384.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,hypothetical protein,235,N-(5'-phosphoribosyl)anthranilate isomerase,542,18,non,non,non,non,non,non,non,non,non,non,non
+MH061195.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,bleomycin resistance protein,4,rifampin ADP-ribosyl transferase ; -,741,44,non,oui,non,non,non,non,non,oui,oui,non,oui
+MH105050.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,hypothetical protein,414,Bleomycin resistance protein,4,28,non,non,non,non,non,non,non,non,non,non,oui
+MH105052.2,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,hypothetical protein,414,27,non,non,non,non,non,non,non,non,non,non,oui
+MH128095.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,bleomycin resistance protein,4,transposase,199,23,non,non,non,non,non,non,non,oui,oui,non,oui
+MH143074.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin resistance protein,4,"transposase InsH, IS5D, IS5 family",199,17,non,non,oui,non,non,non,oui,non,oui,non,oui
+MH160822.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,IS30-like element ISAba125 family transposase,101,bleomycin resistance protein,4,61,oui,oui,non,non,non,non,non,oui,oui,oui,oui
+MH234497.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-5",bleomycin resistance protein,4,IS5 family transposase and trans-activator,199,37,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MH234498.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-5",bleomycin resistance protein,4,IS5 family transposase and trans-activator,199,37,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MH234499.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-5",bleomycin resistance protein,4,IS5 family transposase and trans-activator,199,37,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MH234500.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-5",bleomycin resistance protein,4,IS5 family transposase and trans-activator,199,37,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MH234501.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-5",bleomycin resistance protein,4,IS5 family transposase and trans-activator,199,37,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MH234502.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-5",bleomycin resistance protein,4,IS5 family transposase and trans-activator,199,39,non,oui,oui,non,non,non,oui,non,oui,oui,oui
+MH234503.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-5",bleomycin resistance protein,4,IS5 family transposase and trans-activator,199,37,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MH234504.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-5",bleomycin resistance protein,4,IS5 family transposase and trans-activator,199,37,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MH234505.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-1",bleomycin resistance protein,4,IS5 family transposase and trans-activator,414,36,non,oui,oui,non,non,non,oui,non,oui,non,oui
+MH234506.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-5",bleomycin resistance protein,4,IS5 family transposase and trans-activator,199,37,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MH234507.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-5",bleomycin resistance protein,4,IS5 family transposase and trans-activator,199,37,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MH234508.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-5",bleomycin resistance protein,4,IS5 family transposase and trans-activator,199,37,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MH234509.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-5",bleomycin resistance protein,4,IS5 family transposase and trans-activator,199,40,oui,oui,oui,non,non,non,non,non,oui,oui,oui
+MH286945.1,NDM,nom du produit,metallo-beta-lactamase NDM-5,bleomycin resistance protein,4,insertion sequence:truncated ISAba125,94,57,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MH286946.1,NDM,nom du produit,metallo-beta-lactamase NDM-1 ; metallo-beta-lactamase NDM-1,bleomycin resistance protein ; bleomycin resistance protein,4,- ; insertion sequence:ISAba125,94,54,oui,oui,non,non,non,non,oui,non,oui,oui,oui
+MH286947.1,NDM,nom du produit,metallo-beta-lactamase NDM-5,bleomycin resistance protein,4,insertion sequence:truncated ISAba125,94,57,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MH286948.1,NDM,nom du produit,metallo-beta-lactamase NDM-7,bleomycin resistance protein,4,insertion sequence:truncated ISAba125,94,57,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MH286949.1,NDM,nom du produit,metallo-beta-lactamase NDM-5,bleomycin resistance protein,4,insertion sequence:truncated ISAba125,94,58,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MH286950.1,NDM,nom du produit,metallo-beta-lactamase NDM-5,bleomycin resistance protein,4,insertion sequence:truncated ISAba125,94,58,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MH286951.1,NDM,nom du produit,metallo-beta-lactamase NDM-5,bleomycin resistance protein,4,insertion sequence:truncated ISAba125,94,58,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MH286952.1,NDM,nom du produit,metallo-beta-lactamase NDM-5,bleomycin resistance protein,4,insertion sequence:truncated ISAba125,94,58,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MH349095.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,hypothetical protein,414,29,non,non,non,non,non,non,non,non,non,non,oui
+MH445382.1,NDM,nom du produit,beta-lactamase NDM-1,AphA6,1278,Ble,4,17,non,non,non,non,non,non,non,non,non,oui,non
+MH457126.1,NDM,longueur de la séquence codante,Beta-lactamase,bleomycin resistance protein,4,Dihydropteroate synthase,412,33,oui,non,non,non,non,non,non,non,oui,non,oui
+MH500845.1,NDM,nom du produit,NDM-5,BRP(MBL),4,disrupted ISAba125 ; insertion sequence:ISSAba125,94,35,oui,non,oui,non,non,non,non,non,oui,oui,non
+MH722216.1,NDM,nom du produit,class B beta-lactamase NDM-1,- ; insertion sequence:IS26,242,bleomycin resistance protein,4,42,non,oui,non,non,non,non,non,non,oui,non,oui
+MH722217.1,NDM,nom du produit,class B beta-lactamase NDM-1,- ; insertion sequence:IS26,242,bleomycin resistance protein,4,41,non,oui,non,non,non,non,non,non,oui,non,oui
+MH722218.1,NDM,nom du produit,class B beta-lactamase NDM-1,- ; insertion sequence:IS26,242,bleomycin resistance protein,4,41,non,oui,non,non,non,non,non,non,oui,non,oui
+MH722219.1,NDM,nom du produit,class B beta-lactamase NDM-1,bleomycin resistance protein ; orf55,4,Microsomal dipeptidase ; orf57,58,53,oui,oui,non,non,non,non,non,non,oui,oui,oui
+MH722220.1,NDM,nom du produit,class B beta-lactamase NDM-1,Microsomal dipeptidase ; orf123,58,bleomycin resistance protein ; orf125,4,26,non,non,non,non,non,non,non,non,oui,non,oui
+MH995506.1,NDM,nom du produit,NDM-1 metallo-beta-lactamase,partial sequence ; insertion sequence:ISAba125,94,bleomycin resistance protein,4,49,oui,non,non,non,non,non,non,oui,oui,oui,oui
+MH995507.1,NDM,nom du produit,NDM-1 metallo-beta-lactamase,partial sequence ; insertion sequence:ISAba125,94,bleomycin resistance protein,4,49,oui,non,non,non,non,non,non,oui,oui,oui,oui
+MH995508.1,NDM,nom du produit,NDM-1 metallo-beta-lactamase,partial sequence ; insertion sequence:ISAba125,94,bleomycin resistance protein,4,49,oui,non,non,non,non,non,non,oui,oui,oui,oui
+MK033577.1,NDM,nom du produit,metallo-beta-lactamase NDM-5,bleomycin resistance protein,4,truncated by IS5 ; insertion sequence:truncated ISAba125,94,55,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MK033578.1,NDM,nom du produit,metallo-beta-lactamase NDM-5,bleomycin resistance protein,4,truncated by IS5 ; insertion sequence:truncated ISAba125,94,56,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MK033579.1,NDM,nom du produit,metallo-beta-lactamase NDM-5,bleomycin resistance protein,4,truncated by IS5 ; insertion sequence:truncated ISAba125,94,53,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MK033580.1,NDM,nom du produit,metallo-beta-lactamase NDM-5,bleomycin resistance protein,4,truncated by IS5 ; insertion sequence:truncated ISAba125,94,53,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MK033581.1,NDM,nom du produit,metallo-beta-lactamase NDM-5,bleomycin resistance protein,4,truncated by IS5 ; insertion sequence:truncated ISAba125,94,56,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MK033582.1,NDM,nom du produit,metallo-beta-lactamase NDM-5,bleomycin resistance protein,4,truncated by IS5 ; insertion sequence:truncated ISAba125,94,54,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MK033583.1,NDM,nom du produit,metallo-beta-lactamase NDM-5,bleomycin resistance protein,4,truncated by IS5 ; insertion sequence:truncated ISAba125,94,52,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MK033584.1,NDM,nom du produit,metallo-beta-lactamase NDM-5,bleomycin resistance protein,4,truncated by IS5 ; insertion sequence:truncated ISAba125,94,55,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MK041212.1,NDM,nom du produit,NDM-1 metallo-beta-lactamase,partial sequence ; insertion sequence:ISAba125,94,Bleomycin resistance protein,4,51,oui,non,non,non,non,non,non,oui,oui,oui,oui
+MK053932.1,NDM,nom du produit,beta-lactamase NDM-1 ; New Delhi metallo-beta-lactamse 1,"transposase ; ISAba125,IS30 family transposase",101,bleomycin resistance protein ; glyoxalase family protein,4,20,oui,non,non,non,non,non,non,non,oui,oui,oui
+MK053933.1,NDM,nom du produit,beta-lactamase NDM-1 ; New Delhi metallo-beta-lactamse 1,"transposase ; ISAba125,IS30 family transposase",101,bleomycin resistance protein ; glyoxalase family protein,4,15,oui,non,non,non,non,non,non,non,oui,non,oui
+MK053934.1,NDM,nom du produit,beta-lactamase NDM-1 ; New Delhi metallo-beta-lactamse 1,bleomycin resistance protein ; glyoxalase family protein,4,"transposase ; ISAba125,IS30 family transposase",274,20,oui,non,non,non,non,non,non,non,oui,oui,oui
+MK123267.1,NDM,nom du produit,NDM-1 metallo-beta-lactamase,partial sequence ; insertion sequence:ISAba125,94,bleomycin resistance protein,4,49,oui,non,non,non,non,non,non,oui,oui,oui,oui
+MK123268.1,NDM,nom du produit,NDM-1 metallo-beta-lactamase,partial sequence ; insertion sequence:ISAba125,94,bleomycin resistance protein,4,47,oui,non,non,non,non,non,non,oui,oui,oui,oui
+MK124610.1,NDM,nom du produit,Beta-lactamase NDM-1,CL990 resistance protein,4,Beta-lactamase OXA-10 precursor ; -,510,37,non,non,non,non,non,non,non,non,oui,oui,non
+MK317995.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS5 family transposase,199,Bleomycin resistance protein,4,32,non,non,oui,non,non,non,non,non,oui,oui,oui
+MK372380.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-1",bleomycin resistance protein,4,IS5 transposase and trans-activator,414,28,non,oui,oui,non,non,non,non,non,oui,non,oui
+MK372381.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-1",bleomycin resistance protein,4,transposase,247,31,non,oui,non,non,non,non,non,non,oui,non,oui
+MK372382.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-1",bleomycin resistance protein,4,IS5 transposase and trans-activator,414,31,non,oui,oui,non,non,non,non,non,oui,non,oui
+MK372383.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-1",bleomycin resistance protein,4,IS5 transposase and trans-activator,414,31,non,oui,oui,non,non,non,non,non,oui,non,oui
+MK372384.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-1",bleomycin resistance protein,4,IS5 transposase and trans-activator,414,31,non,oui,oui,non,non,non,non,non,oui,non,oui
+MK372385.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-1",bleomycin resistance protein,4,IS5 transposase and trans-activator,414,29,non,oui,oui,non,non,non,non,non,oui,non,oui
+MK372386.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-1",bleomycin resistance protein,4,transposase,247,31,non,oui,non,non,non,non,non,non,oui,non,oui
+MK372387.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-1",bleomycin resistance protein,4,transposase,247,31,non,oui,non,non,non,non,non,non,oui,non,oui
+MK372388.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-4",bleomycin resistance protein,4,IS5 transposase and trans-activator,199,30,non,oui,oui,non,non,non,non,non,oui,oui,oui
+MK372389.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-5",bleomycin resistance protein,4,IS5 transposase and trans-activator,199,31,non,oui,oui,non,non,non,non,non,oui,oui,oui
+MK372390.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-5",bleomycin resistance protein,4,IS5 transposase and trans-activator,199,31,non,oui,oui,non,non,non,non,non,oui,oui,oui
+MK372391.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-5",bleomycin resistance protein,4,IS5 transposase and trans-activator,199,34,non,oui,oui,non,non,non,non,non,oui,oui,oui
+MK372392.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-5",bleomycin resistance protein,4,IS5 transposase and trans-activator,199,39,non,oui,oui,non,non,non,non,non,oui,oui,oui
+MK372393.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-5",bleomycin resistance protein,4,IS5 transposase and trans-activator,199,34,non,oui,oui,non,non,non,non,non,oui,oui,oui
+MK450346.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM family,Transposase InsH for insertion sequence element IS5,199,bleomycin resistance protein,4,46,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MK450347.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM family,insertion sequence:truncated ISAba125,94,bleomycin resistance protein,4,54,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MK450348.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM family,insertion sequence:truncated ISAba125,94,bleomycin resistance protein,4,43,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MK450349.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM family,insertion sequence:truncated ISAba125,94,bleomycin resistance protein,4,48,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MK497171.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,insertion sequence:ISAba125 truncated,94,ISCR14-like transposase,361,37,oui,non,non,non,non,non,non,non,oui,non,oui
+MK773535.1,NDM,nom du produit,Carbapenemase NDM-5,Bleomycin resistance protein,4,ISAba125 ; insertion sequence:Truncated ISAba125,94,61,oui,oui,non,non,oui,non,oui,non,oui,oui,oui
+MK848866.1,NDM,nom du produit,"metallo-beta-lactamase, NDM-5",phosphoribosyl anthranilate isomerase TrpF,542,IS5 family transposase and trans-activator,235,33,oui,oui,oui,non,non,non,oui,non,oui,non,oui
+MK933278.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,16S rRNA (guanine(1405)-N(7))-methyltransferase,558,Bleomycin resistance protein,4,34,non,non,oui,non,non,non,non,non,oui,non,oui
+MK986791.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,hypothetical protein,235,29,non,non,non,non,non,non,non,non,non,non,non
+MN007141.1,NDM,nom du produit,Beta-lactamase NDM-5,Bleomycin resistance protein,109,IS26 transposase,547,36,non,oui,non,non,non,non,non,oui,oui,non,oui
+MN017707.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type,N-(5'-phosphoribosyl)anthranilate isomerase,542,hypothetical protein,235,29,non,non,non,non,non,non,non,non,non,non,non
+MN073498.1,NDM,nom du produit,Beta-lactamase NDM-5 precursor,hypothetical protein,234,N-(5'-phosphoribosyl)anthranilate isomerase,542,33,non,non,non,non,non,non,non,non,oui,non,non
+MN080490.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-7,bleomycin resistance protein,4,Truncated by IS5 ; insertion sequence:ISAba125,94,36,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MN101850.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,hypothetical protein,314,Bleomycin resistance protein,109,34,non,non,non,non,non,non,non,non,non,oui,oui
+MN101852.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,hypothetical protein,281,Bleomycin resistance protein,109,33,non,non,non,non,non,non,non,non,non,oui,oui
+MN101853.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,hypothetical protein,314,Bleomycin resistance protein,109,35,non,non,non,non,non,non,non,non,non,oui,oui
+MN175387.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM family,hypothetical protein,101,bleomycin resistance protein ; ble,4,35,non,non,non,non,non,non,non,oui,oui,non,oui
+MN175471.1,NDM,longueur de la séquence codante,Metallobetalactamase NDM7,bleomycin resistance protein,4,truncated ISAba125 ; insertion sequence:ISAba125,94,32,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MN178638.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS5 family transposase IS5,414,37,non,oui,oui,non,non,non,oui,non,oui,non,oui
+MN197360.1,NDM,nom du produit,NDM-5,bleomycin resistance protein,4,insertion sequence:IS26,496,40,non,oui,non,non,non,non,non,non,non,non,oui
+MN218686.1,NDM,nom du produit,NDM-5,insertion sequence:IS26,496,bleomycin resistance protein,4,20,non,oui,non,non,non,non,non,oui,non,non,oui
+MN240794.1,NDM,nom du produit,Metallo Beta Lactamase NDM-1,truncated by ISEC33 ; insertion sequence:ISAba125(IS30 family),94,Ble-MBL,4,48,oui,oui,oui,non,non,non,non,non,oui,oui,non
+MN256757.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM family,bleomycin resistance protein,4,Transposase InsH for insertion sequence element IS5,199,29,non,non,oui,non,non,non,oui,non,oui,non,oui
+MN276078.1,NDM,nom du produit,New Delhi metallo-beta-lactamase NDM-5,bleomycin resistance protein,4,- ; IRR of ISAba125,94,56,oui,oui,oui,non,non,non,oui,non,oui,non,oui
+MN276079.1,NDM,nom du produit,New Delhi metallo-beta-lactamase NDM-5,bleomycin resistance protein,4,- ; IRR of ISAba125,94,56,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MN276080.1,NDM,nom du produit,New Delhi metallo-beta-lactamase NDM-5,bleomycin resistance protein,4,- ; IRR of ISAba125,94,57,oui,oui,oui,non,non,non,oui,non,oui,non,oui
+MN276081.1,NDM,nom du produit,New Delhi metallo-beta-lactamase NDM-5,bleomycin resistance protein,4,- ; IRR of ISAba125,94,57,oui,oui,oui,non,non,non,oui,non,oui,non,oui
+MN276082.1,NDM,nom du produit,New Delhi metallo-beta-lactamase NDM-5,bleomycin resistance protein,4,- ; interrupted by IS5 ; insertion sequence:ISAba125,94,57,oui,oui,oui,non,non,non,oui,non,oui,non,oui
+MN276083.1,NDM,nom du produit,New Delhi metallo-beta-lactamase NDM-5,bleomycin resistance protein,4,"3'-fragment,truncated by IS26 ; insertion sequence:ISAba125",94,72,oui,oui,non,non,non,non,non,non,oui,non,oui
+MN310377.1,NDM,nom du produit,Beta-lactamase NDM-1,DeltaISAba125 ; insertion sequence:truncated ISAba125,94,bleomycin binding protein Ble-MBL,4,55,oui,non,non,non,oui,non,non,non,oui,non,oui
+MN335922.1,NDM,nom du produit,NDM-5,bleMBL,4,insertion sequence:disrupted ISAba125,94,47,oui,oui,oui,non,non,non,oui,non,oui,oui,non
+MN550958.1,NDM,nom du produit,NDM-1 beta-lactamase,hypothetical protein,767,bleomycin binding protein,4,17,non,non,oui,non,non,non,non,non,oui,oui,oui
+MN565271.1,NDM,nom du produit,Subclass B1 beta-lactamase NDM family,,,insertion sequence:truncated ISAba125 ; insertion sequence,119,21,oui,non,oui,non,non,non,non,non,oui,non,non
+MN598004.1,NDM,longueur de la séquence codante,Subclass B1 beta-lactamase,Dihydropteroate synthase type-1,447,bleomycin resistance protein,4,40,non,oui,non,non,non,non,non,oui,oui,oui,oui
+MN604267.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS30 family transposase ISAba125,101,40,oui,non,non,non,non,non,non,non,oui,non,oui
+MN604268.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,Bleomycin resistance protein,4,41,oui,non,non,non,non,non,non,non,oui,non,oui
+MN641485.1,NDM,nom du produit,Subclass B1 beta-lactamase NDM family,bleomycin resistance protein,109,IS30 family transposase,101,43,non,oui,non,non,non,non,non,oui,oui,non,oui
+MN657241.1,NDM,nom du produit,Subclass B1 beta-lactamase ; Subclass B1 beta-lactamase=>NDM family,bleomycin resistance protein ; bleomycin resistance protein,4,insertion_sequence:ISAba125,94,46,oui,oui,non,non,non,non,non,non,non,non,oui
+MN657242.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM-1; NDM family,bleomycin resistance protein,4,insertion_sequence:ISAba125,94,46,oui,oui,non,non,non,non,non,non,non,non,oui
+MN657243.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM-1; NDM family,bleomycin resistance protein,4,MGE; ISAba125 IRR,94,48,oui,oui,non,non,non,non,non,non,non,non,oui
+MN657244.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM-1; NDM family,bleomycin resistance protein,4,insertion_sequence:ISAba125,94,46,oui,oui,non,non,non,non,non,non,non,non,oui
+MN657245.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM family,insertion_sequence:ISAba125,94,bleomycin resistance protein,4,43,oui,oui,oui,non,non,non,non,non,oui,non,oui
+MN657246.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM family,insertion_sequence:ISAba125,94,bleomycin resistance protein,4,36,oui,oui,oui,non,non,non,non,non,oui,non,oui
+MN657247.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM-1; NDM family,bleomycin resistance protein,4,insertion_sequence:ISAba125,94,45,oui,oui,non,non,non,non,non,non,oui,non,oui
+MN657248.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM family,bleomycin resistance protein,4,MGE; ISAba125 IRR,94,35,oui,oui,non,non,non,non,non,non,oui,oui,oui
+MN657249.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM-1; NDM family,bleomycin resistance protein,4,insertion_sequence:ISAba125,94,46,oui,oui,non,non,non,non,non,non,non,non,oui
+MN657250.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM-1; NDM family,bleomycin resistance protein ; bleomycin resistance protein,4,insertion_sequence:ISAba125,94,52,oui,oui,non,non,non,non,non,non,non,non,oui
+MN657252.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM family,insertion_sequence:ISAba125,94,"Small multidrug resistance (SMR) efflux transporter ; QacE delta 1, quaternary ammonium compounds",109,29,oui,oui,non,non,non,non,non,non,oui,non,non
+MN701974.1,NDM,nom du produit,NDM-5,BRP(MBL),4,TnpA,199,24,non,non,non,non,non,non,non,non,non,non,non
+MN701975.1,NDM,nom du produit,NDM-5,MBL,4,TnpA,199,29,non,non,non,non,non,non,non,non,non,non,non
+MN865121.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS5 family transposase IS5,235,21,oui,oui,oui,non,non,non,oui,non,oui,non,non
+MN915010.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM family,Transposase InsH for insertion sequence element IS5 ; Transposase InsH for insertion sequence element,199,bleomycin resistance protein ; bleomycin resistance protein,4,28,non,oui,oui,non,non,non,oui,non,oui,non,oui
+MN915011.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM family,Transposase InsH for insertion sequence element IS5 ; Transposase InsH for insertion sequence element,199,bleomycin resistance protein ; bleomycin resistance protein,4,27,non,oui,oui,non,non,non,oui,non,oui,non,oui
+MN915013.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM family,Transposase InsH for insertion sequence element IS5 ; Transposase InsH for insertion sequence element,199,bleomycin resistance protein ; bleomycin resistance protein,4,29,non,oui,oui,non,non,non,oui,non,oui,non,oui
+MN937240.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS5 family transposase IS5,414,Bleomycin resistance protein,4,33,oui,oui,oui,non,non,non,oui,non,oui,non,oui
+MT002974.1,NDM,nom du produit,beta-lactamase NDM-1 ; blaNDM-1 ; New Delhi metallo-beta-lactamse 1,bleomycin resistance protein,4,"transposase ; ISAba125,IS30 family transposase",245,26,oui,non,non,non,non,non,non,non,oui,oui,oui
+MT012582.1,NDM,nom du produit,NDM-5 metallo-beta-lactamase,,,bleomycin binding protein,4,3,non,non,non,non,non,non,non,non,non,non,oui
+MT012583.1,NDM,nom du produit,NDM-5 metallo-beta-lactamase,,,bleomycin binding protein,4,3,non,non,non,non,non,non,non,non,non,non,oui
+MT012584.1,NDM,nom du produit,NDM-5 metallo-beta-lactamase,bleomycin binding protein,4,,,5,non,non,non,non,non,non,non,non,non,non,oui
+MT012585.1,NDM,nom du produit,NDM-5 metallo-beta-lactamase,,,bleomycin binding protein,4,3,non,non,non,non,non,non,non,non,non,non,oui
+MT062912.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM family,bleomycin resistance protein,4,"Small multidrug resistance (SMR) efflux transporter ; QacE delta 1, quaternary ammonium compounds",58,32,non,non,non,non,non,non,non,oui,oui,non,oui
+MT129534.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,hypothetical protein,101,N-(5'-phosphoribosyl)anthranilate isomerase,542,32,non,non,non,non,non,non,non,non,non,non,non
+MT407546.1,NDM,nom du produit,metallo-beta-lactamase NDM-5,"- ; interrupted by IS5,producted 'TTAG' 4 bp direct repeats ; insertion sequence:ISAba125",94,Bleomycin resistance protein,4,42,oui,oui,oui,non,non,non,oui,non,oui,non,oui
+MT407547.1,NDM,nom du produit,metallo-beta-lactamase NDM-5,- ; interrupted by IS5 ; insertion sequence:ISAba125,94,Bleomycin resistance protein,4,52,oui,oui,oui,non,non,non,oui,non,oui,non,oui
+MT415054.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin resistance protein,4,nonfunctional due to truncation on 5' end ; insertion sequence:ISAba125,94,32,oui,non,non,non,non,non,oui,non,oui,oui,oui
+MT415055.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin resistance protein,4,nonfunctional due to truncation on 5' end ; insertion sequence:ISAba125,94,32,oui,non,non,non,non,non,oui,non,oui,oui,oui
+MT415056.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin resistance protein,4,nonfunctional due to truncation on 5' end ; insertion sequence:ISAba125,94,41,oui,oui,non,non,non,non,oui,non,oui,oui,oui
+MT415057.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin resistance protein,4,nonfunctional due to truncation on 5' end ; insertion sequence:ISAba125,94,42,oui,oui,non,non,non,non,oui,non,oui,oui,oui
+MT663954.1,NDM,nom du produit,NDM-5,Bleomycin resistance protein,4,IS5 family transposase,235,20,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MT701524.1,NDM,longueur de la séquence codante,metallo-beta-lactamase type 2,bleomycin resistance protein,4,hypothetical protein,101,34,non,non,non,non,non,non,non,non,non,oui,oui
+MT813046.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,Chloramphenicol acetyltransferase,297,42,non,oui,non,non,non,non,non,non,oui,oui,oui
+MW073138.1,NDM,nom du produit,Metallo-beta-lactamase type 1 ; NDM-1 metallo-beta-lactamase,Bleomycin resistance protein ; Bleomycin binding protein Ble-MBL,4,IRR ISAba125,94,34,oui,non,non,non,non,non,non,non,oui,oui,oui
+MW269623.1,NDM,nom du produit,Carbapenemase NDM-11,Bleomycin resistance protein,4,IS5 transposase,414,34,oui,oui,oui,non,non,non,oui,non,oui,non,oui
+MW295852.1,NDM,nom du produit,NDM-1,insertion sequence:ISAba125,101,Ble-MBL,4,16,oui,non,non,non,non,non,non,non,non,non,non
+MW295853.1,NDM,nom du produit,New Delhi Metallo-beta-lactamase-1,insertion sequence:ISAba125,101,Bleomycin resistance protein,4,17,oui,non,non,non,non,non,non,non,non,non,oui
+MW295854.1,NDM,nom du produit,New Delhi Metallo-beta-lactamase-1,insertion sequence:ISAba125,101,Bleomycin resistance protein,4,17,oui,non,non,non,non,non,non,non,non,non,oui
+MW296099.1,NDM,nom du produit,metallo-beta-lactamase NDM-5,- ; truncated by IS5 ; insertion sequence:ISAba125,94,Bleomycin resistance protein,4,46,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MW296100.1,NDM,nom du produit,metallo-beta-lactamase NDM-5,Bleomycin resistance protein,4,interrupted by IS5 ; insertion sequence:delta ISAba125,94,55,oui,oui,oui,non,non,non,oui,non,oui,non,oui
+MW363911.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,- ; insertion sequence:ISAba125 remnant,94,bleomycin resistance protein,4,52,oui,oui,non,non,oui,non,oui,non,oui,oui,oui
+MW363913.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,- ; insertion sequence:ISAba125 remnant,94,bleomycin resistance protein,4,56,oui,non,non,non,oui,non,oui,non,oui,oui,oui
+MW363914.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,- ; nonfunctional due to truncation on 5' end ; insertion sequence:ISAba125,94,bleomycin resistance protein,4,46,oui,oui,non,non,oui,non,oui,non,oui,non,oui
+MW363916.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,- ; insertion sequence:ISAba125 remnant,94,bleomycin resistance protein,4,51,oui,oui,non,non,oui,non,oui,non,oui,oui,oui
+MW363917.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,- ; insertion sequence:ISAba125 remnant,94,bleomycin resistance protein,4,51,oui,oui,non,non,oui,non,oui,non,oui,non,oui
+MW363918.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,- ; disrupted by ISKpn14 ; insertion sequence:ISAba125,94,Phosphoribosylanthranilate isomerase Trp1,373,46,oui,oui,non,non,oui,non,non,non,oui,non,oui
+MZ004933.1,NDM,nom du produit,Beta-lactamase NDM-33,Bleomycin resistance protein,4,IRR_ISAba125; ISAba125 inverted repeat right,94,55,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MZ270636.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS5 family transposase IS5,235,N-(5'-phosphoribosyl)anthranilate isomerase,542,31,oui,oui,oui,non,non,non,oui,non,oui,non,non
+MZ532978.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,332,Bleomycin resistance protein,4,33,non,oui,non,non,non,non,non,non,oui,oui,oui
+MZ532980.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS5 family transposase ISKpn26,450,Bleomycin resistance protein,4,35,non,non,oui,non,non,non,non,non,oui,non,oui
+MZ667211.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS5 family transposase IS5,414,25,oui,non,oui,non,non,non,oui,non,oui,non,non
+MZ750392.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,truncated ; insertion sequence:ISAba125,101,bleomycin resistance protein,4,53,oui,non,non,non,oui,non,oui,non,oui,oui,oui
+MZ750393.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,truncated ; insertion sequence:ISAba125,101,bleomycin resistance protein,4,39,oui,non,non,non,oui,non,oui,non,oui,oui,oui
+MZ750394.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,truncated ; insertion sequence:ISAba125,102,bleomycin resistance protein,4,40,oui,non,non,non,oui,non,oui,non,oui,oui,oui
+MZ750395.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,truncated ; insertion sequence:ISAba125,101,bleomycin resistance protein,4,40,oui,non,non,non,oui,non,oui,non,oui,oui,oui
+MZ750396.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,truncated ; insertion sequence:ISAba125,101,bleomycin resistance protein,4,39,oui,non,non,non,oui,non,oui,non,oui,oui,oui
+MZ750397.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,truncated ; insertion sequence:ISAba125,101,bleomycin resistance protein,4,41,oui,non,non,non,oui,non,oui,non,oui,oui,oui
+MZ750398.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,truncated ; insertion sequence:ISAba125,101,bleomycin resistance protein,4,38,oui,non,non,non,oui,non,oui,non,oui,oui,oui
+MZ779047.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,truncated ; insertion sequence:ISAba125,101,bleomycin resistance protein,4,41,oui,non,non,non,oui,non,oui,non,oui,oui,oui
+MZ836798.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM family,Microsomal dipeptidase,58,bleomycin resistance protein,4,35,oui,oui,non,non,non,non,non,non,oui,non,oui
+MZ836801.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM family,bleomycin resistance protein,4,Transposase InsH for insertion sequence element IS5 ; IS5,199,33,non,oui,oui,non,non,non,non,non,oui,oui,oui
+MZ836802.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM family,bleomycin resistance protein,4,hypothetical protein,101,42,non,oui,non,non,non,non,non,oui,oui,non,oui
+MZ836803.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM family,bleomycin resistance protein,4,Transposase InsH for insertion sequence element IS5 ; IS5,199,34,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+MZ836804.1,NDM,nom du produit,Subclass B1 beta-lactamase ; label: NDM family; NDM family,bleomycin resistance protein ; label: ble,4,Transposase InsH for insertion sequence element IS5 ; IS5,199,24,non,oui,oui,non,non,non,non,non,oui,oui,oui
+MZ836805.1,NDM,nom du produit,Subclass B1 beta-lactamase ; label: NDM-1; NDM family,bleomycin resistance protein ; label: ble,4,Mobile element protein ; ISAba125,101,38,oui,non,non,non,non,non,non,oui,non,non,oui
+MZ836806.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM family,Transposase InsH for insertion sequence element IS5,199,bleomycin resistance protein,4,17,non,non,oui,non,non,non,non,non,oui,oui,oui
+MZ836808.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM family,bleomycin resistance protein,4,DNA replication protein,101,27,non,non,non,non,non,non,non,non,oui,non,oui
+MZ855469.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,insertion sequence:ISAba125,101,bleomycin resistance protein,4,39,oui,non,non,non,oui,non,oui,non,oui,oui,oui
+MZ857202.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM family; NDM family,Mobile element protein ; ISAba125,101,bleomycin resistance protein,4,39,oui,non,non,non,non,non,non,oui,oui,non,oui
+OK287926.1,NDM,longueur de la séquence codante,Beta-lactamase,IRR_ISAba125; ISAba125 inverted repeat right,101,Bleomycin resistance protein,4,58,oui,oui,non,non,non,non,non,oui,oui,non,oui
+OK623716.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,hypothetical protein,58,bleomycin resistance protein BRP-MBL,4,31,non,oui,oui,non,non,non,non,non,oui,oui,oui
+OL763373.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS6 family transposase IS26,559,31,non,oui,non,non,non,non,non,non,oui,oui,oui
+OM179752.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM family,bleomycin resistance protein,4,Mobile element protein ; ISAba125,101,36,oui,oui,non,non,non,non,non,oui,non,non,oui
+OM986070.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-5,IS26 family transposase,559,Bleomycin resistance protein,109,23,non,oui,non,non,non,non,non,oui,oui,non,oui
+ON081621.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin binding protein Ble-MBL,4,IRR of ISAba125,103,62,oui,oui,non,non,oui,non,non,oui,oui,oui,oui
+ON081623.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin binding protein Ble-MBL,4,IRR of ISAba125,94,66,oui,oui,non,non,oui,non,non,oui,oui,oui,oui
+ON111447.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,ISKra4 family transposase ISKpn19,385,39,non,non,non,non,non,non,non,non,oui,non,oui
+ON111448.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,ISKra4 family transposase ISKpn19,385,38,non,oui,oui,non,non,non,non,non,oui,oui,oui
+ON111450.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,ISKra4 family transposase ISKpn19,385,Bleomycin resistance protein,109,35,non,oui,oui,non,non,non,non,non,oui,oui,oui
+ON169979.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,hypothetical protein,101,34,non,non,non,non,non,non,non,non,non,non,oui
+ON261191.1,NDM,nom du produit,metallo-beta-lactamase NDM-5,bleomycin binding protein Ble-MBL ; Derived by automated computational analysis using gene prediction method: ,4,IS630 family transposase ; Derived by automated computational analysis using gene prediction method: Protein H,215,26,oui,non,non,non,non,non,non,non,oui,oui,oui
+ON391944.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,Chloramphenicol acetyltransferase,297,37,non,non,non,non,non,non,non,non,non,oui,oui
+ON707124.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-5,bleomycin binding protein Ble-MBL,4,quaternary ammonium compound efflux SMR transporter QacE delta 1,734,39,non,non,non,non,non,non,non,oui,oui,non,oui
+OP066426.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS6 family transposase IS26,559,35,non,oui,non,non,non,non,non,non,oui,oui,oui
+OP389273.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS630 family transposase ISSpu2,215,29,oui,non,non,non,non,non,non,non,oui,non,oui
+OR257473.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS1 family transposase IS1D,281,Bleomycin resistance protein,109,30,oui,oui,non,non,non,non,non,non,oui,oui,oui
+OR257474.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,hypothetical protein,314,35,non,oui,non,non,non,non,non,non,oui,oui,oui
+OR497352.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase,Bleomycin resistance protein,4,Tn3 family transposase IS3000,429,25,non,non,non,non,non,non,oui,non,oui,oui,oui
+OR497353.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase,16S rRNA (guanine(1405)-N(7))-methyltransferase,558,Bleomycin resistance protein,4,34,non,non,oui,non,non,non,non,non,oui,non,oui
+OY979118.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1 ; NCBIProtein:WP_004201164.1;~RefSeq:WP_004201164.1;~SO:0001217;~UniParc:UPI000,phosphoribosylanthranilate isomerase ; SO:0001217;~UniParc:UPI000348ECD2;~UniRef:UniRef100_G3F9S4;~UniRef:UniR,542,IS30 family ISAba125 transposase ; SO:0001217;~UniParc:UPI0001CF751B;~UniRef:UniRef100_F8UVI8;~UniRef:UniRef50,101,39,oui,non,non,non,non,non,oui,oui,oui,oui,non
+OZ121092.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-5 ; EC:3.5.2.6;~GO:0008270;~GO:0008800;~GO:0017001;~GO:0042597;~GO:0046677;~ID:DI,IS30 family transposase ; ID:DIPIPN_25310;~KEGG:K07482;~SO:0001217;~UniParc:UPI0001CF751B;~UniRef:UniRef100_A0,101,bleomycin binding protein Ble-MBL ; ID:DIPIPN_25320;~NCBIProtein:WP_004201167.1;~RefSeq:WP_004201167.1;~SO:000,4,46,non,oui,non,non,non,non,non,oui,oui,non,oui
+OZ462525.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,IS1 family transposase,209,bleomycin binding protein Ble-MBL,4,42,non,non,non,non,non,non,non,oui,oui,oui,oui
+PP374732.1,NDM,nom du produit,Beta-lactamase NDM-5,Bleomycin resistance protein,4,IS5 transposase,235,38,oui,oui,oui,non,non,non,oui,non,oui,oui,oui
+PP718987.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2 ; blaNDM-1,IS5 family transposase IS5 ; EKMPGGEJ_00023,235,N-(5'-phosphoribosyl)anthranilate isomerase ; trpF,542,33,oui,oui,oui,non,non,non,oui,non,oui,non,non
+PP746487.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS5 family transposase IS5,235,34,non,oui,oui,non,non,non,oui,non,oui,non,non
+PP746488.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS5 family transposase IS5,235,34,oui,oui,oui,non,non,non,oui,non,oui,non,oui
+PP746489.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS5 family transposase IS5,235,34,non,oui,oui,non,non,non,oui,non,oui,non,non
+PP746490.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS5 family transposase IS5,235,35,non,oui,oui,non,non,non,oui,non,oui,non,oui
+PP746491.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS5 family transposase IS5,235,31,oui,oui,oui,non,non,non,oui,non,oui,non,non
+PP746492.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS5 family transposase IS5,235,31,oui,oui,oui,non,non,non,oui,non,oui,non,non
+PP860827.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2 ; blaNDM-1,Bleomycin resistance protein ; ble,109,Chloramphenicol acetyltransferase ; cat,297,42,non,oui,non,non,non,non,non,non,oui,oui,oui
+PP860828.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2 ; blaNDM-1,Bleomycin resistance protein ; ble,109,hypothetical protein ; BPDJOCDD_00145,526,36,non,non,non,non,non,non,non,non,oui,oui,oui
+PP860831.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2 ; blaNDM-1,Bleomycin resistance protein ; ble,109,Chloramphenicol acetyltransferase ; cat,297,42,non,oui,non,non,non,non,non,non,oui,oui,oui
+PP860832.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2 ; blaNDM-1,N-(5'-phosphoribosyl)anthranilate isomerase ; trpF,542,Chloramphenicol acetyltransferase ; cat,297,42,non,oui,non,non,non,non,non,non,oui,oui,non
+PP860833.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2 ; blaNDM-1,Bleomycin resistance protein ; ble,109,hypothetical protein ; AGCHIOKP_00143,526,34,non,non,non,non,non,non,non,non,oui,non,oui
+PQ122004.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,partial sequence ; insertion sequence:ISAba125,94,Bleomycin resistance protein,4,46,oui,non,non,non,non,non,non,oui,oui,oui,oui
+PQ134104.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2 ; blaNDM-1,IS30 family transposase ISAba125 ; MOOPKLPO_00079,101,N-(5'-phosphoribosyl)anthranilate isomerase ; trpF,542,40,oui,non,non,non,non,non,non,non,oui,oui,non
+PQ202990.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM family,bleomycin resistance protein ; Bleomycin binding protein Ble-MBL,4,ISAba125 IRR,94,53,oui,non,non,non,non,non,non,oui,oui,oui,oui
+PQ203016.1,NDM,nom du produit,Subclass B1 beta-lactamase ; blaNDM-5; NDM family,bleomycin resistance protein ; ble,4,hypothetical protein ; CDS_29,101,50,non,oui,non,non,non,non,non,oui,oui,oui,oui
+PQ203988.1,NDM,nom du produit,Subclass B1 beta-lactamase ; blaNDM-5; NDM family,bleomycin resistance protein ; ble,4,hypothetical protein ; CDS_31,101,48,non,oui,non,non,non,non,non,oui,oui,oui,oui
+PQ212794.1,NDM,nom du produit,Subclass B1 beta-lactamase ; NDM family,bleomycin resistance protein,4,hypothetical protein,101,51,non,oui,non,non,non,non,non,oui,oui,oui,oui
+PQ241462.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-5,IS30 family ISAba125 transposase,101,bleomycin binding protein Ble-MBL,4,42,oui,non,non,non,non,non,non,oui,oui,oui,oui
+PQ241463.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-5,IS30 family ISAba125 transposase,101,bleomycin binding protein Ble-MBL,4,42,oui,non,non,non,non,non,non,non,oui,non,oui
+PQ247031.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-5 ; NCBIProtein:WP_023408309.1; UniRef:UniRef100_G3K399; UniParc:UPI00022A67B8; U,IS30 family ISAba125 transposase-del ; SO:0001217; UniParc:UPI0001CF751B,101,bleomycin resistance protein,4,48,oui,non,non,non,non,non,non,oui,oui,oui,oui
+PQ247032.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-5,IS30 family ISAba125 transposase,101,bleomycin binding protein Ble-MBL,4,47,oui,non,non,non,non,non,non,oui,oui,oui,oui
+PQ279300.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2 ; blaNDM-1,Bleomycin resistance protein ; ble,109,IS5 family transposase IS5 ; PPKKELIJ_00033,414,37,non,oui,oui,non,non,non,oui,non,oui,non,oui
+PQ279301.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2 ; blaNDM-1,Bleomycin resistance protein ; ble,109,IS30 family transposase ISAba125 ; GPJIABJG_00146,101,34,oui,oui,non,non,non,non,oui,non,oui,oui,oui
+PQ279302.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2 ; blaNDM-1,Bleomycin resistance protein ; ble,4,hypothetical protein ; BFOMGMJJ_00040,382,36,oui,non,non,non,non,non,non,non,oui,oui,oui
+PQ279303.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2 ; blaNDM-1,IS30 family transposase ISAba125 ; LGOGBCKA_00076,101,S-formylglutathione hydrolase FrmB ; frmB,17,30,oui,oui,non,non,non,non,non,non,oui,non,non
+PQ284023.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin binding protein Ble-MBL,4,IRR of ISAba125,103,57,oui,oui,non,non,oui,non,non,oui,oui,oui,oui
+PQ284024.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin binding protein Ble-MBL,4,IRR of ISAba125,103,60,oui,oui,non,non,oui,non,non,oui,oui,oui,oui
+PQ284025.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin binding protein Ble-MBL,4,insertion sequence:ISAba125,101,63,oui,oui,non,non,oui,non,non,oui,oui,oui,oui
+PQ284026.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin binding protein Ble-MBL,4,IRR of ISAba125,103,60,oui,oui,non,non,oui,non,non,oui,oui,oui,oui
+PQ284027.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin binding protein ble-MBL,4,insertion sequence:ISAba125,101,63,oui,oui,non,non,oui,non,non,oui,oui,oui,oui
+PQ284028.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,bleomycin resistance protein,4,insertion sequence:ISKpn14-like,275,37,non,non,non,non,oui,non,oui,non,oui,oui,oui
+PQ284029.1,NDM,nom du produit,metallo-beta-lactamase NDM-1,"insertion sequence:ISAba125, partial",101,bleomycin resistance protein,4,54,oui,oui,non,non,oui,non,non,non,oui,oui,oui
+PQ341119.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2 ; blaNDM-1,Bleomycin resistance protein ; ble,109,IS6 family transposase IS26 ; GJLGIJPG_00049,309,40,non,oui,oui,non,non,non,non,non,oui,oui,oui
+PQ650613.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,- ; insertion sequence:IS26,256,bleomycine resistance protein,4,44,non,oui,oui,non,oui,non,non,non,oui,oui,oui
+PQ650614.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,- ; insertion sequence:IS26,256,bleomycine resistance protein,4,44,non,oui,oui,non,oui,non,non,non,oui,oui,oui
+PQ650615.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,- ; insertion sequence:IS903-like element,177,bleomycine resistance protein,4,53,oui,non,oui,non,oui,non,non,non,oui,oui,oui
+PQ844496.1,NDM,nom du produit,"Metallo-beta-lactamase, NDM-5",IS5 inverted repeat left; IRL_IS5,167,Phosphoribosyl anthranilate isomerase TrpF,373,44,oui,oui,oui,non,non,non,oui,non,oui,non,oui
+PQ872731.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-53,bleomycin binding protein Ble-MBL,4,ABC transporter transmembrane region,163,29,non,non,oui,non,non,non,non,non,oui,oui,oui
+PQ872732.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-53,ABC transporter transmembrane region,163,bleomycin binding protein Ble-MBL,4,28,non,non,oui,non,non,non,non,non,oui,oui,oui
+PQ872733.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-53,bleomycin binding protein Ble-MBL,4,ABC transporter transmembrane region,163,37,non,non,oui,non,non,non,non,non,oui,oui,oui
+PQ872734.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-53,ABC transporter transmembrane region,163,bleomycin binding protein Ble-MBL,4,21,non,non,oui,non,non,non,non,non,oui,non,oui
+PQ872735.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-53,bleomycin binding protein Ble-MBL,4,ABC transporter transmembrane region,163,25,non,non,oui,non,non,non,non,non,oui,oui,oui
+PQ872736.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-53,,,bleomycin binding protein Ble-MBL,4,22,non,non,non,non,non,non,non,non,oui,oui,oui
+PQ872737.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-53,,,bleomycin binding protein Ble-MBL,4,22,non,non,non,non,non,non,non,non,oui,oui,oui
+PQ872738.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin binding protein Ble-MBL,4,IS5 family IS5 transposase,414,21,non,non,oui,non,non,non,non,non,oui,non,oui
+PQ872739.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-53,bleomycin binding protein Ble-MBL,4,ABC transporter transmembrane region,163,25,non,non,oui,non,non,non,non,non,oui,oui,oui
+PQ872740.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,IS5 family IS5 transposase,414,bleomycin binding protein Ble-MBL,4,35,non,non,oui,non,non,non,non,non,oui,non,oui
+PQ872741.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,IS5 family IS5 transposase,414,bleomycin binding protein Ble-MBL,4,35,non,non,oui,non,non,non,non,non,oui,non,oui
+PQ872742.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-53,,,bleomycin binding protein Ble-MBL,4,22,non,non,non,non,non,non,non,non,oui,oui,oui
+PQ872743.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,IS5 family IS5 transposase,414,bleomycin binding protein Ble-MBL,4,35,non,non,oui,non,non,non,non,non,oui,non,oui
+PQ872744.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin binding protein Ble-MBL,4,IS5 family IS5 transposase,414,21,non,non,oui,non,non,non,non,non,oui,non,oui
+PQ872745.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-53,bleomycin binding protein Ble-MBL,4,ABC transporter transmembrane region,163,25,non,non,oui,non,non,non,non,non,oui,oui,oui
+PQ872746.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-53,bleomycin binding protein Ble-MBL,4,ABC transporter transmembrane region,163,25,non,non,oui,non,non,non,non,non,oui,oui,oui
+PQ872747.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin binding protein Ble-MBL,4,IS5 family IS5 transposase,414,21,non,non,oui,non,non,non,non,non,oui,non,oui
+PQ872748.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-53,,,bleomycin binding protein Ble-MBL,4,22,non,non,non,non,non,non,non,non,oui,oui,oui
+PQ872749.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,IS5 family IS5 transposase,414,bleomycin binding protein Ble-MBL,4,35,non,non,oui,non,non,non,non,non,oui,non,oui
+PQ872750.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-53,bleomycin binding protein Ble-MBL,4,ABC transporter transmembrane region,163,25,non,non,oui,non,non,non,non,non,oui,oui,oui
+PQ872751.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-53,,,bleomycin binding protein Ble-MBL,4,22,non,non,non,non,non,non,non,non,oui,oui,oui
+PQ872752.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,IS5 family IS5 transposase,414,bleomycin binding protein Ble-MBL,4,35,non,non,oui,non,non,non,non,non,oui,non,oui
+PQ872753.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-53,,,bleomycin binding protein Ble-MBL,4,22,non,non,non,non,non,non,non,non,oui,oui,oui
+PQ872754.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin binding protein Ble-MBL,4,IS5 family IS5 transposase,414,21,non,non,oui,non,non,non,non,non,oui,non,oui
+PQ872755.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-53,bleomycin binding protein Ble-MBL,4,ABC transporter transmembrane region,163,25,non,non,oui,non,non,non,non,non,oui,oui,oui
+PQ872756.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-53,bleomycin binding protein Ble-MBL,4,ABC transporter transmembrane region,163,25,non,non,oui,non,non,non,non,non,oui,oui,oui
+PQ872757.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-53,,,bleomycin binding protein Ble-MBL,4,22,non,non,non,non,non,non,non,non,oui,oui,oui
+PQ872758.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-53,,,bleomycin binding protein Ble-MBL,4,22,non,non,non,non,non,non,non,non,oui,oui,oui
+PQ872759.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,IS5 family IS5 transposase,414,bleomycin binding protein Ble-MBL,4,35,non,non,oui,non,non,non,non,non,oui,non,oui
+PQ872760.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin binding protein Ble-MBL,4,IS5 family IS5 transposase,414,21,non,non,oui,non,non,non,non,non,oui,non,oui
+PQ872761.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin binding protein Ble-MBL,4,IS5 family IS5 transposase,414,21,non,non,oui,non,non,non,non,non,oui,non,oui
+PQ872762.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin binding protein Ble-MBL,4,IS5 family IS5 transposase,414,21,non,non,oui,non,non,non,non,non,oui,non,oui
+PQ872763.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-53,bleomycin binding protein Ble-MBL,4,ABC transporter transmembrane region,163,25,non,non,oui,non,non,non,non,non,oui,oui,oui
+PQ872764.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin binding protein Ble-MBL,4,IS5 family IS5 transposase,414,21,non,non,oui,non,non,non,non,non,oui,non,oui
+PQ872765.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin binding protein Ble-MBL,4,IS5 family IS5 transposase,414,21,non,non,oui,non,non,non,non,non,oui,non,oui
+PQ872766.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-53,bleomycin binding protein Ble-MBL,4,ABC transporter transmembrane region,163,26,non,non,oui,non,non,non,non,non,oui,oui,oui
+PQ872767.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-53,,,bleomycin binding protein Ble-MBL,4,22,non,non,non,non,non,non,non,non,oui,oui,oui
+PV022870.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,D-aminopeptidase,733,IS6 family transposase IS26,309,38,non,oui,non,non,non,non,non,non,oui,oui,non
+PV022871.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,36,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022872.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS630 family transposase ISSpu2,215,Bleomycin resistance protein,109,41,oui,oui,non,non,non,non,non,non,oui,oui,oui
+PV022874.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,16S rRNA (guanine(1405)-N(7))-methyltransferase,558,Bleomycin resistance protein,4,33,non,non,oui,non,non,non,non,non,oui,non,oui
+PV022875.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS5 family transposase IS5,235,20,non,non,oui,non,non,non,oui,non,oui,non,non
+PV022876.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS6 family transposase IS26,559,37,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022878.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,16S rRNA (guanine(1405)-N(7))-methyltransferase,558,Bleomycin resistance protein,4,32,non,non,oui,non,non,non,non,non,oui,non,oui
+PV022879.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,N-(5'-phosphoribosyl)anthranilate isomerase,542,32,non,oui,non,non,non,non,non,non,oui,oui,non
+PV022881.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,16S rRNA (guanine(1405)-N(7))-methyltransferase,558,Bleomycin resistance protein,4,32,non,non,oui,non,non,non,non,non,oui,non,oui
+PV022882.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS30 family transposase ISAba125,101,26,oui,oui,non,non,non,non,non,non,oui,oui,non
+PV022883.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,N-(5'-phosphoribosyl)anthranilate isomerase,542,34,oui,oui,non,non,non,non,non,non,oui,oui,non
+PV022884.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,16S rRNA (guanine(1405)-N(7))-methyltransferase,558,Bleomycin resistance protein,4,33,non,non,oui,non,non,non,non,non,oui,non,oui
+PV022885.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS5 family transposase IS5,235,21,non,oui,oui,non,non,non,non,non,oui,non,non
+PV022886.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,36,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022888.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS15,309,Bleomycin resistance protein,109,30,non,non,oui,non,non,non,non,non,oui,non,oui
+PV022889.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS5 family transposase IS5,235,24,oui,oui,oui,non,non,non,oui,non,oui,non,non
+PV022890.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,4,32,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022893.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,16S rRNA (guanine(1405)-N(7))-methyltransferase,558,Bleomycin resistance protein,4,31,non,non,oui,non,non,non,non,non,oui,non,oui
+PV022894.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS30 family transposase ISAba125,101,32,oui,oui,non,non,non,non,non,non,oui,oui,oui
+PV022895.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,Bleomycin resistance protein,109,31,oui,oui,non,non,non,non,non,non,oui,oui,oui
+PV022896.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,hypothetical protein,511,21,non,oui,non,non,non,non,non,non,oui,non,non
+PV022897.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,109,34,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022899.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS6 family transposase IS26,559,31,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022900.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS5 family transposase IS5,235,N-(5'-phosphoribosyl)anthranilate isomerase,542,17,oui,oui,oui,non,non,non,oui,non,oui,non,non
+PV022901.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,34,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022903.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,Bleomycin resistance protein,109,34,oui,oui,oui,non,non,non,non,non,oui,oui,oui
+PV022904.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,16S rRNA (guanine(1405)-N(7))-methyltransferase,558,Bleomycin resistance protein,4,35,non,non,oui,non,non,non,non,non,oui,non,oui
+PV022906.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,37,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022907.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS15DII,559,Bleomycin resistance protein,4,37,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022908.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS6 family transposase IS26,559,34,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022909.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS5 family transposase IS5,235,N-(5'-phosphoribosyl)anthranilate isomerase,542,31,oui,oui,oui,non,non,non,oui,non,oui,non,non
+PV022910.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,109,34,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022912.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,109,36,non,oui,oui,non,non,non,non,non,oui,oui,oui
+PV022914.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS630 family transposase ISEc33,215,32,oui,non,non,non,non,non,non,non,oui,non,non
+PV022916.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,109,35,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022918.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,Bleomycin resistance protein,4,32,oui,oui,non,non,non,non,oui,non,oui,non,oui
+PV022920.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,Bleomycin resistance protein,109,36,oui,non,oui,non,non,non,non,non,oui,oui,oui
+PV022921.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS30 family transposase ISAba125,101,35,oui,oui,non,non,non,non,non,non,oui,oui,oui
+PV022922.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS630 family transposase ISSpu2,215,38,oui,oui,non,non,non,non,non,non,oui,oui,oui
+PV022924.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS630 family transposase ISSpu2,215,39,oui,oui,non,non,non,non,non,non,oui,oui,oui
+PV022926.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,Tn3 family transposase IS3000,429,26,non,oui,non,non,non,non,oui,non,oui,non,oui
+PV022927.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,Beta-lactamase OXA-10,411,41,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022928.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,N-(5'-phosphoribosyl)anthranilate isomerase,542,31,oui,non,non,non,non,non,oui,non,oui,non,non
+PV022929.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS30 family transposase ISAba125,101,32,oui,non,non,non,non,non,oui,non,oui,non,non
+PV022930.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS30 family transposase ISAba125,101,32,oui,non,non,non,non,non,oui,non,oui,non,non
+PV022931.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS5 family transposase IS5,235,24,oui,oui,oui,non,non,non,oui,non,oui,non,non
+PV022932.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS5 family transposase IS5,235,24,oui,oui,oui,non,non,non,oui,non,oui,non,non
+PV022934.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,31,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022935.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,ISAs1 family transposase ISAeme1,233,38,oui,oui,non,non,non,non,non,non,oui,non,oui
+PV022936.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,ISAs1 family transposase ISAeme1,233,Bleomycin resistance protein,4,37,oui,oui,non,non,non,non,non,non,oui,non,oui
+PV022937.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS5 family transposase IS5,235,31,oui,oui,oui,non,non,non,oui,non,oui,non,non
+PV022938.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS5 family transposase IS5,235,Bleomycin resistance protein,109,29,oui,oui,oui,non,non,non,oui,non,oui,non,oui
+PV022939.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS1 family transposase IS1R,365,Bleomycin resistance protein,4,37,non,oui,non,non,non,non,oui,non,oui,oui,oui
+PV022940.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,Bleomycin resistance protein,4,36,oui,oui,non,non,non,non,oui,non,oui,non,oui
+PV022941.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,31,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022942.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,31,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022943.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS30 family transposase ISAba125,101,30,oui,oui,non,non,non,non,non,non,oui,oui,oui
+PV022944.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,109,36,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022945.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,32,non,oui,non,non,non,non,non,non,oui,non,oui
+PV022947.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Beta-lactamase OXA-10,411,Bleomycin resistance protein,109,34,non,oui,non,non,non,non,oui,non,oui,non,oui
+PV022948.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,Beta-lactamase OXA-10,411,31,non,oui,non,non,non,non,oui,non,oui,non,oui
+PV022949.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS630 family transposase ISEc33,215,N-(5'-phosphoribosyl)anthranilate isomerase,542,30,oui,oui,non,non,non,non,non,non,oui,non,non
+PV022950.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS6 family transposase IS26,559,36,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022952.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,Beta-lactamase OXA-10,510,36,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022953.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,N-(5'-phosphoribosyl)anthranilate isomerase,542,37,oui,oui,non,non,non,non,non,non,oui,oui,non
+PV022954.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Beta-lactamase OXA-10,240,Bleomycin resistance protein,109,41,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022955.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,4,34,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022956.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,Beta-lactamase OXA-10,510,41,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022957.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS5 family transposase IS5,235,20,non,non,oui,non,non,non,oui,non,oui,non,non
+PV022958.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,109,29,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022960.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,Beta-lactamase OXA-10,510,36,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022961.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Beta-lactamase OXA-10,240,Bleomycin resistance protein,109,37,non,non,non,non,non,non,non,non,oui,non,oui
+PV022962.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,Beta-lactamase OXA-10,510,36,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022963.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS30 family transposase ISAba125,101,28,oui,non,non,non,non,non,oui,non,oui,non,non
+PV022964.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,N-(5'-phosphoribosyl)anthranilate isomerase,542,30,oui,oui,non,non,non,non,non,non,oui,oui,non
+PV022965.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,31,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022966.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,109,32,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022967.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS630 family transposase ISEc33,215,28,oui,non,oui,non,non,non,non,non,oui,non,non
+PV022970.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,N-(5'-phosphoribosyl)anthranilate isomerase,542,30,non,oui,non,non,non,non,non,non,oui,oui,non
+PV022971.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS30 family transposase ISAba125,101,40,oui,oui,non,non,non,non,non,non,oui,oui,non
+PV022973.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,Bleomycin resistance protein,4,36,oui,oui,non,non,non,non,non,non,oui,oui,oui
+PV022974.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,109,28,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022976.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,Beta-lactamase OXA-10,240,42,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022977.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS5 family transposase IS5,235,39,non,oui,oui,non,non,non,non,non,oui,non,oui
+PV022978.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS630 family transposase ISSpu2,215,Bleomycin resistance protein,109,33,oui,oui,non,non,non,non,non,non,oui,non,oui
+PV022979.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS6 family transposase IS26,309,38,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022981.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,109,34,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022982.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS6 family transposase IS26,309,40,non,oui,oui,non,non,non,non,non,oui,oui,oui
+PV022983.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS1 family transposase IS1R,473,29,non,oui,non,non,non,non,non,non,oui,non,non
+PV022984.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS6 family transposase IS26,559,35,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022986.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,Beta-lactamase OXA-10,510,36,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022987.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,36,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022989.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,Beta-lactamase OXA-10,411,34,non,non,non,non,non,non,oui,non,oui,non,oui
+PV022990.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,109,35,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV022991.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS5 family transposase IS903,207,38,oui,oui,oui,non,non,non,non,non,oui,non,oui
+PV022992.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS5 family transposase IS5,235,N-(5'-phosphoribosyl)anthranilate isomerase,542,17,oui,oui,oui,non,non,non,oui,non,oui,non,non
+PV022993.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS5 family transposase IS5,235,N-(5'-phosphoribosyl)anthranilate isomerase,542,21,non,non,oui,non,non,non,oui,non,oui,non,non
+PV022994.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS30 family transposase ISAba125,101,41,oui,oui,non,non,non,non,non,non,oui,oui,oui
+PV022996.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,Beta-lactamase OXA-10,411,34,non,non,non,non,non,non,oui,non,oui,non,oui
+PV022998.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,N-(5'-phosphoribosyl)anthranilate isomerase,542,31,oui,oui,non,non,non,non,non,non,oui,oui,non
+PV022999.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS630 family transposase ISSpu2,215,37,oui,oui,non,non,non,non,non,non,oui,non,oui
+PV023000.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,Bleomycin resistance protein,4,36,oui,oui,non,non,non,non,non,non,oui,oui,oui
+PV023002.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,35,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023004.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,592,Bleomycin resistance protein,4,33,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023005.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,N-(5'-phosphoribosyl)anthranilate isomerase,542,30,non,oui,non,non,non,non,non,non,oui,oui,non
+PV023007.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,332,Bleomycin resistance protein,109,36,non,oui,non,non,non,non,non,non,oui,non,oui
+PV023008.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Tn3 family transposase IS3000,429,Bleomycin resistance protein,109,21,non,non,non,non,non,non,oui,non,oui,oui,oui
+PV023009.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,Bleomycin resistance protein,4,39,oui,oui,non,non,non,non,non,non,oui,oui,oui
+PV023010.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,N-(5'-phosphoribosyl)anthranilate isomerase,542,24,oui,non,non,non,non,non,non,non,oui,non,non
+PV023011.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS1 family transposase IS1R,295,30,non,oui,non,non,non,non,oui,non,oui,oui,oui
+PV023012.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,Tn3 family transposase IS3000,429,35,non,oui,non,non,non,non,oui,non,oui,non,oui
+PV023013.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,N-(5'-phosphoribosyl)anthranilate isomerase,542,33,oui,oui,non,non,non,non,non,non,oui,oui,non
+PV023014.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,Tn3 family transposase IS3000,429,34,non,oui,non,non,non,non,oui,non,oui,non,oui
+PV023015.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,109,34,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023017.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,ISAs1 family transposase ISAeme1,233,37,oui,oui,non,non,non,non,non,non,oui,non,oui
+PV023018.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS630 family transposase ISEc33,215,29,oui,oui,non,non,non,non,non,non,oui,non,non
+PV023020.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,35,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023022.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,Bleomycin resistance protein,109,33,oui,oui,non,non,non,non,non,non,oui,oui,oui
+PV023023.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,109,34,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023024.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,109,29,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023025.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,36,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023026.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS630 family transposase ISEc33,215,Bleomycin resistance protein,4,33,oui,oui,non,non,non,non,non,non,oui,non,oui
+PV023028.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,109,32,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023029.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,Tn3 family transposase IS3000,429,29,non,non,non,non,non,non,oui,non,oui,oui,oui
+PV023030.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS1 family transposase IS1R,280,29,non,non,non,non,non,non,oui,non,oui,non,oui
+PV023031.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS30 family transposase ISAba125,101,31,oui,non,non,non,non,non,oui,non,oui,non,non
+PV023032.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS630 family transposase ISSpu2,215,Bleomycin resistance protein,4,35,oui,oui,non,non,non,non,non,non,oui,non,oui
+PV023033.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Beta-lactamase OXA-10,411,Bleomycin resistance protein,109,38,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023034.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS30 family transposase ISAba125,101,30,oui,oui,non,non,non,non,oui,non,oui,non,oui
+PV023035.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,N-(5'-phosphoribosyl)anthranilate isomerase,542,37,oui,oui,non,non,non,non,non,non,oui,oui,non
+PV023037.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS6 family transposase IS26,559,35,non,oui,non,non,non,non,non,non,oui,oui,non
+PV023038.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS630 family transposase ISEc33,215,30,oui,oui,non,non,non,non,non,non,oui,non,non
+PV023040.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,D-aminopeptidase,733,IS30 family transposase ISAba125,101,27,oui,non,non,non,non,non,oui,non,oui,non,non
+PV023041.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,109,26,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023043.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,ISKra4 family transposase ISKpn19,385,Bleomycin resistance protein,109,36,non,oui,non,non,non,non,oui,non,oui,oui,oui
+PV023044.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,37,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023046.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,29,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023048.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS30 family transposase ISAba125,101,43,oui,oui,non,non,non,non,non,non,oui,oui,non
+PV023049.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS30 family transposase ISAba125,101,34,oui,oui,non,non,non,non,non,non,oui,oui,non
+PV023051.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,35,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023053.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,32,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023055.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,109,36,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023056.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS6 family transposase IS26,263,31,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023057.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS30 family transposase ISAba125,101,35,oui,oui,non,non,non,non,non,non,oui,oui,non
+PV023058.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS630 family transposase ISSpu2,215,Bleomycin resistance protein,109,33,oui,oui,non,non,non,non,non,non,oui,non,oui
+PV023059.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,N-(5'-phosphoribosyl)anthranilate isomerase,542,23,oui,non,non,non,non,non,non,non,oui,non,non
+PV023061.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,36,non,oui,non,non,non,non,oui,non,oui,oui,oui
+PV023062.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS30 family transposase ISAba125,101,30,oui,oui,non,non,non,non,non,non,oui,oui,oui
+PV023063.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS630 family transposase ISSpu2,215,Bleomycin resistance protein,4,31,non,oui,non,non,non,non,non,non,oui,non,oui
+PV023064.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,109,37,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023066.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS5 family transposase IS5,235,17,oui,non,oui,non,non,non,oui,non,oui,non,non
+PV023067.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,31,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023068.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,35,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023069.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,16S rRNA (guanine(1405)-N(7))-methyltransferase,558,Bleomycin resistance protein,4,33,non,non,oui,non,non,non,non,non,oui,non,oui
+PV023070.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS630 family transposase ISSpu2,215,33,oui,non,non,non,non,non,non,non,oui,non,oui
+PV023071.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS630 family transposase ISSpu2,215,32,oui,oui,non,non,non,non,non,non,oui,non,non
+PV023072.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,4,37,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023073.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,38,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023074.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Beta-lactamase OXA-10,240,Bleomycin resistance protein,109,42,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023075.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,Bleomycin resistance protein,4,39,oui,oui,oui,non,non,non,non,non,oui,oui,oui
+PV023076.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,4,37,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023077.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,N-(5'-phosphoribosyl)anthranilate isomerase,542,32,oui,oui,non,non,non,non,non,non,oui,oui,non
+PV023079.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,35,non,oui,non,non,non,non,non,non,oui,non,oui
+PV023080.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS5 family transposase IS5,414,21,non,oui,oui,non,non,non,oui,non,oui,non,oui
+PV023082.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Beta-lactamase OXA-10,240,Bleomycin resistance protein,109,41,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023083.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS5 family transposase IS5,336,33,non,non,oui,non,non,non,non,non,oui,oui,oui
+PV023085.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Tn3 family transposase IS3000,429,Bleomycin resistance protein,4,35,non,non,non,non,non,non,oui,non,oui,oui,oui
+PV023086.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,109,32,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023087.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS630 family transposase ISSpu2,215,29,oui,oui,non,non,non,non,non,non,oui,non,oui
+PV023089.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS30 family transposase ISAba125,101,35,oui,oui,non,non,non,non,non,non,oui,oui,non
+PV023090.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,444,Bleomycin resistance protein,4,36,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023091.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,33,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023092.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS1 family transposase ISKpn14,198,Bleomycin resistance protein,109,38,non,non,non,non,non,non,non,non,oui,oui,oui
+PV023093.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS30 family transposase ISAba125,101,34,oui,oui,non,non,non,non,non,non,oui,oui,non
+PV023094.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS30 family transposase ISAba125,101,31,oui,oui,non,non,non,non,non,non,oui,oui,non
+PV023095.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,37,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023097.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS5 family transposase IS5,235,Bleomycin resistance protein,109,31,non,oui,oui,non,non,non,oui,non,oui,oui,oui
+PV023099.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS6 family transposase IS26,559,33,non,oui,non,non,non,non,non,non,oui,non,oui
+PV023101.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,458,IS30 family transposase ISAba125,101,35,oui,non,non,non,non,non,non,non,oui,oui,non
+PV023103.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,37,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023104.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS6 family transposase IS26,279,34,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023106.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS6 family transposase IS26,279,34,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023108.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS30 family transposase ISAba125,101,31,oui,non,non,non,non,non,oui,non,oui,non,non
+PV023110.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS630 family transposase ISSpu2,215,37,oui,oui,non,non,non,non,non,non,oui,non,oui
+PV023111.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,109,31,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023112.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS30 family transposase ISAba125,101,31,oui,oui,non,non,non,non,non,non,oui,oui,non
+PV023113.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,Bleomycin resistance protein,4,36,oui,oui,non,non,non,non,non,non,oui,oui,oui
+PV023114.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,33,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023116.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,337,Bleomycin resistance protein,109,24,non,oui,oui,non,non,non,non,non,oui,non,oui
+PV023117.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS30 family transposase ISAba125,101,37,oui,oui,non,non,non,non,non,non,oui,oui,non
+PV023118.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,ISKra4 family transposase ISKpn19,213,Bleomycin resistance protein,4,29,non,oui,non,non,non,non,oui,non,oui,non,oui
+PV023119.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,109,33,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023120.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS30 family transposase ISAba125,101,35,oui,oui,non,non,non,non,non,non,oui,oui,non
+PV023121.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS5 family transposase IS5,235,Bleomycin resistance protein,109,32,non,oui,oui,non,non,non,oui,non,oui,non,oui
+PV023123.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,N-(5'-phosphoribosyl)anthranilate isomerase,542,31,oui,oui,non,non,non,non,non,non,oui,oui,non
+PV023124.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,32,non,oui,non,non,non,non,non,non,oui,non,oui
+PV023125.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,4,37,non,oui,non,non,non,non,non,non,oui,non,oui
+PV023126.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS30 family transposase ISAba125,101,31,oui,non,non,non,non,non,oui,non,oui,non,non
+PV023127.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS15,559,37,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023129.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS6 family transposase IS26,309,38,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023130.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,309,27,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023131.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,37,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023133.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS5 family transposase IS5,235,Bleomycin resistance protein,109,30,non,oui,oui,non,non,non,oui,non,oui,non,oui
+PV023134.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,4,38,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023136.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS6 family transposase IS26,559,29,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023139.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,309,Bleomycin resistance protein,4,35,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023140.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,hypothetical protein,559,34,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023142.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,N-(5'-phosphoribosyl)anthranilate isomerase,542,31,oui,oui,non,non,non,non,non,non,oui,oui,non
+PV023144.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,ISKra4 family transposase ISKpn19,385,Bleomycin resistance protein,109,33,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023145.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,109,30,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023147.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,559,Bleomycin resistance protein,109,34,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023148.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,ISKra4 family transposase ISKpn19,385,32,non,oui,non,non,non,non,non,non,oui,non,oui
+PV023152.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS6 family transposase IS26,279,Bleomycin resistance protein,4,40,non,oui,oui,non,non,non,non,non,oui,oui,oui
+PV023153.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,N-(5'-phosphoribosyl)anthranilate isomerase,542,37,oui,non,non,non,non,non,non,non,oui,oui,non
+PV023154.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,IS30 family transposase ISAba125,101,Bleomycin resistance protein,4,38,oui,oui,non,non,non,non,non,non,oui,oui,oui
+PV023155.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,109,IS6 family transposase IS26,309,40,non,oui,oui,non,non,non,non,non,oui,oui,oui
+PV023156.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,32,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023157.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,Beta-lactamase OXA-10,510,41,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023158.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,Bleomycin resistance protein,4,IS6 family transposase IS26,559,29,non,oui,non,non,non,non,non,non,oui,oui,oui
+PV023159.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS30 family transposase ISAba125,101,34,oui,non,non,non,non,non,oui,non,oui,non,non
+PV023160.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS30 family transposase ISAba125,101,31,oui,non,non,non,non,non,oui,non,oui,non,non
+PV023161.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS30 family transposase ISAba125,101,31,oui,non,non,non,non,non,oui,non,oui,non,non
+PV171502.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-5 ; KCDIBI_00160,bleomycin binding protein Ble-MBL ; KCDIBI_00155 ; similar to AA sequence:UniRef:UniRef100_A0A0A0R231,109,IS30 family ISAba125 transposase ; KCDIBI_00165 ; similar to AA sequence:UniRef:UniRef100_A0A2R4KLT6,101,45,oui,non,non,non,non,non,non,oui,oui,oui,oui
+PV171503.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-5 ; FNHKID_26530,bleomycin binding protein Ble-MBL ; FNHKID_26525,4,ABC transporter transmembrane region ; FNHKID_26535 ; similar to AA sequence:UniRef:UniRef100_A0A9Q5U6L6,163,39,oui,non,oui,non,non,non,oui,non,oui,oui,oui
+PX363583.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2,N-(5'-phosphoribosyl)anthranilate isomerase,542,IS30 family transposase ISAba125,101,39,oui,non,non,non,non,non,non,non,oui,oui,non
+PX560863.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-5,IS30 family ISAba125 transposase,101,phosphoribosylanthranilate isomerase,542,36,oui,non,non,non,non,non,non,oui,oui,oui,non
+PX608136.1,NDM,longueur de la séquence codante,metallo-beta-lactamase type 2 ; blaNDM-80,IS5 family transposase IS5 ; AMFAKKMO_00004,235,bleomycin resistance protein ; ble,109,26,non,oui,oui,non,non,non,non,non,oui,non,oui
+PX651469.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-5,IS5 family IS5 transposase,397,phosphoribosylanthranilate isomerase,542,38,non,non,oui,non,non,non,non,non,oui,oui,non
+PX926015.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-4 ; blaNDM-4,bleomycin binding protein Ble-MBL,4,insertion sequence:IS5 family IS5-like element,167,27,non,oui,oui,non,non,non,oui,non,oui,oui,oui
+PZ195734.1,NDM,nom du produit,beta-lactamase NDM-5 ; blaNDM-5,bleomycin resistance protein ; bleMBL,4,IS26 transposase ; tnpA,559,37,non,oui,non,non,non,non,non,oui,oui,oui,oui
+PZ213612.1,NDM,longueur de la séquence codante,Metallo-beta-lactamase type 2 ; blaNDM-1,Bleomycin resistance protein ; ble,4,IS5 family transposase IS5 ; FGAFBOOH_00053,316,32,oui,oui,oui,non,non,non,oui,non,oui,non,oui
+PZ231948.1,NDM,longueur de la séquence codante,metallo-beta-lactamase type 2 ; blaNDM-5,IS6 family transposase IS26 ; COFHCJEJ_00120,297,bleomycin resistance protein ; ble,4,37,non,oui,non,non,non,non,non,non,oui,oui,oui
+PZ231949.1,NDM,longueur de la séquence codante,metallo-beta-lactamase type 2 ; blaNDM-5,IS6 family transposase IS26 ; IIPKPFAL_00120,297,bleomycin resistance protein ; ble,4,37,non,oui,non,non,non,non,non,non,oui,oui,oui
+PZ293199.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin binding protein Ble-MBL,4,Tn3 family transposase IS3000,429,39,non,non,non,non,non,non,oui,non,oui,non,oui
+PZ502739.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin binding protein Ble-MBL,4,IRR of ISAba125,103,63,oui,oui,non,non,oui,non,non,non,oui,oui,oui
+PZ502741.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-5,bleomycin binding protein Ble-MBL,4,IRR of ISAba125,103,62,oui,oui,non,non,oui,non,non,non,oui,oui,oui
+PZ502743.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1 ; -,bleomycin binding protein Ble-MBL,4,IRR of ISAba125,103,58,oui,oui,non,non,oui,non,non,non,oui,oui,oui
+PZ502744.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1 ; -,bleomycin binding protein Ble-MBL,4,IRR of ISAba125,103,65,oui,oui,non,non,oui,non,non,oui,oui,oui,oui
+PZ502745.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin binding protein Ble-MBL,4,IRR of ISAba125,103,44,oui,oui,non,non,oui,non,non,non,oui,oui,oui
+PZ502747.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,bleomycin binding protein Ble-MBL,4,IRR of ISAba125,103,65,oui,oui,non,non,oui,non,non,oui,oui,oui,oui
+PZ502748.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1 ; -,bleomycin binding protein Ble-MBL,4,IRR of ISAba125,103,65,oui,oui,non,non,oui,non,non,oui,oui,oui,oui
+PZ578653.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,IS110 family transposase,252,IS91 family transposase,326,47,non,non,non,non,non,non,non,oui,oui,oui,non
+PZ578654.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,IS110 family transposase,252,IS91 family transposase,326,47,non,non,non,non,non,non,non,oui,oui,oui,non
+PZ793161.1,NDM,nom du produit,subclass B1 metallo-beta-lactamase NDM-1,IS110 family transposase,279,IS91 family transposase,326,45,non,non,non,non,non,non,non,oui,oui,oui,non
+UFIK01000036.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,Uncharacterised protein,1329,,,9,non,non,non,non,non,non,non,non,oui,non,non
+UFKF01000010.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,"Transposase of Transposase, IS30 family",101,thiol:disulfide interchange protein,1023,26,non,non,non,non,non,non,non,non,oui,non,non
+UFLD01000062.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,"Transposase of Transposase, IS30 family",101,Uncharacterised protein,1329,10,non,non,non,non,non,non,non,non,oui,non,non
+UFNM01000041.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,,,Uncharacterised protein,1329,9,non,non,non,non,non,non,non,non,oui,non,non
+UFNO01000042.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,Uncharacterised protein,58,Uncharacterised protein,1329,10,non,non,non,non,non,non,non,non,oui,non,non
+UFNY01000020.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,Uncharacterised protein,1329,,,9,non,non,non,non,non,non,non,non,oui,non,non
+UFOH01000034.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,Uncharacterised protein,1329,,,9,non,non,non,non,non,non,non,non,oui,non,non
+UFOI01000040.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,,,Uncharacterised protein,1329,9,non,non,non,non,non,non,non,non,oui,non,non
+UKMC02000034.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,Transposase and inactivated derivatives,215,CL990 resistance protein,4,23,non,non,non,non,non,non,non,non,oui,non,non
+UKPR02000006.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,Transposase and inactivated derivatives,215,CL990 resistance protein,4,23,non,non,non,non,non,non,non,non,oui,non,non
+UOBB01000032.1,NDM,nom du produit,Beta-lactamase NDM-1 precursor,aminoglycoside resistance protein,910,CL990 resistance protein,4,27,non,non,non,non,non,non,non,non,oui,non,non
+AB972272.1,OXA-48-like,nom du produit,class D beta-lactamase OXA-181,transposon:ISEcp1,129,Fe-S electron transport protein,791,14,non,non,non,non,non,non,non,non,non,non,non
+AP018554.1,OXA-48-like,longueur de la séquence codante,beta-lactamase,plasmid replication protein Rep,935,transposase,621,25,non,oui,non,non,non,non,non,non,oui,oui,non
+AP019554.1,OXA-48-like,nom du produit,OXA-48 beta-lactamase,transposase,255,transposase,219,13,non,non,non,non,non,non,non,non,oui,non,non
+AP019555.1,OXA-48-like,nom du produit,OXA-48 beta-lactamase,transposase,255,transposase,219,13,non,non,non,non,non,non,non,non,oui,non,non
+AP019556.1,OXA-48-like,nom du produit,OXA-48 beta-lactamase,transposase,255,transposase,219,13,non,non,non,non,non,non,non,non,oui,non,non
+AP019557.1,OXA-48-like,nom du produit,OXA-48 beta-lactamase,transposase,255,transposase,219,13,non,non,non,non,non,non,non,non,oui,non,non
+AP024492.1,OXA-48-like,nom du produit,OXA-48 family carbapenem-hydrolyzing class D beta-lactamase OXA-181 ; similar to AA sequence:Bacterial Antimicrobial Res,,,hypothetical protein,375,12,non,non,oui,non,non,non,non,non,oui,non,non
+CAOKTI010000007.1,OXA-48-like,nom du produit,OXA-48 family carbapenem-hydrolyzing class D beta-lactamase OXA-181,RepA,935,IS1380 family transposase,233,22,non,oui,non,non,non,non,non,non,oui,oui,non
+CAOKTJ010000009.1,OXA-48-like,nom du produit,OXA-48 family carbapenem-hydrolyzing class D beta-lactamase OXA-181,RepA,935,IS1380 family transposase,233,22,non,oui,non,non,non,non,non,non,oui,oui,non
+CAOKTK010000009.1,OXA-48-like,nom du produit,OXA-48 family carbapenem-hydrolyzing class D beta-lactamase OXA-181,PriCT-1 domain-containing protein,935,IS1380 family transposase,233,22,non,oui,non,non,non,non,non,non,oui,oui,non
+CAOKTL010000011.1,OXA-48-like,nom du produit,OXA-48 family carbapenem-hydrolyzing class D beta-lactamase OXA-181,IS1380 family transposase,233,RepA,935,27,non,oui,non,non,non,non,non,non,oui,oui,non
+CAOKTM010000015.1,OXA-48-like,nom du produit,OXA-48 family carbapenem-hydrolyzing class D beta-lactamase OXA-181,IS1380 family transposase,233,RepA,935,27,non,oui,non,non,non,non,non,non,oui,oui,non
+CAOKTN010000007.1,OXA-48-like,nom du produit,OXA-48 family carbapenem-hydrolyzing class D beta-lactamase OXA-181,IS1380 family transposase,233,RepA,935,27,non,oui,non,non,non,non,non,non,oui,oui,non
+CAOKTO010000008.1,OXA-48-like,nom du produit,OXA-48 family carbapenem-hydrolyzing class D beta-lactamase OXA-181,IS1380 family transposase,233,RepA,935,27,non,oui,non,non,non,non,non,non,oui,oui,non
+CAOKTP010000011.1,OXA-48-like,nom du produit,OXA-48 family carbapenem-hydrolyzing class D beta-lactamase OXA-181,IS1380 family transposase,233,RepA,935,27,non,oui,non,non,non,non,non,non,oui,oui,non
+CAOKTQ010000011.1,OXA-48-like,nom du produit,OXA-48 family carbapenem-hydrolyzing class D beta-lactamase OXA-181,RepA,935,IS1380 family transposase,233,19,non,oui,non,non,non,non,non,non,oui,oui,non
+CAOKTT010000014.1,OXA-48-like,nom du produit,OXA-48 family carbapenem-hydrolyzing class D beta-lactamase OXA-48,LysR family transcriptional regulator,302,IS1 family IS1B transposase,219,38,non,non,non,non,non,non,non,non,oui,non,non
+CP012904.1,OXA-48-like,nom du produit,Carbapenem-hydrolyzing class D beta-lactamase OXA-181,Right inverted repeat 1 (IRR1) of ISEcp1,129,Right inverted repeat 2 (IRR2) of ISEcp1,320,27,non,non,non,non,non,non,non,non,oui,non,non
+HG977710.1,OXA-48-like,nom du produit,OXA-48 ; carbapenemase,LysR ; transcriptional regulator,302,IS1-associated direct repeat,932,25,non,non,non,oui,non,non,non,non,oui,non,non
+JN205800.1,OXA-48-like,nom du produit,class D beta-lactamase OXA-181 ; involved in carbapenem resistance,integron:ISEcp1,129,replication protein A,935,16,non,non,non,non,non,non,non,non,non,non,non
+JN626286.1,OXA-48-like,nom du produit,OXA-48,LysR,303,TnpA IS1999,133,30,non,non,non,oui,non,oui,non,non,non,non,non
+JN714122.1,OXA-48-like,longueur de la séquence codante,class D carbapenem-hydrolyzing beta-lactamase,Similar IS1R element from plasmid R100 in INSD accession J01730 ; insertion sequence:IS1R,164,transcriptional regulator LysR family ; similar to the protein coded by the locus Shewmr4_0695 from Shewanella,302,28,non,non,non,oui,non,oui,non,non,oui,non,non
+JX423831.1,OXA-48-like,nom du produit,OXA-232,insertion sequence:delta-ISEcp1,129,RepA,935,12,non,non,non,non,non,non,non,non,non,non,non
+JX423832.1,OXA-48-like,nom du produit,OXA-48 ; delta-lysR ; disrupted by ISEcp1-blaCTX-M-15 insertion,insertion sequence:IS1R,157,transposon:ISEcp1-blaCTX-M-15,695,13,non,non,non,oui,non,non,non,non,oui,non,non
+KC757416.2,OXA-48-like,nom du produit,OXA-48 ; carbapenemase,LysR ; transcriptional regulator,302,transposase ; insertion sequence:IS1R,413,34,non,non,non,non,non,non,non,non,oui,non,non
+KC757417.2,OXA-48-like,nom du produit,OXA-48 ; carbapenemase,LysR ; transcriptional regulator,302,transposase ; insertion sequence:IS1R,413,33,non,non,non,non,non,non,non,non,oui,non,non
+KM390023.1,OXA-48-like,longueur de la séquence codante,class D carbapenem-hydrolyzing beta-lactamase,right direct repeat,154,LysR-like protein ; transcriptional regulator; LysR family,302,17,non,non,non,oui,non,non,non,non,oui,non,non
+KP400525.1,OXA-48-like,nom du produit,Beta-lactamase OXA-181,"insertion sequence:IS3000, truncated",545,insertion sequence:ISKpn19,1832,41,non,oui,non,non,non,non,oui,non,oui,oui,non
+KR364794.1,OXA-48-like,nom du produit,OXA-48 beta-lactamase,IS1R transposase ; tnpA ; disrupted by IS1R,219,LysR,302,25,non,non,non,oui,non,non,non,non,oui,non,non
+KT444704.1,OXA-48-like,nom du produit,OXA-48,LysR,302,insertion sequence:IS1-like,164,39,non,non,non,non,non,non,non,non,oui,non,non
+KT444705.1,OXA-48-like,nom du produit,OXA-48,LysR,302,insertion sequence:IS1-like,164,31,non,non,non,non,non,non,non,non,oui,non,non
+KX523900.1,OXA-48-like,nom du produit,OXA-48,LysR,302,insertion sequence:IS1,164,28,non,non,non,oui,non,oui,non,non,oui,non,non
+KX523901.1,OXA-48-like,nom du produit,OXA-48,LysR,302,insertion sequence:IS1,164,26,non,non,non,oui,non,oui,non,non,oui,non,non
+KX523902.1,OXA-48-like,nom du produit,OXA-48,insertion sequence:ISKpn19,905,insertion sequence:IS1,164,32,non,non,non,oui,non,oui,non,non,oui,non,non
+KX523903.1,OXA-48-like,nom du produit,OXA-181,TnpA,3563,insertion sequence:ISKpn19,1832,35,non,oui,non,non,non,non,oui,non,oui,non,non
+KX523904.1,OXA-48-like,nom du produit,OXA-232,MobA,907,transposon:Tn1000,688,14,non,non,non,non,non,non,non,non,non,non,non
+KX524525.1,OXA-48-like,nom du produit,OXA-48 ; OXA-48,LysR ; transcriptional regulator,302,insertion sequence:IS1R,164,43,non,non,non,oui,non,oui,non,non,oui,non,non
+KX894452.1,OXA-48-like,nom du produit,Beta-lactamase OXA-181,Transposase,3563,insertion sequence:ISKpn19,1832,36,non,oui,non,non,non,non,oui,non,oui,oui,non
+LC507653.1,OXA-48-like,nom du produit,class D beta-lactamase OXA-232,hypothetical protein,344,,,11,non,non,non,non,non,non,non,non,non,non,non
+LN864819.1,OXA-48-like,nom du produit,OXA-48 ; carbapenemase,Repeat_region;~IS1999 inverted repeat,27,transcriptional regulator LysR family ; similar to the protein coded by the locus Shewmr4_0695 from Shewanella,302,59,non,non,non,oui,non,non,non,non,oui,non,non
+LN864820.1,OXA-48-like,nom du produit,OXA-48 ; carbapenemase,IS1999 inverted repeat,27,transcriptional regulator LysR family ; similar to the protein coded by the locus Shewmr4_0695 from Shewanella,302,46,non,non,non,oui,non,oui,non,non,oui,non,non
+LN864821.1,OXA-48-like,nom du produit,OXA-48 ; carbapenemase,InsA,219,transcriptional regulator LysR family ; similar to the protein coded by the locus Shewmr4_0695 from Shewanella,302,29,non,non,non,oui,non,non,non,non,oui,non,non
+MF327269.1,OXA-48-like,longueur de la séquence codante,class D carbapenem-hydrolyzing beta-lactamase ; insertion sequence:IS1999,insertion sequence:ISKpn19,124,,,7,non,oui,non,non,non,oui,non,non,non,non,non
+MF774790.1,OXA-48-like,longueur de la séquence codante,class D carbapenemase,IS1 InsA,219,IS1 InsA,929,9,non,non,non,oui,non,non,non,non,oui,non,non
+MF774791.1,OXA-48-like,longueur de la séquence codante,class D carbapenemase,mobilization protein A,907,ColE-like replicase,935,14,non,non,non,non,non,non,non,non,non,non,non
+MG893567.1,OXA-48-like,nom du produit,Beta-lactamase OXA-181,IS3000 family transposase,621,transposase ISKpn19 family,1864,28,non,oui,non,non,non,non,oui,non,oui,oui,non
+MH807441.1,OXA-48-like,nom du produit,OXA-232,insertion sequence:delta-ISEcp1,129,RepA,935,11,non,non,non,non,non,non,non,non,non,non,non
+MK416154.1,OXA-48-like,nom du produit,Beta-lactamase OXA-181,,,"Transposase, TnpA family",621,16,non,oui,non,non,non,non,non,non,oui,non,non
+MK966141.1,OXA-48-like,nom du produit,OXA-48 carbapenemase,LysR family protein,302,insertion sequence:IS1R,164,4,non,non,non,oui,non,non,non,non,non,non,non
+MK966142.1,OXA-48-like,nom du produit,OXA-48 carbapenemase,LysR family protein,302,insertion sequence:IS1R,163,4,non,non,non,oui,non,non,non,non,non,non,non
+MN792919.1,OXA-48-like,nom du produit,Beta-lactamase OXA-181,hypothetical protein,935,"Transposase, TnpA family",621,18,non,oui,non,non,non,non,non,non,oui,non,non
+OK558605.1,OXA-48-like,nom du produit,class D beta-lactamase OXA-181,hypothetical protein,233,hypothetical protein,935,27,non,oui,non,non,non,non,oui,non,oui,oui,non
+ON081618.1,OXA-48-like,nom du produit,carbapenem-hydrolyzing class D beta-lactamase OXA-48,"- ; insertion sequence:IS1R, incomplete",164,LysR family transcriptional regulator ; lysR-like,302,43,non,non,non,oui,non,oui,non,non,oui,non,non
+ON925022.1,OXA-48-like,nom du produit,OXA-48 family class D beta-lactamase OXA-567,Partial sequence of Tn21-like disrrupted by IS4321 element ; transposon:Tn21-like,352,hypothetical protein,1621,34,non,non,non,non,non,non,non,non,oui,oui,non
+OY856406.1,OXA-48-like,nom du produit,OXA-48 family carbapenem-hydrolyzing class D beta-lactamase OXA-232 ; COG:COG2602;~COG:V;~NCBIProtein:WP_043907054.1;~Re,MbeD family mobilization/exclusion protein ; RefSeq:WP_015060051.1;~SO:0001217;~UniParc:UPI00022A8CF5;~UniRef:,963,,,10,non,non,non,non,non,non,non,non,non,non,non
+OY899164.1,OXA-48-like,nom du produit,OXA-48 family carbapenem-hydrolyzing class D beta-lactamase OXA-232 ; COG:COG2602;~COG:V;~NCBIProtein:WP_043907054.1;~Re,Antifreeze protein ; RefSeq:WP_043907053.1;~SO:0001217;~UniParc:UPI0004DBBD51;~UniRef:UniRef100_A0A6M4DU05;~Un,344,,,11,non,non,non,non,non,non,non,non,non,non,non
+OY978238.1,OXA-48-like,nom du produit,OXA-48 family carbapenem-hydrolyzing class D beta-lactamase OXA-232 ; COG:COG2602;~COG:V;~NCBIProtein:WP_043907054.1;~Re,Antifreeze protein ; RefSeq:WP_043907053.1;~SO:0001217;~UniParc:UPI0004DBBD51;~UniRef:UniRef100_A0A6M4DU05;~Un,344,RepA ; RefSeq:WP_015060053.1;~SO:0001217;~UniParc:UPI00022A8CF6;~UniRef:UniRef100_M4JTX6;~UniRef:UniRef50_A0A7,935,9,non,non,non,non,non,non,non,non,non,non,non
+OY978496.1,OXA-48-like,nom du produit,OXA-48 family carbapenem-hydrolyzing class D beta-lactamase OXA-232 ; COG:COG2602;~COG:V;~NCBIProtein:WP_043907054.1;~Re,RepA ; RefSeq:WP_015060053.1;~SO:0001217;~UniParc:UPI00022A8CF6;~UniRef:UniRef100_M4JTX6;~UniRef:UniRef50_A0A7,935,,,10,non,non,non,non,non,non,non,non,non,non,non
+OZ121088.1,OXA-48-like,nom du produit,OXA-48 family carbapenem-hydrolyzing class D beta-lactamase OXA-48 ; COG:COG2602;~COG:V;~EC:3.5.2.6;~ID:KMNIHL_25835;~KE,IS1 family transposase ; COG:COG3677;~COG:X;~ID:KMNIHL_25830;~SO:0001217;~UniParc:UPI0001D156C0;~UniRef:UniRef,255,IS1 family IS1B transposase ; GO:0006313;~ID:KMNIHL_25845;~RefSeq:WP_000179210.1;~SO:0001217;~UniParc:UPI00000,219,15,non,non,non,non,non,non,non,non,oui,non,non
+PQ284030.1,OXA-48-like,nom du produit,carbapenem-hydrolyzing class D beta-lactamase OXA-48,- ; insertion sequence:IS1R,164,LysR family transcriptional regulator,302,42,non,non,non,oui,non,oui,non,non,oui,non,non
+PQ284031.1,OXA-48-like,nom du produit,carbapenem-hydrolyzing class D beta-lactamase OXA-48,- ; insertion sequence:IS1R,164,LysR family transcriptional regulator,302,38,non,non,non,oui,non,oui,non,non,oui,non,non
+PQ284032.1,OXA-48-like,nom du produit,carbapenem-hydrolyzing class D beta-lactamase OXA-48,LysR family transcriptional regulator,302,- ; insertion sequence:IS1R,164,40,non,non,non,oui,non,oui,non,non,oui,non,non
+PQ284033.1,OXA-48-like,nom du produit,OXA-48 family carbapenem-hydrolyzing class D beta-lactamase OXA-1242,- ; insertion sequence:IS1R,164,LysR family transcriptional regulator,302,49,non,non,non,non,non,oui,non,non,oui,non,non
+PQ284034.1,OXA-48-like,nom du produit,OXA-48 family carbapenem-hydrolyzing class D beta-lactamase OXA-48,LysR family transcriptional regulator,302,IS1 family transposase InsB,219,52,non,oui,non,non,non,oui,non,oui,oui,non,non
+PX926016.1,OXA-48-like,nom du produit,OXA-48 family class D beta-lactamase ; blaOXA-48,insertion sequence:IS1 family IS1R-like element,164,LysR family transcriptional regulator,302,33,non,non,non,non,non,non,non,non,oui,non,non
+PZ502740.1,OXA-48-like,nom du produit,OXA-48 family class D beta-lactamase,insertion sequence:IS1A-like,164,transcriptional regulator LysR family,302,44,non,oui,non,non,non,oui,non,non,oui,non,non
+PZ502745.1,OXA-48-like,nom du produit,OXA-48 family carbapenem-hydrolyzing class D beta-lactamase OXA-48,LysR family transcriptional regulator,302,insertion sequence:IS1A-like,164,54,non,oui,non,non,non,oui,non,non,oui,non,non

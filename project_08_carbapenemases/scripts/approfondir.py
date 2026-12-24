@@ -130,7 +130,10 @@ def statistiques_alignement(chemin):
     colonnes = len(sequences[0])
     variables = informatives = 0
     for i in range(colonnes):
-        colonne = Counter(s[i] for s in sequences if s[i] != "-")
+        # Les residus ambigus (X, N, ?) ne sont pas un etat : les
+        # compter ferait passer pour variable une colonne qui ne
+        # porte qu'une incertitude de sequencage.
+        colonne = Counter(s[i] for s in sequences if s[i] not in "-?NX")
         if len(colonne) > 1:
             variables += 1
             if sum(1 for n in colonne.values() if n >= 2) >= 2:
@@ -163,7 +166,7 @@ def figure_biais(densite, lignes):
     gauche.set_xlabel("Séquences déposées pour 100 millions d’habitants")
     gauche.xaxis.grid(True, color=TRAIT)
     gauche.set_axisbelow(True)
-    gauche.set_title("Dépôts rapportés à la population", loc="left",
+    gauche.set_title("Séquences pour 100 millions d’habitants", loc="left",
                      color=ENCRE, fontweight="bold", fontsize=11)
 
     deposants = {}
@@ -189,13 +192,14 @@ def figure_biais(densite, lignes):
                   bbox_to_anchor=(0.5, -0.17))
     droite.xaxis.grid(True, color=TRAIT)
     droite.set_axisbelow(True)
-    droite.set_title("Combien de pays ont déposé", loc="left", color=ENCRE,
+    droite.set_title("Territoires ayant déposé au moins une séquence",
+                     loc="left", color=ENCRE,
                      fontweight="bold", fontsize=11)
 
     rapport = densite["ecart_extremes"]["rapport"]
     figure.suptitle(
-        f"À population égale, la région africaine dépose {fr(rapport, 0)} fois "
-        "moins de séquences que la région la plus active",
+        f"Densité de dépôt et couverture territoriale par région de l’OMS ; "
+        f"le rapport entre régions extrêmes est de {fr(rapport, 0)} pour 1",
         fontsize=11.5, color=ENCRE, x=0.008, ha="left")
     figure.text(0.008, -0.09,
                 "Composition des régions : Observatoire mondial de la santé. "
@@ -237,7 +241,7 @@ def figure_contexte(contexte):
                   bbox_to_anchor=(0.5, -0.22))
     gauche.xaxis.grid(True, color=TRAIT)
     gauche.set_axisbelow(True)
-    gauche.set_title("Sur quel réplicon le gène est porté", loc="left",
+    gauche.set_title("Réplicon porteur du gène", loc="left",
                      color=ENCRE, fontweight="bold", fontsize=11)
 
     especes = contexte["familles"]["NDM"]["especes_les_plus_frequentes"][:6][::-1]
@@ -254,13 +258,14 @@ def figure_contexte(contexte):
     droite.xaxis.grid(True, color=TRAIT)
     droite.set_axisbelow(True)
     especes_total = contexte["familles"]["NDM"]["especes_distinctes"]
-    droite.set_title(f"blaNDM chez {especes_total} espèces distinctes",
+    droite.set_title(f"Espèces hôtes les plus fréquentes de blaNDM "
+                      f"({especes_total} espèces au total)",
                      loc="left", color=ENCRE, fontweight="bold", fontsize=11)
 
     part = contexte["familles"]["NDM"]["part_plasmide_parmi_attribues_pct"]
     figure.suptitle(
-        f"Quand le réplicon est identifié, {fr(part, 0)} % des blaNDM sont "
-        "portés par un plasmide : le gène circule entre espèces",
+        f"Réplicon porteur et spectre d’hôtes ; parmi les réplicons "
+        f"identifiés, {fr(part, 0)} % des blaNDM sont plasmidiques",
         fontsize=11.5, color=ENCRE, x=0.008, ha="left")
     analyse.enregistrer(figure, "fig_contexte_genetique.png")
 
@@ -303,7 +308,7 @@ def figure_robustesse(tests, phylogenie):
     gauche.yaxis.grid(True, color=TRAIT)
     gauche.set_axisbelow(True)
     gauche.legend(frameon=False, fontsize=9, loc="upper left")
-    gauche.set_title("Association variante–région, selon l’unité comptée",
+    gauche.set_title("Taille de l’association selon l’unité d’indépendance",
                      loc="left", color=ENCRE, fontweight="bold", fontsize=11)
 
     familles = list(phylogenie["familles"])
@@ -332,9 +337,8 @@ def figure_robustesse(tests, phylogenie):
                      fontweight="bold", fontsize=11)
 
     figure.suptitle(
-        "Deux épreuves de robustesse : l’association régionale s’affaiblit "
-        "quand on regroupe les dépôts, et l’arbre reste non résolu sous "
-        "modèle d’évolution", fontsize=11.5, color=ENCRE, x=0.008, ha="left")
+        "Robustesse : taille de l’association selon l’unité comptée, et "
+        "soutien des branches de l’arbre", fontsize=11.5, color=ENCRE, x=0.008, ha="left")
     analyse.enregistrer(figure, "fig_robustesse.png")
 
 

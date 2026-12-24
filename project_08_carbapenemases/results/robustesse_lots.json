@@ -1,0 +1,57 @@
+{
+  "tirages": 20000,
+  "familles": {
+    "NDM": {
+      "sequences": 533,
+      "lots": 139,
+      "concordance_intra_lot_pct": 66.0,
+      "paires_intra_lot": 4935,
+      "concordance_au_hasard_pct": 33.4,
+      "paires_totales": 141778,
+      "effet_de_grappe": {
+        "variante_dominante": "NDM-1",
+        "lots": 139,
+        "sequences": 533,
+        "taille_moyenne_des_lots": 3.83,
+        "correlation_intra_lot": 0.505,
+        "effet_de_grappe": 2.43,
+        "observations_effectives": 219.3
+      },
+      "test_par_permutation_des_lots": {
+        "sequences": 371,
+        "lots": 60,
+        "regions_testees": "Amériques; Méditerranée orientale; Asie du Sud-Est; Pacifique occidental; autres régions",
+        "khi2": 73.68,
+        "p_permutation_par_lot": 0.01075,
+        "v_cramer": 0.446,
+        "tirages": 20000
+      }
+    },
+    "OXA-48-like": {
+      "sequences": 214,
+      "lots": 77,
+      "concordance_intra_lot_pct": 95.3,
+      "paires_intra_lot": 1875,
+      "concordance_au_hasard_pct": 15.8,
+      "paires_totales": 22791,
+      "effet_de_grappe": {
+        "variante_dominante": "OXA-232",
+        "lots": 77,
+        "sequences": 214,
+        "taille_moyenne_des_lots": 2.78,
+        "correlation_intra_lot": 0.975,
+        "effet_de_grappe": 2.73,
+        "observations_effectives": 78.3
+      },
+      "test_par_permutation_des_lots": {
+        "sequences": 105,
+        "lots": 9,
+        "regions_testees": "Asie du Sud-Est; autres régions",
+        "khi2": 105.0,
+        "p_permutation_par_lot": 0.0821,
+        "v_cramer": 1.0,
+        "tirages": 20000
+      }
+    }
+  }
+}

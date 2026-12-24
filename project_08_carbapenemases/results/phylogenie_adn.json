@@ -1,0 +1,42 @@
+{
+  "modele": "GTR + gamma (FastTree 2), alignement guidé par codons",
+  "replicats": 100,
+  "familles": {
+    "NDM": {
+      "enregistrements_retenus": 512,
+      "sequences_codantes_non_extraites": 0,
+      "nucleotypes": 86,
+      "proteotypes_correspondants": 80,
+      "colonnes_adn": 810,
+      "positions_variables_adn": 106,
+      "positions_informatives_adn": 15,
+      "positions_portees_par_une_seule_sequence": 91,
+      "part_portee_par_une_seule_sequence_pct": 85.8,
+      "positions_variables_proteine": 65,
+      "positions_informatives_proteine": 10,
+      "branches_internes": 83,
+      "branches_soutenues_70": 1,
+      "branches_soutenues_90": 0,
+      "soutien_median": 0.0,
+      "soutien_maximal": 82.0
+    },
+    "OXA-48-like": {
+      "enregistrements_retenus": 173,
+      "sequences_codantes_non_extraites": 0,
+      "nucleotypes": 63,
+      "proteotypes_correspondants": 60,
+      "colonnes_adn": 795,
+      "positions_variables_adn": 236,
+      "positions_informatives_adn": 175,
+      "positions_portees_par_une_seule_sequence": 61,
+      "part_portee_par_une_seule_sequence_pct": 25.8,
+      "positions_variables_proteine": 65,
+      "positions_informatives_proteine": 33,
+      "branches_internes": 60,
+      "branches_soutenues_70": 7,
+      "branches_soutenues_90": 5,
+      "soutien_median": 17.0,
+      "soutien_maximal": 100.0
+    }
+  }
+}

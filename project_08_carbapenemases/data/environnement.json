@@ -1,0 +1,220 @@
+{
+  "NDM": {
+    "enregistrements_longs": 885,
+    "gene_localise": 789,
+    "validation_du_repli_par_longueur": {
+      "temoins": 418,
+      "accord": 417,
+      "desaccord": 1,
+      "exactitude_pct": 99.8
+    },
+    "repere_par": {
+      "nom du produit": 464,
+      "longueur de la séquence codante": 325
+    },
+    "elements_mobiles": {
+      "ISAba125": 367,
+      "IS26": 417,
+      "IS5": 226,
+      "IS1999": 0,
+      "Tn125": 47,
+      "Tn1999": 0,
+      "IS3000": 165,
+      "intégrase d’intégron": 80,
+      "transposase": 720,
+      "recombinase": 399,
+      "bleomycine (bleMBL)": 604
+    },
+    "part_elements_mobiles_pct": {
+      "ISAba125": 46.5,
+      "IS26": 52.9,
+      "IS5": 28.6,
+      "IS1999": 0.0,
+      "Tn125": 6.0,
+      "Tn1999": 0.0,
+      "IS3000": 20.9,
+      "intégrase d’intégron": 10.1,
+      "transposase": 91.3,
+      "recombinase": 50.6,
+      "bleomycine (bleMBL)": 76.6
+    },
+    "voisins_aval_frequents": [
+      [
+        "Bleomycin resistance protein",
+        116
+      ],
+      [
+        "bleomycin resistance protein",
+        87
+      ],
+      [
+        "IS6 family transposase IS26",
+        49
+      ],
+      [
+        "IS30 family transposase ISAba125",
+        30
+      ],
+      [
+        "N-(5'-phosphoribosyl)anthranilate isomerase",
+        27
+      ],
+      [
+        "bleomycin binding protein Ble-MBL",
+        26
+      ],
+      [
+        "IS5 transposase and trans-activator",
+        23
+      ],
+      [
+        "IS5 family transposase IS5",
+        20
+      ]
+    ],
+    "voisins_amont_frequents": [
+      [
+        "bleomycin resistance protein",
+        129
+      ],
+      [
+        "Bleomycin resistance protein",
+        115
+      ],
+      [
+        "N-(5'-phosphoribosyl)anthranilate isomerase",
+        48
+      ],
+      [
+        "bleomycin binding protein Ble-MBL",
+        42
+      ],
+      [
+        "IS6 family transposase IS26",
+        38
+      ],
+      [
+        "IS30 family transposase ISAba125",
+        26
+      ],
+      [
+        "insertion sequence:ISAba125",
+        23
+      ],
+      [
+        "hypothetical protein",
+        22
+      ]
+    ],
+    "au_moins_un_element_mobile_pct": 98.2
+  },
+  "OXA-48-like": {
+    "enregistrements_longs": 70,
+    "gene_localise": 67,
+    "validation_du_repli_par_longueur": {
+      "temoins": 48,
+      "accord": 47,
+      "desaccord": 1,
+      "exactitude_pct": 97.9
+    },
+    "repere_par": {
+      "nom du produit": 61,
+      "longueur de la séquence codante": 6
+    },
+    "elements_mobiles": {
+      "ISAba125": 0,
+      "IS26": 21,
+      "IS5": 1,
+      "IS1999": 20,
+      "Tn125": 0,
+      "Tn1999": 16,
+      "IS3000": 5,
+      "intégrase d’intégron": 1,
+      "transposase": 52,
+      "recombinase": 15,
+      "bleomycine (bleMBL)": 0
+    },
+    "part_elements_mobiles_pct": {
+      "ISAba125": 0.0,
+      "IS26": 31.3,
+      "IS5": 1.5,
+      "IS1999": 29.9,
+      "Tn125": 0.0,
+      "Tn1999": 23.9,
+      "IS3000": 7.5,
+      "intégrase d’intégron": 1.5,
+      "transposase": 77.6,
+      "recombinase": 22.4,
+      "bleomycine (bleMBL)": 0.0
+    },
+    "voisins_aval_frequents": [
+      [
+        "RepA",
+        7
+      ],
+      [
+        "transposase",
+        5
+      ],
+      [
+        "IS1380 family transposase",
+        4
+      ],
+      [
+        "transcriptional regulator LysR family ; similar to the protein coded by the locus Shewmr4_0695 from Shewanella",
+        4
+      ],
+      [
+        "LysR family transcriptional regulator",
+        4
+      ],
+      [
+        "hypothetical protein",
+        3
+      ],
+      [
+        "insertion sequence:ISKpn19",
+        3
+      ],
+      [
+        "insertion sequence:IS1",
+        3
+      ]
+    ],
+    "voisins_amont_frequents": [
+      [
+        "IS1380 family transposase",
+        5
+      ],
+      [
+        "LysR",
+        5
+      ],
+      [
+        "transposase",
+        4
+      ],
+      [
+        "LysR family transcriptional regulator",
+        4
+      ],
+      [
+        "LysR ; transcriptional regulator",
+        4
+      ],
+      [
+        "RepA",
+        3
+      ],
+      [
+        "hypothetical protein",
+        3
+      ],
+      [
+        "- ; insertion sequence:IS1R",
+        3
+      ]
+    ],
+    "au_moins_un_element_mobile_pct": 83.6
+  }
+}

@@ -168,11 +168,12 @@ def figure_geographie(lignes):
     axe.set_axisbelow(True)
     axe.legend(frameon=False, loc="lower right")
     part = 100 * sum(1 for l in lignes if l["region_oms"] == "Afrique") / len(lignes)
-    axe.set_title("Où sont séquencées les carbapénémases publiées", loc="left",
+    axe.set_title("Répartition géographique des séquences", loc="left",
                   color=ENCRE, fontweight="bold")
     part_texte = f"{part:.1f}".replace(".", ",")
-    figure.suptitle(f"L’Afrique représente {part_texte} % des {len(lignes)} séquences, "
-                    "alors qu’elle porte une part majeure du fardeau de la résistance",
+    figure.suptitle(f"Part de chaque région dans les {len(lignes)} séquences "
+                    f"analysées ; la région africaine en représente "
+                    f"{part_texte} %",
                     x=0.01, ha="left", color=ESTOMPE, fontsize=9.5, y=1.02)
     enregistrer(figure, "fig_repartition_geographique.png")
 
@@ -206,7 +207,7 @@ def figure_variantes(lignes, tests):
                       loc="left", color=ENCRE, fontweight="bold", fontsize=11)
         axe.legend(frameon=False, ncol=len(variantes), fontsize=8.5,
                    loc="lower center", bbox_to_anchor=(.5, 1.12))
-    figure.suptitle("La variante dominante change d’une région à l’autre", x=0.01, ha="left",
+    figure.suptitle("Composition en variantes de chaque région, par famille", x=0.01, ha="left",
                     color=ESTOMPE, fontsize=9.5, y=1.08)
     figure.tight_layout()
     enregistrer(figure, "fig_variantes_par_region.png")
@@ -234,7 +235,7 @@ def figure_qualite(lignes):
     axe.yaxis.grid(True, color=TRAIT)
     axe.set_axisbelow(True)
     axe.legend(frameon=False, fontsize=9)
-    axe.set_title("Ce que les dépôts publics documentent vraiment", loc="left",
+    axe.set_title("Complétude des métadonnées déposées", loc="left",
                   color=ENCRE, fontweight="bold")
     enregistrer(figure, "fig_qualite_metadonnees.png")
 
