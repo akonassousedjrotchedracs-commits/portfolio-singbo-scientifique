@@ -4,7 +4,7 @@
 
 This document summarizes the methods and outputs included in the public project folders. Reproduction scripts are included and use the Python standard library, except for projects 01 and 02, which require the external phylogenetics tools named on their pages.
 
-The projects fall into two sets that must not be conflated. **Projects 06 to 09 use synthetic fixtures**: their results are computational outputs on a fixture, not clinical prevalence estimates or surveillance findings. **Projects 01 to 05 use real data**: aggregate results from a defended thesis (05), public indicators from international organisations (06), an ongoing research collaboration with no published result (07), public sequence repositories (08), public regulatory documents (09).
+The projects fall into two sets that must not be conflated. **Projects 05 to 08 use synthetic fixtures**: their results are computational outputs on a fixture, not clinical prevalence estimates or surveillance findings. **Projects 01 to 04 use real data**: aggregate results from a defended thesis (05), public indicators from international organisations (06), an ongoing research collaboration with no published result (07), public sequence repositories (08), public regulatory documents (09).
 
 ## Project 01 — Evolutionary genomics of manganese transporters
 
@@ -36,35 +36,7 @@ The projects fall into two sets that must not be conflated. **Projects 06 to 09 
 
 **Interpretation.** Public repositories establish the genetic support of both genes, their circulation across species and their nomenclature. They do not establish their geographical distribution: at equal population, deposit density varies by a considerable factor between countries, which measures sequencing capacity before it measures strain circulation. The collection year is recorded for only 20.3% of NDM sequences and 22.0% of OXA-48-like ones, which rules out any temporal reading. No evolutionary model ranks the NDM variants, because 86% of the observed variation is carried by a single sequence.
 
-## Project 03 — Therapeutic need and regulatory availability of reserve antibiotics
-
-**Question.** What gap separates, resistance phenotype by phenotype, the therapeutic need documented by the treatment literature and the regulatory availability of the corresponding molecules in West Africa?
-
-**Nature of the data.** Real public data: national regulatory documents.
-
-**Corpus.** 15 national essential medicines lists sought, of which 14 usable. 40 molecules in the panel, 7 resistance phenotypes matched to treatment by the international literature. Only one register of marketing authorisations could be queried, the Nigerian one (NAFDAC Green Book), the Ghanaian register having proved unreachable.
-
-**Extraction chain for the Nigerian register.** The register holds 8,884 products across all therapeutic classes. The 67 search terms returned 1,411 occurrences, i.e. 1,132 distinct products, with 278 products returned by more than one term. After filtering by category, actual presence of the term, systemic route and required components, then de-duplication by registration number, 1,029 products were retained for the panel, of which 604 active and 980 carrying an anti-infective ATC code. **The availability counts reported bear on these 1,029 products, not on the 8,884 records of the register, which only constitute the frame queried.**
-
-**Results.** The mean share of countries listing a molecule declines from 85.7% for first-line agents to 72.4% for broad-spectrum molecules and 5.4% for agents of last resort against carbapenemases. None of the 14 countries assembles the molecules required against NDM metallo-beta-lactamases. Ten countries have no option against carbapenem-resistant *A. baumannii*. Nine molecules are absent from both instruments studied, among them aztreonam, temocillin and teicoplanin, all old and off-patent.
-
-**Interpretation.** Three distinct notions must be kept apart. Listing on a national essential medicines list is measured, across 14 countries. Marketing authorisation is measured, in a single country. Physical and financial availability at the patient's bedside is **not measured** by this work. A molecule that is not listed is out of reach; a molecule that is listed is only potentially accessible. The gap measured is therefore a lower bound on the real gap. The absences found in the Nigerian register further rest on the exhaustiveness of the 67 search terms, which query the product name only and not the therapeutic class: exhaustiveness cannot be demonstrated. The counts of authorised products are sums of per-molecule counts, not numbers of distinct products.
-
-## Public repository artefacts
-
-The scripts, tables, figures and manifests linked from the project pages are included in this repository. The synthetic fixtures of projects 06 to 09 are neither CHU-MEL data nor patient records. No page in the portfolio carries data originating from CHU-MEL.
-
-## Checks required before analysing real data
-
-1. Preserve the original source file as read-only and calculate its SHA-256.
-2. Record URL, retrieval date, query, terms of use, data dictionary and S/I/R breakpoint version.
-3. Document exclusions and reasons rather than silently dropping them.
-4. Define the unit of analysis and check repeated isolates.
-5. Confirm denominators represent tests actually performed.
-6. Manually compare a sample of source rows with curated rows.
-7. Rerun tests on real files and archive software versions.
-
-## Project 04 — Thesis: inflammatory biomarkers and prostate dysfunction
+## Project 03 — Thesis: inflammatory biomarkers and prostate dysfunction
 
 **Question.** Do biological markers associated with inflammation vary with the level of total PSA in patients presenting prostate disorders?
 
@@ -76,7 +48,7 @@ The scripts, tables, figures and manifests linked from the project pages are inc
 
 **Interpretation.** A lymphocyte mean difference of about 0.25 G/L is an association of modest magnitude. Four markers are compared with no correction for multiple comparisons: with four independent tests at the 5% threshold, the probability of at least one significant result by chance alone is close to 18%. Without histological confirmation, the study population conflates benign prostatic hyperplasia, prostatitis and prostate cancer. The cross-sectional design establishes an association, not a causal involvement. The means, standard errors and p-values cannot be independently verified, as individual data are not published.
 
-## Project 05 — Public health indicators in Benin (2000–2024)
+## Project 04 — Public health indicators in Benin (2000–2024)
 
 **Question.** How have malaria incidence, under-five mortality and vaccination coverage evolved in Benin, compared with four neighbouring countries and with Sub-Saharan Africa?
 
@@ -88,7 +60,7 @@ The scripts, tables, figures and manifests linked from the project pages are inc
 
 **Interpretation.** Two cautions govern how these series may be read. Vaccination coverage is a modelled estimate reconciling administrative data and population surveys, not a count of vaccinated children: a year-on-year change may reflect a revision of sources or of the model as much as a real change. The gap between DTP3 and measles coverage is a descriptive signal aggregated at national level; it follows no child from one dose to the next and therefore measures no individual drop-out from the vaccination schedule. The analysis is descriptive and ecological; it establishes no causality, and no series carries an uncertainty interval in the interface queried.
 
-## Project 06 — Antimicrobial resistance
+## Project 05 — Antimicrobial resistance
 
 **Question.** How can descriptive summaries be calculated by organism and antibiotic while retaining S, I and R separately?
 
@@ -100,7 +72,7 @@ The scripts, tables, figures and manifests linked from the project pages are inc
 
 **Interpretation.** The script demonstrates aggregation and preservation of S/I/R. It cannot establish prevalence without a sampling design or harmonize undocumented breakpoint standards. Categories must match the original laboratory method and interpretive standard.
 
-## Project 07 — Sequence quality control
+## Project 06 — Sequence quality control
 
 **Tools.** Python 3 standard library, FASTA, FASTQ, CSV, JSON and SVG. The delivered scripts do not import Biopython or pandas.
 
@@ -110,7 +82,7 @@ The scripts, tables, figures and manifests linked from the project pages are inc
 
 **Interpretation.** QC identifies a sequence with a notable fraction of ambiguous symbols and checks metric generation. The ORF scan is intentionally simple; it is not annotation, does not scan the reverse strand and cannot identify taxonomy or infer resistance.
 
-## Project 08 — SQL and ETL
+## Project 07 — SQL and ETL
 
 **Tools.** Python 3 standard library, `sqlite3`, SQL, JSON and SHA-256 input fingerprint. The script does not depend on pandas.
 
@@ -120,7 +92,7 @@ The scripts, tables, figures and manifests linked from the project pages are inc
 
 **Interpretation.** A hash identifies the file used in a run but does not certify biological provenance. SQLite was the tested engine; migration to PostgreSQL, MySQL or DuckDB would require adaptation and a new test run. A DuckDB dependency in `requirements.txt` does not mean the verified loader used DuckDB: the execution output states SQLite.
 
-## Project 09 — Proportions and Wilson intervals
+## Project 08 — Proportions and Wilson intervals
 
 **Tools.** Python standard library, the Wilson formula implemented in the script, CSV/JSON and directly generated SVG.
 
@@ -129,3 +101,17 @@ The scripts, tables, figures and manifests linked from the project pages are inc
 **Results.** Each of the six groups has 50 records. R proportions are 32%, 48%, 24%, 60%, 16% and 40%. The script computes the 95% Wilson bounds from R counts and denominators and exports them to CSV. Results are synthetic, not clinical.
 
 **Interpretation.** Wilson intervals are appropriate for binomial proportions and behave better than a simple normal approximation for small n, but they do not correct selection bias, dependence between isolates or classification error. Time trends are comparable only when procedures and populations are sufficiently comparable.
+
+## Public repository artefacts
+
+The scripts, tables, figures and manifests linked from the project pages are included in this repository. The synthetic fixtures of projects 05 to 08 are neither CHU-MEL data nor patient records. No page in the portfolio carries data originating from CHU-MEL.
+
+## Checks required before analysing real data
+
+1. Preserve the original source file as read-only and calculate its SHA-256.
+2. Record URL, retrieval date, query, terms of use, data dictionary and S/I/R breakpoint version.
+3. Document exclusions and reasons rather than silently dropping them.
+4. Define the unit of analysis and check repeated isolates.
+5. Confirm denominators represent tests actually performed.
+6. Manually compare a sample of source rows with curated rows.
+7. Rerun tests on real files and archive software versions.

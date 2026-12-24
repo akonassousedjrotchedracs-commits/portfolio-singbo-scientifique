@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild the Project 06 summaries and SVG using Python's standard library."""
+"""Rebuild the Project 05 summaries and SVG using Python's standard library."""
 from __future__ import annotations
 
 import argparse

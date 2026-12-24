@@ -1,4 +1,4 @@
-# Projet 08 — Conception d’un pipeline de gestion, de validation et d’analyse de données microbiologiques par Python et SQL
+# Projet 07 — Conception d’un pipeline de gestion, de validation et d’analyse de données microbiologiques par Python et SQL
 
 Pipeline reproductible pour valider des observations synthétiques S/I/R, charger un modèle relationnel SQLite en mémoire, conserver les anomalies et produire les agrégations avec SQL. Aucune source clinique n’est utilisée.
 

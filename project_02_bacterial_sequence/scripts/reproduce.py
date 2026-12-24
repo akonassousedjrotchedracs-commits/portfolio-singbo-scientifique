@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild Project 07 exploratory FASTA QC using only Python's standard library."""
+"""Rebuild Project 06 exploratory FASTA QC using only Python's standard library."""
 from __future__ import annotations
 
 import argparse

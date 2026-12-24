@@ -1,4 +1,4 @@
-# Project 09 — Biomedical Statistical Analysis
+# Project 08 — Biomedical Statistical Analysis
 
 **Scientific context:** this separate demonstration illustrates a biostatistical method. This is a separate demonstration using synthetic data, not a reanalysis of the 81 thesis patients.
 
