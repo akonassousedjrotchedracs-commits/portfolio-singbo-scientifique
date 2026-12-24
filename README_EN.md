@@ -2,7 +2,7 @@
 
 **🌐 Website: [akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique](https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/)**
 
-Health Action Inspector in Biomedical Analysis (IAS/ABM) in the laboratory of the Mother and Child University Hospital (CHU-MEL), Cotonou, Benin. In silico research in bacterial genomics with a team at INRS (Québec, Canada). Professional bachelor’s degree in Medical Biotechnology (ENSBBA–UNSTIM, 2024).
+Health Action Inspector in Biomedical Analysis (IAS/ABM) in the laboratory of the Mother and Child University Hospital (CHU-MEL), Cotonou, Benin. In silico research in bacterial genomics with a team at INRS (Québec, Canada). Bachelor’s degree in Medical Biotechnology (2021–2024), ENSBBA–UNSTIM, Dassa-Zoumè, Benin.
 
 ## Projects
 
@@ -10,11 +10,11 @@ Health Action Inspector in Biomedical Analysis (IAS/ABM) in the laboratory of th
 
 | | Project | Summary |
 |---|---|---|
-| 07 | Bacterial genomics research collaboration (INRS, ongoing) | Phylogenetics, genome curation and structural modelling; unpublished results are not detailed here. |
+| 07 | [Evolutionary genomics of manganese transporters in lactic acid bacteria](project_07_genomique_evolutive/README_EN.md) | Ongoing collaboration with a team at INRS (Québec): phylogenomics, comparative genomics, metagenomic screening and structural modelling. Unpublished work: the page sets out the question, the framework, the methods and the progress, with no numerical result. Project page in French. |
 | 05 | [Bachelor’s thesis: inflammation and prostate dysfunction](project_05_memoire_soutenance_prostate/README_EN.md) | 81 patients, PSA, CRP and complete blood count; grade 17.67/20. |
-| 06 | [Public health in Benin, 2000–2024](project_06_sante_publique/README.md) | Malaria, child mortality and vaccination from WHO, UNICEF and World Bank data (French). |
-| 08 | [NDM and OXA-48 carbapenemases](project_08_carbapenemases/README.md) | 747 real NCBI sequences: phylogeny, public-deposit quality, association tests (French). |
-| 09 | [Therapeutic need and regulatory availability of reserve antibiotics](project_09_acces_antibiotiques/README.md) | Cross-sectional analysis of 14 national essential medicines lists and of a national register of 8,884 marketing authorisations in West Africa; 1,029 products retained for the 40-molecule panel (French). |
+| 06 | [Public health in Benin, 2000–2024](project_06_sante_publique/README_EN.md) | Malaria, child mortality and vaccination coverage, from estimates produced by WHO, the UN IGME and WHO/UNICEF (WUENIC) and distributed through the World Bank API. Project page in French. |
+| 08 | [Genomic epidemiology of NDM and OXA-48-like carbapenemases](project_08_carbapenemases/README_EN.md) | 747 NCBI sequences and 955 long genomic records: allelic diversity, genetic context, representativeness bias. Project page in French. |
+| 09 | [Therapeutic need and regulatory availability of reserve antibiotics](project_09_acces_antibiotiques/README_EN.md) | Cross-sectional analysis of 14 national essential medicines lists and of a national register of 8,884 marketing authorisations in West Africa; 1,029 products retained for the 40-molecule panel. Project page in French. |
 
 ### Technical demonstrations (synthetic data)
 

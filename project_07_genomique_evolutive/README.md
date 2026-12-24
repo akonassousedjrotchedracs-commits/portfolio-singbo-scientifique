@@ -65,3 +65,5 @@ Les travaux ne sont pas publiés : la fiche permet d'évaluer la démarche, non 
 7. Eddy SR. Accelerated profile HMM searches. *PLoS Comput Biol*, 2011;7(10):e1002195. PMID 22039361
 8. Jumper J, Evans R, Pritzel A, et al. Highly accurate protein structure prediction with AlphaFold. *Nature*, 2021;596(7873):583–589. PMID 34265844
 9. Mirdita M, Schütze K, Moriwaki Y, et al. ColabFold: making protein folding accessible to all. *Nat Methods*, 2022;19(6):679–682. PMID 35637307
+
+[English version](README_EN.md)

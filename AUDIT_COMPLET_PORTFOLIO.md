@@ -87,7 +87,7 @@ Plusieurs corrections demandées par ailleurs sont **déjà en place** dans l'é
 
 - **Positionnement de la page d'accueil** : « Biotechnologie médicale · Microbiologie et génomique bactériennes · Bioinformatique appliquée à la santé », suivi des deux paragraphes recommandés, mot pour mot.
 - **Décompte des projets** : « 9 fiches de projet : 5 travaux sur données réelles, dont une collaboration en cours, et 4 démonstrations techniques sur données synthétiques ». L'ancien compteur « 8 projets publiés » a disparu.
-- **Identité** : aucune occurrence de « Licence professionnelle », « Licence pro », « Professional Licence » ni « Professional Bachelor's Degree » dans le répertoire de travail. Aucune occurrence d'« Analyste biomédical ».
+- **Identité** : aucune occurrence de « Licence professionnelle », « Licence pro » ni « Professional Licence ». Aucune occurrence d'« Analyste biomédical ». **Rectification (phase 6)** : cette ligne affirmait à tort qu'aucune occurrence de « Professional Bachelor's Degree » ne figurait dans le dépôt. `README_EN.md` ligne 5 portait « Professional bachelor's degree in Medical Biotechnology ». La recherche initiale avait été menée sur la forme exacte avec majuscules, et la minuscule lui a échappé. Corrigé en « Bachelor's degree in Medical Biotechnology (2021–2024) ».
 - **Prise de fonction** : « août 2026 » n'apparaît plus que dans « Janv. – août 2026 », qui désigne l'engagement au Forum Social Mondial et non la prise de fonction.
 - **Titres des projets 03, 04, 06 et 08** : conformes aux formulations retenues.
 - **Carte du projet 08 sur l'accueil** : synchronisée avec la fiche détaillée (treize scripts, p = 0,011, objectif général identique).

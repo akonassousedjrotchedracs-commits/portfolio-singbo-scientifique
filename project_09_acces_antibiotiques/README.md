@@ -171,3 +171,5 @@ peut pas être prescrit en routine, tandis que ce qui l'est peut encore manquer.
 > 14 listes nationales de médicaments essentiels et d'un registre national de
 > 8 884 autorisations de mise sur le marché*. Portfolio scientifique.
 > <https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/project_09_acces_antibiotiques/>
+
+[English version](README_EN.md)

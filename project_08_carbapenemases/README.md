@@ -121,3 +121,5 @@ Les vingt-huit références de la page du projet ont été vérifiées une par u
 - Toleman MA, et al. *Antimicrob Agents Chemother* 2012;56:2773–2776 (origine chimérique de blaNDM-1). [PMID 22314529](https://pubmed.ncbi.nlm.nih.gov/22314529/)
 - Poirel L, et al. *Antimicrob Agents Chemother* 2012;56:559–562 (plasmide et Tn1999 d'OXA-48). [PMID 22083465](https://pubmed.ncbi.nlm.nih.gov/22083465/)
 - Killip S, et al. *Ann Fam Med* 2004;2:204–208 (corrélation intra-grappe). [PMID 15209195](https://pubmed.ncbi.nlm.nih.gov/15209195/)
+
+[English version](README_EN.md)

@@ -43,3 +43,5 @@ Analyse descriptive sur des estimations nationales ; aucune causalité n'est ét
   d'enquêtes ; son incertitude n'est pas fournie par l'interface interrogée.
 - Aucune série n'est accompagnée d'un intervalle d'incertitude dans l'interface
   interrogée, alors que les trois producteurs en publient par ailleurs.
+
+[English version](README_EN.md)
