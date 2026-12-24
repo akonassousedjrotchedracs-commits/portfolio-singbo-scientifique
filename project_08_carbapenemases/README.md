@@ -20,17 +20,22 @@ Une carbapénémase ne définit pas une maladie : elle retire le dernier recours
 
 La charge de la résistance bactérienne est maximale en **Afrique de l'Ouest subsaharienne : 27,3 décès attribuables pour 100 000 habitants, le taux le plus élevé du monde** (PMID 35065702). L'épidémiologie moléculaire mondiale des carbapénémases s'appuie très largement sur les dépôts publics de séquences (PMID 35856662, 33157280) — mais l'aptitude de ces dépôts à cet usage n'a, à notre connaissance, jamais été quantifiée pour ces deux familles.
 
-**Question :** les séquences publiques de carbapénémases sont-elles aptes à l'usage épidémiologique qu'on en fait, et les conclusions qu'on en tire survivent-elles à un traitement correct de la structure des données ?
+**Question de recherche :** que permettent d'établir les dépôts publics sur la diversité allélique et le contexte génétique de blaNDM et blaOXA-48-like ? Et parmi ces conclusions, lesquelles résistent à la mesure du biais de représentativité et à la correction de la structure de dépendance ?
 
 ## Objectifs
+
+**Objectif général.** Évaluer la qualité, la représentativité et la fiabilité des séquences publiques de carbapénémases NDM et OXA-48-like, puis déterminer dans quelle mesure la prise en compte de leur structure de dépendance influence les conclusions relatives à leur distribution géographique et à leur diversité moléculaire.
+
+**Objectifs spécifiques.**
 
 1. Constituer un jeu de séquences vérifié, en séparant les deux familles des gènes homonymes que les requêtes ramènent.
 2. Quantifier représentativité géographique, complétude des séquences codantes et cohérence annotation/traduction.
 3. Nommer chaque variante par identité exacte au catalogue de référence du NCBI, plutôt que par l'annotation du déposant.
 4. Établir le support génétique (plasmide ou chromosome) et les espèces hôtes à partir des enregistrements génomiques longs.
 5. Reconstruire la parenté des variantes sous modèle d'évolution et mesurer le soutien de chaque branche.
-6. Tester l'association variante × région à trois unités d'indépendance, dont le lot de soumission GenBank.
-7. Produire un protocole de contrôle qualité réutilisable.
+6. Caractériser le contexte génétique des deux gènes : réplicon porteur, espèces hôtes et éléments mobiles du voisinage immédiat.
+7. Tester l'association variante × région selon l'unité d'indépendance retenue, en mesurant d'abord la redondance des dépôts puis en la corrigeant au niveau du lot de soumission.
+8. Produire un protocole de contrôle qualité réutilisable.
 
 ## Résultats principaux
 
