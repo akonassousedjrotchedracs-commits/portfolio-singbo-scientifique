@@ -2,7 +2,7 @@
 
 > **Document historique — audit technique des chiffres publiés.**
 >
-> **Les constats ci-dessous décrivent un état antérieur du dépôt et ne valent pas description de son état actuel.** Le projet consacré à la disponibilité réglementaire des antibiotiques a depuis été retiré et les fiches ont été renumérotées de 01 à 08, en quatre travaux de recherche et quatre démonstrations techniques. État actuel : `README.md` et `REFERENTIEL_SCIENTIFIQUE.md`. Les chiffres des huit projets conservés ont été recontrôlés depuis les fichiers sources le 24 décembre 2026 et se sont tous révélés exacts.
+> **Les constats ci-dessous décrivent un état antérieur du dépôt et ne valent pas description de son état actuel.** Le projet consacré à la disponibilité réglementaire des antibiotiques a depuis été retiré et les fiches ont été renumérotées de 01 à 08, en quatre travaux de recherche et quatre démonstrations techniques. État actuel : `ETAT_ACTUEL.md`, document daté qui fait référence, puis `README.md` et `REFERENTIEL_SCIENTIFIQUE.md`. Les chiffres des huit projets conservés ont été recontrôlés depuis les fichiers sources le 24 décembre 2026 et se sont tous révélés exacts.
 >
 > Dernière vérification de cet avertissement : 24 décembre 2026.
 

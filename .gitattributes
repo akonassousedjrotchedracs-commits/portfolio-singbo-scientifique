@@ -1,1 +1,11 @@
 *.pdf binary
+
+# Les scripts écrivent leurs CSV avec le terminateur CRLF de la norme RFC 4180,
+# tandis que le dépôt les stocke en LF. Sans cette normalisation, chaque rejeu
+# d'un pipeline salit l'arbre de travail et le hachage inscrit dans le manifeste
+# de provenance ne correspond plus au fichier versionné.
+*.csv text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.html text eol=lf
+*.py text eol=lf

@@ -1,0 +1,104 @@
+# État actuel du portfolio
+
+**Date de vérification : 24 décembre 2026.**
+
+Ce document décrit l'état du dépôt tel qu'il est aujourd'hui. Il remplace, comme
+référence opérationnelle, les conclusions des documents d'audit antérieurs
+(`AUDIT_COMPLET_PORTFOLIO.md`, `AUDIT_SCIENTIFIQUE_CRITIQUE_PORTFOLIO.md`,
+`AUDIT_TECHNIQUE_RESULTATS.md`, `PLAN_RENOVATION_PORTFOLIO.md`,
+`CHANGELOG_RENOVATION.md`, `RAPPORT_FINAL_RENOVATION.md`), qui restent conservés
+pour la traçabilité et portent chacun un avertissement les signalant comme état
+antérieur.
+
+## Les huit projets et leur répertoire
+
+Les numéros publics ne suivent pas les noms de répertoires, qui n'ont pas été
+renommés afin de ne casser aucune adresse déjà diffusée.
+
+### Travaux de recherche et d'analyse scientifique
+
+| N° | Répertoire | Sujet | Nature |
+|---|---|---|---|
+| 01 | `project_07_genomique_evolutive` | Génomique évolutive des Lactobacillales et transporteurs de manganèse | Collaboration en cours, INRS Québec, **travaux non publiés** |
+| 02 | `project_08_carbapenemases` | Épidémiologie génomique des carbapénémases NDM et OXA-48-like | Analyse de données publiques |
+| 03 | `project_05_memoire_soutenance_prostate` | Biomarqueurs inflammatoires et dysfonctionnements prostatiques | Mémoire de licence, résultats agrégés |
+| 04 | `project_06_sante_publique` | Indicateurs de santé publique au Bénin | Analyse descriptive de séries publiques |
+
+### Démonstrations techniques
+
+| N° | Répertoire | Sujet | Nature |
+|---|---|---|---|
+| 05 | `project_01_antimicrobial_resistance` | Microbiologie clinique et antibiogrammes | Données synthétiques |
+| 06 | `project_02_bacterial_sequence` | Contrôle qualité des séquences bactériennes | Données synthétiques |
+| 07 | `project_03_sql_advanced` | Pipeline ETL et analyse Python/SQL | Données synthétiques |
+| 08 | `project_04_advanced_biomedical_analysis` | Biostatistique et intervalles de Wilson | Données synthétiques |
+
+Aucun de ces huit travaux n'est une publication évaluée par les pairs.
+
+Le dossier `project_10_pan_ram_benin` n'est pas un projet du portfolio : il n'entre
+dans aucune statistique, aucune carte et aucun sitemap. Son statut est rappelé dans
+sa propre documentation.
+
+Le projet consacré à la disponibilité réglementaire des antibiotiques a été retiré
+et n'est plus cité dans aucun document courant. Les mentions des antibiotiques, des
+antibiogrammes et de la résistance aux antimicrobiens dans les projets 02 et 05 sont
+légitimes et conservées.
+
+## Chiffres recalculés depuis les fichiers sources
+
+Toutes ces valeurs ont été recalculées le 24 décembre 2026 à partir des données
+versionnées, et non reprises d'un document antérieur.
+
+| Grandeur | Publié | Recalculé | Source |
+|---|---|---|---|
+| Enregistrements téléchargés, projet 02 | 1 797 | 1 797 | `data/ncbi_brut.jsonl` |
+| Après filtrage | 1 138 | 1 138 | `data/sequences_curees.csv` |
+| Séquences retenues | 747 | 747 | `data/nomenclature.csv` |
+| NDM / OXA-48-like | 533 / 214 | 533 / 214, somme 747 | `data/nomenclature.csv` |
+| Enregistrements génomiques longs | 955 | 955 | `data/contexte_long.csv` |
+| p, association variante–région, NDM | 0,011 | 0,01075 | `results/robustesse_lots.json` |
+| p, OXA-48-like | 0,082 | 0,0821 | `results/robustesse_lots.json` |
+| Valeurs, projet 04 | 600 | 600, 4 indicateurs, 6 zones | `data/indicateurs_bm.csv` |
+| Observations, projet 05 | 100 | 100, 10 couples, 3 catégories | `results/amr_observations_synthetic_100.csv` |
+| Observations, projet 07 | 191 | 191 | `data/DEMO_SYNTHETIC_amr_sql.csv` |
+| Observations, projet 08 | 300 | 300, 6 groupes | `data/DEMO_SYNTHETIC_wilson.csv` |
+
+Les six intervalles de Wilson publiés ont été recalculés de deux façons
+indépendantes, par la formule explicite et par `scipy.stats.binomtest`, avec un
+accord exact à la précision machine.
+
+`p = 0,082` n'est présenté nulle part comme significatif : la fiche énonce
+qu'aucune association n'est établie pour OXA-48-like.
+
+## Générations de résultats
+
+Le projet 02 porte trois générations d'analyses, toutes conservées. Leur statut est
+donné fichier par fichier dans `project_08_carbapenemases/results/README.md` :
+résultat retenu, analyse de sensibilité, première génération remplacée.
+
+## Provenance des figures
+
+`docs/INVENTAIRE_FIGURES.md` recense les 33 figures, leur projet, leur script
+producteur et la page qui les affiche. Aucune figure n'est sans provenance établie.
+
+## Contrôles automatisés
+
+`tests/test_portfolio.py` porte 26 tests : 6 sur les scripts d'analyse et 20 sur la
+cohérence éditoriale et scientifique. Le workflow `.github/workflows/pages.yml` les
+exécute dans un job `verification` dont dépend la construction, elle-même préalable
+au déploiement : une publication ne peut aboutir si un contrôle obligatoire échoue.
+
+La sensibilité des 20 contrôles éditoriaux a été vérifiée par injection de
+régressions sur une copie jetable du dépôt : seize régressions introduites, seize
+détectées.
+
+## Limites connues
+
+- Le projet 01 ne publie ni données, ni scripts, ni figures : les travaux menés avec
+  l'INRS ne sont pas divulgués. Sa fiche l'énonce explicitement.
+- Deux fichiers PNG du 14 octobre 2026 ne sont plus régénérables : leurs scripts
+  n'écrivent plus qu'en SVG. Ils ne sont pas publiés et sont signalés comme tels
+  dans l'inventaire des figures.
+- Le projet 03 ne verse aucune donnée individuelle, par protection des personnes :
+  seuls des résultats agrégés sont publiés, ce qui interdit de recalculer ses
+  statistiques depuis le dépôt.

@@ -2,7 +2,7 @@
   "pipeline": "AMR CSV ETL",
   "status": "SUCCESS",
   "input_filename": "data/DEMO_SYNTHETIC_amr_sql.csv",
-  "input_sha256": "d72a3f8308997f1d6915fccf0aeae9af7cc505602ffa3785e7e996a078b531ab",
+  "input_sha256": "26fce11d073713b2acc4cb49036805cd5fa7be669640b75d28a39a0aa2632600",
   "rows_received": 191,
   "rows_curated": 191,
   "unique_isolates": 191,
@@ -13,7 +13,7 @@
   "source_url": "NOT_APPLICABLE_SYNTHETIC_FIXTURE",
   "source_query": "Synthetic fixture bundled with this project",
   "retrieval_date": null,
-  "run_utc": "2026-10-18T01:45:17.913675+00:00",
+  "run_utc": "2026-12-24T22:40:31.771498+00:00",
   "database_status": "SQLite in-memory; Python standard library",
   "data_provenance_note": "All input observations are synthetic and do not originate from patients, hospitals, or a biological surveillance source."
 }

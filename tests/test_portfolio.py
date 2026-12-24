@@ -343,5 +343,95 @@ class HuitProjetsTests(unittest.TestCase):
                    if p.suffix in (".csv", ".json")), [],
             "le projet 01 ne doit porter aucun fichier de données tant que les travaux ne sont pas publiés")
 
+    def test_15_fichiers_json_et_csv_valides(self):
+        import json as _json
+        fautifs = []
+        for fichier in sorted(ROOT.glob("project_*/**/*.json")) + sorted(ROOT.glob("*.json")):
+            try:
+                _json.loads(fichier.read_text(encoding="utf-8"))
+            except Exception as erreur:
+                fautifs.append(f"{fichier.relative_to(ROOT)} : {erreur}")
+        for fichier in sorted(ROOT.glob("project_*/**/*.csv")):
+            with fichier.open(newline="", encoding="utf-8-sig") as handle:
+                lignes = list(csv.reader(handle))
+            if not lignes:
+                fautifs.append(f"{fichier.relative_to(ROOT)} : fichier vide")
+                continue
+            largeur = len(lignes[0])
+            irregulieres = [i for i, l in enumerate(lignes[1:], 2) if l and len(l) != largeur]
+            if irregulieres:
+                fautifs.append(f"{fichier.relative_to(ROOT)} : lignes de largeur incorrecte {irregulieres[:4]}")
+        self.assertEqual(fautifs, [], f"fichiers mal formés : {fautifs}")
+
+    def test_16_resultats_calculables_sont_reproductibles(self):
+        """Rejoue les pipelines vers un répertoire temporaire et compare les valeurs."""
+        import subprocess
+        pipelines = [
+            ("project_01_antimicrobial_resistance", "scripts/reproduce.py"),
+            ("project_03_sql_advanced", "scripts/run_pipeline.py"),
+            ("project_04_advanced_biomedical_analysis", "scripts/reproduce.py"),
+        ]
+        ecarts = []
+        for dossier, script in pipelines:
+            with tempfile.TemporaryDirectory() as tmp:
+                r = subprocess.run([sys.executable, "-I", str(ROOT / dossier / script),
+                                    "--output-dir", tmp],
+                                   capture_output=True, text=True, timeout=180)
+                self.assertEqual(r.returncode, 0, f"{dossier}/{script} a échoué : {r.stderr[:300]}")
+                for produit in sorted(Path(tmp).glob("*.csv")):
+                    publie = ROOT / dossier / "results" / produit.name
+                    if not publie.is_file():
+                        continue
+                    # comparaison en valeur : les fins de ligne ne sont pas significatives
+                    a = produit.read_text(encoding="utf-8").replace("\r\n", "\n")
+                    b = publie.read_text(encoding="utf-8").replace("\r\n", "\n")
+                    if a != b:
+                        ecarts.append(f"{dossier}/results/{produit.name}")
+        self.assertEqual(ecarts, [], f"résultats non reproductibles : {ecarts}")
+
+    def test_17_manifeste_de_provenance_decrit_l_entree_versionnee(self):
+        import hashlib, json as _json
+        manifeste = ROOT / "project_03_sql_advanced/results/provenance_manifest.json"
+        self.assertTrue(manifeste.is_file())
+        donnees = _json.loads(manifeste.read_text(encoding="utf-8"))
+        entree = ROOT / "project_03_sql_advanced/data/DEMO_SYNTHETIC_amr_sql.csv"
+        attendu = hashlib.sha256(entree.read_bytes()).hexdigest()
+        self.assertEqual(donnees.get("input_sha256"), attendu,
+                         "le hachage du manifeste ne décrit pas le fichier d'entrée versionné")
+
+    def test_18_chaque_figure_publiee_a_une_provenance(self):
+        inventaire = ROOT / "docs/INVENTAIRE_FIGURES.md"
+        self.assertTrue(inventaire.is_file(), "l'inventaire des figures est absent")
+        texte = inventaire.read_text(encoding="utf-8")
+        absentes = []
+        for page in list(ROOT.glob("*.html")) + sorted(ROOT.glob("project_*/index.html")):
+            for src in re.findall(r'<img[^>]+src="([^"]+)"', page.read_text(encoding="utf-8")):
+                if src.startswith(("http", "data:")):
+                    continue
+                nom = Path(src).name
+                if nom.lower().endswith((".png", ".svg")) and nom not in texte:
+                    absentes.append(nom)
+        self.assertEqual(sorted(set(absentes)), [],
+                         f"figures publiées absentes de l'inventaire : {sorted(set(absentes))}")
+
+    def test_19_profils_francais_et_anglais_ont_les_memes_sections(self):
+        def titres(fichier):
+            s = (ROOT / fichier).read_text(encoding="utf-8")
+            return re.findall(r"<h([1-3])[^>]*>", s)
+        self.assertEqual(titres("profile.html"), titres("profile-en.html"),
+                         "les deux profils n'ont pas la même structure de titres")
+        for fichier in ("profile.html", "profile-en.html"):
+            self.assertIn("profile-axes", (ROOT / fichier).read_text(encoding="utf-8"),
+                          f"{fichier} ne présente pas les trois dimensions du profil")
+
+    def test_20_le_workflow_execute_les_tests_avant_publication(self):
+        workflow = (ROOT / ".github/workflows/pages.yml").read_text(encoding="utf-8")
+        self.assertIn("unittest discover", workflow,
+                      "le workflow n'exécute pas la suite de tests")
+        self.assertRegex(workflow, r"build:\s*\n\s*needs:\s*verification",
+                         "le job de construction ne dépend pas du job de vérification")
+        self.assertRegex(workflow, r"deploy:\s*\n\s*needs:\s*build",
+                         "le déploiement ne dépend pas de la construction")
+
 if __name__ == "__main__":
     unittest.main()

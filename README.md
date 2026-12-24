@@ -40,6 +40,8 @@ python -m unittest discover tests                    # tests automatisés
 - `project_0*/` : une fiche par projet (page web, scripts, données, résultats).
 - `docs/` : méthodologie détaillée, procédure pour les données publiques et références.
 - `tools/` : génération des figures. `tests/` : tests automatisés.
+- [`ETAT_ACTUEL.md`](ETAT_ACTUEL.md) : état vérifié du dépôt, daté. Document de référence.
+- [`docs/INVENTAIRE_FIGURES.md`](docs/INVENTAIRE_FIGURES.md) : provenance de chaque figure.
 - Photographies de laboratoire sous licence libre : crédits dans chaque dossier `photos/CREDITS.md`.
 
 ## Citer et réutiliser
