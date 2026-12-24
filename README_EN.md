@@ -2,7 +2,7 @@
 
 **🌐 Website: [akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique](https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/)**
 
-Biomedical analyst (Health Action Inspector, IAS/ABM) in the laboratory of the Mother and Child University Hospital (CHU-MEL), Cotonou, Benin. In silico research in bacterial genomics with a team at INRS (Québec, Canada). Professional bachelor’s degree in Medical Biotechnology (ENSBBA–UNSTIM, 2024).
+Health Action Inspector in Biomedical Analysis (IAS/ABM) in the laboratory of the Mother and Child University Hospital (CHU-MEL), Cotonou, Benin. In silico research in bacterial genomics with a team at INRS (Québec, Canada). Professional bachelor’s degree in Medical Biotechnology (ENSBBA–UNSTIM, 2024).
 
 ## Projects
 
