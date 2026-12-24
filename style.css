@@ -805,3 +805,113 @@ ol.references em{font-style:italic}
 .axe-card h3 { margin: 0 0 .45rem; font-size: 1.02rem; }
 .axe-card p { margin: 0; font-size: .93rem; }
 .axes-note { margin-top: 1.1rem; }
+
+/* ===== V8 — Ouverture directe sur le contenu =====
+   Les pages de contenu s'ouvrent comme le glossaire : fond clair, titre en
+   serif, texte lisible dès la première ligne. Le bandeau foncé est conservé
+   sur la seule page d'accueil, qui reste la porte d'entrée du site. */
+
+/* Le bandeau des fiches, de la documentation et des pages de repères */
+body.project-page .project-hero {
+  margin: 0;
+  padding: 1.6rem 0 1.9rem;
+  border: 0;
+  border-bottom: 1px solid var(--pp-line);
+  border-radius: 0;
+  color: var(--pp-text);
+  background: none;
+  isolation: auto;
+}
+body.project-page .project-hero::after { content: none; display: none; }
+
+body.project-page .project-hero .eyebrow {
+  display: inline-block;
+  color: var(--pp-teal);
+  background: none;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+body.project-page .project-hero h1 {
+  color: var(--pp-ink);
+  font-size: clamp(2rem, 4.2vw, 3rem);
+  line-height: 1.12;
+  max-width: 920px;
+  margin: .7rem 0 .9rem;
+}
+body.project-page .project-hero p {
+  color: var(--pp-text);
+  font-size: 1.06rem;
+  max-width: 820px;
+}
+body.project-page .project-hero .hero-sous-titre { color: var(--pp-ink); opacity: 1; }
+body.project-page .project-hero .study-badge {
+  display: inline-block;
+  margin-top: .9rem;
+  border: 1px solid var(--pp-teal);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--pp-teal-dark, #075e68);
+  padding: .34rem .85rem;
+  font: 600 .74rem/1.3 "Inter", system-ui, sans-serif;
+}
+
+/* Le lien de retour et le bandeau de contexte, sur fond clair */
+body.project-page .page-back { padding: 1.4rem 0 0; }
+body.project-page .page-back a { color: var(--pp-teal); font-weight: 600; }
+body.project-page .page-back a:hover { color: var(--pp-ink); text-decoration: underline; }
+body.project-page .portfolio-context {
+  margin: 1.4rem 0 0;
+  padding: .85rem 1.1rem;
+  border: 0;
+  border-left: 4px solid var(--pp-teal);
+  border-radius: 0 8px 8px 0;
+  background: var(--pp-soft);
+  color: var(--pp-text);
+  font-size: .9rem;
+}
+body.project-page .portfolio-context strong { color: var(--pp-ink); }
+
+/* « En bref » ne flotte plus sur le bandeau : il se pose dans la page */
+body.project-page .project-brief {
+  margin: 2rem 0 0;
+  border: 1px solid var(--pp-line);
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: var(--pp-shadow);
+}
+
+/* Page Profil : l'en-tête redevient clair, le portrait garde son cadre */
+body.profile-page .profile-hero-grid {
+  margin: 1.2rem 0 2.2rem;
+  padding: clamp(24px, 4vw, 44px);
+  border: 1px solid var(--pp-line);
+  border-radius: 16px;
+  color: var(--pp-text);
+  background: linear-gradient(135deg, #f2f8f9 0%, #ffffff 72%);
+  isolation: auto;
+}
+body.profile-page .profile-hero-grid::after { content: none; display: none; }
+body.profile-page .profile-hero-grid h1 { color: var(--pp-ink); }
+body.profile-page .profile-hero-grid .eyebrow {
+  color: var(--pp-teal); background: none; border: 0; border-radius: 0; padding: 0;
+  font-size: .78rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase;
+}
+body.profile-page .profile-lead,
+body.profile-page .profile-hero-grid p { color: var(--pp-text); }
+body.profile-page .profile-tags span {
+  background: var(--pp-soft); border: 1px solid var(--pp-line); color: var(--pp-ink);
+}
+body.profile-page .profile-contact a { background: var(--pp-teal); color: #fff; }
+body.profile-page .profile-contact,
+body.profile-page .profile-contact span { color: var(--pp-muted); }
+body.profile-page .profile-photo {
+  border-radius: 16px; border: 1px solid var(--pp-line);
+  box-shadow: 0 10px 28px rgba(18, 48, 61, .12);
+}
+body.profile-page .page-back { position: relative; padding: 1.4rem 0 0; }
+body.profile-page .profile-facts { margin-top: 0; }
