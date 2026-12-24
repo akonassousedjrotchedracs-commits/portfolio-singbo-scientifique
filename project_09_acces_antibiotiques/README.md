@@ -1,7 +1,7 @@
 # Projet 03 — Besoin thérapeutique et disponibilité réglementaire des antibiotiques de recours en Afrique de l'Ouest
 
 *Analyse transversale de 14 listes nationales de médicaments essentiels et d'un
-registre national de 8 884 autorisations de mise sur le marché.*
+registre national de 8 884 produits enregistrés, toutes classes thérapeutiques.*
 
 **Page du projet :** <https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/project_09_acces_antibiotiques/>
 
@@ -169,7 +169,7 @@ peut pas être prescrit en routine, tandis que ce qui l'est peut encore manquer.
 > Singbo A. S. T. (2026). *Besoin thérapeutique et disponibilité réglementaire
 > des antibiotiques de recours en Afrique de l'Ouest : analyse transversale de
 > 14 listes nationales de médicaments essentiels et d'un registre national de
-> 8 884 autorisations de mise sur le marché*. Portfolio scientifique.
+> 8 884 produits enregistrés, toutes classes thérapeutiques*. Portfolio scientifique.
 > <https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/project_09_acces_antibiotiques/>
 
 [English version](README_EN.md)
