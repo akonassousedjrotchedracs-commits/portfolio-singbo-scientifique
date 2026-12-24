@@ -8,7 +8,7 @@ Calculate descriptive resistance proportions and 95% Wilson intervals after audi
 
 ## Results and limitations
 
-The published estimates and intervals are recalculated from the input CSV by the reproduction script. They describe only the synthetic fixture; they do not support clinical inference or estimate resistance in a population.
+The published estimates and intervals are recalculated from the input CSV by the reproduction script. They describe only the synthetic fixture; they do not support clinical inference or estimate resistance in a population. Each interval quantifies uncertainty for its own proportion; interval overlap alone is not a formal statistical test of differences between groups.
 
 - [Detailed case page (French)](index.html)
 - [Estimates and intervals](results/amr_estimates_with_wilson_ci.csv)

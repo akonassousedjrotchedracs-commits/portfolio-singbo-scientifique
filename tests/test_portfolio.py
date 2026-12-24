@@ -433,5 +433,113 @@ class HuitProjetsTests(unittest.TestCase):
         self.assertRegex(workflow, r"deploy:\s*\n\s*needs:\s*build",
                          "le déploiement ne dépend pas de la construction")
 
+    def _documents_courants(self):
+        """Fichiers publiés, hors documents d'audit conservés pour la traçabilité."""
+        fichiers = []
+        for motif in ("*.html", "*.md", "project_*/**/*.html", "project_*/**/*.md", "docs/*.md"):
+            for f in ROOT.glob(motif):
+                if f.name.startswith(PREFIXES_ARCHIVES) or f.name == "ETAT_ACTUEL.md":
+                    continue
+                if PROJET_RETIRE in str(f) or "project_10_" in str(f):
+                    continue
+                fichiers.append(f)
+        return sorted(set(fichiers))
+
+    def test_21_le_projet_retire_n_est_plus_decrit_en_prose(self):
+        """Le nom de répertoire ne suffit pas : le sujet retiré peut survivre en toutes lettres."""
+        formules = [
+            "disponibilité réglementaire",
+            "antibiotiques de recours",
+            "besoin thérapeutique",
+            "accès aux antibiotiques",
+            "regulatory availability",
+            "last-resort antibiotic",
+        ]
+        fautifs = []
+        for fichier in self._documents_courants():
+            texte = fichier.read_text(encoding="utf-8").lower()
+            for formule in formules:
+                if formule in texte:
+                    fautifs.append(f"{fichier.relative_to(ROOT)} : « {formule} »")
+        self.assertEqual(fautifs, [],
+                         f"le projet retiré est encore décrit : {fautifs}")
+
+    def test_22_aucun_numero_de_projet_repete_dans_une_meme_phrase(self):
+        """Une renumérotation peut laisser deux fiches portant le même numéro."""
+        import collections
+        fautifs = []
+        for fichier in self._documents_courants():
+            if fichier.suffix not in (".html", ".md"):
+                continue
+            texte = re.sub(r"<[^>]+>", " ", fichier.read_text(encoding="utf-8"))
+            for phrase in re.finditer(r"[^.]{0,120}(?:projets? 0\d|project 0\d)[^.]{0,500}\.", texte):
+                numeros = re.findall(r"(?:projet|project)s? (0\d)", phrase.group(0))
+                repetes = [n for n, c in collections.Counter(numeros).items() if c > 1]
+                if repetes:
+                    fautifs.append(f"{fichier.relative_to(ROOT)} : {repetes}")
+        self.assertEqual(fautifs, [], f"numéro de projet répété : {fautifs}")
+
+    def test_23_terminologie_exacte_des_indicateurs_de_sante_publique(self):
+        """L'indicateur versé est SH.DYN.MORT, mortalité des moins de 5 ans, pas la mortalité infantile."""
+        donnees = ROOT / "project_06_sante_publique/data/indicateurs_bm.csv"
+        with donnees.open(newline="", encoding="utf-8-sig") as handle:
+            codes = {ligne["indicator_code"] for ligne in csv.DictReader(handle)}
+        self.assertIn("SH.DYN.MORT", codes)
+        self.assertNotIn("SH.DYN.IMRT", codes,
+                         "la mortalité infantile n'est pas versée : ne pas la nommer")
+        fautifs = []
+        for fichier in self._documents_courants():
+            if fichier.suffix not in (".html", ".md"):
+                continue
+            texte = fichier.read_text(encoding="utf-8")
+            for occurrence in re.finditer(r"mortalité infantile|child mortality", texte, re.I):
+                contexte = texte[max(0, occurrence.start() - 160):occurrence.end() + 60]
+                # Le nom propre de l'IGME et le titre de son rapport sont légitimes.
+                if "IGME" in contexte or "Inter-agency" in contexte or "Levels and Trends" in contexte:
+                    continue
+                fautifs.append(f"{fichier.relative_to(ROOT)} : {occurrence.group(0)}")
+        self.assertEqual(fautifs, [],
+                         f"l'indicateur est nommé « mortalité infantile » à tort : {fautifs}")
+
+    def test_24_chaque_fiche_est_rangee_sous_la_bonne_rubrique(self):
+        """Une démonstration sur données synthétiques ne doit jamais figurer
+        sous la rubrique des travaux sur données réelles."""
+        texte = (ROOT / "index.html").read_text(encoding="utf-8")
+        depart = texte.index('id="projects"')
+        # La section s'arrête au début de la suivante : au-delà, les légendes
+        # de la galerie citent les projets sans les classer.
+        suivante = texte.find('<section class="page"', depart + 1)
+        section = texte[depart:suivante if suivante != -1 else len(texte)]
+        debut_reel = section.index("<h2>Travaux de recherche")
+        debut_synth = section.index("<h2>Démonstrations techniques")
+        self.assertLess(debut_reel, debut_synth,
+                        "les travaux sur données réelles doivent précéder les démonstrations")
+        bloc_reel = section[debut_reel:debut_synth]
+        bloc_synth = section[debut_synth:]
+        for numero, dossier, categorie in PROJETS_OFFICIELS:
+            # Le badge de la carte, non une mention en prose ou une légende.
+            marque = f'class="project-index">Projet {numero}'
+            attendu, autre = ((bloc_reel, bloc_synth) if categorie == "recherche"
+                              else (bloc_synth, bloc_reel))
+            self.assertIn(marque, attendu,
+                          f"{marque} ({dossier}, {categorie}) manque dans sa rubrique")
+            self.assertNotIn(marque, autre,
+                             f"{marque} ({dossier}) figure dans la mauvaise rubrique")
+        # Les deux intitulés doivent nommer la nature des données.
+        self.assertIn("données réelles", section)
+        self.assertIn("données synthétiques", section)
+
+    def test_25_les_fiches_synthetiques_le_declarent(self):
+        """Chaque démonstration doit dire, sur sa propre page, que ses données
+        sont synthétiques et ne décrivent aucune activité hospitalière."""
+        manquants = []
+        for numero, dossier, categorie in PROJETS_OFFICIELS:
+            if categorie != "demonstration":
+                continue
+            fiche = (ROOT / dossier / "index.html").read_text(encoding="utf-8").lower()
+            if "synthétique" not in fiche and "synthetique" not in fiche:
+                manquants.append(f"{dossier} ne déclare pas ses données comme synthétiques")
+        self.assertEqual(manquants, [], f"{manquants}")
+
 if __name__ == "__main__":
     unittest.main()

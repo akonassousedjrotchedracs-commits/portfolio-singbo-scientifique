@@ -13,7 +13,7 @@ Inspecteur d’actions sanitaires en analyse biomédicale (IAS/ABM) au laboratoi
 | 01 | [Génomique évolutive des transporteurs de manganèse chez les bactéries lactiques](project_07_genomique_evolutive/README.md) | Collaboration en cours avec une équipe de l'INRS (Québec) : phylogénomique, génomique comparative, criblage métagénomique et modélisation structurale. Travaux non publiés : la fiche expose la question, le cadre, les méthodes et l'avancement, sans résultat chiffré. |
 | 02 | [Épidémiologie génomique des carbapénémases NDM et OXA-48-like](project_08_carbapenemases/README.md) | 747 séquences du NCBI et 955 enregistrements génomiques longs : diversité allélique, contexte génétique, biais de représentativité. |
 | 03 | [Mémoire : biomarqueurs inflammatoires et dysfonctionnement prostatique](project_05_memoire_soutenance_prostate/README.md) | 81 patients, PSA, CRP et NFS ; note 17,67/20. |
-| 04 | [Santé publique au Bénin, 2000–2024](project_06_sante_publique/README.md) | Paludisme, mortalité infantile et vaccination sur données OMS, UNICEF et Banque mondiale. |
+| 04 | [Santé publique au Bénin, 2000–2024](project_06_sante_publique/README.md) | Paludisme, mortalité des moins de cinq ans et couverture vaccinale sur données OMS, UNICEF et Banque mondiale. |
 
 ### Démonstrations techniques et méthodologiques — données synthétiques
 

@@ -1,6 +1,6 @@
 # Projet 08 — Estimation des proportions de résistance et quantification de leur incertitude statistique
 
-Calcul de proportions descriptives et d’intervalles de Wilson à 95 % sur six groupes synthétiques (n=50 chacun). Les intervalles très larges illustrent l’incertitude des effectifs synthétiques de démonstration ; aucune interprétation clinique n’est possible.
+Calcul de proportions descriptives et d’intervalles de Wilson à 95 % sur six groupes synthétiques (n=50 chacun). Les intervalles illustrent l’incertitude des proportions calculées sur des effectifs synthétiques de démonstration. Ils décrivent l’incertitude de chaque estimation ; ils ne constituent pas, à eux seuls, un test statistique de différence entre groupes. Aucune interprétation clinique n’est possible.
 
 ## Reproduire
 

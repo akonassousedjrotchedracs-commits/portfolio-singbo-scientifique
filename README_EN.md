@@ -13,7 +13,7 @@ Health Action Inspector in Biomedical Analysis (IAS/ABM) in the laboratory of th
 | 01 | [Evolutionary genomics of manganese transporters in lactic acid bacteria](project_07_genomique_evolutive/README_EN.md) | Ongoing collaboration with a team at INRS (Québec): phylogenomics, comparative genomics, metagenomic screening and structural modelling. Unpublished work: the page sets out the question, the framework, the methods and the progress, with no numerical result. Project page in French. |
 | 02 | [Genomic epidemiology of NDM and OXA-48-like carbapenemases](project_08_carbapenemases/README_EN.md) | 747 NCBI sequences and 955 long genomic records: allelic diversity, genetic context, representativeness bias. Project page in French. |
 | 03 | [Bachelor’s thesis: inflammatory biomarkers and prostate dysfunction](project_05_memoire_soutenance_prostate/README_EN.md) | 81 patients, PSA, CRP and complete blood count; grade 17.67/20. |
-| 04 | [Public health in Benin, 2000–2024](project_06_sante_publique/README_EN.md) | Malaria, child mortality and vaccination coverage, from estimates produced by WHO, the UN IGME and WHO/UNICEF (WUENIC) and distributed through the World Bank API. Project page in French. |
+| 04 | [Public health in Benin, 2000–2024](project_06_sante_publique/README_EN.md) | Malaria, under-five mortality and vaccination coverage, from estimates produced by WHO, the UN IGME and WHO/UNICEF (WUENIC) and distributed through the World Bank API. Project page in French. |
 
 ### Technical and methodological demonstrations — synthetic data
 

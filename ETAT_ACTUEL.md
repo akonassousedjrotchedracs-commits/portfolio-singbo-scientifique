@@ -83,14 +83,28 @@ producteur et la page qui les affiche. Aucune figure n'est sans provenance étab
 
 ## Contrôles automatisés
 
-`tests/test_portfolio.py` porte 26 tests : 6 sur les scripts d'analyse et 20 sur la
+`tests/test_portfolio.py` porte 31 tests : 6 sur les scripts d'analyse et 25 sur la
 cohérence éditoriale et scientifique. Le workflow `.github/workflows/pages.yml` les
 exécute dans un job `verification` dont dépend la construction, elle-même préalable
 au déploiement : une publication ne peut aboutir si un contrôle obligatoire échoue.
 
-La sensibilité des 20 contrôles éditoriaux a été vérifiée par injection de
-régressions sur une copie jetable du dépôt : seize régressions introduites, seize
-détectées.
+La sensibilité des contrôles a été vérifiée par injection de régressions sur une
+copie jetable du dépôt : **27 régressions introduites, 27 détectées**, avec un
+témoin sans mutation qui passe et vérification que chaque mutation a bien modifié
+un fichier. Parmi elles : altérer une valeur publiée, modifier une entrée sans
+refaire son manifeste, publier une figure absente de l'inventaire, décrire le
+projet retiré en prose, renuméroter une fiche, ranger une démonstration sur
+données synthétiques parmi les travaux sur données réelles, et retirer les tests
+du workflow.
+
+## Terminologie des indicateurs
+
+L'indicateur de mortalité versé est `SH.DYN.MORT`, mortalité des moins de cinq ans.
+Il n'est désigné nulle part comme « mortalité infantile », qui nomme un indicateur
+différent (`SH.DYN.IMRT`, décès avant un an) et n'est pas utilisé ici. L'expression
+subsiste uniquement dans le nom propre du groupe inter-agences des Nations unies
+pour l'estimation de la mortalité infantile (IGME) et dans le titre de son rapport,
+où elle est exacte.
 
 ## Limites connues
 
