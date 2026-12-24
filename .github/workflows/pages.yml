@@ -15,7 +15,35 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  # Porte de validation : aucune publication si un contrôle obligatoire échoue.
+  verification:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Tests du portfolio
+        run: python -I -m unittest discover -s tests -p 'test_*.py' -v
+
+      - name: Validation XML du sitemap
+        run: python -I -c "import xml.etree.ElementTree as ET; ET.parse('sitemap.xml')"
+
+      - name: Présence des huit fiches publiées
+        run: |
+          set -e
+          for d in project_07_genomique_evolutive project_08_carbapenemases \
+                   project_05_memoire_soutenance_prostate project_06_sante_publique \
+                   project_01_antimicrobial_resistance project_02_bacterial_sequence \
+                   project_03_sql_advanced project_04_advanced_biomedical_analysis; do
+            test -f "$d/index.html" || { echo "fiche absente : $d/index.html"; exit 1; }
+          done
+          echo "les huit fiches sont présentes"
+
   build:
+    needs: verification
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

@@ -1,5 +1,11 @@
 # Audit technique des résultats publiés
 
+> **Document historique — audit technique des chiffres publiés.**
+>
+> **Les constats ci-dessous décrivent un état antérieur du dépôt et ne valent pas description de son état actuel.** Le projet consacré à la disponibilité réglementaire des antibiotiques a depuis été retiré et les fiches ont été renumérotées de 01 à 08, en quatre travaux de recherche et quatre démonstrations techniques. État actuel : `README.md` et `REFERENTIEL_SCIENTIFIQUE.md`. Les chiffres des huit projets conservés ont été recontrôlés depuis les fichiers sources le 24 décembre 2026 et se sont tous révélés exacts.
+>
+> Dernière vérification de cet avertissement : 24 décembre 2026.
+
 **Objet** : confrontation de chaque chiffre publié aux fichiers de données versionnés dans le dépôt.
 **Date** : 24 décembre 2026.
 **Principe** : un chiffre n'est tenu pour vérifié que s'il a été recalculé à partir d'un fichier du dépôt. Les chiffres non recalculables sont déclarés comme tels.

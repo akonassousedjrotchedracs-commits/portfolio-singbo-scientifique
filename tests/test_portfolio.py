@@ -8,6 +8,8 @@ import tempfile
 import unittest
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import unquote, urlparse
+import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -134,6 +136,212 @@ class PortfolioAuditTests(unittest.TestCase):
                     failures.append(f"{page.relative_to(ROOT)} -> {link}")
         self.assertEqual(failures, [])
 
+
+
+# ---------------------------------------------------------------------------
+# Contrôles de cohérence éditoriale du portfolio à huit projets.
+#
+# Ces tests portent sur les DOCUMENTS ACTUELS. Les archives (audits, plan,
+# changelog, rapport) décrivent légitimement un état antérieur à neuf projets :
+# elles sont exclues, et aucun test ne proscrit l'occurrence du chiffre neuf.
+# ---------------------------------------------------------------------------
+
+# numéro public -> (répertoire, catégorie)
+PROJETS_OFFICIELS = [
+    ("01", "project_07_genomique_evolutive", "recherche"),
+    ("02", "project_08_carbapenemases", "recherche"),
+    ("03", "project_05_memoire_soutenance_prostate", "recherche"),
+    ("04", "project_06_sante_publique", "recherche"),
+    ("05", "project_01_antimicrobial_resistance", "demonstration"),
+    ("06", "project_02_bacterial_sequence", "demonstration"),
+    ("07", "project_03_sql_advanced", "demonstration"),
+    ("08", "project_04_advanced_biomedical_analysis", "demonstration"),
+]
+
+PREFIXES_ARCHIVES = ("AUDIT_", "PLAN_", "RAPPORT_", "CHANGELOG")
+PROJET_RETIRE = "project_09_acces_antibiotiques"
+
+
+def est_archive(chemin):
+    return chemin.name.startswith(PREFIXES_ARCHIVES)
+
+
+def pages_actuelles():
+    """Pages HTML publiées et documents Markdown décrivant l'état actuel."""
+    pages = [p for p in ROOT.glob("*.html") if not p.name.startswith("google")]
+    pages += sorted(ROOT.glob("project_*/index.html"))
+    pages += [p for p in ROOT.glob("*.md") if not est_archive(p)]
+    pages += sorted(ROOT.glob("docs/*.md"))
+    return pages
+
+
+class HuitProjetsTests(unittest.TestCase):
+    def test_01_les_huit_projets_officiels_existent(self):
+        for numero, dossier, _ in PROJETS_OFFICIELS:
+            page = ROOT / dossier / "index.html"
+            self.assertTrue(page.is_file(), f"fiche absente pour le projet {numero} : {page}")
+            self.assertTrue((ROOT / dossier / "README.md").is_file(), f"README absent : {dossier}")
+
+    def test_02_numerotation_publique_continue_de_01_a_08(self):
+        texte = (ROOT / "index.html").read_text(encoding="utf-8")
+        section = texte[texte.index('id="projects"'):]
+        numeros = re.findall(r"Projet (\d\d)", section)
+        cartes = numeros[:8]
+        self.assertEqual(cartes, [n for n, _, _ in PROJETS_OFFICIELS],
+                         f"numérotation des cartes incorrecte : {cartes}")
+        for numero, dossier, _ in PROJETS_OFFICIELS:
+            fiche = (ROOT / dossier / "index.html").read_text(encoding="utf-8")
+            self.assertIn(f"Projet {numero}", fiche,
+                          f"{dossier} ne porte pas « Projet {numero} »")
+
+    def test_03_repartition_quatre_recherches_et_quatre_demonstrations(self):
+        cats = [c for _, _, c in PROJETS_OFFICIELS]
+        self.assertEqual(cats.count("recherche"), 4)
+        self.assertEqual(cats.count("demonstration"), 4)
+        accueil = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn("<strong>8</strong><span>fiches de projet", accueil,
+                      "le pavé de chiffres de l'accueil n'annonce pas huit fiches")
+        self.assertIn("4 travaux sur données réelles", accueil)
+        self.assertIn("4 démonstrations techniques", accueil)
+
+    def test_04_le_projet_retire_est_absent_des_documents_actuels(self):
+        fautifs = []
+        for page in pages_actuelles():
+            if PROJET_RETIRE in page.read_text(encoding="utf-8"):
+                fautifs.append(str(page.relative_to(ROOT)))
+        self.assertEqual(fautifs, [], f"le projet retiré est encore cité dans : {fautifs}")
+
+    def test_05_le_projet_antibiogrammes_est_conserve(self):
+        dossier = ROOT / "project_01_antimicrobial_resistance"
+        self.assertTrue((dossier / "index.html").is_file())
+        fiche = (dossier / "index.html").read_text(encoding="utf-8")
+        self.assertIn("Projet 05", fiche)
+        self.assertTrue((dossier / "results/amr_observations_synthetic_100.csv").is_file())
+
+    def test_06_liens_internes_des_pages_html_resolvent(self):
+        casses = []
+        for page in list(ROOT.glob("*.html")) + sorted(ROOT.glob("project_*/index.html")):
+            collecteur = LinkCollector()
+            collecteur.feed(page.read_text(encoding="utf-8"))
+            for lien in collecteur.links:
+                if lien.startswith(("http", "mailto:", "data:", "//", "#")):
+                    continue
+                cible = (page.parent / unquote(lien.split("#")[0])).resolve()
+                if not cible.exists():
+                    casses.append(f"{page.relative_to(ROOT)} -> {lien}")
+        self.assertEqual(casses, [], f"liens cassés : {casses}")
+
+    def test_07_liens_markdown_des_documents_actuels_resolvent(self):
+        casses = []
+        for doc in pages_actuelles():
+            if doc.suffix != ".md":
+                continue
+            for cible in re.findall(r"\]\(([^)#:\s]+)(?:#[^)]*)?\)", doc.read_text(encoding="utf-8")):
+                if cible.startswith(("http", "mailto:")):
+                    continue
+                if not (doc.parent / unquote(cible)).resolve().exists():
+                    casses.append(f"{doc.relative_to(ROOT)} -> {cible}")
+        self.assertEqual(casses, [], f"liens Markdown cassés : {casses}")
+
+    def test_08_les_deux_readme_concordent(self):
+        fr = (ROOT / "README.md").read_text(encoding="utf-8")
+        en = (ROOT / "README_EN.md").read_text(encoding="utf-8")
+        for numero, dossier, _ in PROJETS_OFFICIELS:
+            self.assertRegex(fr, rf"\|\s*{numero}\s*\|[^|]*{re.escape(dossier)}",
+                             f"README.md : ligne {numero} absente ou mal reliée")
+            self.assertRegex(en, rf"\|\s*{numero}\s*\|[^|]*{re.escape(dossier)}",
+                             f"README_EN.md : ligne {numero} absente ou mal reliée")
+        self.assertIn("Les projets 05 à 08 utilisent uniquement des données synthétiques", fr)
+        self.assertIn("Projects 05–08 use synthetic data only", en)
+
+    def test_09_documents_methodologiques_synchronises(self):
+        fr = (ROOT / "docs/METHODOLOGIE_ET_RESULTATS_FR.md").read_text(encoding="utf-8")
+        en = (ROOT / "docs/METHODOLOGY_AND_RESULTS_EN.md").read_text(encoding="utf-8")
+        for texte, nom in ((fr, "FR"), (en, "EN")):
+            numeros = re.findall(r"^##+ .*?(\d\d)\b", texte, re.M)
+            vus = [n for n in numeros if n in {p[0] for p in PROJETS_OFFICIELS}]
+            self.assertEqual(sorted(set(vus)), [p[0] for p in PROJETS_OFFICIELS],
+                             f"document méthodologique {nom} : projets couverts {sorted(set(vus))}")
+            self.assertNotIn(PROJET_RETIRE, texte)
+
+    def test_10_sitemap_coherent(self):
+        arbre = ET.parse(ROOT / "sitemap.xml")
+        ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+        urls = arbre.getroot().findall("s:url", ns)
+        self.assertEqual(len(urls), 16, f"{len(urls)} URL au lieu de 16")
+        chemins = []
+        for url in urls:
+            loc = url.find("s:loc", ns).text
+            self.assertIsNotNone(url.find("s:lastmod", ns), f"lastmod absent pour {loc}")
+            reste = urlparse(loc).path.split("portfolio-singbo-scientifique/", 1)[-1]
+            fichier = reste if reste.endswith(".html") else (reste + "index.html" if reste else "index.html")
+            self.assertTrue((ROOT / fichier).is_file(), f"cible absente du dépôt : {fichier}")
+            chemins.append(fichier)
+        for _, dossier, _ in PROJETS_OFFICIELS:
+            self.assertIn(f"{dossier}/index.html", chemins, f"{dossier} absent du sitemap")
+        self.assertNotIn(PROJET_RETIRE, " ".join(chemins))
+
+    def test_11_generations_de_resultats_identifiees(self):
+        index = ROOT / "project_08_carbapenemases/results/README.md"
+        self.assertTrue(index.is_file(), "l'index de statut des résultats est absent")
+        texte = index.read_text(encoding="utf-8")
+        for titre in ("Résultats retenus", "Première génération"):
+            self.assertIn(titre, texte)
+        import fnmatch
+        motifs = re.findall(r"`([^`]+)`", texte)
+        non_classes = []
+        for fichier in sorted((ROOT / "project_08_carbapenemases/results").glob("*")):
+            if fichier.suffix not in (".csv", ".json") or fichier.name == "README.md":
+                continue
+            if not any(fnmatch.fnmatch(fichier.name, m.rsplit("/", 1)[-1]) for m in motifs):
+                non_classes.append(fichier.name)
+        self.assertEqual(non_classes, [], f"fichiers de résultats sans statut : {non_classes}")
+
+    def test_12_images_locales_presentes(self):
+        manquantes = []
+        for page in list(ROOT.glob("*.html")) + sorted(ROOT.glob("project_*/index.html")):
+            for src in re.findall(r'<img[^>]+src="([^"]+)"', page.read_text(encoding="utf-8")):
+                if src.startswith(("http", "data:")):
+                    continue
+                if not (page.parent / unquote(src)).resolve().is_file():
+                    manquantes.append(f"{page.relative_to(ROOT)} -> {src}")
+        self.assertEqual(manquantes, [], f"images absentes : {manquantes}")
+
+    def test_13_scripts_python_compilent(self):
+        import py_compile
+        fautifs = []
+        for script in sorted(ROOT.glob("project_*/scripts/*.py")) + sorted(ROOT.glob("tools/*.py")):
+            try:
+                py_compile.compile(str(script), doraise=True, cfile=str(Path(tempfile.gettempdir()) / "pc.pyc"))
+            except py_compile.PyCompileError as erreur:
+                fautifs.append(f"{script.relative_to(ROOT)} : {erreur}")
+        self.assertEqual(fautifs, [], f"scripts non compilables : {fautifs}")
+
+    def test_14_fichiers_de_resultats_requis_presents(self):
+        requis = [
+            "project_08_carbapenemases/data/nomenclature.csv",
+            "project_08_carbapenemases/results/robustesse_lots.json",
+            "project_08_carbapenemases/results/synthese_approfondie.json",
+            "project_05_memoire_soutenance_prostate/figure_marqueurs.png",
+            "project_06_sante_publique/data/indicateurs_bm.csv",
+            "project_06_sante_publique/results/synthese_indicateurs.csv",
+            "project_01_antimicrobial_resistance/results/amr_observations_synthetic_100.csv",
+            "project_02_bacterial_sequence/results/sequence_qc.csv",
+            "project_03_sql_advanced/data/DEMO_SYNTHETIC_amr_sql.csv",
+            "project_04_advanced_biomedical_analysis/results/amr_estimates_with_wilson_ci.csv",
+        ]
+        absents = [c for c in requis if not (ROOT / c).exists()]
+        self.assertEqual(absents, [], f"fichiers de résultats requis absents : {absents}")
+
+        # Le projet 01 est une collaboration en cours, sans donnée publiée. Aucun
+        # fichier de résultats n'est donc attendu : on vérifie que la fiche le dit.
+        fiche = (ROOT / "project_07_genomique_evolutive/index.html").read_text(encoding="utf-8")
+        self.assertIn("Travaux non publiés", fiche,
+                      "le projet 01 ne publie aucun résultat : sa fiche doit le déclarer")
+        self.assertEqual(
+            sorted(p.name for p in (ROOT / "project_07_genomique_evolutive").glob("**/*")
+                   if p.suffix in (".csv", ".json")), [],
+            "le projet 01 ne doit porter aucun fichier de données tant que les travaux ne sont pas publiés")
 
 if __name__ == "__main__":
     unittest.main()

@@ -50,3 +50,19 @@ déduites des rectangles de chaque page (`scripts/lecture.py`). Les 221 codes
 d'activité extraits ont été confrontés à un dépouillement textuel indépendant
 du même PDF : correspondance exacte, aucun code manquant. Six pages ont été
 rendues en image et comparées cellule à cellule.
+
+## Statut de ce dossier
+
+Ce dossier **ne compte pas parmi les huit projets du portfolio** et n'apparaît
+ni dans la page d'accueil, ni dans les deux README, ni dans les statistiques
+publiées, ni dans le `sitemap.xml`.
+
+Son absence du `sitemap.xml` ne le rend pas privé : les fichiers d'un dépôt
+public restent lisibles par leur adresse. Aucune modification de son
+accessibilité n'a été faite, et aucune ne le sera sans instruction explicite.
+
+Il a été constitué pour appuyer une proposition adressée aux autorités
+sanitaires. Le projet du portfolio auquel il servait d'appui a été retiré ; le
+matériau est conservé tel quel, sans être rattaché à un projet publié.
+
+Dernière vérification de ce statut : 24 décembre 2026.

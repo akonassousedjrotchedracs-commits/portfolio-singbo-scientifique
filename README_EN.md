@@ -24,7 +24,7 @@ Health Action Inspector in Biomedical Analysis (IAS/ABM) in the laboratory of th
 | 07 | [SQL and ETL pipeline](project_03_sql_advanced/README_EN.md) | SQLite loading, anomaly log, traceability. |
 | 08 | [Proportions and Wilson intervals](project_04_advanced_biomedical_analysis/README_EN.md) | Uncertainty around a resistance proportion. |
 
-Projects 05–09 use synthetic data only: they do not represent patients or CHU-MEL activity. The thesis is presented as aggregated results only.
+Projects 05–08 use synthetic data only: they do not represent patients or CHU-MEL activity. The thesis is presented as aggregated results only.
 
 ## Reproduce
 

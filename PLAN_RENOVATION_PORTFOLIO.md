@@ -1,6 +1,8 @@
 # Plan de rénovation du portfolio
 
-**Statut** : proposé, **non engagé**. Aucune modification ne sera faite avant validation explicite.
+**Statut à la rédaction** : proposé, non engagé.
+**Statut actuel** : **exécuté**, puis dépassé par le retrait du neuvième projet. Document historique, conservé pour la traçabilité ; il ne décrit pas l'état actuel du dépôt.
+**Dernière vérification de ce statut** : 24 décembre 2026.
 **Documents de référence** : `AUDIT_COMPLET_PORTFOLIO.md`, `AUDIT_TECHNIQUE_RESULTATS.md`, `REFERENTIEL_SCIENTIFIQUE.md`, `CHARTE_REDACTIONNELLE.md`.
 **Branche prévue** : `renovation-scientifique-portfolio`. Aucune poussée sur `main`. Une pull request descriptive, non fusionnée sans validation humaine.
 

@@ -1,5 +1,11 @@
 # Audit intégral du portfolio scientifique — phase 1
 
+> **Document historique — audit de phase 1.** Rédigé lorsque le portfolio comptait neuf projets.
+>
+> **Les constats ci-dessous décrivent un état antérieur du dépôt et ne valent pas description de son état actuel.** Le projet consacré à la disponibilité réglementaire des antibiotiques a depuis été retiré et les fiches ont été renumérotées de 01 à 08, en quatre travaux de recherche et quatre démonstrations techniques. État actuel : `README.md` et `REFERENTIEL_SCIENTIFIQUE.md`.
+>
+> Dernière vérification de cet avertissement : 24 décembre 2026.
+
 **Dépôt** : `akonassousedjrotchedracs-commits/portfolio-singbo-scientifique`
 **État audité** : commit `863abf8`, répertoire de travail inclus
 **Date de l'audit** : 24 décembre 2026

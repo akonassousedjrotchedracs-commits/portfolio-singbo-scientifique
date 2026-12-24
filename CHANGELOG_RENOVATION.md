@@ -1,5 +1,11 @@
 # Journal de la rénovation scientifique du portfolio
 
+> **Journal historique.** Retrace la rénovation menée sur la branche `renovation-scientifique-portfolio`, depuis fusionnée dans `main`.
+>
+> **Les constats ci-dessous décrivent un état antérieur du dépôt et ne valent pas description de son état actuel.** Le projet consacré à la disponibilité réglementaire des antibiotiques a depuis été retiré et les fiches ont été renumérotées de 01 à 08, en quatre travaux de recherche et quatre démonstrations techniques. État actuel : `README.md` et `REFERENTIEL_SCIENTIFIQUE.md`.
+>
+> Dernière vérification de cet avertissement : 24 décembre 2026.
+
 Branche `renovation-scientifique-portfolio`, à partir de `dc0715c`.
 Toutes les modifications portent sur le fond scientifique ou sur l'appareil
 critique. Aucun résultat n'a été ajouté, retiré ni modifié sans recalcul.
