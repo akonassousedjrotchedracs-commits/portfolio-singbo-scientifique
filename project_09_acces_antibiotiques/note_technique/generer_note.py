@@ -333,7 +333,8 @@ def ecris(doc, synthese, benin, annee_benin, couverture, sources,
     inscrites = sum(1 for v in benin.values() if v)
     absentes = len(benin) - inscrites
     introuvables = synthese["introuvables_partout"]
-    produits = f"{synthese['produits_nigeria_total']:,}".replace(",", "\u202f")
+    produits = f"{synthese['produits_dans_le_registre_toutes_classes']:,}".replace(",", "\u202f")
+    produits_panel = f"{synthese['produits_retenus_pour_le_panel']:,}".replace(",", "\u202f")
     annees_listes = sorted(annees_par_pays.values())
     rang_benin = sum(1 for a in annees_listes if a <= annee_benin)
 
@@ -390,8 +391,10 @@ def ecris(doc, synthese, benin, annee_benin, couverture, sources,
          f"médicaments essentiels de {synthese['pays_analyses']} pays de la "
          "région, lesquelles de ces molécules sont inscrites, puis interrogé "
          "le registre des autorisations de mise sur le marché du Nigeria — "
-         f"{produits} produits enregistrés — comme indicateur de ce que le "
-         "marché régional propose effectivement.", False, None)])
+         f"{produits} produits enregistrés toutes classes thérapeutiques "
+         f"confondues, dont {produits_panel} retenus pour les molécules du "
+         "panel — comme indicateur de ce que le marché régional propose "
+         "effectivement.", False, None)])
     riche(doc, [
         ("Chaque document source est public. Son empreinte numérique SHA-256 "
          "est publiée avec l’analyse, de sorte que toute personne qui souhaite "

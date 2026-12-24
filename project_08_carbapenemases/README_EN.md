@@ -33,15 +33,15 @@ exactly. Thirteen complete proteins remain without an exact catalogue match.
 
 ## Association tests
 
-Four treatments of the variant–region association are published in
-`results/tests_par_unite.csv`:
+Four treatments of the variant–region association are published. The first three appear in
+`results/tests_par_unite.csv`, the fourth in `results/robustesse_lots.json`:
 
 | Treatment | Sequences | χ² | p | Cramér's V |
 |---|---|---|---|---|
 | No correction | 371 | 73.68 | 3.8 × 10⁻¹⁵ | 0.446 |
 | Proteotype × country × year | 34 | 2.78 | 0.249 | 0.286 |
 | One sequence per submission batch | 69 | 7.91 | 0.048 | 0.338 |
-| **Label permutation between batches** (20,000 draws, seed 2027) | 371 | 73.68 | **0.011** | 0.446 |
+| **Label permutation between batches** (20,000 draws, seed 2027, 60 batches) | 371 | 73.68 | **0.01075** | 0.446 |
 
 The last treatment is the one retained, announced in advance. For OXA-48-like,
 p = 0.0821: **no association is established**, and the project page says so.
