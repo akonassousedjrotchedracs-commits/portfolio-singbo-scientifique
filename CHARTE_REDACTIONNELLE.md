@@ -60,7 +60,7 @@ Sigles concernés : BLSE, SARM, ERV, PADR, ABRC, LNME, AMM, IAS/ABM, CHU-MEL, CH
 
 ## 7. Appareil bibliographique
 
-Convention unique, celle des projets 07, 08 et 09 :
+Convention unique, celle des projets 01 et 02 :
 
 - appel dans le texte : `<sup class="ref-call"><a href="#references">[n]</a></sup>` ;
 - liste numérotée en fin de fiche, ancrée sur `#references` ;
@@ -86,7 +86,7 @@ Aucune limite déjà énoncée ne peut être retirée. Une limite nouvellement i
 
 ## 11. Structure des fiches
 
-Sections numérotées en continu, sans doublon de numéro. Ordre de référence, tel qu'il est appliqué aux projets 07, 08 et 09 :
+Sections numérotées en continu, sans doublon de numéro. Ordre de référence, tel qu'il est appliqué aux projets 01 et 02 :
 
 1. Contexte scientifique
 2. Question de recherche
