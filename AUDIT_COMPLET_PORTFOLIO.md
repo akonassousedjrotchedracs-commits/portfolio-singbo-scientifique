@@ -1,7 +1,7 @@
 # Audit intégral du portfolio scientifique — phase 1
 
 **Dépôt** : `akonassousedjrotchedracs-commits/portfolio-singbo-scientifique`
-**Branche auditée** : `claude/portfolio-zip-completion-wy4ex5` (HEAD `863abf8`), répertoire de travail inclus
+**État audité** : commit `863abf8`, répertoire de travail inclus
 **Date de l'audit** : 24 décembre 2026
 **Nature de cette phase** : lecture et vérification uniquement. Aucun fichier existant du dépôt n'a été modifié au cours de cette phase.
 
