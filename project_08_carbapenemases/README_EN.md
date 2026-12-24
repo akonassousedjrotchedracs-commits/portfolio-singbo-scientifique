@@ -1,4 +1,4 @@
-# Project 08 — Genomic epidemiology of NDM and OXA-48-like carbapenemases
+# Project 02 — Genomic epidemiology of NDM and OXA-48-like carbapenemases
 
 *Allelic diversity, genetic context and representativeness of public sequence
 data.*

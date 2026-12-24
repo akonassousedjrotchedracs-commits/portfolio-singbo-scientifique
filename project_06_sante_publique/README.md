@@ -1,4 +1,4 @@
-# Projet 06 · Santé publique au Bénin (2000–2024)
+# Projet 05 · Santé publique au Bénin (2000–2024)
 
 Analyse descriptive de quatre indicateurs publics (paludisme, mortalité des moins de 5 ans, couvertures DTC3 et rougeole) pour le Bénin, quatre pays voisins et l'Afrique subsaharienne. Données : API de la Banque mondiale, qui **diffuse** sans les produire les estimations de l'OMS (incidence du paludisme), du groupe inter-agences des Nations unies pour l'estimation de la mortalité infantile (IGME) et de l'OMS conjointement avec l'UNICEF pour la couverture vaccinale (WUENIC).
 

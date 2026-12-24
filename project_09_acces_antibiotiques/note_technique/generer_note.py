@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """Note technique adressee aux autorites sanitaires beninoises.
 
-Construite a partir des resultats du projet 09 (results/synthese.json et
+Construite a partir des resultats du projet 03 (results/synthese.json et
 data/presence_lnme.csv). Aucun chiffre n'est recopie a la main : modifier les
 donnees et relancer ce script suffit a mettre la note a jour.
 

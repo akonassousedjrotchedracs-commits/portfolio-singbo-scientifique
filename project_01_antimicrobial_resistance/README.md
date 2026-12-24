@@ -1,4 +1,4 @@
-# Projet 01 — Résistance aux antimicrobiens
+# Projet 06 — Résistance aux antimicrobiens
 
 Démonstration descriptive sur 100 observations synthétiques réparties sur dix couples organisme–antibiotique (10 résultats par couple). Les valeurs illustrent le calcul et ne sont pas représentatives.
 

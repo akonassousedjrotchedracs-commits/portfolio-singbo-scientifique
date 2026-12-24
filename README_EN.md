@@ -6,33 +6,33 @@ Health Action Inspector in Biomedical Analysis (IAS/ABM) in the laboratory of th
 
 ## Projects
 
-### Research and real data
+### Research work — real data
 
 | | Project | Summary |
 |---|---|---|
-| 07 | [Evolutionary genomics of manganese transporters in lactic acid bacteria](project_07_genomique_evolutive/README_EN.md) | Ongoing collaboration with a team at INRS (Québec): phylogenomics, comparative genomics, metagenomic screening and structural modelling. Unpublished work: the page sets out the question, the framework, the methods and the progress, with no numerical result. Project page in French. |
-| 05 | [Bachelor’s thesis: inflammation and prostate dysfunction](project_05_memoire_soutenance_prostate/README_EN.md) | 81 patients, PSA, CRP and complete blood count; grade 17.67/20. |
-| 06 | [Public health in Benin, 2000–2024](project_06_sante_publique/README_EN.md) | Malaria, child mortality and vaccination coverage, from estimates produced by WHO, the UN IGME and WHO/UNICEF (WUENIC) and distributed through the World Bank API. Project page in French. |
-| 08 | [Genomic epidemiology of NDM and OXA-48-like carbapenemases](project_08_carbapenemases/README_EN.md) | 747 NCBI sequences and 955 long genomic records: allelic diversity, genetic context, representativeness bias. Project page in French. |
-| 09 | [Therapeutic need and regulatory availability of reserve antibiotics](project_09_acces_antibiotiques/README_EN.md) | Cross-sectional analysis of 14 national essential medicines lists and of a national register of 8,884 marketing authorisations in West Africa; 1,029 products retained for the 40-molecule panel. Project page in French. |
+| 01 | [Evolutionary genomics of manganese transporters in lactic acid bacteria](project_07_genomique_evolutive/README_EN.md) | Ongoing collaboration with a team at INRS (Québec): phylogenomics, comparative genomics, metagenomic screening and structural modelling. Unpublished work: the page sets out the question, the framework, the methods and the progress, with no numerical result. Project page in French. |
+| 02 | [Genomic epidemiology of NDM and OXA-48-like carbapenemases](project_08_carbapenemases/README_EN.md) | 747 NCBI sequences and 955 long genomic records: allelic diversity, genetic context, representativeness bias. Project page in French. |
+| 03 | [Therapeutic need and regulatory availability of reserve antibiotics](project_09_acces_antibiotiques/README_EN.md) | Cross-sectional analysis of 14 national essential medicines lists and of a national register of 8,884 marketing authorisations in West Africa; 1,029 products retained for the 40-molecule panel. Project page in French. |
+| 04 | [Bachelor’s thesis: inflammatory biomarkers and prostate dysfunction](project_05_memoire_soutenance_prostate/README_EN.md) | 81 patients, PSA, CRP and complete blood count; grade 17.67/20. |
+| 05 | [Public health in Benin, 2000–2024](project_06_sante_publique/README_EN.md) | Malaria, child mortality and vaccination coverage, from estimates produced by WHO, the UN IGME and WHO/UNICEF (WUENIC) and distributed through the World Bank API. Project page in French. |
 
-### Technical demonstrations (synthetic data)
+### Technical and methodological demonstrations — synthetic data
 
 | | Project | Summary |
 |---|---|---|
-| 01 | [Clinical microbiology and susceptibility testing](project_01_antimicrobial_resistance/README_EN.md) | Traceable chain from S/I/R results to resistance proportions. |
-| 02 | [Sequence quality control](project_02_bacterial_sequence/README_EN.md) | FASTA/FASTQ: GC content, ambiguous bases, Phred scores. |
-| 03 | [SQL and ETL pipeline](project_03_sql_advanced/README_EN.md) | SQLite loading, anomaly log, traceability. |
-| 04 | [Proportions and Wilson intervals](project_04_advanced_biomedical_analysis/README_EN.md) | Uncertainty around a resistance proportion. |
+| 06 | [Clinical microbiology and susceptibility testing](project_01_antimicrobial_resistance/README_EN.md) | Traceable chain from S/I/R results to resistance proportions. |
+| 07 | [Sequence quality control](project_02_bacterial_sequence/README_EN.md) | FASTA/FASTQ: GC content, ambiguous bases, Phred scores. |
+| 08 | [SQL and ETL pipeline](project_03_sql_advanced/README_EN.md) | SQLite loading, anomaly log, traceability. |
+| 09 | [Proportions and Wilson intervals](project_04_advanced_biomedical_analysis/README_EN.md) | Uncertainty around a resistance proportion. |
 
-Projects 01–04 use synthetic data only: they do not represent patients or CHU-MEL activity. The thesis is presented as aggregated results only.
+Projects 06–09 use synthetic data only: they do not represent patients or CHU-MEL activity. The thesis is presented as aggregated results only.
 
 ## Reproduce
 
 ```bash
 pip install matplotlib numpy
-python tools/make_figures.py                         # figures for projects 01-05
-python project_06_sante_publique/scripts/analyse.py  # project 06
+python tools/make_figures.py                         # figures for projects 04 and 06-09
+python project_06_sante_publique/scripts/analyse.py  # project 05
 python -m unittest discover tests                    # automated tests
 ```
 

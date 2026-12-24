@@ -1,4 +1,4 @@
-# Project 09 — Therapeutic need and regulatory availability of reserve antibiotics in West Africa
+# Project 03 — Therapeutic need and regulatory availability of reserve antibiotics in West Africa
 
 *Cross-sectional analysis of 14 national essential medicines lists and of a
 national register of 8,884 marketing authorisations.*
