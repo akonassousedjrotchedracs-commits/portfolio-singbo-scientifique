@@ -18,6 +18,19 @@ python scripts/run_pipeline.py
 - [Pipeline Python](scripts/run_pipeline.py) · [requête SQL](sql/summary.sql)
 - [Données synthétiques](data/DEMO_SYNTHETIC_amr_sql.csv)
 - [Résumé CSV](results/sql_amr_summary.csv) · [audit CSV](results/data_quality_issues.csv)
+
+Le journal d'anomalies publié ne contient que son en-tête, et cela ne signifie pas que le contrôle est
+inactif : le jeu de démonstration de 191 observations a été construit sans défaut, de sorte qu'aucune ligne
+n'est rejetée. Pour que le contrôle soit vérifiable, une fixture de cinq observations porte trois défauts
+délibérés — valeur manquante, catégorie invalide et doublon. La commande suivante la traite et produit
+les trois lignes correspondantes :
+
+```bash
+python3 scripts/run_pipeline.py \
+  --input data/TEST_FIXTURE_with_anomalies.csv \
+  --output-dir /tmp/demo
+# Loaded 2/5 synthetic rows; exported 2 SQL groups and 3 issue(s).
+```
 - [Manifeste](results/provenance_manifest.json) · [graphique SVG](results/sql_amr_summary.svg)
 
 [English version](README_EN.md)

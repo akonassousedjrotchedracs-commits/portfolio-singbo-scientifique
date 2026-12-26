@@ -10,6 +10,10 @@ Summarize S/I/R categories by organism and antibiotic while keeping counts and d
 
 - [Detailed case page (French)](index.html)
 - [Resistance summary](results/amr_summary.csv)
+
+Every resistance proportion carries its 95 % Wilson confidence interval (`resistant_ci95_low_pct` and
+`resistant_ci95_high_pct`). With ten observations per pair the intervals span thirty to fifty points and
+overlap across pairs, so no ranking between pairs follows from the table.
 - [S/I/R counts](results/result_counts.csv)
 - [Proportion chart](results/resistance_proportions.svg)
 - [Synthetic demonstration data](results/amr_observations_synthetic_100.csv)

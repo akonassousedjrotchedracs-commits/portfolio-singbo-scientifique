@@ -18,6 +18,18 @@ The manifest records `SUCCESS` for 191 synthetic rows, 191 generated identifiers
 - [SQL summary chart (SVG)](results/sql_amr_summary.svg)
 - [SQL summary](results/sql_amr_summary.csv)
 - [Quality issues](results/data_quality_issues.csv)
+
+The published issue log holds its header only. This does not mean the check is inactive: the 191-row
+demonstration set was built without defects, so no row is rejected. A separate five-row fixture carries
+three deliberate defects — a missing value, an invalid category and a duplicate — so that the check can be
+verified rather than assumed:
+
+```bash
+python3 scripts/run_pipeline.py \
+  --input data/TEST_FIXTURE_with_anomalies.csv \
+  --output-dir /tmp/demo
+# Loaded 2/5 synthetic rows; exported 2 SQL groups and 3 issue(s).
+```
 - [Provenance manifest](results/provenance_manifest.json)
 
 [Version française](README.md)

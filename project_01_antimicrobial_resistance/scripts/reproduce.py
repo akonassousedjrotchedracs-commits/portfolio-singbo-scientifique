@@ -10,6 +10,22 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = ("organism", "antibiotic", "result")
+Z_95 = 1.959963984540054
+
+
+def wilson(successes: int, n: int, z: float = Z_95) -> tuple[float, float]:
+    """Wilson score interval for a binomial proportion.
+
+    Same formula as project_04_advanced_biomedical_analysis/scripts/reproduce.py,
+    so that every proportion published in the portfolio uses one method.
+    """
+    if n <= 0 or not 0 <= successes <= n:
+        raise ValueError("Wilson interval requires 0 <= successes <= n and n > 0")
+    p = successes / n
+    denom = 1 + z * z / n
+    center = (p + z * z / (2 * n)) / denom
+    margin = z * ((p * (1 - p) / n + z * z / (4 * n * n)) ** 0.5) / denom
+    return max(0.0, center - margin), min(1.0, center + margin)
 
 
 def write_csv(path: Path, headers: list[str], rows: list[dict[str, object]]) -> None:
@@ -75,12 +91,16 @@ def main() -> None:
     summaries, categories = [], []
     for (organism, antibiotic), tally in sorted(counts.items()):
         n = sum(tally.values())
+        lo, hi = wilson(tally["R"], n)
         summaries.append({"organism": organism, "antibiotic": antibiotic, "n_records": n,
                           "resistant_n": tally["R"], "intermediate_n": tally["I"], "susceptible_n": tally["S"],
-                          "resistant_pct": round(tally["R"] * 100 / n, 1)})
+                          "resistant_pct": round(tally["R"] * 100 / n, 1),
+                          "resistant_ci95_low_pct": round(lo * 100, 1),
+                          "resistant_ci95_high_pct": round(hi * 100, 1)})
         for category in ("R", "I", "S"):
             categories.append({"organism": organism, "antibiotic": antibiotic, "result": category, "n": tally[category]})
-    write_csv(args.output_dir / "amr_summary.csv", ["organism", "antibiotic", "n_records", "resistant_n", "intermediate_n", "susceptible_n", "resistant_pct"], summaries)
+    write_csv(args.output_dir / "amr_summary.csv", ["organism", "antibiotic", "n_records", "resistant_n", "intermediate_n", "susceptible_n", "resistant_pct",
+                                                 "resistant_ci95_low_pct", "resistant_ci95_high_pct"], summaries)
     write_csv(args.output_dir / "result_counts.csv", ["organism", "antibiotic", "result", "n"], categories)
     render_svg(summaries, args.output_dir / "resistance_proportions.svg")
     print(f"Rebuilt summaries for {n_rows} observations across {len(summaries)} organism-antibiotic pairs.")

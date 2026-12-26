@@ -567,6 +567,10 @@ class HuitProjetsTests(unittest.TestCase):
             "applicable à toute famille de gènes",
             # Lecture fautive du recouvrement d'intervalles
             "Des pourcentages différents peuvent avoir des intervalles qui se recouvrent",
+            # Association présentée comme établie à partir d'un test de permutation
+            "est établie pour NDM",
+            "est établie et son intensité",
+            "séparent entièrement les deux familles",
         ]
         fautifs = []
         for fichier in self._documents_courants():
@@ -578,6 +582,36 @@ class HuitProjetsTests(unittest.TestCase):
                     fautifs.append(f"{fichier.relative_to(ROOT)} : « {tournure} »")
         self.assertEqual(fautifs, [],
                          f"formulation catégorique réintroduite : {fautifs}")
+
+    def test_27_les_manifestes_affiches_sont_la_generation_courante(self):
+        """Une page ne doit pas afficher une generation perimee d'un manifeste.
+
+        Les fiches reproduisent le manifeste de provenance en clair. Quand un
+        pipeline est rejoue, le fichier change ; si la copie affichee ne suit
+        pas, la page presente une ancienne generation comme le resultat courant.
+        """
+        import html as _html
+
+        ecarts = []
+        for manifeste in ROOT.glob("project_*/results/*.json"):
+            try:
+                donnees = json.loads(manifeste.read_text(encoding="utf-8"))
+            except json.JSONDecodeError:
+                continue
+            horodatage = donnees.get("run_utc") or donnees.get("generated_utc")
+            if not horodatage:
+                continue
+            page = manifeste.parent.parent / "index.html"
+            if not page.exists():
+                continue
+            texte = _html.unescape(page.read_text(encoding="utf-8"))
+            if "run_utc" not in texte and "generated_utc" not in texte:
+                continue
+            if horodatage not in texte:
+                ecarts.append(f"{page.relative_to(ROOT)} n'affiche pas {horodatage} "
+                              f"de {manifeste.relative_to(ROOT)}")
+        self.assertEqual(ecarts, [], "Manifeste affiche perime :\n" + "\n".join(ecarts))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -9,7 +9,7 @@ SELECT *,ROUND(100.0*r/NULLIF(n,0),1) resistant_pct FROM counts;
 
 -- Window ranking retains tied proportions.
 WITH rates AS (SELECT o.name organism,a.name antibiotic,COUNT(*) n,
- 1.0*SUM(x.result='R')/COUNT(*) resistant_fraction
+ ROUND(1.0*SUM(x.result='R')/COUNT(*),4) resistant_fraction
  FROM susceptibility_results x JOIN isolates USING(isolate_id)
  JOIN organisms o USING(organism_id) JOIN antibiotics a USING(antibiotic_id)
  GROUP BY o.name,a.name)

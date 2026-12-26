@@ -80,7 +80,7 @@ def main() -> None:
         lo, hi = wilson(r, n)
         rows.append({"organism": organism, "antibiotic": antibiotic, "n_tested": n, "resistant_n": r,
                      "intermediate_n": tally["I"], "susceptible_n": tally["S"], "resistant_pct": round(100 * r / n, 1),
-                     "wilson95_low_pct": lo * 100, "wilson95_high_pct": hi * 100})
+                     "wilson95_low_pct": round(lo * 100, 1), "wilson95_high_pct": round(hi * 100, 1)})
     args.output_dir.mkdir(parents=True, exist_ok=True)
     headers = ["organism", "antibiotic", "n_tested", "resistant_n", "intermediate_n", "susceptible_n", "resistant_pct", "wilson95_low_pct", "wilson95_high_pct"]
     with (args.output_dir / "amr_estimates_with_wilson_ci.csv").open("w", newline="", encoding="utf-8") as handle:

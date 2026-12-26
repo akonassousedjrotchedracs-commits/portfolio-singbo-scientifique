@@ -44,8 +44,8 @@ La charge de la résistance bactérienne est maximale en **Afrique de l'Ouest su
 - **La requête par nom de gène ramène 391 séquences hors sujet** (OXA-1, OXA-23, OXA-51) : seule l'identité protéique permet de les écarter.
 - **Le nom de variante est établi avec exactitude pour 691 séquences sur 747, soit 92,5 %**, après confrontation au Reference Gene Catalog du NCBI ; l’annotation du déposant était elle-même exacte pour 687 séquences, soit 92,0 %. Le catalogue corrige une variante mal nommée (NDM-16 → NDM-16b) et nomme deux séquences laissées sans nom par leur déposant. Treize protéines complètes restent sans correspondance exacte dans le catalogue.
 - **Parmi les 707 enregistrements génomiques longs où le réplicon porteur de blaNDM est identifié, 100 % sont des plasmides et aucun n'est un chromosome** ; le gène est retrouvé chez 82 espèces bactériennes distinctes.
-- **Les éléments mobiles relevés dans les 10 kb entourant le gène séparent entièrement les deux familles** : gène de résistance à la bléomycine dans 76,6 % des enregistrements de NDM et ISAba125 dans 46,5 %, tous deux absents d'OXA-48-like ; IS1999 dans 29,9 % et Tn1999 dans 23,9 % des enregistrements d'OXA-48-like, tous deux absents de NDM. Une transposase est présente dans 91,3 % des enregistrements de NDM.
-- **L'association variante × région, testée par permutation au niveau des lots de soumission sur l'ensemble des 371 séquences, est établie pour NDM (p = 0,011)** ; elle ne l'est pas pour OXA-48-like (p = 0,082, table dégénérée). La corrélation intra-lot vaut 0,505 pour NDM : les 533 séquences équivalent à 219 observations indépendantes.
+- **Les éléments mobiles relevés dans les 10 kb entourant le gène distinguent les deux familles sans recouvrement dans ce jeu de données** : gène de résistance à la bléomycine dans 76,6 % des enregistrements de NDM et ISAba125 dans 46,5 %, tous deux absents d'OXA-48-like ; IS1999 dans 29,9 % et Tn1999 dans 23,9 % des enregistrements d'OXA-48-like, tous deux absents de NDM. Une transposase est présente dans 91,3 % des enregistrements de NDM.
+- **Le test par permutation au niveau des lots de soumission, sur l'ensemble des 371 séquences, met en évidence une association variante × région chez NDM (p = 0,011)** ; elle ne ressort pas pour OXA-48-like (p = 0,082, table dégénérée). La valeur de p indique une structure peu compatible avec une répartition indépendante, sans établir que la région détermine la variante. La corrélation intra-lot vaut 0,505 pour NDM : les 533 séquences équivalent à 219 observations indépendantes.
 - **L'absence de résolution de l'arbre NDM ne dépend pas de l'unité d'analyse** : reprise sur l'ADN, avec alignement guidé par les codons et modèle GTR + Γ, elle est inchangée (15 positions informatives sur 810 colonnes, 1 branche soutenue sur 83), alors que la même opération fait passer OXA-48-like de 3 à 7 branches soutenues. Chez NDM, 85,8 % des positions variables de l'ADN ne sont portées que par une seule séquence, contre 25,8 % chez OXA-48-like.
 - **Aucun des dix protéotypes complets absents du catalogue n'a été déposé par plus d'une équipe** : chacun provient d'un seul lot de soumission, deux d'entre eux du même envoi.
 
@@ -97,6 +97,15 @@ Le téléchargement est idempotent : `fetch_data.py` ne retélécharge rien si `
 | Densité de dépôt | Séquences par habitant, régions de l'OMS (GHO) et population (Banque mondiale, SP.POP.TOTL) |
 
 ## Limites
+
+**Pourquoi les pourcentages de cette fiche ne portent pas d'intervalle de confiance.** Les proportions
+publiées — part de protéines complètes, part de séquences avec pays renseigné, répartition entre familles
+et entre régions — décrivent de manière exhaustive les 747 séquences retenues. Elles ne sont pas des
+estimations tirées d'un échantillon aléatoire : l'ensemble décrit est l'objet même de l'étude. Un intervalle
+binomial y supposerait un tirage au sort dans une population de séquences plus large, hypothèse que ce
+projet écarte explicitement. L'incertitude dominante n'est pas l'erreur d'échantillonnage mais le biais de
+dépôt, qu'aucun intervalle ne quantifie et qui est mesuré ici autrement, par l'écart de densité de dépôt
+entre régions. Les énoncés inférentiels reposent sur les tests du khi-deux et leurs versions par permutation.
 
 **Points contrôlés par une analyse dédiée :** le biais d'échantillonnage est chiffré (rapport de 158 pour 1 entre régions, à population égale) ; le contexte génétique a été établi sur 955 enregistrements longs ; l'arbre repose sur un modèle d'évolution ajusté ; la nomenclature est établie indépendamment de l'annotation des déposants.
 
