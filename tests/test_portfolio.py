@@ -567,6 +567,8 @@ class HuitProjetsTests(unittest.TestCase):
             "applicable à toute famille de gènes",
             # Lecture fautive du recouvrement d'intervalles
             "Des pourcentages différents peuvent avoir des intervalles qui se recouvrent",
+            # Option therapeutique presentee comme la meilleure
+            "la meilleure option disponible est",
             # Association présentée comme établie à partir d'un test de permutation
             "est établie pour NDM",
             "est établie et son intensité",
