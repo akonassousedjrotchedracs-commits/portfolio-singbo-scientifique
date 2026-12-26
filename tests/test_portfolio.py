@@ -440,7 +440,7 @@ class HuitProjetsTests(unittest.TestCase):
             for f in ROOT.glob(motif):
                 if f.name.startswith(PREFIXES_ARCHIVES) or f.name == "ETAT_ACTUEL.md":
                     continue
-                if PROJET_RETIRE in str(f) or "project_10_" in str(f):
+                if PROJET_RETIRE in str(f):
                     continue
                 fichiers.append(f)
         return sorted(set(fichiers))

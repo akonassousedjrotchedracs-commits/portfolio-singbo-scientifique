@@ -30,7 +30,7 @@ Trois dimensions, dans cet ordre :
 
 > 8 fiches de projet : 4 travaux sur données réelles, dont une collaboration en cours, et 4 démonstrations techniques sur données synthétiques.
 
-Répartition : données réelles → projets 01, 02, 03, 04. Données synthétiques → projets 05, 06, 07, 08. Le dossier `project_10_pan_ram_benin` n'est pas un projet du portfolio et ne doit pas être compté.
+Répartition : données réelles → projets 01, 02, 03, 04. Données synthétiques → projets 05, 06, 07, 08.
 
 ## 4. Mémoire de licence (projet 03)
 

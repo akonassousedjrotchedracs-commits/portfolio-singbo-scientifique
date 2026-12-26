@@ -35,9 +35,10 @@ renommés afin de ne casser aucune adresse déjà diffusée.
 
 Aucun de ces huit travaux n'est une publication évaluée par les pairs.
 
-Le dossier `project_10_pan_ram_benin` n'est pas un projet du portfolio : il n'entre
-dans aucune statistique, aucune carte et aucun sitemap. Son statut est rappelé dans
-sa propre documentation.
+Le dossier `project_10_pan_ram_benin`, qui contenait le dépouillement du plan
+d'action national RAM du Bénin et se déclarait lui-même hors portfolio, a été
+supprimé du dépôt le 26 décembre 2026. Ses fichiers restent accessibles dans
+l'historique git.
 
 Le projet consacré à la disponibilité réglementaire des antibiotiques a été retiré
 et n'est plus cité dans aucun document courant. Les mentions des antibiotiques, des
