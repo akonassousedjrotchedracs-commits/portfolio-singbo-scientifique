@@ -46,4 +46,4 @@ python -m unittest discover tests                    # automated tests
 
 See [`CITATION.cff`](CITATION.cff) and [`LICENSE`](LICENSE).
 
-**Contact:** [akonassousedjrotchedracs@gmail.com](mailto:akonassousedjrotchedracs@gmail.com) · [Version française](README.md)
+**Contact:** [akonassousedjrotchedracs@gmail.com](mailto:akonassousedjrotchedracs@gmail.com) · [LinkedIn](https://www.linkedin.com/in/akonassou-tchedrac-singbo-1740ab390) · [Version française](README.md)

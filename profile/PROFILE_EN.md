@@ -12,4 +12,4 @@ I hold a Bachelor's degree in Medical Biotechnology (2021–2024) from ENSBBA–
 
 Tools used in the projects: standard-library Python, SQL/SQLite, data-quality checks, Wilson confidence intervals, SVG chart generation and automated tests. A Power BI dashboard specification is also presented.
 
-Cotonou, Benin · [Contact](mailto:akonassousedjrotchedracs@gmail.com)
+Cotonou, Benin · [Contact](mailto:akonassousedjrotchedracs@gmail.com) · [LinkedIn](https://www.linkedin.com/in/akonassou-tchedrac-singbo-1740ab390)

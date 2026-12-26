@@ -12,4 +12,4 @@ Je suis titulaire d'une Licence en Biotechnologie médicale (2021–2024), ENSBB
 
 Outils mis en œuvre dans les projets : Python (bibliothèque standard), SQL/SQLite, contrôles de qualité des données, intervalles de confiance de Wilson, génération de graphiques SVG et tests automatisés. Une spécification de tableau de bord Power BI est également présentée.
 
-Cotonou, Bénin · [Contact](mailto:akonassousedjrotchedracs@gmail.com)
+Cotonou, Bénin · [Contact](mailto:akonassousedjrotchedracs@gmail.com) · [LinkedIn](https://www.linkedin.com/in/akonassou-tchedrac-singbo-1740ab390)
