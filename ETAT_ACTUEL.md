@@ -1,6 +1,6 @@
 # État actuel du portfolio
 
-**Date de vérification : 24 décembre 2026.**
+**Date de vérification : 26 décembre 2026.**
 
 Ce document décrit l'état du dépôt tel qu'il est aujourd'hui. Il remplace, comme
 référence opérationnelle, les conclusions des documents d'audit antérieurs
@@ -63,9 +63,19 @@ versionnées, et non reprises d'un document antérieur.
 | Observations, projet 07 | 191 | 191 | `data/DEMO_SYNTHETIC_amr_sql.csv` |
 | Observations, projet 08 | 300 | 300, 6 groupes | `data/DEMO_SYNTHETIC_wilson.csv` |
 
-Les six intervalles de Wilson publiés ont été recalculés de deux façons
-indépendantes, par la formule explicite et par `scipy.stats.binomtest`, avec un
-accord exact à la précision machine.
+Les intervalles de Wilson publiés ont été recalculés de deux façons indépendantes,
+par la formule explicite et par `scipy.stats.binomtest`, avec un accord exact à la
+précision machine : les six groupes du projet 08, puis les dix couples du projet 05,
+auxquels un intervalle a été ajouté. Les bornes sont arrondies à la décimale dans
+les fichiers comme dans les pages ; elles l'étaient auparavant à dix-sept chiffres
+significatifs côté projet 08.
+
+Le projet 02 ne publie aucun intervalle de confiance, et c'est délibéré : ses
+pourcentages décrivent exhaustivement les 747 séquences retenues, qui sont l'objet
+même de l'étude, et non un échantillon aléatoire. La fiche et le README l'expliquent.
+Le projet 04 repose sur des estimations modélisées de l'OMS, de l'UNICEF et de
+l'IGME, auxquelles un intervalle binomial ne s'applique pas ; la fiche signale que
+les producteurs publient leurs propres intervalles, absents de l'interface interrogée.
 
 `p = 0,082` n'est présenté nulle part comme significatif : la fiche énonce
 qu'aucune association n'est établie pour OXA-48-like.
@@ -83,17 +93,18 @@ producteur et la page qui les affiche. Aucune figure n'est sans provenance étab
 
 ## Contrôles automatisés
 
-`tests/test_portfolio.py` porte 31 tests : 6 sur les scripts d'analyse et 25 sur la
+`tests/test_portfolio.py` porte 33 tests : 6 sur les scripts d'analyse et 27 sur la
 cohérence éditoriale et scientifique. Le workflow `.github/workflows/pages.yml` les
 exécute dans un job `verification` dont dépend la construction, elle-même préalable
 au déploiement : une publication ne peut aboutir si un contrôle obligatoire échoue.
 
 La sensibilité des contrôles a été vérifiée par injection de régressions sur une
-copie jetable du dépôt : **27 régressions introduites, 27 détectées**, avec un
+copie jetable du dépôt : **31 régressions introduites, 31 détectées**, avec un
 témoin sans mutation qui passe et vérification que chaque mutation a bien modifié
 un fichier. Parmi elles : altérer une valeur publiée, modifier une entrée sans
 refaire son manifeste, publier une figure absente de l'inventaire, décrire le
-projet retiré en prose, renuméroter une fiche, ranger une démonstration sur
+projet retiré en prose, renuméroter une fiche, afficher une génération périmée
+d'un manifeste de provenance, ranger une démonstration sur
 données synthétiques parmi les travaux sur données réelles, et retirer les tests
 du workflow.
 
