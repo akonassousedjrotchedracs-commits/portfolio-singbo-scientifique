@@ -75,6 +75,100 @@ class VAE(nn.Module):
         return self.dec(z), mu, logvar
 
 
+def entrainer_vae(Xapp: np.ndarray, latent: int, beta: float, epoques: int,
+                  graine: int, Xval: np.ndarray | None = None):
+    """Entraine un VAE sur Xapp seul. Renvoie le modele et l'historique.
+
+    Xapp doit deja etre normalise avec des statistiques calculees sur Xapp
+    uniquement : cette fonction ne normalise rien, pour que l'appelant reste
+    responsable de ne pas faire fuir les statistiques du jeu de validation.
+    """
+    torch.manual_seed(graine)
+    modele = VAE(Xapp.shape[1], latent)
+    opt = torch.optim.Adam(modele.parameters(), lr=1e-3)
+    Ta = torch.tensor(Xapp)
+    Tv = torch.tensor(Xval) if Xval is not None else None
+    historique = []
+    for ep in range(epoques):
+        modele.train()
+        idx = torch.randperm(len(Ta))
+        perte_tot = 0.0
+        for i in range(0, len(Ta), 64):
+            lot = Ta[idx[i:i + 64]]
+            rec, mu, logvar = modele(lot)
+            p_rec = nn.functional.mse_loss(rec, lot, reduction="mean")
+            p_kl = -0.5 * torch.mean(1 + logvar - mu.pow(2) - logvar.exp())
+            perte = p_rec + beta * p_kl
+            opt.zero_grad()
+            perte.backward()
+            opt.step()
+            perte_tot += float(perte) * len(lot)
+        if Tv is not None and (ep + 1) % 50 == 0:
+            modele.eval()
+            with torch.no_grad():
+                rec, _, _ = modele(Tv)
+                v_rec = float(nn.functional.mse_loss(rec, Tv))
+            historique.append({"epoque": ep + 1,
+                               "perte_apprentissage": round(perte_tot / len(Ta), 5),
+                               "erreur_reconstruction_validation": round(v_rec, 5)})
+            print(f"    epoque {ep + 1:4d} · apprentissage {perte_tot / len(Ta):.4f} "
+                  f"· reconstruction validation {v_rec:.4f}")
+    modele.eval()
+    return modele, historique
+
+
+def sonde_protocole_strict(X: np.ndarray, etiquettes: np.ndarray, latent: int,
+                           beta: float, epoques: int, graine: int) -> dict:
+    """Sonde lineaire sous un protocole ou rien du pli de test n'est vu.
+
+    Le protocole permissif, celui de la premiere version de ce pilier, calcule
+    la normalisation sur tout le jeu puis entraine le VAE sur 85 % des points,
+    avant d'evaluer une sonde en validation croisee sur l'espace latent de tous
+    les points. L'etiquette ne fuit pas, mais les points de test ont participe a
+    la construction de l'espace, et leurs statistiques a la normalisation.
+
+    Ici, pour chaque pli : la normalisation est estimee sur le pli
+    d'apprentissage seul, un VAE neuf y est entraine, le pli de test est ensuite
+    projete dans l'espace obtenu, et la sonde n'apprend que sur l'apprentissage.
+    Aucune information du pli de test n'intervient avant sa projection.
+    """
+    from sklearn.linear_model import LogisticRegression
+    from sklearn.metrics import roc_auc_score
+    from sklearn.model_selection import StratifiedKFold
+
+    decoupe = StratifiedKFold(n_splits=5, shuffle=True, random_state=graine)
+    aires_latent, aires_brut = [], []
+    for k, (app, test) in enumerate(decoupe.split(X, etiquettes), start=1):
+        moy, ec = X[app].mean(0), X[app].std(0) + 1e-6
+        Xa, Xt = (X[app] - moy) / ec, (X[test] - moy) / ec
+        modele, _ = entrainer_vae(Xa, latent, beta, epoques, graine + k)
+        with torch.no_grad():
+            Za, _ = modele.encoder(torch.tensor(Xa))
+            Zt, _ = modele.encoder(torch.tensor(Xt))
+        sonde = LogisticRegression(max_iter=3000).fit(Za.numpy(), etiquettes[app])
+        aires_latent.append(float(roc_auc_score(
+            etiquettes[test], sonde.predict_proba(Zt.numpy())[:, 1])))
+        brut = LogisticRegression(max_iter=3000).fit(Xa, etiquettes[app])
+        aires_brut.append(float(roc_auc_score(
+            etiquettes[test], brut.predict_proba(Xt)[:, 1])))
+        print(f"    pli {k} · latent {aires_latent[-1]:.4f} "
+              f"· brut {aires_brut[-1]:.4f}")
+    return {
+        "methode": ("normalisation, VAE et sonde entierement a l'interieur de "
+                    "la validation croisee : pour chaque pli, les statistiques "
+                    "de normalisation et le VAE sont estimes sur le seul pli "
+                    "d'apprentissage, puis le pli de test est projete"),
+        "roc_auc_depuis_l_espace_latent": {
+            "moyenne": round(float(np.mean(aires_latent)), 4),
+            "ecart_type_entre_plis": round(float(np.std(aires_latent)), 4),
+            "par_pli": [round(v, 4) for v in aires_latent]},
+        "roc_auc_depuis_les_representations_brutes": {
+            "moyenne": round(float(np.mean(aires_brut)), 4),
+            "ecart_type_entre_plis": round(float(np.std(aires_brut)), 4),
+            "par_pli": [round(v, 4) for v in aires_brut]},
+    }
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--latent", type=int, default=32)
@@ -118,7 +212,12 @@ def main() -> int:
     print(f"  dont {int(est_carba.sum())} annotees comme hydrolysant les "
           f"carbapenemes, {int((~est_carba).sum())} non")
 
-    # normalisation, puis separation apprentissage / validation
+    # PROTOCOLE PERMISSIF. La normalisation est ici calculee sur tout le jeu,
+    # avant la separation : les statistiques du jeu de validation entrent donc
+    # dans la mise a l'echelle. C'est conserve tel quel pour que le chiffre
+    # publie reste comparable, et double par sonde_protocole_strict(), qui
+    # refait la mesure sans cette approximation. L'ecart entre les deux est
+    # rapporte dans le JSON.
     moy, ec = X.mean(0), X.std(0) + 1e-6
     Xn = (X - moy) / ec
     rng = np.random.default_rng(GRAINE)
@@ -189,6 +288,10 @@ def main() -> int:
                                       method="predict_proba")[:, 1]
         auc_brut = float(roc_auc_score(est_carba.astype(int), prob_brut))
         rapport["separation_des_carbapenemases"] = {
+            "protocole": "permissif",
+            "reserve": ("le VAE a vu 85 % des points evalues et la "
+                        "normalisation a ete calculee sur tous : voir "
+                        "separation_des_carbapenemases_protocole_strict"),
             "methode": ("sonde lineaire en validation croisee a 5 plis ; "
                         "l'etiquette n'a jamais servi a l'entrainement du VAE"),
             "roc_auc_depuis_l_espace_latent": round(auc_latent, 4),
@@ -197,6 +300,30 @@ def main() -> int:
             "n_autres": int((~est_carba).sum())}
         print(f"  sonde lineaire : latent {auc_latent:.4f} · "
               f"representations brutes {auc_brut:.4f}")
+
+        print("  protocole strict : VAE et normalisation refaits par pli")
+        # Le protocole strict entraine cinq VAE de plus et consomme donc du
+        # hasard. Sans cette precaution, les mesures qui suivent (distances et
+        # sonde sur points synthetiques) changeraient du seul fait d'avoir
+        # ajoute une mesure a cote, et ne seraient plus comparables aux
+        # chiffres deja publies. L'etat des generateurs est donc restaure.
+        etat_torch = torch.get_rng_state()
+        etat_numpy = np.random.get_state()
+        strict = sonde_protocole_strict(X, est_carba.astype(int), args.latent,
+                                        args.beta, args.epoques, GRAINE)
+        torch.set_rng_state(etat_torch)
+        np.random.set_state(etat_numpy)
+        strict["protocole"] = "strict"
+        rapport["separation_des_carbapenemases_protocole_strict"] = strict
+        ecart = (auc_latent
+                 - strict["roc_auc_depuis_l_espace_latent"]["moyenne"])
+        rapport["ecart_entre_protocoles_de_la_sonde"] = {
+            "permissif": round(auc_latent, 4),
+            "strict": strict["roc_auc_depuis_l_espace_latent"]["moyenne"],
+            "surestimation_du_protocole_permissif": round(ecart, 4)}
+        print(f"  sonde stricte : latent "
+              f"{strict['roc_auc_depuis_l_espace_latent']['moyenne']:.4f} "
+              f"· surestimation du protocole permissif {ecart:+.4f}")
 
     # 3. distribution des points synthetiques
     with torch.no_grad():

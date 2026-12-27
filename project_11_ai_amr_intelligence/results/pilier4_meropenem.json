@@ -1,217 +1,275 @@
 {
-  "calcule_utc": "2026-12-27T10:06:07+00:00",
+  "calcule_utc": "2026-12-27T12:06:24+00:00",
   "cible": "meropenem",
   "regime": "groupe par type MLST",
   "n_genomes": 2392,
   "shap_top20": [
     {
       "gene": "blaKPC",
-      "shap_moyen_absolu": 1.75217,
+      "shap_moyen_absolu": 1.76801,
       "presence_pct": 28.8
     },
     {
-      "gene": "parC",
-      "shap_moyen_absolu": 0.44075,
-      "presence_pct": 49.3
-    },
-    {
-      "gene": "gyrA",
-      "shap_moyen_absolu": 0.38511,
-      "presence_pct": 50.3
-    },
-    {
       "gene": "bepF",
-      "shap_moyen_absolu": 0.36822,
+      "shap_moyen_absolu": 0.42491,
       "presence_pct": 12.5
     },
     {
       "gene": "blaOXA",
-      "shap_moyen_absolu": 0.36779,
+      "shap_moyen_absolu": 0.40961,
       "presence_pct": 40.3
     },
     {
       "gene": "ompK36",
-      "shap_moyen_absolu": 0.3526,
+      "shap_moyen_absolu": 0.3997,
       "presence_pct": 25.6
     },
     {
+      "gene": "parC",
+      "shap_moyen_absolu": 0.38193,
+      "presence_pct": 49.3
+    },
+    {
+      "gene": "gyrA",
+      "shap_moyen_absolu": 0.37788,
+      "presence_pct": 50.3
+    },
+    {
       "gene": "blaNDM",
-      "shap_moyen_absolu": 0.29753,
+      "shap_moyen_absolu": 0.31539,
       "presence_pct": 11.1
     },
     {
       "gene": "blaCTX-M",
-      "shap_moyen_absolu": 0.2464,
+      "shap_moyen_absolu": 0.23884,
       "presence_pct": 38.1
     },
     {
       "gene": "tet(A)",
-      "shap_moyen_absolu": 0.23792,
+      "shap_moyen_absolu": 0.23409,
       "presence_pct": 15.1
     },
     {
-      "gene": "sul1",
-      "shap_moyen_absolu": 0.1717,
-      "presence_pct": 41.6
-    },
-    {
-      "gene": "ble",
-      "shap_moyen_absolu": 0.16324,
-      "presence_pct": 11.2
-    },
-    {
-      "gene": "aac(6')-Ib-cr",
-      "shap_moyen_absolu": 0.15951,
-      "presence_pct": 27.6
-    },
-    {
-      "gene": "blaTEM",
-      "shap_moyen_absolu": 0.15625,
-      "presence_pct": 43.3
-    },
-    {
-      "gene": "blaSHV",
-      "shap_moyen_absolu": 0.15194,
-      "presence_pct": 80.4
-    },
-    {
-      "gene": "aph(3'')-Ib",
-      "shap_moyen_absolu": 0.14339,
-      "presence_pct": 27.7
-    },
-    {
-      "gene": "armA",
-      "shap_moyen_absolu": 0.12589,
-      "presence_pct": 11.3
-    },
-    {
       "gene": "sat2",
-      "shap_moyen_absolu": 0.12377,
+      "shap_moyen_absolu": 0.22079,
       "presence_pct": 10.4
     },
     {
+      "gene": "ble",
+      "shap_moyen_absolu": 0.1873,
+      "presence_pct": 11.2
+    },
+    {
+      "gene": "sul1",
+      "shap_moyen_absolu": 0.17813,
+      "presence_pct": 41.6
+    },
+    {
+      "gene": "aac(6')-Ib-cr",
+      "shap_moyen_absolu": 0.17803,
+      "presence_pct": 27.6
+    },
+    {
+      "gene": "aph(3'')-Ib",
+      "shap_moyen_absolu": 0.1654,
+      "presence_pct": 27.7
+    },
+    {
+      "gene": "blaTEM",
+      "shap_moyen_absolu": 0.16107,
+      "presence_pct": 43.3
+    },
+    {
+      "gene": "armA",
+      "shap_moyen_absolu": 0.14933,
+      "presence_pct": 11.3
+    },
+    {
+      "gene": "blaSHV",
+      "shap_moyen_absolu": 0.14605,
+      "presence_pct": 80.4
+    },
+    {
       "gene": "aac(6')-Ib",
-      "shap_moyen_absolu": 0.11826,
+      "shap_moyen_absolu": 0.14355,
       "presence_pct": 21.5
     },
     {
       "gene": "qnrB",
-      "shap_moyen_absolu": 0.1159,
+      "shap_moyen_absolu": 0.12723,
       "presence_pct": 18.4
     },
     {
-      "gene": "aac(3)-IId",
-      "shap_moyen_absolu": 0.10172,
-      "presence_pct": 3.8
+      "gene": "tet(D)",
+      "shap_moyen_absolu": 0.11973,
+      "presence_pct": 16.4
     }
   ],
+  "shap_methode": "valeurs calculees sur les plis de test, par des modeles ajustes sur le seul pli d'apprentissage correspondant ; moyenne des valeurs absolues sur les 5 plis, qui couvrent chaque genome une fois",
   "permutation_top20": [
     {
       "gene": "blaKPC",
-      "perte_roc_auc": 0.31315,
-      "ecart_type": 0.01894
-    },
-    {
-      "gene": "oqxA",
-      "perte_roc_auc": 0.00161,
-      "ecart_type": 0.00091
-    },
-    {
-      "gene": "aac(6')-Ib",
-      "perte_roc_auc": 0.00129,
-      "ecart_type": 0.00103
-    },
-    {
-      "gene": "armA",
-      "perte_roc_auc": 0.00114,
-      "ecart_type": 1e-05
-    },
-    {
-      "gene": "bepF",
-      "perte_roc_auc": 0.00108,
-      "ecart_type": 0.00195
-    },
-    {
-      "gene": "blaCTX-M",
-      "perte_roc_auc": 0.00104,
-      "ecart_type": 0.00106
-    },
-    {
-      "gene": "cat",
-      "perte_roc_auc": 0.00098,
-      "ecart_type": 0.00083
-    },
-    {
-      "gene": "blaSHV",
-      "perte_roc_auc": 0.00097,
-      "ecart_type": 0.0006
+      "perte_roc_auc": 0.18256,
+      "ecart_type_entre_plis": 0.09034
     },
     {
       "gene": "ompK36",
-      "perte_roc_auc": 0.00092,
-      "ecart_type": 0.00132
+      "perte_roc_auc": 0.02572,
+      "ecart_type_entre_plis": 0.04295
+    },
+    {
+      "gene": "sat2",
+      "perte_roc_auc": 0.01135,
+      "ecart_type_entre_plis": 0.02261
+    },
+    {
+      "gene": "gyrA",
+      "perte_roc_auc": 0.00966,
+      "ecart_type_entre_plis": 0.00849
+    },
+    {
+      "gene": "blaNDM",
+      "perte_roc_auc": 0.0093,
+      "ecart_type_entre_plis": 0.00883
+    },
+    {
+      "gene": "bepF",
+      "perte_roc_auc": 0.00863,
+      "ecart_type_entre_plis": 0.0043
+    },
+    {
+      "gene": "blaOXA",
+      "perte_roc_auc": 0.00753,
+      "ecart_type_entre_plis": 0.0068
+    },
+    {
+      "gene": "aac(6')-Ib",
+      "perte_roc_auc": 0.00468,
+      "ecart_type_entre_plis": 0.00362
+    },
+    {
+      "gene": "ble",
+      "perte_roc_auc": 0.0044,
+      "ecart_type_entre_plis": 0.00351
     },
     {
       "gene": "blaTEM",
-      "perte_roc_auc": 0.0009,
-      "ecart_type": 0.00171
+      "perte_roc_auc": 0.00396,
+      "ecart_type_entre_plis": 0.00333
     },
     {
-      "gene": "dfrA27",
-      "perte_roc_auc": 0.00069,
-      "ecart_type": 0.0001
+      "gene": "qnrS",
+      "perte_roc_auc": 0.00306,
+      "ecart_type_entre_plis": 0.00393
     },
     {
-      "gene": "catB3",
-      "perte_roc_auc": 0.00062,
-      "ecart_type": 0.00018
+      "gene": "tet(A)",
+      "perte_roc_auc": 0.0029,
+      "ecart_type_entre_plis": 0.00486
+    },
+    {
+      "gene": "blaCTX-M",
+      "perte_roc_auc": 0.00289,
+      "ecart_type_entre_plis": 0.00448
+    },
+    {
+      "gene": "sul1",
+      "perte_roc_auc": 0.00272,
+      "ecart_type_entre_plis": 0.00326
+    },
+    {
+      "gene": "parC",
+      "perte_roc_auc": 0.00265,
+      "ecart_type_entre_plis": 0.00419
     },
     {
       "gene": "aac(3)-IIe",
-      "perte_roc_auc": 0.00048,
-      "ecart_type": 0.00024
+      "perte_roc_auc": 0.0024,
+      "ecart_type_entre_plis": 0.0034
     },
     {
-      "gene": "floR",
-      "perte_roc_auc": 0.00047,
-      "ecart_type": 0.00011
+      "gene": "cat",
+      "perte_roc_auc": 0.00176,
+      "ecart_type_entre_plis": 0.00127
     },
     {
-      "gene": "aadA",
-      "perte_roc_auc": 0.00041,
-      "ecart_type": 0.00015
+      "gene": "blaLAP",
+      "perte_roc_auc": 0.00174,
+      "ecart_type_entre_plis": 0.00308
+    },
+    {
+      "gene": "blaSHV",
+      "perte_roc_auc": 0.00167,
+      "ecart_type_entre_plis": 0.00085
     },
     {
       "gene": "erm(B)",
-      "perte_roc_auc": 0.00031,
-      "ecart_type": 0.00063
-    },
-    {
-      "gene": "ompK35",
-      "perte_roc_auc": 0.00016,
-      "ecart_type": 0.0003
-    },
-    {
-      "gene": "catA2",
-      "perte_roc_auc": 0.00013,
-      "ecart_type": 6e-05
-    },
-    {
-      "gene": "pipB2",
-      "perte_roc_auc": 0.00012,
-      "ecart_type": 0.00026
-    },
-    {
-      "gene": "fosA",
-      "perte_roc_auc": 0.00011,
-      "ecart_type": 3e-05
+      "perte_roc_auc": 0.00153,
+      "ecart_type_entre_plis": 0.00132
     }
   ],
+  "permutation_methode": "moyenne sur les 5 plis de test ; l'ecart type rapporte est celui des moyennes entre plis, non celui des repetitions a l'interieur d'un pli",
+  "shap_en_echantillon_pour_comparaison": {
+    "methode": "modele ajuste sur tout le jeu puis explique sur ce meme jeu ; conserve a titre de comparaison seulement",
+    "top10": [
+      {
+        "gene": "blaKPC",
+        "shap_moyen_absolu": 1.75217,
+        "rang_hors_echantillon": 1
+      },
+      {
+        "gene": "parC",
+        "shap_moyen_absolu": 0.44075,
+        "rang_hors_echantillon": 5
+      },
+      {
+        "gene": "gyrA",
+        "shap_moyen_absolu": 0.38511,
+        "rang_hors_echantillon": 6
+      },
+      {
+        "gene": "bepF",
+        "shap_moyen_absolu": 0.36822,
+        "rang_hors_echantillon": 2
+      },
+      {
+        "gene": "blaOXA",
+        "shap_moyen_absolu": 0.36779,
+        "rang_hors_echantillon": 3
+      },
+      {
+        "gene": "ompK36",
+        "shap_moyen_absolu": 0.3526,
+        "rang_hors_echantillon": 4
+      },
+      {
+        "gene": "blaNDM",
+        "shap_moyen_absolu": 0.29753,
+        "rang_hors_echantillon": 7
+      },
+      {
+        "gene": "blaCTX-M",
+        "shap_moyen_absolu": 0.2464,
+        "rang_hors_echantillon": 8
+      },
+      {
+        "gene": "tet(A)",
+        "shap_moyen_absolu": 0.23792,
+        "rang_hors_echantillon": 9
+      },
+      {
+        "gene": "sul1",
+        "shap_moyen_absolu": 0.1717,
+        "rang_hors_echantillon": 12
+      }
+    ],
+    "genes_communs_aux_deux_top10": 9
+  },
   "rang_des_carbapenemases": {
     "blaKPC": 1,
     "blaNDM": 7,
-    "blaVIM": 110,
-    "blaOXA": 5
+    "blaVIM": 96,
+    "blaOXA": 3
   },
   "calibration": {
     "brier": 0.0747,

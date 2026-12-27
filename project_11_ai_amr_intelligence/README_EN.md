@@ -1,4 +1,4 @@
-# Project 05 · Predicting carbapenem resistance from genotype: what a good performance actually measures
+# Project 05 · Predicting carbapenem resistance from genotype: evaluating the generalisation of predictive models
 
 2,498 *Klebsiella pneumoniae* genomes linked to susceptibility results **measured in a laboratory**, not predicted by another model. Four model families, representations from a protein language model, a generative model and an interpretability analysis, evaluated under two splits: one random, the other forbidding a clonal lineage from appearing on both sides.
 
@@ -8,7 +8,7 @@
 
 Carbapenem resistance in Enterobacterales closes one of the last routine lines of treatment. As sequencing has become affordable, predicting phenotype from genotype is a practical goal: a genome is sometimes obtained faster than a full susceptibility panel.
 
-The literature regularly reports accuracies above 90 %. Such figures raise an interpretation problem specific to bacterial populations. *K. pneumoniae* is structured into clonal lineages: isolates of the same sequence type share nearly all of their genome, their resistance genes and often their phenotype. A random split places these near-twins on both sides of the training–test boundary; the model no longer has to generalise, only to recognise. A study on *Enterococcus* showed that features appearing most informative were in fact negatively correlated with resistance, through the confounding effect of population structure (PMID 39079170).
+The literature regularly reports accuracies above 90 %. Such figures raise an interpretation problem specific to bacterial populations. *K. pneumoniae* is structured into clonal lineages: isolates of the same sequence type share nearly all of their genome, their resistance genes and often their phenotype. A random split places these genetically close genomes on both sides of the training–test boundary; the model no longer has to generalise, only to recognise. A study on *Enterococcus* showed that features appearing most informative were in fact negatively correlated with resistance, through the confounding effect of population structure (PMID 39079170).
 
 ## Research question
 
@@ -58,9 +58,48 @@ Area under the ROC curve, mean of five repetitions, meropenem (n = 2,392; 1,333 
 
 Ertapenem: 0.9855 → 0.9741. Imipenem: 0.9268 → 0.8905.
 
-**The overestimation is real and systematic, but small.** The link between carrying a carbapenemase and being resistant is direct enough to cross clone boundaries. This is the opposite of what the initial warning suggested, and the result is reported as found.
+**The overestimation due to clonal relatedness is real but modest.** The link between carrying a carbapenemase and being resistant is direct enough to cross clone boundaries. This is the opposite of what the initial warning suggested, and the result is reported as found.
 
-### Where prediction actually collapses
+### A third regime: grouping by submission batch
+
+The 2,498 retained genomes come from only 22 submission batches, and **73.4 % of MLST types exist in a single batch**. Forbidding an MLST type from crossing the boundary therefore still lets genomes from the same batch sit on both sides. A batch gathers isolates sequenced, assembled and annotated by one team: their resemblance is not entirely biological.
+
+Same target, three regimes, from a separate script with its own model definitions (the first two columns are recomputed there to stay comparable with the third):
+
+| Model | Random | Grouped by lineage | Grouped by batch |
+|---|---|---|---|
+| Stratified chance (control) | 0.4961 | 0.4980 | 0.5015 |
+| Logistic regression | 0.9642 | 0.9474 | 0.9002 |
+| Random forest | 0.9661 | 0.9527 | 0.9231 |
+| Gradient boosting | 0.9697 | 0.9476 | **0.8915** |
+| *95 % interval, gradient boosting* | *0.961–0.975* | *0.926–0.974* | *0.841–0.973* |
+
+Intervals come from resampling **groups**, not genomes: drawing genomes one by one would treat the 191 ST2096 isolates as 191 independent pieces of information.
+
+**Moving to batch grouping costs 0.0782, that is 3.5 times the loss from clonal grouping.** With only 21 batches the three intervals overlap: what is established is the ordering of the three means and its reproduction across five repetitions, not the exact value of each loss.
+
+### What the genotype knows about provenance
+
+If the model reads where a genome comes from rather than what it contains, provenance should be predictable from that content. Host cannot be used: the 2,400 genomes that report it all carry the same value, *Homo sapiens*. Country is reported for 99.2 %, with six classes above 40 genomes.
+
+Balanced accuracy, six classes, 2,160 genomes, mean of three repetitions:
+
+| Model | Random | Grouped by lineage | Grouped by batch |
+|---|---|---|---|
+| Stratified chance (control) | 0.1726 | 0.1637 | 0.1269 |
+| Logistic regression | 0.7983 | **0.7283** | 0.3842 |
+| Random forest | 0.8039 | 0.7120 | 0.3752 |
+| *Test country seen in training* | *100 %* | *100 %* | *88.6 %* |
+
+**Under clonal grouping, gene content predicts the country at 0.73 against 0.16 for chance.** Meanwhile the share of meropenem-resistant isolates ranges from 1.9 % in Barbados to 86.3 % in Saudi Arabia, and from 0.0 % to 99.0 % across submission batches. A model that reads provenance holds a shortcut to the phenotype that rests on no mechanism.
+
+The drop under batch grouping is partly structural: of the 19 batches with a known country, 18 contain a single one, and 11.4 % of test genomes are asked for a class never seen.
+
+Year is reported for only 1,056 genomes (42.3 %) and two batches carry 886 of them. Under batch grouping the chance control (0.2923) beats the random forest (0.2012): no conclusion is drawn from this target.
+
+This component measures a property of the dataset, not a useful capability. It does not establish that the model *uses* geography, only that the information remains available to it under the usual protocols.
+
+### Performance under lineage-specific evaluation
 
 Training on every lineage but one, testing on that lineage alone, gradient boosting:
 
@@ -80,13 +119,24 @@ Clones whose minority class holds fewer than twenty isolates are excluded from t
 
 ### ESM-2 representations
 
-A 650-million-parameter protein language model (PMID 36927031). Across the whole dataset they add nothing (grouped split, meropenem):
+A 650-million-parameter protein language model (PMID 36927031). Grouped split, meropenem, **common set of 2,389 genomes** — three fewer than pillar 1, because three genomes (`573.98292`, `573.98320`, `573.99113`) have no resistance enzyme surviving curation and therefore no representation to average. The three feature sets cover exactly the same genomes and the same folds:
 
 | Features | Logistic regression | Multilayer perceptron |
 |---|---|---|
 | Gene presence (120 features) | 0.9461 | 0.9302 |
 | ESM-2 representations (1,280 features) | 0.9366 | 0.9397 |
 | Both combined | 0.9286 | 0.9551 |
+
+Comparing two columns of means does not say whether the gap holds. The feature sets were therefore compared **on strictly identical folds**, three repetitions of five grouped folds, giving fifteen paired differences:
+
+| Model | Comparison | Mean difference | Folds in favour | p |
+|---|---|---|---|---|
+| Logistic regression | ESM-2 minus genes | −0.0041 | 7 / 15 | 0.52 |
+| Logistic regression | Both minus genes | **−0.0122** | 3 / 15 | 0.008 |
+| Multilayer perceptron | ESM-2 minus genes | +0.0065 | 9 / 15 | 0.33 |
+| Multilayer perceptron | Both minus genes | **+0.0164** | 12 / 15 | 0.0009 |
+
+**The contribution changes sign with the architecture**: added to gene presence, the representations gain 0.0164 for the perceptron and lose 0.0122 for logistic regression. A 1,280-dimensional vector carries information that 120 indicators do not, but a linear model is diluted by it where a non-linear one turns it into a gain. Fifteen folds give low power: the count of favourable folds is more informative than the threshold.
 
 **The hypothesis tested concerned one specific subset, and it was stated before the computation:** genomes carrying `blaOXA`, where the gene name conflates OXA-48, which hydrolyses carbapenems, with OXA-1, which does not. On 963 genomes (810 R, 153 S):
 
@@ -96,7 +146,7 @@ A 650-million-parameter protein language model (PMID 36927031). Across the whole
 | ESM-2 representations | 0.8003 | **0.8236** |
 | Both combined | 0.7687 | 0.7997 |
 
-**+0.079 in area under the curve, exactly where the gain was predicted and nowhere else.**
+**+0.079 in area under the curve, exactly where the gain was predicted.** On the same paired folds: ESM-2 minus genes, **+0.1116** for the perceptron (14 of 15 folds, p = 0.0001) and **+0.0628** for logistic regression (11 of 15, p = 0.041). Here the gap has the same sign for both architectures. Adding gene presence to the representations brings nothing further: −0.0011 for the perceptron.
 
 ### The generative model: a negative result
 
@@ -163,14 +213,18 @@ Generative methods applied to proteins raise genuine dual-use questions, and a t
 - **Phenotypes come from different laboratories**: several methods and several interpretive standards, unharmonised here.
 - **The genotype depends on a single annotation tool**, at the cost of the 3,923 excluded genomes.
 - **Gene presence is not gene expression**: binary coding ignores copy number, transcription and point mutations.
-- **MLST type is a coarse proxy for relatedness**: two distinct types can still be close, and residual leakage is not measured.
+- **MLST type is a coarse proxy for relatedness**: two distinct types can still be close. A direct genomic distance (average nucleotide identity, SNP counts) would separate better but requires the full assemblies, which were not downloaded; batch grouping bounds the problem by another route without replacing that measure.
+- **The set holds only 22 submission batches**, five of which carry two thirds of the genomes. The 95 % interval under that regime reaches 0.841–0.973: only the ordering of the three regimes is firmly established.
+- **Host and year are not usable**: host takes a single value, and year is missing for 57.7 % of the set.
 - **No data from Benin**: the set is dominated by North American and European genomes. Nothing licenses transposing these results to the Beninese hospital setting that motivates the work.
 - **The generative model does not succeed**: this component documents a failure, not a usable method.
 
 ## Next steps
 
 - Apply a breakpoint table to the 6,939 measurements without a categorical reading.
-- Replace MLST grouping with grouping based on a genomic distance, to measure residual leakage.
+- Replace MLST grouping with grouping based on a genomic distance computed from the assemblies.
+- Repeat the analysis on a set gathering more submission batches.
+- Separate, within what the batch contributes, the technical part from the part tied to each collection's sampling intent.
 - Look for the determinants of within-clone variation, in particular porin alterations and carbapenemase gene copy number.
 - Assess what the prediction becomes on West African isolates, once such paired genotype–phenotype data are available.
 
@@ -186,10 +240,13 @@ python3 scripts/pilier2_embeddings.py    # ESM-2 (≈ 33 min on 4 cores, 2.6 GB 
 python3 scripts/pilier2_modele.py
 python3 scripts/pilier3_vae.py
 python3 scripts/pilier4_xai.py
+python3 scripts/pilier5_metadonnees.py   # metadata + three grouping regimes
 python3 scripts/figures.py
 ```
 
 All random seeds are fixed. SHA-256 digests of the downloaded files are recorded in `data/sources.json`.
+
+Published results were obtained with **scikit-learn 1.10**, which deprecated `LogisticRegression`'s `C` parameter in favour of `alpha` (`alpha = 1/C`), with removal announced for 1.14: writing one breaks before 1.10, writing the other will break after 1.14. The scripts go through `scripts/compat.py`, which picks the parameter for the installed version. The regularisation strength is `alpha = 1.0`, the library default, not tuned by grid search.
 
 ## Status
 

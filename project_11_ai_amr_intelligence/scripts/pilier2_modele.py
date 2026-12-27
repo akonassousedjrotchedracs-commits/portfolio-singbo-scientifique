@@ -40,6 +40,11 @@ from sklearn.neural_network import MLPClassifier
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
+# Import d'un module frere : « python3 -I » retire le repertoire du script
+# de sys.path, il faut donc l'y remettre explicitement.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from compat import regression_logistique  # noqa: E402
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from pilier1_ml import GRAINE, charger  # noqa: E402
 
@@ -103,6 +108,66 @@ def evaluer(X, y, groupes, regime, modeles, graine=GRAINE) -> dict:
                   for k, v in d.items()} for nom, d in scores.items()}
 
 
+def comparaison_appariee(jeux: dict, y, groupes, modeles, graines=(0, 1, 2)) -> dict:
+    """Compare les jeux de variables sur des plis strictement identiques.
+
+    Une difference de moyennes entre deux colonnes d'un tableau ne dit pas si
+    l'ecart tient : les deux mesures peuvent varier ensemble d'un pli a l'autre.
+    Ici, les memes plis servent a tous les jeux de variables et a tous les
+    modeles, ce qui permet de soustraire pli a pli et de regarder la
+    distribution des differences plutot que celle des valeurs.
+
+    Trois repetitions de 5 plis donnent 15 differences appariees. C'est peu : le
+    test de Wilcoxon rapporte ci-dessous a une puissance faible et une valeur p
+    au-dessus de 0,05 n'y signifie pas l'absence d'effet. La moyenne des
+    differences et leur signe sont plus informatifs que le test lui-meme.
+    """
+    from scipy.stats import wilcoxon
+
+    par_cle: dict[tuple[str, str], list[float]] = collections.defaultdict(list)
+    for graine in graines:
+        plis = list(StratifiedGroupKFold(5, shuffle=True, random_state=GRAINE + graine)
+                    .split(next(iter(jeux.values())), y, groups=groupes))
+        for app, test in plis:
+            for nom_jeu, X in jeux.items():
+                for nom_mod, fabrique in modeles.items():
+                    m = fabrique()
+                    m.fit(X[app], y[app])
+                    prob = m.predict_proba(X[test])[:, 1]
+                    par_cle[(nom_jeu, nom_mod)].append(
+                        float(roc_auc_score(y[test], prob)))
+
+    sortie: dict = {
+        "methode": ("3 repetitions de 5 plis groupes par type MLST, plis "
+                    "identiques pour tous les jeux de variables et tous les "
+                    "modeles ; differences calculees pli a pli"),
+        "n_plis_apparies": len(next(iter(par_cle.values()))),
+        "reserve": ("15 plis apparies donnent une puissance faible ; une valeur "
+                    "p elevee ne demontre pas l'absence de difference"),
+        "aires_moyennes": {f"{j} · {m}": round(float(np.mean(v)), 4)
+                           for (j, m), v in par_cle.items()},
+        "differences": {},
+    }
+    noms_jeux = list(jeux)
+    for nom_mod in modeles:
+        for i, a1 in enumerate(noms_jeux):
+            for a2 in noms_jeux[i + 1:]:
+                v1 = np.array(par_cle[(a1, nom_mod)])
+                v2 = np.array(par_cle[(a2, nom_mod)])
+                d = v2 - v1
+                if np.allclose(d, 0):
+                    continue
+                stat, pv = wilcoxon(d)
+                sortie["differences"][f"{nom_mod} : {a2} moins {a1}"] = {
+                    "difference_moyenne": round(float(d.mean()), 4),
+                    "ecart_type_des_differences": round(float(d.std()), 4),
+                    "plis_ou_le_second_fait_mieux": int((d > 0).sum()),
+                    "sur": int(len(d)),
+                    "wilcoxon_p": round(float(pv), 4),
+                }
+    return sortie
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--cible", default="meropenem")
@@ -112,7 +177,9 @@ def main() -> int:
     rep, produits, tri_effectifs = representations_par_genome()
     print(f"  {len(rep)} genomes avec au moins une beta-lactamase representee")
 
+    n_pilier1 = len(ids)
     garde = np.array([i for i, g in enumerate(ids) if g in rep])
+    ecartes = [g for g in ids if g not in rep]
     Xg, y, groupes, ids = Xg[garde], y[garde], groupes[garde], ids[garde]
     Xe = np.vstack([rep[g] for g in ids])
     print(f"  jeu commun : {len(y)} genomes (R={int(y.sum())}, S={int((1 - y).sum())}), "
@@ -122,7 +189,7 @@ def main() -> int:
     modeles = {
         "Regression logistique": lambda: Pipeline([
             ("ech", StandardScaler()),
-            ("clf", LogisticRegression(max_iter=5000, alpha=1.0,
+            ("clf", regression_logistique(max_iter=5000,
                                        random_state=GRAINE))]),
         "Perceptron multicouche": lambda: Pipeline([
             ("ech", StandardScaler()),
@@ -142,6 +209,22 @@ def main() -> int:
         "cible": args.cible,
         "n_genomes": int(len(y)), "n_resistants": int(y.sum()),
         "n_types_mlst": len(set(groupes)),
+        # Le pilier 1 travaille sur un genome de plus que ce pilier des lors
+        # qu'aucune de ses beta-lactamases ne survit au tri de la section 4.3.
+        # L'ecart est explicite ici pour qu'un lecteur qui compare les deux
+        # tableaux n'ait pas a le deviner.
+        "rapprochement_avec_le_pilier_1": {
+            "n_genomes_pilier_1": int(n_pilier1),
+            "n_genomes_ce_pilier": int(len(y)),
+            "ecart": int(n_pilier1 - len(y)),
+            "motif": ("genomes sans aucune enzyme de resistance retenue par le "
+                      "tri des beta-lactamases, donc sans representation ESM-2 "
+                      "a moyenner"),
+            "genomes_ecartes": sorted(ecartes),
+            "comparaisons_sur_jeu_identique": (
+                "les trois jeux de variables (genes, esm2, genes+esm2) portent "
+                "sur exactement les memes genomes et les memes plis"),
+        },
         "dimensions": {k: int(v.shape[1]) for k, v in jeux.items()},
         "sequences_esm2": tri_effectifs,
         "resultats": {},
@@ -174,6 +257,24 @@ def main() -> int:
                 "n": int(sel.sum()), "n_resistants": int(y[sel].sum()),
                 "n_sensibles": int((1 - y[sel]).sum()),
                 "regime": "groupe_par_mlst", "resultats": sous}
+
+            print("     comparaison appariee sur les memes plis")
+            rapport["sous_ensemble_blaOXA"]["comparaison_appariee"] = (
+                comparaison_appariee({k: v[sel] for k, v in jeux.items()},
+                                     y[sel], groupes[sel], modeles))
+            for cle, d in rapport["sous_ensemble_blaOXA"][
+                    "comparaison_appariee"]["differences"].items():
+                print(f"       {cle} : {d['difference_moyenne']:+.4f} "
+                      f"({d['plis_ou_le_second_fait_mieux']}/{d['sur']} plis, "
+                      f"p = {d['wilcoxon_p']:.4f})")
+
+    print("\n  ── COMPARAISON APPARIEE SUR LE JEU COMPLET")
+    rapport["comparaison_appariee_jeu_complet"] = comparaison_appariee(
+        jeux, y, groupes, modeles)
+    for cle, d in rapport["comparaison_appariee_jeu_complet"]["differences"].items():
+        print(f"     {cle} : {d['difference_moyenne']:+.4f} "
+              f"({d['plis_ou_le_second_fait_mieux']}/{d['sur']} plis, "
+              f"p = {d['wilcoxon_p']:.4f})")
 
     # quelles variantes d'enzyme sont effectivement presentes
     noms_produits = collections.Counter()

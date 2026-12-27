@@ -760,6 +760,207 @@ class ProjetCarbapenemesPredictionTests(unittest.TestCase):
         self.assertGreater(p2["sequences_esm2"]["ramenees"], retenues,
                            "le tri n'a rien ecarte : la requete etait-elle bien trop large ?")
 
+    def _tableau(self, fiche, amorce):
+        """Renvoie {libelle de la premiere cellule: [cellules]} du tableau vise."""
+        i = fiche.index(amorce)
+        tableau = fiche[i:fiche.index("</table>", i)]
+        lignes = {}
+        for ligne in re.findall(r"<tr>(.*?)</tr>", tableau, re.S):
+            cellules = re.findall(r"<td[^>]*>(.*?)</td>", ligne, re.S)
+            if cellules:
+                lignes[re.sub(r"<[^>]+>", "", cellules[0]).strip()] = cellules
+        return lignes
+
+    def test_37_le_tableau_des_trois_regimes_concorde_cellule_par_cellule(self):
+        """Les trois colonnes du tableau 5.1 bis viennent du pilier 5.
+
+        Le controle porte sur chaque cellule et non sur la presence du nombre
+        dans la page : plusieurs de ces valeurs figurent aussi dans le resume,
+        si bien qu'une colonne intervertie passerait autrement inapercue.
+        """
+        lignes = self._tableau(self.fiche(),
+                               "Aire sous la courbe ROC sous trois régimes de découpage")
+        r = self.rapport("pilier5_metadonnees.json")["resistance_sous_les_trois_regimes"]
+        correspondance = {"Hasard stratifié (témoin)": "Hasard stratifie",
+                          "Régression logistique": "Regression logistique",
+                          "Forêt aléatoire": "Foret aleatoire",
+                          "Gradient boosté": "XGBoost"}
+        ecarts = []
+        for libelle, modele in correspondance.items():
+            self.assertIn(libelle, lignes, f"ligne absente : {libelle}")
+            for colonne, regime in ((1, "aleatoire"), (2, "groupe_par_mlst"),
+                                    (3, "groupe_par_lot")):
+                attendu = self.fr(
+                    r["regimes"][regime]["modeles"][modele]["roc_auc"]["moyenne"])
+                obtenu = re.sub(r"<[^>]+>", "", lignes[libelle][colonne]).strip()
+                if obtenu != attendu:
+                    ecarts.append(f"{libelle} / {regime} : fiche {obtenu}, "
+                                  f"rapport {attendu}")
+        self.assertEqual(ecarts, [], "tableau des trois régimes :\n" + "\n".join(ecarts))
+
+    def test_38_le_groupement_par_lot_retire_plus_que_le_groupement_clonal(self):
+        """Le resultat central du pilier 5 doit rester vrai dans les rapports.
+
+        Si un rejeu inversait l'ordre des deux pertes, la fiche affirmerait le
+        contraire de ses propres donnees. Le test echoue alors, au lieu de
+        laisser passer l'affirmation.
+        """
+        r = self.rapport("pilier5_metadonnees.json")["resistance_sous_les_trois_regimes"]
+        aires = {reg: r["regimes"][reg]["modeles"]["XGBoost"]["roc_auc"]["moyenne"]
+                 for reg in ("aleatoire", "groupe_par_mlst", "groupe_par_lot")}
+        perte_clone = aires["aleatoire"] - aires["groupe_par_mlst"]
+        perte_lot = aires["aleatoire"] - aires["groupe_par_lot"]
+        self.assertGreater(
+            perte_lot, perte_clone,
+            f"la fiche affirme que le groupement par lot retire davantage, "
+            f"or lot={perte_lot:.4f} et clone={perte_clone:.4f}")
+        facteur = perte_lot / perte_clone
+        self.assertIn(f"{facteur:.1f}".replace(".", ","), self.fiche(),
+                      f"le facteur annonce dans la fiche ne vaut plus {facteur:.1f}")
+
+    def test_39_la_prediction_du_pays_est_publiee_avec_son_temoin(self):
+        """Une exactitude equilibree ne se lit pas sans son temoin au hasard.
+
+        Avec six classes desequilibrees, 0,73 ne veut rien dire seul. Le test
+        exige que la valeur ET celle du temoin figurent dans le tableau.
+        """
+        lignes = self._tableau(self.fiche(),
+                               "Prédiction du pays depuis la seule présence de gènes")
+        c = self.rapport("pilier5_metadonnees.json")["cibles"]["pays"]
+        ecarts = []
+        for libelle, modele in (("Hasard stratifié (témoin)", "Hasard stratifie"),
+                                ("Régression logistique", "Regression logistique"),
+                                ("Forêt aléatoire", "Foret aleatoire")):
+            self.assertIn(libelle, lignes, f"ligne absente : {libelle}")
+            for colonne, regime in ((1, "aleatoire"), (2, "groupe_par_mlst"),
+                                    (3, "groupe_par_lot")):
+                attendu = self.fr(c["regimes"][regime]["modeles"][modele]
+                                  ["exactitude_equilibree"]["moyenne"])
+                obtenu = re.sub(r"<[^>]+>", "", lignes[libelle][colonne]).strip()
+                if obtenu != attendu:
+                    ecarts.append(f"{libelle} / {regime} : fiche {obtenu}, "
+                                  f"rapport {attendu}")
+        self.assertEqual(ecarts, [], "tableau du pays :\n" + "\n".join(ecarts))
+        self.assertGreater(
+            c["regimes"]["groupe_par_mlst"]["modeles"]["Regression logistique"]
+            ["exactitude_equilibree"]["moyenne"],
+            3 * c["regimes"]["groupe_par_mlst"]["modeles"]["Hasard stratifie"]
+            ["exactitude_equilibree"]["moyenne"],
+            "la fiche conclut que la geographie est lisible sous groupement "
+            "clonal ; le rapport ne le montre plus")
+
+    def test_40_l_hote_est_declare_impossible_et_aucun_modele_ne_le_predit(self):
+        """Une cible sans variation ne doit jamais etre presentee comme predite.
+
+        Le jeu ne contient qu'une valeur d'hote. Le rapport doit le dire, la
+        fiche doit le dire, et aucun resultat de prediction d'hote ne doit
+        exister.
+        """
+        h = self.rapport("pilier5_metadonnees.json")["cibles"]["hote"]
+        self.assertTrue(h.get("impossible"),
+                        "l'hote n'est plus declare impossible dans le rapport")
+        self.assertNotIn("regimes", h,
+                         "un resultat de prediction d'hote a ete publie alors "
+                         "que la cible n'a qu'une seule classe")
+        fiche = self.fiche()
+        self.assertIn("Homo sapiens", fiche)
+        self.assertIn("aucun modèle n’a été entraîné", fiche,
+                      "la fiche ne dit plus qu'aucun modele d'hote n'a ete entraine")
+
+    def test_41_la_comparaison_esm2_est_appariee_et_son_signe_est_publie(self):
+        """L'apport d'ESM-2 change de signe selon l'architecture.
+
+        C'est une correction d'une affirmation anterieure, qui disait l'apport
+        nul partout. Le test verifie que les deux signes sont bien ceux des
+        rapports, pour qu'un rejeu ne laisse pas la phrase derriere lui.
+        """
+        c = self.rapport("pilier2_meropenem.json")["comparaison_appariee_jeu_complet"]
+        lr = c["differences"]["Regression logistique : genes+esm2 moins genes"]
+        mlp = c["differences"]["Perceptron multicouche : genes+esm2 moins genes"]
+        self.assertLess(lr["difference_moyenne"], 0,
+                        "la fiche annonce une perte pour la regression logistique")
+        self.assertGreater(mlp["difference_moyenne"], 0,
+                           "la fiche annonce un gain pour le perceptron")
+        fiche = self.fiche()
+        for d in (lr, mlp):
+            valeur = self.fr(abs(d["difference_moyenne"]))
+            self.assertIn(valeur, fiche,
+                          f"différence appariée {valeur} absente de la fiche")
+        self.assertGreaterEqual(c["n_plis_apparies"], 15,
+                                "moins de plis apparies qu'annonce dans la fiche")
+
+    def test_42_les_valeurs_de_shapley_sont_calculees_hors_echantillon(self):
+        """Les contributions publiees ne doivent pas venir du jeu d'apprentissage.
+
+        Le controle porte sur le rapport, pas sur le code : il compare le
+        tableau de la fiche aux valeurs hors echantillon, si bien que revenir a
+        un calcul en echantillon fait diverger les deux des le rejeu.
+        """
+        r = self.rapport("pilier4_meropenem.json")
+        self.assertIn("plis de test", r.get("shap_methode", ""),
+                      "le rapport ne declare plus un calcul sur les plis de test")
+        comparaison = r.get("shap_en_echantillon_pour_comparaison")
+        self.assertIsNotNone(
+            comparaison, "la comparaison avec le calcul en echantillon a disparu")
+        # Controle discriminant : si le code revenait a un calcul en
+        # echantillon, shap_top20 vaudrait exactement les valeurs conservees
+        # pour comparaison. Les deux doivent donc differer.
+        publie = {d["gene"]: d["shap_moyen_absolu"] for d in r["shap_top20"][:10]}
+        dedans = {d["gene"]: d["shap_moyen_absolu"] for d in comparaison["top10"]}
+        communs = set(publie) & set(dedans)
+        self.assertTrue(
+            any(publie[g] != dedans[g] for g in communs),
+            "les valeurs publiees sont identiques a celles calculees en "
+            "echantillon : le calcul hors echantillon a disparu")
+        lignes = self._tableau(self.fiche(),
+                               "Dix variables les plus influentes")
+        ecarts = []
+        for rang, attendu in enumerate(r["shap_top20"][:10], start=1):
+            cellules = lignes.get(str(rang))
+            self.assertIsNotNone(cellules, f"rang {rang} absent du tableau")
+            gene = re.sub(r"<[^>]+>", "", cellules[1]).strip()
+            valeur = re.sub(r"<[^>]+>", "", cellules[2]).strip()
+            if gene != attendu["gene"] or valeur != self.fr(attendu["shap_moyen_absolu"]):
+                ecarts.append(f"rang {rang} : fiche {gene} {valeur}, "
+                              f"rapport {attendu['gene']} "
+                              f"{self.fr(attendu['shap_moyen_absolu'])}")
+        self.assertEqual(ecarts, [], "tableau SHAP :\n" + "\n".join(ecarts))
+
+    def test_43_le_vae_publie_ses_deux_protocoles_de_sonde(self):
+        """Le protocole permissif ne doit pas etre publie seul.
+
+        Il surestime, et l'ecart est mesure. Le test exige que les deux chiffres
+        existent et que la fiche cite le strict.
+        """
+        r = self.rapport("pilier3_vae.json")
+        e = r.get("ecart_entre_protocoles_de_la_sonde")
+        self.assertIsNotNone(e, "l'ecart entre protocoles n'est plus publie")
+        self.assertGreater(e["permissif"], e["strict"],
+                           "le protocole permissif ne surestime plus ; la fiche "
+                           "affirme pourtant qu'il surestime")
+        self.assertIn(self.fr(e["strict"]), self.fiche(),
+                      "la valeur du protocole strict est absente de la fiche")
+
+    def test_44_la_regression_logistique_passe_par_le_module_de_compatibilite(self):
+        """Aucun script ne doit fixer « C » ou « alpha » en dur.
+
+        scikit-learn 1.10 a deprecie « C » au profit d'« alpha », avec retrait
+        en 1.14 : ecrire l'un casse avant 1.10, l'autre cassera apres. Le test
+        echoue si un script contourne scripts/compat.py.
+        """
+        dossier = self.DOSSIER / "scripts"
+        fautifs = []
+        for chemin in sorted(dossier.glob("*.py")):
+            if chemin.name == "compat.py":
+                continue
+            texte = chemin.read_text(encoding="utf-8")
+            for appel in re.findall(r"LogisticRegression\(([^)]*)\)", texte, re.S):
+                if re.search(r"\b(C|alpha)\s*=", appel):
+                    fautifs.append(f"{chemin.name} : LogisticRegression({appel.strip()[:60]})")
+        self.assertEqual(fautifs, [],
+                         "régularisation fixée en dur au lieu de compat.py :\n"
+                         + "\n".join(fautifs))
+
     def test_36_les_empreintes_des_fichiers_sources_sont_publiees(self):
         def empreintes(noeud, chemin=""):
             """Les deux manifestes n'ont pas la meme forme : l'un liste des

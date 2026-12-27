@@ -76,33 +76,72 @@ def main() -> int:
     }
 
     # 1. importance
-    print("  1/3 importance des variables")
+    #
+    # Les contributions sont calculees HORS ECHANTILLON. Pour chaque pli, un
+    # modele est ajuste sur le seul pli d'apprentissage, puis ses valeurs SHAP
+    # sont evaluees sur le pli de test. Chaque genome est ainsi explique par un
+    # modele qui ne l'a pas vu, et les cinq plis couvrent le jeu exactement une
+    # fois. La version en echantillon, celle de la premiere redaction de ce
+    # pilier, est conservee a cote pour montrer ce que la precaution change.
+    print("  1/3 importance des variables, hors echantillon")
     import shap
-    m_plein = XGBClassifier(n_estimators=400, max_depth=5, learning_rate=0.08,
-                            subsample=0.9, colsample_bytree=0.9, reg_lambda=1.0,
-                            eval_metric="logloss", n_jobs=4, random_state=GRAINE,
-                            tree_method="hist").fit(X, y)
-    vals = shap.TreeExplainer(m_plein).shap_values(X)
-    moy = np.abs(vals).mean(axis=0)
+
+    def modele_xgb():
+        return XGBClassifier(n_estimators=400, max_depth=5, learning_rate=0.08,
+                             subsample=0.9, colsample_bytree=0.9, reg_lambda=1.0,
+                             eval_metric="logloss", n_jobs=4,
+                             random_state=GRAINE, tree_method="hist")
+
+    shap_hors = np.zeros_like(X, dtype=float)
+    perms = []
+    for k, (app, test) in enumerate(plis, start=1):
+        m_pli = modele_xgb().fit(X[app], y[app])
+        shap_hors[test] = shap.TreeExplainer(m_pli).shap_values(X[test])
+        perm_k = permutation_importance(m_pli, X[test], y[test], n_repeats=15,
+                                        random_state=GRAINE, scoring="roc_auc",
+                                        n_jobs=2)
+        perms.append(perm_k.importances_mean)
+        print(f"     pli {k}/5 explique")
+
+    moy = np.abs(shap_hors).mean(axis=0)
     ordre = np.argsort(moy)[::-1]
     rapport["shap_top20"] = [
         {"gene": noms[i], "shap_moyen_absolu": round(float(moy[i]), 5),
          "presence_pct": round(float(X[:, i].mean() * 100), 1)}
         for i in ordre[:20]]
+    rapport["shap_methode"] = (
+        "valeurs calculees sur les plis de test, par des modeles ajustes sur le "
+        "seul pli d'apprentissage correspondant ; moyenne des valeurs absolues "
+        "sur les 5 plis, qui couvrent chaque genome une fois")
 
-    # importance par permutation, calculee hors echantillon sur un pli
-    app, test = plis[0]
-    m_pli = XGBClassifier(n_estimators=400, max_depth=5, learning_rate=0.08,
-                          subsample=0.9, colsample_bytree=0.9, reg_lambda=1.0,
-                          eval_metric="logloss", n_jobs=4, random_state=GRAINE,
-                          tree_method="hist").fit(X[app], y[app])
-    perm = permutation_importance(m_pli, X[test], y[test], n_repeats=15,
-                                  random_state=GRAINE, scoring="roc_auc", n_jobs=2)
-    o2 = np.argsort(perm.importances_mean)[::-1]
+    # importance par permutation, agregee sur les cinq plis
+    P = np.vstack(perms)
+    o2 = np.argsort(P.mean(axis=0))[::-1]
     rapport["permutation_top20"] = [
-        {"gene": noms[i], "perte_roc_auc": round(float(perm.importances_mean[i]), 5),
-         "ecart_type": round(float(perm.importances_std[i]), 5)}
+        {"gene": noms[i], "perte_roc_auc": round(float(P[:, i].mean()), 5),
+         "ecart_type_entre_plis": round(float(P[:, i].std()), 5)}
         for i in o2[:20]]
+    rapport["permutation_methode"] = (
+        "moyenne sur les 5 plis de test ; l'ecart type rapporte est celui des "
+        "moyennes entre plis, non celui des repetitions a l'interieur d'un pli")
+
+    # comparaison : la meme mesure en echantillon, comme reference
+    m_plein = modele_xgb().fit(X, y)
+    moy_dedans = np.abs(shap.TreeExplainer(m_plein).shap_values(X)).mean(axis=0)
+    ordre_dedans = np.argsort(moy_dedans)[::-1]
+    rang_hors = {noms[i]: r + 1 for r, i in enumerate(ordre)}
+    rapport["shap_en_echantillon_pour_comparaison"] = {
+        "methode": ("modele ajuste sur tout le jeu puis explique sur ce meme "
+                    "jeu ; conserve a titre de comparaison seulement"),
+        "top10": [{"gene": noms[i],
+                   "shap_moyen_absolu": round(float(moy_dedans[i]), 5),
+                   "rang_hors_echantillon": rang_hors.get(noms[i])}
+                  for i in ordre_dedans[:10]],
+        "genes_communs_aux_deux_top10": len(
+            {noms[i] for i in ordre_dedans[:10]} & {noms[i] for i in ordre[:10]}),
+    }
+    print(f"     genes communs aux deux classements de tete : "
+          f"{rapport['shap_en_echantillon_pour_comparaison']['genes_communs_aux_deux_top10']}/10")
 
     rang = {noms[i]: int(r) + 1 for r, i in enumerate(ordre)}
     rapport["rang_des_carbapenemases"] = {

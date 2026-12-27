@@ -48,6 +48,67 @@ def pire_clone(rapport: dict) -> tuple[float, str] | tuple[None, None]:
     return pire["modeles"][MODELE]["roc_auc"], pire["clone"]
 
 
+def figure_regimes(ax=None) -> None:
+    """Trois protocoles sur la meme cible : resistance au meropeneme.
+
+    La figure du pilier 1 comparait deux decoupages. Celle-ci en ajoute un
+    troisieme, le groupement par lot de soumission, et montre qu'il retire
+    bien davantage que le groupement par lignee clonale.
+    """
+    chemin = RESULTATS / "pilier5_metadonnees.json"
+    if not chemin.exists():
+        print("  absent, figure des regimes ignoree : pilier5_metadonnees.json")
+        return
+    r = json.loads(chemin.read_text(encoding="utf-8"))
+
+    regimes = [("aleatoire", "Aléatoire"),
+               ("groupe_par_mlst", "Groupé par\nlignée clonale"),
+               ("groupe_par_lot", "Groupé par\nlot de soumission")]
+    modeles = [("Regression logistique", "Régression logistique", TURQUOISE_PALE),
+               ("Foret aleatoire", "Forêt aléatoire", TURQUOISE),
+               ("XGBoost", "Gradient boosté", ENCRE)]
+
+    x = np.arange(len(regimes))
+    largeur = 0.26
+    fig, ax = plt.subplots(figsize=(9.5, 4.6))
+    ax.set_axisbelow(True)
+    ax.grid(axis="y", color=TRAME, linewidth=0.9)
+
+    for k, (cle, libelle, couleur) in enumerate(modeles):
+        vals = [r["resistance_sous_les_trois_regimes"]["regimes"][reg]["modeles"]
+                [cle]["roc_auc"]["moyenne"] for reg, _ in regimes]
+        barres = ax.bar(x + (k - 1) * largeur, vals, largeur, color=couleur, label=libelle)
+        for barre, v in zip(barres, vals):
+            ax.text(barre.get_x() + barre.get_width() / 2, v + 0.012, f"{v:.3f}",
+                    ha="center", va="bottom", fontsize=8, color=ENCRE)
+
+    temoin = r["resistance_sous_les_trois_regimes"]["regimes"]["aleatoire"]["modeles"][
+        "Hasard stratifie"]["roc_auc"]["moyenne"]
+    ax.axhline(temoin, color=GRIS, linestyle="--", linewidth=1.1)
+    ax.text(-0.46, temoin + 0.035, "témoin au hasard", fontsize=8, color=GRIS,
+            ha="left", va="bottom")
+
+    ax.set_xticks(x)
+    ax.set_xticklabels([t for _, t in regimes], fontsize=9, color=ENCRE)
+    ax.set_ylim(0, 1.08)
+    ax.set_ylabel("Aire sous la courbe ROC", fontsize=9.5, color=ENCRE)
+    ax.set_title("Grouper par lot de soumission retire plus que grouper par clone",
+                 fontsize=11.5, color=ENCRE, pad=12)
+    ax.tick_params(colors=GRIS, labelsize=9)
+    for cote in ("top", "right"):
+        ax.spines[cote].set_visible(False)
+    for cote in ("left", "bottom"):
+        ax.spines[cote].set_color(TRAME)
+    ax.legend(fontsize=8.5, frameon=False, labelcolor=ENCRE, ncol=3,
+              loc="upper center", bbox_to_anchor=(0.5, -0.13),
+              columnspacing=1.4, handlelength=1.5)
+
+    sortie = RESULTATS / "fig_regimes_de_groupement.png"
+    fig.savefig(sortie, dpi=160, bbox_inches="tight", facecolor="white")
+    plt.close(fig)
+    print(f"  ecrit : {sortie.relative_to(RACINE)}")
+
+
 def main() -> None:
     noms, alea, groupe, clone, etiquettes = [], [], [], [], []
     for cle, libelle in ANTIBIOTIQUES:
@@ -124,3 +185,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+    figure_regimes()

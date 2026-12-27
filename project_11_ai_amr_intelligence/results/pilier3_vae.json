@@ -1,5 +1,5 @@
 {
-  "calcule_utc": "2026-12-27T10:36:06+00:00",
+  "calcule_utc": "2026-12-27T11:56:30+00:00",
   "avertissement": "Aucune sequence d'acides amines n'est produite. Le modele echantillonne dans l'espace des representations ESM-2 uniquement.",
   "n_representations": 447,
   "dimension": 1280,
@@ -50,11 +50,44 @@
     }
   ],
   "separation_des_carbapenemases": {
+    "protocole": "permissif",
+    "reserve": "le VAE a vu 85 % des points evalues et la normalisation a ete calculee sur tous : voir separation_des_carbapenemases_protocole_strict",
     "methode": "sonde lineaire en validation croisee a 5 plis ; l'etiquette n'a jamais servi a l'entrainement du VAE",
     "roc_auc_depuis_l_espace_latent": 0.9355,
     "roc_auc_depuis_les_representations_brutes": 0.9949,
     "n_carbapenemases": 35,
     "n_autres": 412
+  },
+  "separation_des_carbapenemases_protocole_strict": {
+    "methode": "normalisation, VAE et sonde entierement a l'interieur de la validation croisee : pour chaque pli, les statistiques de normalisation et le VAE sont estimes sur le seul pli d'apprentissage, puis le pli de test est projete",
+    "roc_auc_depuis_l_espace_latent": {
+      "moyenne": 0.9055,
+      "ecart_type_entre_plis": 0.0784,
+      "par_pli": [
+        0.9897,
+        0.8967,
+        0.9164,
+        0.9617,
+        0.7631
+      ]
+    },
+    "roc_auc_depuis_les_representations_brutes": {
+      "moyenne": 0.9969,
+      "ecart_type_entre_plis": 0.0045,
+      "par_pli": [
+        0.9983,
+        0.988,
+        1.0,
+        0.9983,
+        1.0
+      ]
+    },
+    "protocole": "strict"
+  },
+  "ecart_entre_protocoles_de_la_sonde": {
+    "permissif": 0.9355,
+    "strict": 0.9055,
+    "surestimation_du_protocole_permissif": 0.03
   },
   "comparaison_des_distributions": {
     "moyenne_ecart_absolu_par_dimension": 0.07236,

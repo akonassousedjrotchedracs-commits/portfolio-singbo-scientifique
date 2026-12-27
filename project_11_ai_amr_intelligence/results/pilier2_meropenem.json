@@ -1,9 +1,21 @@
 {
-  "calcule_utc": "2026-12-27T11:13:56+00:00",
+  "calcule_utc": "2026-12-27T12:11:21+00:00",
   "cible": "meropenem",
   "n_genomes": 2389,
   "n_resistants": 1333,
   "n_types_mlst": 451,
+  "rapprochement_avec_le_pilier_1": {
+    "n_genomes_pilier_1": 2392,
+    "n_genomes_ce_pilier": 2389,
+    "ecart": 3,
+    "motif": "genomes sans aucune enzyme de resistance retenue par le tri des beta-lactamases, donc sans representation ESM-2 a moyenner",
+    "genomes_ecartes": [
+      "573.98292",
+      "573.98320",
+      "573.99113"
+    ],
+    "comparaisons_sur_jeu_identique": "les trois jeux de variables (genes, esm2, genes+esm2) portent sur exactement les memes genomes et les memes plis"
+  },
   "dimensions": {
     "genes": 120,
     "esm2": 1280,
@@ -296,6 +308,120 @@
             0.0778
           ]
         }
+      }
+    },
+    "comparaison_appariee": {
+      "methode": "3 repetitions de 5 plis groupes par type MLST, plis identiques pour tous les jeux de variables et tous les modeles ; differences calculees pli a pli",
+      "n_plis_apparies": 15,
+      "reserve": "15 plis apparies donnent une puissance faible ; une valeur p elevee ne demontre pas l'absence de difference",
+      "aires_moyennes": {
+        "genes · Regression logistique": 0.7261,
+        "genes · Perceptron multicouche": 0.7166,
+        "esm2 · Regression logistique": 0.7889,
+        "esm2 · Perceptron multicouche": 0.8283,
+        "genes+esm2 · Regression logistique": 0.7544,
+        "genes+esm2 · Perceptron multicouche": 0.8271
+      },
+      "differences": {
+        "Regression logistique : esm2 moins genes": {
+          "difference_moyenne": 0.0628,
+          "ecart_type_des_differences": 0.0963,
+          "plis_ou_le_second_fait_mieux": 11,
+          "sur": 15,
+          "wilcoxon_p": 0.0413
+        },
+        "Regression logistique : genes+esm2 moins genes": {
+          "difference_moyenne": 0.0282,
+          "ecart_type_des_differences": 0.0764,
+          "plis_ou_le_second_fait_mieux": 9,
+          "sur": 15,
+          "wilcoxon_p": 0.3894
+        },
+        "Regression logistique : genes+esm2 moins esm2": {
+          "difference_moyenne": -0.0346,
+          "ecart_type_des_differences": 0.0559,
+          "plis_ou_le_second_fait_mieux": 4,
+          "sur": 15,
+          "wilcoxon_p": 0.0554
+        },
+        "Perceptron multicouche : esm2 moins genes": {
+          "difference_moyenne": 0.1116,
+          "ecart_type_des_differences": 0.0816,
+          "plis_ou_le_second_fait_mieux": 14,
+          "sur": 15,
+          "wilcoxon_p": 0.0001
+        },
+        "Perceptron multicouche : genes+esm2 moins genes": {
+          "difference_moyenne": 0.1105,
+          "ecart_type_des_differences": 0.081,
+          "plis_ou_le_second_fait_mieux": 13,
+          "sur": 15,
+          "wilcoxon_p": 0.0003
+        },
+        "Perceptron multicouche : genes+esm2 moins esm2": {
+          "difference_moyenne": -0.0011,
+          "ecart_type_des_differences": 0.0369,
+          "plis_ou_le_second_fait_mieux": 7,
+          "sur": 15,
+          "wilcoxon_p": 0.9341
+        }
+      }
+    }
+  },
+  "comparaison_appariee_jeu_complet": {
+    "methode": "3 repetitions de 5 plis groupes par type MLST, plis identiques pour tous les jeux de variables et tous les modeles ; differences calculees pli a pli",
+    "n_plis_apparies": 15,
+    "reserve": "15 plis apparies donnent une puissance faible ; une valeur p elevee ne demontre pas l'absence de difference",
+    "aires_moyennes": {
+      "genes · Regression logistique": 0.9437,
+      "genes · Perceptron multicouche": 0.9361,
+      "esm2 · Regression logistique": 0.9396,
+      "esm2 · Perceptron multicouche": 0.9426,
+      "genes+esm2 · Regression logistique": 0.9315,
+      "genes+esm2 · Perceptron multicouche": 0.9525
+    },
+    "differences": {
+      "Regression logistique : esm2 moins genes": {
+        "difference_moyenne": -0.0041,
+        "ecart_type_des_differences": 0.0176,
+        "plis_ou_le_second_fait_mieux": 7,
+        "sur": 15,
+        "wilcoxon_p": 0.5245
+      },
+      "Regression logistique : genes+esm2 moins genes": {
+        "difference_moyenne": -0.0122,
+        "ecart_type_des_differences": 0.0142,
+        "plis_ou_le_second_fait_mieux": 3,
+        "sur": 15,
+        "wilcoxon_p": 0.0084
+      },
+      "Regression logistique : genes+esm2 moins esm2": {
+        "difference_moyenne": -0.0081,
+        "ecart_type_des_differences": 0.0126,
+        "plis_ou_le_second_fait_mieux": 5,
+        "sur": 15,
+        "wilcoxon_p": 0.0413
+      },
+      "Perceptron multicouche : esm2 moins genes": {
+        "difference_moyenne": 0.0065,
+        "ecart_type_des_differences": 0.0209,
+        "plis_ou_le_second_fait_mieux": 9,
+        "sur": 15,
+        "wilcoxon_p": 0.3303
+      },
+      "Perceptron multicouche : genes+esm2 moins genes": {
+        "difference_moyenne": 0.0164,
+        "ecart_type_des_differences": 0.0165,
+        "plis_ou_le_second_fait_mieux": 12,
+        "sur": 15,
+        "wilcoxon_p": 0.0009
+      },
+      "Perceptron multicouche : genes+esm2 moins esm2": {
+        "difference_moyenne": 0.0099,
+        "ecart_type_des_differences": 0.014,
+        "plis_ou_le_second_fait_mieux": 11,
+        "sur": 15,
+        "wilcoxon_p": 0.0067
       }
     }
   },

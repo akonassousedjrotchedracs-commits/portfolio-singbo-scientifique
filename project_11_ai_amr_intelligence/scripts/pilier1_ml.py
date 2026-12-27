@@ -43,6 +43,11 @@ from sklearn.model_selection import StratifiedGroupKFold, StratifiedKFold
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 from sklearn.svm import SVC
+
+# Import d'un module frere : « python3 -I » retire le repertoire du script
+# de sys.path, il faut donc l'y remettre explicitement.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from compat import regression_logistique  # noqa: E402
 from xgboost import XGBClassifier
 
 RACINE = Path(__file__).resolve().parent.parent
@@ -84,7 +89,7 @@ def modeles(graine: int) -> dict:
                                             random_state=graine),
         "Regression logistique": Pipeline([
             ("ech", StandardScaler()),
-            ("clf", LogisticRegression(max_iter=4000, alpha=1.0,
+            ("clf", regression_logistique(max_iter=4000,
                                        random_state=graine))]),
         "Foret aleatoire": RandomForestClassifier(
             n_estimators=400, min_samples_leaf=2, n_jobs=-1,
