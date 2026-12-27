@@ -14,23 +14,24 @@ Health Action Inspector in Biomedical Analysis (IAS/ABM) in the laboratory of th
 | 02 | [Genomic epidemiology of NDM and OXA-48-like carbapenemases](project_08_carbapenemases/README_EN.md) | 747 NCBI sequences and 955 long genomic records: allelic diversity, genetic context, representativeness bias. Project page in French. |
 | 03 | [Bachelor’s thesis: inflammatory biomarkers and prostate dysfunction](project_05_memoire_soutenance_prostate/README_EN.md) | 81 patients, PSA, CRP and complete blood count; grade 17.67/20. |
 | 04 | [Public health in Benin, 2000–2024](project_06_sante_publique/README_EN.md) | Malaria, under-five mortality and vaccination coverage, from estimates produced by WHO, the UN IGME and WHO/UNICEF (WUENIC) and distributed through the World Bank API. Project page in French. |
+| 05 | [Predicting carbapenem resistance from genotype](project_11_ai_amr_intelligence/README_EN.md) | 2,498 *Klebsiella pneumoniae* genomes with laboratory susceptibility results (BV-BRC): machine learning, ESM-2 representations, a generative model and interpretability, evaluated under cross-validation grouped by clonal lineage. |
 
 ### Technical and methodological demonstrations — synthetic data
 
 | | Project | Summary |
 |---|---|---|
-| 05 | [Clinical microbiology and susceptibility testing](project_01_antimicrobial_resistance/README_EN.md) | Traceable chain from S/I/R results to resistance proportions. |
-| 06 | [Sequence quality control](project_02_bacterial_sequence/README_EN.md) | FASTA/FASTQ: GC content, ambiguous bases, Phred scores. |
-| 07 | [SQL and ETL pipeline](project_03_sql_advanced/README_EN.md) | SQLite loading, anomaly log, traceability. |
-| 08 | [Proportions and Wilson intervals](project_04_advanced_biomedical_analysis/README_EN.md) | Uncertainty around a resistance proportion. |
+| 06 | [Clinical microbiology and susceptibility testing](project_01_antimicrobial_resistance/README_EN.md) | Traceable chain from S/I/R results to resistance proportions. |
+| 07 | [Sequence quality control](project_02_bacterial_sequence/README_EN.md) | FASTA/FASTQ: GC content, ambiguous bases, Phred scores. |
+| 08 | [SQL and ETL pipeline](project_03_sql_advanced/README_EN.md) | SQLite loading, anomaly log, traceability. |
+| 09 | [Proportions and Wilson intervals](project_04_advanced_biomedical_analysis/README_EN.md) | Uncertainty around a resistance proportion. |
 
-Projects 05–08 use synthetic data only: they do not represent patients or CHU-MEL activity. The thesis is presented as aggregated results only.
+Projects 06–09 use synthetic data only: they do not represent patients or CHU-MEL activity. The thesis is presented as aggregated results only.
 
 ## Reproduce
 
 ```bash
 pip install matplotlib numpy
-python tools/make_figures.py                         # figures for projects 03 and 05-08
+python tools/make_figures.py                         # figures for projects 03 and 06-09
 python project_06_sante_publique/scripts/analyse.py  # project 04
 python -m unittest discover tests                    # automated tests
 ```

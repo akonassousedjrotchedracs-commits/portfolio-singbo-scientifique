@@ -1,0 +1,8 @@
+{
+  "telecharge_utc": "2026-12-27T09:26:55+00:00",
+  "genomes_interroges": 2498,
+  "cds_beta_lactamase": 22379,
+  "sequences_distinctes": 1251,
+  "sha256_features": "4fea103364ad63cd29e67b64ad9e5111e8194440eb8d6a441001d8c0c787a832",
+  "sha256_sequences": "f585d97f805598e4878d13a430c5aac43106eec1d0d1cc6b70a4b79590f8690e"
+}

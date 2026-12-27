@@ -139,7 +139,7 @@ class PortfolioAuditTests(unittest.TestCase):
 
 
 # ---------------------------------------------------------------------------
-# Contrôles de cohérence éditoriale du portfolio à huit projets.
+# Contrôles de cohérence éditoriale du portfolio à neuf projets.
 #
 # Ces tests portent sur les DOCUMENTS ACTUELS. Les archives (audits, plan,
 # changelog, rapport) décrivent légitimement un état antérieur à neuf projets :
@@ -152,10 +152,11 @@ PROJETS_OFFICIELS = [
     ("02", "project_08_carbapenemases", "recherche"),
     ("03", "project_05_memoire_soutenance_prostate", "recherche"),
     ("04", "project_06_sante_publique", "recherche"),
-    ("05", "project_01_antimicrobial_resistance", "demonstration"),
-    ("06", "project_02_bacterial_sequence", "demonstration"),
-    ("07", "project_03_sql_advanced", "demonstration"),
-    ("08", "project_04_advanced_biomedical_analysis", "demonstration"),
+    ("05", "project_11_ai_amr_intelligence", "recherche"),
+    ("06", "project_01_antimicrobial_resistance", "demonstration"),
+    ("07", "project_02_bacterial_sequence", "demonstration"),
+    ("08", "project_03_sql_advanced", "demonstration"),
+    ("09", "project_04_advanced_biomedical_analysis", "demonstration"),
 ]
 
 PREFIXES_ARCHIVES = ("AUDIT_", "PLAN_", "RAPPORT_", "CHANGELOG")
@@ -175,18 +176,18 @@ def pages_actuelles():
     return pages
 
 
-class HuitProjetsTests(unittest.TestCase):
-    def test_01_les_huit_projets_officiels_existent(self):
+class NeufProjetsTests(unittest.TestCase):
+    def test_01_les_neuf_projets_officiels_existent(self):
         for numero, dossier, _ in PROJETS_OFFICIELS:
             page = ROOT / dossier / "index.html"
             self.assertTrue(page.is_file(), f"fiche absente pour le projet {numero} : {page}")
             self.assertTrue((ROOT / dossier / "README.md").is_file(), f"README absent : {dossier}")
 
-    def test_02_numerotation_publique_continue_de_01_a_08(self):
+    def test_02_numerotation_publique_continue_de_01_a_09(self):
         texte = (ROOT / "index.html").read_text(encoding="utf-8")
         section = texte[texte.index('id="projects"'):]
         numeros = re.findall(r"Projet (\d\d)", section)
-        cartes = numeros[:8]
+        cartes = numeros[:9]
         self.assertEqual(cartes, [n for n, _, _ in PROJETS_OFFICIELS],
                          f"numérotation des cartes incorrecte : {cartes}")
         for numero, dossier, _ in PROJETS_OFFICIELS:
@@ -194,14 +195,14 @@ class HuitProjetsTests(unittest.TestCase):
             self.assertIn(f"Projet {numero}", fiche,
                           f"{dossier} ne porte pas « Projet {numero} »")
 
-    def test_03_repartition_quatre_recherches_et_quatre_demonstrations(self):
+    def test_03_repartition_cinq_recherches_et_quatre_demonstrations(self):
         cats = [c for _, _, c in PROJETS_OFFICIELS]
-        self.assertEqual(cats.count("recherche"), 4)
+        self.assertEqual(cats.count("recherche"), 5)
         self.assertEqual(cats.count("demonstration"), 4)
         accueil = (ROOT / "index.html").read_text(encoding="utf-8")
-        self.assertIn("<strong>8</strong><span>fiches de projet", accueil,
-                      "le pavé de chiffres de l'accueil n'annonce pas huit fiches")
-        self.assertIn("4 travaux sur données réelles", accueil)
+        self.assertIn("<strong>9</strong><span>fiches de projet", accueil,
+                      "le pavé de chiffres de l'accueil n'annonce pas neuf fiches")
+        self.assertIn("5 travaux sur données réelles", accueil)
         self.assertIn("4 démonstrations techniques", accueil)
 
     def test_04_le_projet_retire_est_absent_des_documents_actuels(self):
@@ -215,7 +216,7 @@ class HuitProjetsTests(unittest.TestCase):
         dossier = ROOT / "project_01_antimicrobial_resistance"
         self.assertTrue((dossier / "index.html").is_file())
         fiche = (dossier / "index.html").read_text(encoding="utf-8")
-        self.assertIn("Projet 05", fiche)
+        self.assertIn("Projet 06", fiche)
         self.assertTrue((dossier / "results/amr_observations_synthetic_100.csv").is_file())
 
     def test_06_liens_internes_des_pages_html_resolvent(self):
@@ -251,8 +252,8 @@ class HuitProjetsTests(unittest.TestCase):
                              f"README.md : ligne {numero} absente ou mal reliée")
             self.assertRegex(en, rf"\|\s*{numero}\s*\|[^|]*{re.escape(dossier)}",
                              f"README_EN.md : ligne {numero} absente ou mal reliée")
-        self.assertIn("Les projets 05 à 08 utilisent uniquement des données synthétiques", fr)
-        self.assertIn("Projects 05–08 use synthetic data only", en)
+        self.assertIn("Les projets 06 à 09 utilisent uniquement des données synthétiques", fr)
+        self.assertIn("Projects 06–09 use synthetic data only", en)
 
     def test_09_documents_methodologiques_synchronises(self):
         fr = (ROOT / "docs/METHODOLOGIE_ET_RESULTATS_FR.md").read_text(encoding="utf-8")
@@ -268,7 +269,7 @@ class HuitProjetsTests(unittest.TestCase):
         arbre = ET.parse(ROOT / "sitemap.xml")
         ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
         urls = arbre.getroot().findall("s:url", ns)
-        self.assertEqual(len(urls), 16, f"{len(urls)} URL au lieu de 16")
+        self.assertEqual(len(urls), 17, f"{len(urls)} URL au lieu de 17")
         chemins = []
         for url in urls:
             loc = url.find("s:loc", ns).text
@@ -613,6 +614,177 @@ class HuitProjetsTests(unittest.TestCase):
                 ecarts.append(f"{page.relative_to(ROOT)} n'affiche pas {horodatage} "
                               f"de {manifeste.relative_to(ROOT)}")
         self.assertEqual(ecarts, [], "Manifeste affiche perime :\n" + "\n".join(ecarts))
+
+
+class ProjetCarbapenemesPredictionTests(unittest.TestCase):
+    """Projet 05 : la fiche doit citer les chiffres que produisent les scripts.
+
+    Ces tests comparent le texte publie aux rapports JSON. Si un pilier est
+    rejoue et qu'un resultat bouge, la fiche cesse de concorder et le test
+    echoue, plutot que de laisser un ancien chiffre passer pour le courant.
+    """
+
+    DOSSIER = ROOT / "project_11_ai_amr_intelligence"
+
+    def fiche(self):
+        return self.DOSSIER.joinpath("index.html").read_text(encoding="utf-8")
+
+    def rapport(self, nom):
+        chemin = self.DOSSIER / "results" / nom
+        self.assertTrue(chemin.is_file(), f"rapport absent : {nom}")
+        return json.loads(chemin.read_text(encoding="utf-8"))
+
+    @staticmethod
+    def fr(valeur, decimales=4):
+        return f"{valeur:.{decimales}f}".replace(".", ",")
+
+    def test_30_les_aires_sous_la_courbe_publiees_viennent_des_rapports(self):
+        """Chaque valeur doit figurer dans la ligne du tableau qui la porte.
+
+        Verifier sa presence quelque part dans la page ne suffirait pas : le
+        resume cite les memes nombres, si bien qu'une faute de frappe dans une
+        cellule passerait inapercue.
+        """
+        fiche = self.fiche()
+        tableau = fiche[fiche.index("Aire sous la courbe ROC, moyenne de cinq répétitions"):]
+        tableau = tableau[:tableau.index("</table>")]
+        lignes = {}
+        for ligne in re.findall(r"<tr>(.*?)</tr>", tableau, re.S):
+            cellules = re.findall(r"<td>(.*?)</td>", ligne, re.S)
+            if cellules:
+                lignes[re.sub(r"<[^>]+>", "", cellules[0]).strip()] = cellules
+
+        r = self.rapport("pilier1_meropenem.json")
+        correspondance = {"Hasard stratifié (témoin)": "Hasard stratifie",
+                          "Régression logistique": "Regression logistique",
+                          "SVM à noyau radial": "SVM noyau RBF",
+                          "Forêt aléatoire": "Foret aleatoire",
+                          "Gradient boosté": "XGBoost"}
+        ecarts = []
+        for libelle, modele in correspondance.items():
+            self.assertIn(libelle, lignes, f"ligne absente du tableau : {libelle}")
+            cellules = lignes[libelle]
+            for colonne, regime in ((1, "aleatoire"), (2, "groupe_par_mlst")):
+                attendu = self.fr(r["regimes"][regime]["modeles"][modele]["roc_auc"]["moyenne"])
+                obtenu = re.sub(r"<[^>]+>", "", cellules[colonne]).strip()
+                if obtenu != attendu:
+                    ecarts.append(f"{libelle} / {regime} : la fiche dit {obtenu}, "
+                                  f"le rapport dit {attendu}")
+        self.assertEqual(ecarts, [], "tableau 5.1 non concordant :\n" + "\n".join(ecarts))
+
+        # Les deux autres antibiotiques ne sont cites qu'en prose.
+        manquants = []
+        for cle in ("ertapenem", "imipenem"):
+            autre = self.rapport(f"pilier1_{cle}.json")
+            for regime in ("aleatoire", "groupe_par_mlst"):
+                attendu = self.fr(autre["regimes"][regime]["modeles"]["XGBoost"]["roc_auc"]["moyenne"])
+                if attendu not in fiche:
+                    manquants.append(f"{cle}/{regime} : {attendu}")
+        self.assertEqual(manquants, [], "valeurs absentes de la fiche : " + ", ".join(manquants))
+
+    def test_31_le_recouvrement_de_lignees_est_publie_pour_les_deux_regimes(self):
+        r = self.rapport("pilier1_meropenem.json")
+        fiche = self.fiche()
+        champ = "part_test_dont_le_ST_est_vu_en_apprentissage"
+        alea = r["regimes"]["aleatoire"][champ]
+        groupe = r["regimes"]["groupe_par_mlst"][champ]
+        self.assertEqual(groupe, 0.0, "le decoupage groupe laisse passer des lignees")
+        self.assertIn(f"{alea:.1%}".replace(".", ",").replace("%", " %"), fiche,
+                      "la fiche ne publie pas le recouvrement du decoupage aleatoire")
+        self.assertIn("0,0 %", fiche,
+                      "la fiche ne publie pas le recouvrement nul du decoupage groupe")
+
+    def test_32_les_clones_a_classe_minoritaire_trop_petite_sont_ecartes(self):
+        """ST258 a deux isolats sensibles au meropeneme : une aire sous la
+        courbe calculee sur deux cas ne se commente pas, et la fiche ne doit
+        pas la presenter comme un resultat."""
+        r = self.rapport("pilier1_meropenem.json")
+        petits = [h["clone"] for h in r["hors_clone"] if not h["auc_interpretable"]]
+        self.assertIn("ST258", petits, "ST258 devrait etre signale non interpretable")
+        tableau = self.fiche()
+        tableau = tableau[tableau.index("Apprentissage sur toutes les lignées sauf une"):]
+        tableau = tableau[:tableau.index("</table>")]
+        for clone in petits:
+            self.assertNotIn(f"<td>{clone}</td>", tableau,
+                             f"{clone} figure au tableau alors qu'il n'est pas interpretable")
+
+    def test_33_le_biais_d_exclusion_est_chiffre_dans_la_fiche(self):
+        c = json.loads((self.DOSSIER / "results" / "construction.json").read_text(encoding="utf-8"))
+        fiche = self.fiche()
+        for bloc in ("retenus", "ecartes_sans_gene_ndaro"):
+            part = c["biais_d_exclusion"][bloc]["part_R_pct"]
+            self.assertIn(f"{part:.1f}".replace(".", ",") + " %", fiche,
+                          f"la part de resistants du bloc {bloc} n'est pas publiee")
+
+    def test_34_le_volet_generatif_reste_borne(self):
+        """Le modele ne produit pas de sequence d'acides aminees, et le dit."""
+        fiche = self.fiche()
+        for phrase in ("Aucun décodeur vers une séquence d’acides aminés",
+                       "Aucune optimisation dirigée n’est effectuée",
+                       "Aucune séquence d’acides aminés n’est produite"):
+            self.assertIn(phrase, fiche, f"la fiche ne porte plus : {phrase}")
+        source = (self.DOSSIER / "scripts" / "pilier3_vae.py").read_text(encoding="utf-8")
+        self.assertIn("aucune sequence d'acides amines", source.lower(),
+                      "l'avertissement de tete a disparu de pilier3_vae.py")
+
+    def test_35_le_tri_des_betalactamases_alimente_les_piliers_2_et_3(self):
+        """Les deux piliers doivent avoir tourne sur les seules enzymes de
+        resistance.
+
+        La requete initiale ramenait toute la superfamille structurale, dont
+        des hydrolases sans rapport avec les antibiotiques. On ne controle pas
+        qu'un nom de cle figure dans le code, ce qu'un filtre desactive
+        laisserait passer, mais que l'effectif inscrit dans chaque rapport
+        egale le nombre d'enzymes triees.
+
+        Portee du controle : il juge les rapports publies, pas le code. Retirer
+        le filtre sans rejouer un pilier laisse donc le test passer, puisque
+        les rapports restent ceux du jeu trie ; il echoue des que le pilier est
+        rejoue, ce qui est le moment ou le chiffre publie cesserait d'etre vrai.
+        """
+        tri = self.rapport("tri_betalactamases.json")
+        retenues = len(tri["md5_enzymes_de_resistance"])
+        self.assertGreater(retenues, 0, "aucune enzyme de resistance retenue")
+        self.assertIn(str(retenues), self.fiche(),
+                      "la fiche ne publie pas le nombre d'enzymes de resistance retenues")
+
+        vae = self.rapport("pilier3_vae.json")
+        self.assertEqual(vae["n_representations"], retenues,
+                         "le pilier 3 n'a pas tourne sur le jeu trie")
+
+        p2 = self.rapport("pilier2_meropenem.json")
+        self.assertIn("sequences_esm2", p2,
+                      "le pilier 2 ne publie pas l'effectif retenu apres tri")
+        self.assertEqual(p2["sequences_esm2"]["retenues_apres_tri"], retenues,
+                         "le pilier 2 n'a pas tourne sur le jeu trie")
+        self.assertGreater(p2["sequences_esm2"]["ramenees"], retenues,
+                           "le tri n'a rien ecarte : la requete etait-elle bien trop large ?")
+
+    def test_36_les_empreintes_des_fichiers_sources_sont_publiees(self):
+        def empreintes(noeud, chemin=""):
+            """Les deux manifestes n'ont pas la meme forme : l'un liste des
+            fichiers, l'autre porte des cles sha256_*. On releve les deux."""
+            trouvees = []
+            if isinstance(noeud, dict):
+                for cle, valeur in noeud.items():
+                    if cle == "sha256" or cle.startswith("sha256_"):
+                        trouvees.append((f"{chemin}{cle}", valeur))
+                    else:
+                        trouvees += empreintes(valeur, f"{chemin}{cle}.")
+            elif isinstance(noeud, list):
+                for i, element in enumerate(noeud):
+                    trouvees += empreintes(element, f"{chemin}{i}.")
+            return trouvees
+
+        for manifeste in ("sources.json", "sources_proteines.json"):
+            chemin = self.DOSSIER / "data" / manifeste
+            self.assertTrue(chemin.is_file(), f"manifeste absent : {manifeste}")
+            relevees = empreintes(json.loads(chemin.read_text(encoding="utf-8")))
+            self.assertTrue(relevees, f"aucune empreinte dans {manifeste}")
+            for ou, empreinte in relevees:
+                self.assertIsInstance(empreinte, str, f"{manifeste} : {ou} n'est pas une chaine")
+                self.assertRegex(empreinte, r"^[0-9a-f]{64}$",
+                                 f"{manifeste} : empreinte invalide en {ou}")
 
 
 if __name__ == "__main__":

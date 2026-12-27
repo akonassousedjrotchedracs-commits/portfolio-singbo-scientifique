@@ -9,3 +9,11 @@ project_08_carbapenemases/data/reference/
 # Projet 08 : cache des tables de caracteristiques du NCBI (22 Mo, 954
 # fichiers), reconstruit a la demande par scripts/environnement.py.
 project_08_carbapenemases/data/tables_caracteristiques/
+
+# Projet 05 (project_11) : telechargements bruts BV-BRC (40 Mo), reconstruits
+# par scripts/fetch_data.py et scripts/fetch_proteines.py, dont les empreintes
+# SHA-256 sont publiees dans data/sources.json et data/sources_proteines.json.
+project_11_ai_amr_intelligence/data/bvbrc_amr.json
+project_11_ai_amr_intelligence/data/bvbrc_genomes.json
+project_11_ai_amr_intelligence/data/bvbrc_sp_gene.json
+project_11_ai_amr_intelligence/data/bvbrc_betalactamases.json

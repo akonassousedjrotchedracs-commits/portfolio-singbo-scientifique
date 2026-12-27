@@ -9,10 +9,11 @@ Aucune figure n'est produite sans source documentée. Les figures que la colonne
 des variantes de format ou des états antérieurs, produites par le même script que
 la figure publiée et conservées pour la traçabilité.
 
-Dernière vérification : 24 décembre 2026.
+Dernière vérification : 27 décembre 2026.
 
 | Projet | Fichier | Produite par | Affichée dans |
 |---|---|---|---|
+| 05 | `project_11_ai_amr_intelligence/results/fig_protocoles_evaluation.png` | `scripts/figures.py` | `index.html`, `project_11_ai_amr_intelligence/index.html` |
 | 05 | `project_01_antimicrobial_resistance/.../fig_sir_profiles.png` | `tools/make_figures.py` | `index.html`, `index.html`, `project_01_antimicrobial_resistance/index.html` |
 | 05 | `project_01_antimicrobial_resistance/.../resistance_proportions.png` | `reproduce.py`, génération du 14 octobre 2026 ; le script n'écrit plus qu'en SVG | — non publiée, état antérieur |
 | 05 | `project_01_antimicrobial_resistance/.../resistance_proportions.svg` | `scripts/reproduce.py` | — non publiée |

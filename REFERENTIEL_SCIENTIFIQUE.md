@@ -28,7 +28,7 @@ Trois dimensions, dans cet ordre :
 
 ## 3. Décompte des travaux
 
-> 8 fiches de projet : 4 travaux sur données réelles, dont une collaboration en cours, et 4 démonstrations techniques sur données synthétiques.
+> 9 fiches de projet : 5 travaux sur données réelles, dont une collaboration en cours, et 4 démonstrations techniques sur données synthétiques.
 
 Répartition : données réelles → projets 01, 02, 03, 04. Données synthétiques → projets 05, 06, 07, 08.
 

@@ -1,0 +1,11 @@
+{
+  "calcule_utc": "2026-12-27T10:09:41+00:00",
+  "modele": "esm2_t33_650M_UR50D",
+  "couche": 33,
+  "agregation": "moyenne sur les residus, hors jetons de debut et de fin",
+  "dimension": 1280,
+  "sequences": 1251,
+  "sequences_tronquees": 0,
+  "longueur_max": 1022,
+  "duree_minutes": 33.2
+}

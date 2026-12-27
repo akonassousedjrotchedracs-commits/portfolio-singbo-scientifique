@@ -1,0 +1,404 @@
+{
+  "calcule_utc": "2026-12-27T11:13:56+00:00",
+  "cible": "meropenem",
+  "n_genomes": 2389,
+  "n_resistants": 1333,
+  "n_types_mlst": 451,
+  "dimensions": {
+    "genes": 120,
+    "esm2": 1280,
+    "genes+esm2": 1400
+  },
+  "sequences_esm2": {
+    "ramenees": 1251,
+    "retenues_apres_tri": 447
+  },
+  "resultats": {
+    "genes": {
+      "aleatoire": {
+        "Regression logistique": {
+          "roc_auc": [
+            0.9565,
+            0.0035
+          ],
+          "pr_auc": [
+            0.9551,
+            0.013
+          ],
+          "f1_macro": [
+            0.9167,
+            0.0101
+          ]
+        },
+        "Perceptron multicouche": {
+          "roc_auc": [
+            0.9598,
+            0.0098
+          ],
+          "pr_auc": [
+            0.956,
+            0.0193
+          ],
+          "f1_macro": [
+            0.9163,
+            0.0104
+          ]
+        }
+      },
+      "groupe_par_mlst": {
+        "Regression logistique": {
+          "roc_auc": [
+            0.9461,
+            0.0203
+          ],
+          "pr_auc": [
+            0.9467,
+            0.0239
+          ],
+          "f1_macro": [
+            0.8848,
+            0.0409
+          ]
+        },
+        "Perceptron multicouche": {
+          "roc_auc": [
+            0.9302,
+            0.031
+          ],
+          "pr_auc": [
+            0.9266,
+            0.0367
+          ],
+          "f1_macro": [
+            0.8858,
+            0.0377
+          ]
+        }
+      }
+    },
+    "esm2": {
+      "aleatoire": {
+        "Regression logistique": {
+          "roc_auc": [
+            0.9578,
+            0.0054
+          ],
+          "pr_auc": [
+            0.9601,
+            0.0088
+          ],
+          "f1_macro": [
+            0.9176,
+            0.0124
+          ]
+        },
+        "Perceptron multicouche": {
+          "roc_auc": [
+            0.9587,
+            0.0048
+          ],
+          "pr_auc": [
+            0.9625,
+            0.0113
+          ],
+          "f1_macro": [
+            0.9255,
+            0.0081
+          ]
+        }
+      },
+      "groupe_par_mlst": {
+        "Regression logistique": {
+          "roc_auc": [
+            0.9366,
+            0.0244
+          ],
+          "pr_auc": [
+            0.9391,
+            0.0259
+          ],
+          "f1_macro": [
+            0.8953,
+            0.0337
+          ]
+        },
+        "Perceptron multicouche": {
+          "roc_auc": [
+            0.9397,
+            0.0304
+          ],
+          "pr_auc": [
+            0.944,
+            0.0285
+          ],
+          "f1_macro": [
+            0.9143,
+            0.0277
+          ]
+        }
+      }
+    },
+    "genes+esm2": {
+      "aleatoire": {
+        "Regression logistique": {
+          "roc_auc": [
+            0.9563,
+            0.0053
+          ],
+          "pr_auc": [
+            0.9567,
+            0.0086
+          ],
+          "f1_macro": [
+            0.9238,
+            0.0079
+          ]
+        },
+        "Perceptron multicouche": {
+          "roc_auc": [
+            0.9659,
+            0.0072
+          ],
+          "pr_auc": [
+            0.9689,
+            0.0101
+          ],
+          "f1_macro": [
+            0.9232,
+            0.0035
+          ]
+        }
+      },
+      "groupe_par_mlst": {
+        "Regression logistique": {
+          "roc_auc": [
+            0.9286,
+            0.0171
+          ],
+          "pr_auc": [
+            0.9272,
+            0.0215
+          ],
+          "f1_macro": [
+            0.8801,
+            0.0249
+          ]
+        },
+        "Perceptron multicouche": {
+          "roc_auc": [
+            0.9551,
+            0.0173
+          ],
+          "pr_auc": [
+            0.9491,
+            0.0228
+          ],
+          "f1_macro": [
+            0.914,
+            0.0223
+          ]
+        }
+      }
+    }
+  },
+  "sous_ensemble_blaOXA": {
+    "n": 963,
+    "n_resistants": 810,
+    "n_sensibles": 153,
+    "regime": "groupe_par_mlst",
+    "resultats": {
+      "genes": {
+        "Regression logistique": {
+          "roc_auc": [
+            0.744,
+            0.1362
+          ],
+          "pr_auc": [
+            0.9289,
+            0.0385
+          ],
+          "f1_macro": [
+            0.6358,
+            0.1165
+          ]
+        },
+        "Perceptron multicouche": {
+          "roc_auc": [
+            0.7448,
+            0.1385
+          ],
+          "pr_auc": [
+            0.9329,
+            0.0414
+          ],
+          "f1_macro": [
+            0.5985,
+            0.1042
+          ]
+        }
+      },
+      "esm2": {
+        "Regression logistique": {
+          "roc_auc": [
+            0.8003,
+            0.0772
+          ],
+          "pr_auc": [
+            0.9464,
+            0.0231
+          ],
+          "f1_macro": [
+            0.7125,
+            0.077
+          ]
+        },
+        "Perceptron multicouche": {
+          "roc_auc": [
+            0.8236,
+            0.0667
+          ],
+          "pr_auc": [
+            0.9487,
+            0.0221
+          ],
+          "f1_macro": [
+            0.7669,
+            0.0655
+          ]
+        }
+      },
+      "genes+esm2": {
+        "Regression logistique": {
+          "roc_auc": [
+            0.7687,
+            0.0725
+          ],
+          "pr_auc": [
+            0.9371,
+            0.0218
+          ],
+          "f1_macro": [
+            0.6484,
+            0.0508
+          ]
+        },
+        "Perceptron multicouche": {
+          "roc_auc": [
+            0.7997,
+            0.0905
+          ],
+          "pr_auc": [
+            0.9368,
+            0.0366
+          ],
+          "f1_macro": [
+            0.7033,
+            0.0778
+          ]
+        }
+      }
+    }
+  },
+  "produits_les_plus_frequents": [
+    {
+      "produit": "Class A beta-lactamase (EC 3.5.2.6) => SHV family",
+      "occurrences": 2760
+    },
+    {
+      "produit": "Class A beta-lactamase (EC 3.5.2.6) => TEM family",
+      "occurrences": 1437
+    },
+    {
+      "produit": "Class A beta-lactamase (EC 3.5.2.6) => CTX-M family, extended-spectrum",
+      "occurrences": 1209
+    },
+    {
+      "produit": "Class D beta-lactamase (EC 3.5.2.6) => OXA-1 family",
+      "occurrences": 820
+    },
+    {
+      "produit": "Class A beta-lactamase (EC 3.5.2.6) => KPC family, carbapenem-hydrolyzing",
+      "occurrences": 708
+    },
+    {
+      "produit": "beta-lactamase",
+      "occurrences": 458
+    },
+    {
+      "produit": "Class D beta-lactamase (EC 3.5.2.6) => OXA-48 family, some variants carbapenem-hydrolyzing",
+      "occurrences": 380
+    },
+    {
+      "produit": "Subclass B1 beta-lactamase (EC 3.5.2.6) => NDM family",
+      "occurrences": 286
+    },
+    {
+      "produit": "Class D beta-lactamase (EC 3.5.2.6)",
+      "occurrences": 179
+    },
+    {
+      "produit": "Beta-lactamase",
+      "occurrences": 113
+    },
+    {
+      "produit": "Beta-lactamase OXA-1 precursor",
+      "occurrences": 88
+    },
+    {
+      "produit": "class A broad-spectrum beta-lactamase TEM-1",
+      "occurrences": 81
+    },
+    {
+      "produit": "class A extended-spectrum beta-lactamase CTX-M-15",
+      "occurrences": 66
+    },
+    {
+      "produit": "class A broad-spectrum beta-lactamase SHV-11",
+      "occurrences": 49
+    },
+    {
+      "produit": "Class A beta-lactamase (EC 3.5.2.6) => OKP-B family, broad-spectrum",
+      "occurrences": 44
+    },
+    {
+      "produit": "Class A beta-lactamase (EC 3.5.2.6) => LAP family",
+      "occurrences": 37
+    },
+    {
+      "produit": "Class A beta-lactamase (EC 3.5.2.6) => LEN family",
+      "occurrences": 36
+    },
+    {
+      "produit": "Class C beta-lactamase (EC 3.5.2.6) => CMY/CMY-2/CFE/LAT family",
+      "occurrences": 35
+    },
+    {
+      "produit": "oxacillin-hydrolyzing class D beta-lactamase OXA-1",
+      "occurrences": 33
+    },
+    {
+      "produit": "Class C beta-lactamase (EC 3.5.2.6) => DHA/MOR family",
+      "occurrences": 23
+    },
+    {
+      "produit": "broad-spectrum class A beta-lactamase TEM-1",
+      "occurrences": 21
+    },
+    {
+      "produit": "Subclass B1 beta-lactamase (EC 3.5.2.6) => VIM family",
+      "occurrences": 21
+    },
+    {
+      "produit": "Class A beta-lactamase (EC 3.5.2.6) => CARB/PSE family, carbenicillin-hydrolyzing",
+      "occurrences": 21
+    },
+    {
+      "produit": "carbapenem-hydrolyzing class A beta-lactamase KPC-2",
+      "occurrences": 18
+    },
+    {
+      "produit": "beta-lactamase CTX-M-14",
+      "occurrences": 18
+    }
+  ]
+}

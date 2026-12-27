@@ -1,0 +1,76 @@
+{
+  "calcule_utc": "2026-12-27T10:36:06+00:00",
+  "avertissement": "Aucune sequence d'acides amines n'est produite. Le modele echantillonne dans l'espace des representations ESM-2 uniquement.",
+  "n_representations": 447,
+  "dimension": 1280,
+  "dimension_latente": 16,
+  "beta": 0.5,
+  "epoques": 400,
+  "graine": 20261227,
+  "historique": [
+    {
+      "epoque": 50,
+      "perte_apprentissage": 0.44766,
+      "erreur_reconstruction_validation": 0.38719
+    },
+    {
+      "epoque": 100,
+      "perte_apprentissage": 0.35849,
+      "erreur_reconstruction_validation": 0.29495
+    },
+    {
+      "epoque": 150,
+      "perte_apprentissage": 0.32822,
+      "erreur_reconstruction_validation": 0.25122
+    },
+    {
+      "epoque": 200,
+      "perte_apprentissage": 0.30402,
+      "erreur_reconstruction_validation": 0.24911
+    },
+    {
+      "epoque": 250,
+      "perte_apprentissage": 0.28804,
+      "erreur_reconstruction_validation": 0.24506
+    },
+    {
+      "epoque": 300,
+      "perte_apprentissage": 0.27408,
+      "erreur_reconstruction_validation": 0.25539
+    },
+    {
+      "epoque": 350,
+      "perte_apprentissage": 0.26835,
+      "erreur_reconstruction_validation": 0.23174
+    },
+    {
+      "epoque": 400,
+      "perte_apprentissage": 0.25957,
+      "erreur_reconstruction_validation": 0.24757
+    }
+  ],
+  "separation_des_carbapenemases": {
+    "methode": "sonde lineaire en validation croisee a 5 plis ; l'etiquette n'a jamais servi a l'entrainement du VAE",
+    "roc_auc_depuis_l_espace_latent": 0.9355,
+    "roc_auc_depuis_les_representations_brutes": 0.9949,
+    "n_carbapenemases": 35,
+    "n_autres": 412
+  },
+  "comparaison_des_distributions": {
+    "moyenne_ecart_absolu_par_dimension": 0.07236,
+    "ecart_type_moyen_reel": 0.99997,
+    "ecart_type_moyen_synthetique": 0.78217,
+    "correlation_des_moyennes": -0.04976
+  },
+  "memorisation": {
+    "distance_mediane_synthetique_au_plus_proche_reel": 13.4458,
+    "distance_mediane_entre_deux_reels_voisins": 3.7076,
+    "lecture": "si la premiere valeur est nettement inferieure a la seconde, le modele recopie son jeu d'apprentissage"
+  },
+  "apprentissage_sur_synthetique": {
+    "protocole": "les points synthetiques sont etiquetes par une sonde apprise sur le reel, puis un classifieur est appris sur eux seuls et teste sur le reel",
+    "roc_auc_appris_sur_synthetique": 0.9841,
+    "roc_auc_appris_sur_reel": 1.0,
+    "n_points_synthetiques": 4000
+  }
+}

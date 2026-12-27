@@ -4,7 +4,7 @@
 
 Ce document résume les méthodes décrites dans les fiches publiques et les résultats présents dans les fichiers livrés. Les scripts sont inclus dans les huit dossiers de projets et peuvent être exécutés avec Python standard, à l'exception des projets 01 et 02, qui requièrent des outils de phylogénie externes nommés dans leurs fiches.
 
-Les projets se répartissent en deux ensembles qu'il importe de ne pas confondre. Les jeux des **projets 05 à 08 sont synthétiques** : leurs résultats sont des sorties de calcul sur une fixture, non des estimations de fréquence clinique ou de surveillance réelle. Les **projets 01 à 04 portent sur des données réelles** : résultats agrégés d'un mémoire soutenu (05), indicateurs publics d'organisations internationales (06), collaboration de recherche en cours sans résultat publié (07), dépôts de séquences publics (08), documents réglementaires publics (09).
+Les projets se répartissent en deux ensembles qu'il importe de ne pas confondre. Les jeux des **projets 06 à 09 sont synthétiques** : leurs résultats sont des sorties de calcul sur une fixture, non des estimations de fréquence clinique ou de surveillance réelle. Les **projets 01 à 05 portent sur des données réelles** : collaboration de recherche en cours sans résultat publié (01), dépôts de séquences publics (02), résultats agrégés d'un mémoire soutenu (03), indicateurs publics d'organisations internationales (04), antibiogrammes de laboratoire et contenu génique issus de BV-BRC (05).
 
 ## Projet 01 — Génomique évolutive des transporteurs de manganèse
 
@@ -60,7 +60,19 @@ Les projets se répartissent en deux ensembles qu'il importe de ne pas confondre
 
 **Interprétation.** Deux précautions conditionnent la lecture. La couverture vaccinale est une estimation modélisée réconciliant données administratives et enquêtes, non un décompte d'enfants vaccinés : une variation annuelle peut refléter une révision des sources ou du modèle autant qu'un changement réel. L'écart entre couverture DTC3 et couverture rougeole est un signal descriptif agrégé au niveau national, qui ne suit aucun enfant d'une dose à l'autre et ne mesure donc aucun abandon individuel du calendrier vaccinal. L'analyse est descriptive et écologique ; elle n'établit aucune causalité et aucune série n'est accompagnée d'un intervalle d'incertitude dans l'interface interrogée.
 
-## Projet 05 — Résistance aux antimicrobiens
+## Projet 05 — Prédire la résistance aux carbapénèmes depuis le génotype
+
+**Question.** Dans quelle mesure le contenu en gènes de résistance d'un génome de *Klebsiella pneumoniae* permet-il de prédire son phénotype vis-à-vis des carbapénèmes, et quelle part de la performance observée disparaît lorsque l'évaluation interdit à une même lignée clonale de figurer simultanément à l'apprentissage et au test ?
+
+**Nature des données.** Données réelles publiques. BV-BRC, interrogé le 27 décembre 2026 : 21 629 mesures de sensibilité sur 9 099 génomes, restreintes à celles dont l'origine déclarée est une méthode de laboratoire, à l'exclusion des concentrations minimales inhibitrices prédites par un modèle computationnel. Après exclusions documentées, 2 498 génomes sont analysés, répartis en 466 types de séquence MLST et décrits par 120 gènes de résistance. Les empreintes SHA-256 des fichiers téléchargés sont publiées dans `data/sources.json`.
+
+**Méthode.** Cinq modèles sur les variables de présence de gènes — témoin au hasard stratifié, régression logistique, forêt aléatoire, SVM à noyau radial, gradient boosté — évalués deux fois sur les mêmes génomes : validation croisée stratifiée à cinq plis tirés au hasard, puis sous contrainte de groupe interdisant à un type MLST d'apparaître des deux côtés. Un troisième protocole apprend sur toutes les lignées sauf une et teste sur cette lignée seule. Deux modèles supplémentaires sont entraînés sur les représentations d'ESM-2. Un autoencodeur variationnel modélise la distribution de ces représentations. L'interprétation repose sur les valeurs de Shapley, l'importance par permutation, la calibration et l'analyse des erreurs par génotype.
+
+**Résultats.** Sous découpage aléatoire, 87,0 % des génomes de test appartiennent à un type MLST déjà vu à l'apprentissage, et le gradient boosté atteint 0,9697 d'aire sous la courbe ROC au méropénème. Sous découpage groupé, ce recouvrement tombe à 0,0 % et la mesure à 0,9476 ; la perte va de 0,011 à 0,036 selon l'antibiotique. L'effondrement survient au troisième protocole : 0,4837 sur ST2096 au méropénème, contre 0,8904 sur ST15 à l'ertapénème. Les représentations ESM-2 n'apportent rien sur l'ensemble du jeu, mais gagnent 0,079 sur le sous-ensemble des porteurs de `blaOXA`, là où le nom de gène confond OXA-48 et OXA-1. Le score de Brier vaut 0,0747 contre 0,2467 pour le taux de base. L'autoencodeur variationnel ne recopie pas son jeu d'apprentissage, mais ses échantillons tombent à 3,6 fois la distance qui sépare deux protéines réelles voisines.
+
+**Interprétation.** La surestimation par découpage aléatoire existe et elle est systématique, mais elle est faible : le lien entre portage d'une carbapénémase et résistance franchit les frontières de clones. Ce qui ne les franchit pas, c'est la discrimination à l'intérieur d'une lignée, où le contenu en gènes est quasi constant tandis que le phénotype varie. Le jeu analysé compte 55,7 % de souches résistantes contre 38,6 % parmi celles qu'il a fallu écarter faute d'annotation : aucune prévalence ne peut en être tirée. Le volet génératif documente un échec, imputable au rapport entre 447 exemples et 1 280 dimensions, et non à l'architecture. Aucune séquence d'acides aminés n'est produite et aucune optimisation dirigée n'est effectuée.
+
+## Projet 06 — Résistance aux antimicrobiens
 
 **Question.** Comment calculer des résumés descriptifs par organisme et antibiotique tout en gardant séparées les catégories S, I et R ?
 
@@ -72,7 +84,7 @@ Les projets se répartissent en deux ensembles qu'il importe de ne pas confondre
 
 **Interprétation.** Le script démontre l’agrégation et le maintien de S/I/R. Il ne peut établir une prévalence sans plan d’échantillonnage, ni harmoniser des référentiels de seuils non documentés. Les catégories doivent correspondre au référentiel et à la méthode de laboratoire d’origine.
 
-## Projet 06 — Contrôle qualité des séquences
+## Projet 07 — Contrôle qualité des séquences
 
 **Outils.** Python 3 standard, FASTA, FASTQ, CSV, JSON et SVG. Les scripts n’importent ni Biopython ni pandas.
 
@@ -82,7 +94,7 @@ Les projets se répartissent en deux ensembles qu'il importe de ne pas confondre
 
 **Interprétation.** Le contrôle repère une séquence contenant un taux notable de caractères ambigus et vérifie la génération des métriques. Le scan ORF est volontairement simple ; il n’est pas une annotation, ne cherche pas les ORF inversés et ne permet aucune identification taxonomique ou conclusion sur la résistance.
 
-## Projet 07 — SQL et ETL
+## Projet 08 — SQL et ETL
 
 **Outils.** Python 3 standard, `sqlite3`, SQL, JSON et SHA-256 pour l’empreinte du fichier source. Le script ne dépend pas de pandas.
 
@@ -92,7 +104,7 @@ Les projets se répartissent en deux ensembles qu'il importe de ne pas confondre
 
 **Interprétation.** L’empreinte permet de reconnaître le fichier utilisé lors d’une exécution, mais ne certifie pas sa provenance biologique. Le moteur testé est SQLite ; une migration vers PostgreSQL, MySQL ou DuckDB demanderait une adaptation et une nouvelle série de tests. La présence d’une dépendance DuckDB dans `requirements.txt` ne signifie pas que le chargeur vérifié a utilisé DuckDB : la sortie d’exécution indique SQLite.
 
-## Projet 08 — Proportions et intervalles de Wilson
+## Projet 09 — Proportions et intervalles de Wilson
 
 **Outils.** Python 3 standard, formule de Wilson implémentée dans le script, CSV/JSON et SVG généré directement.
 
@@ -104,7 +116,7 @@ Les projets se répartissent en deux ensembles qu'il importe de ne pas confondre
 
 ## Artefacts disponibles dans le dépôt public
 
-Les scripts, tableaux CSV, figures et manifestes référencés dans les fiches sont inclus dans le dépôt. Les jeux synthétiques des projets 05 à 08 ne sont ni des données du CHU-MEL ni des données de patients. Aucune fiche du portfolio ne porte de donnée issue du CHU-MEL.
+Les scripts, tableaux CSV, figures et manifestes référencés dans les fiches sont inclus dans le dépôt. Les jeux synthétiques des projets 06 à 09 ne sont ni des données du CHU-MEL ni des données de patients. Aucune fiche du portfolio ne porte de donnée issue du CHU-MEL.
 
 ## Contrôles à refaire avant toute analyse de données réelles
 

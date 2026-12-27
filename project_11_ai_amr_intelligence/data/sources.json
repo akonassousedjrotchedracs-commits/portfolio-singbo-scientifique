@@ -1,0 +1,33 @@
+{
+  "source": "BV-BRC (Bacterial and Viral Bioinformatics Resource Center)",
+  "api": "https://www.bv-brc.org/api",
+  "telecharge_utc": "2026-12-27T09:09:29+00:00",
+  "organisme": "Klebsiella pneumoniae",
+  "taxon_id": 573,
+  "requetes": {
+    "genome_amr": "and(eq(taxon_id,573),eq(evidence,\"Laboratory Method\"),in(antibiotic,(meropenem,imipenem,ertapenem,doripenem)))",
+    "genome": "in(genome_id,(...9099 ids...))",
+    "sp_gene": "and(in(genome_id,(...)),eq(property,\"Antibiotic Resistance\"),eq(source,NDARO))"
+  },
+  "fichiers": [
+    {
+      "fichier": "bvbrc_amr.json",
+      "enregistrements": 21629,
+      "octets": 7522712,
+      "sha256": "c2e6983dd863b9014541ef4670a08c626c542aef4314528e8285b385c3768f59"
+    },
+    {
+      "fichier": "bvbrc_genomes.json",
+      "enregistrements": 9099,
+      "octets": 4326561,
+      "sha256": "4bec151fdd8e0c4d93f5418f8ebd1f6f7d5989ce429e19cb117477a36dea6a56"
+    },
+    {
+      "fichier": "bvbrc_sp_gene.json",
+      "enregistrements": 102058,
+      "octets": 24463070,
+      "sha256": "1219669866f45534754a5dd67f6375880faca5151d7a7775f8f37d14aa8b0300"
+    }
+  ],
+  "genomes_avec_phenotype": 9099
+}

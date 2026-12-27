@@ -1,0 +1,224 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Prédiction du phénotype de résistance aux carbapénèmes chez Klebsiella pneumoniae à partir du génotype : 2 498 génomes et 21 629 antibiogrammes de laboratoire, quatre familles de modèles, représentations ESM-2, autoencodeur variationnel, et mesure de la fuite par structure clonale."><title>Prédire la résistance aux carbapénèmes depuis le génotype : ce que mesure vraiment une bonne performance | Akonassou Singbo</title><meta property="og:type" content="website"><meta property="og:title" content="Prédire la résistance aux carbapénèmes depuis le génotype : ce que mesure vraiment une bonne performance"><meta property="og:description" content="2 498 génomes de Klebsiella pneumoniae et leurs antibiogrammes de laboratoire. Apprentissage automatique, représentations de modèle de langage protéique, modèle génératif et interprétabilité, évalués sous deux découpages dont un groupé par lignée clonale."><meta property="og:url" content="https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/project_11_ai_amr_intelligence/"><meta property="og:image" content="https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/assets/apercu-partage.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Akonassou Sèdjro Tchédrac Singbo, portfolio scientifique : microbiologie, génomique bactérienne, santé publique"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Portfolio scientifique · A. S. T. Singbo"><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/project_11_ai_amr_intelligence/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap"><link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Prédire la résistance aux carbapénèmes depuis le génotype : ce que mesure vraiment une bonne performance", "name": "Prédire la résistance aux carbapénèmes depuis le génotype : ce que mesure vraiment une bonne performance", "description": "Prédiction du phénotype de résistance aux carbapénèmes chez Klebsiella pneumoniae à partir du génotype : 2 498 génomes et 21 629 antibiogrammes de laboratoire, quatre familles de modèles, représentations ESM-2, autoencodeur variationnel, et mesure de la fuite par structure clonale.", "inLanguage": "fr", "author": {"@type": "Person", "name": "Akonassou Sèdjro Tchédrac Singbo", "url": "https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/", "sameAs": ["https://www.linkedin.com/in/akonassou-tchedrac-singbo-1740ab390", "https://github.com/akonassousedjrotchedracs-commits"]}, "url": "https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/project_11_ai_amr_intelligence/", "keywords": "résistance aux antimicrobiens, carbapénèmes, Klebsiella pneumoniae, apprentissage automatique, validation croisée groupée, fuite de données, structure clonale, MLST, ESM-2, modèle de langage protéique, autoencodeur variationnel, interprétabilité, valeurs de Shapley, calibration, BV-BRC, AMRFinderPlus", "image": "https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/assets/apercu-partage.jpg", "isBasedOn": {"@type": "Dataset", "name": "BV-BRC : antibiogrammes de laboratoire et contenu génique de Klebsiella pneumoniae", "url": "https://www.bv-brc.org/"}}</script></head>
+<body class="project-page">
+<main><p class="page-back"><a href="../index.html">Retour au portfolio</a></p>
+<header class="project-hero"><span class="eyebrow">Projet 05 · résistance aux antimicrobiens</span><h1>Prédire la résistance aux carbapénèmes depuis le génotype : ce que mesure vraiment une bonne performance</h1><p>2 498 génomes de <em>Klebsiella pneumoniae</em> rattachés à des antibiogrammes mesurés en laboratoire, et non prédits par un autre modèle. Quatre familles de modèles, des représentations issues d’un modèle de langage protéique, un modèle génératif et une analyse d’interprétabilité, évalués sous deux découpages : l’un aléatoire, l’autre interdisant qu’une lignée clonale se retrouve des deux côtés.</p><span class="study-badge">Données publiques réelles · analyse reproductible</span></header>
+<aside class="portfolio-context"><strong>Lien avec le parcours :</strong> ce projet prolonge l’analyse descriptive des carbapénémases du projet 02 par une question de prédiction, et mobilise les méthodes d’apprentissage statistique que je développe en parallèle de ma pratique d’analyse biomédicale. Aucune donnée du Centre Hospitalier Universitaire de la Mère et de l’Enfant-Lagune (CHU-MEL) n’y figure.</aside>
+<dl class="project-brief" aria-label="En bref"><div><dt>Objectif</dt><dd>Déterminer si le contenu en gènes de résistance d’un génome permet de prédire son phénotype vis-à-vis des carbapénèmes, et surtout mesurer de combien cette performance est surestimée quand l’évaluation ignore la structure clonale des populations bactériennes.</dd></div><div><dt>Données</dt><dd>21 629 mesures de sensibilité issues de BV-BRC, restreintes à celles dont l’origine déclarée est une méthode de laboratoire, sur 9 099 génomes ; 2 498 génomes retenus après exclusions documentées, répartis en 466 types de séquence MLST.</dd></div><div><dt>Nature du travail</dt><dd>Analyse computationnelle sur données publiques. Aucun travail de paillasse, aucune souche manipulée, aucun patient.</dd></div><div><dt>Statut</dt><dd>Travail personnel de formation, non évalué par les pairs et non publié.</dd></div></dl>
+
+<h2>Résumé</h2>
+<p>Le contenu en gènes de résistance prédit correctement le phénotype carbapénème de <em>Klebsiella pneumoniae</em> : l’aire sous la courbe ROC atteint 0,9697 pour le méropénème avec un modèle de gradient boosté, sous une validation croisée à cinq plis tirés au hasard. Cette valeur est une surestimation. Dans ce découpage, 87,0 % des génomes du jeu de test appartiennent à un type MLST déjà vu à l’apprentissage ; le modèle reconnaît des quasi-jumeaux. En interdisant à toute lignée clonale d’apparaître des deux côtés, la même mesure tombe à 0,9476.</p>
+<p>L’écart est modeste, et c’est en soi un résultat : le lien entre présence d’une carbapénémase et résistance est suffisamment direct pour franchir les frontières de clones. L’effondrement se produit ailleurs. Quand l’apprentissage se fait sur toutes les lignées sauf une et le test sur cette lignée seule, la performance passe à 0,4837 sur ST2096, soit le niveau du hasard. Le modèle sait classer un clone, il ne sait pas ordonner les isolats à l’intérieur d’un clone.</p>
+<p>Les représentations d’un modèle de langage protéique n’améliorent pas la prédiction d’ensemble. Elles l’améliorent nettement, de 0,7448 à 0,8236, sur le seul sous-ensemble où le codage par nom de gène est connu pour être ambigu. Le modèle génératif, lui, échoue : avec 447 protéines en dimension 1 280, les points qu’il produit tombent à 3,6 fois la distance qui sépare deux protéines réelles voisines.</p>
+
+<h2>1. Contexte scientifique</h2>
+<p>La résistance aux carbapénèmes chez les entérobactéries ferme l’une des dernières lignes thérapeutiques courantes. Le séquençage de génomes entiers étant devenu abordable, prédire le phénotype depuis le génotype est devenu un objectif pratique : un génome s’obtient parfois plus vite qu’un antibiogramme complet.</p>
+<p>La littérature d’apprentissage automatique appliquée à la résistance rapporte régulièrement des exactitudes supérieures à 90 %. Ces chiffres posent une difficulté d’interprétation particulière aux populations bactériennes. Une espèce comme <em>K. pneumoniae</em> est structurée en lignées clonales : des isolats du même type de séquence partagent la quasi-totalité de leur génome, y compris leurs gènes de résistance, et souvent leur phénotype. Un découpage aléatoire du jeu de données place ces isolats presque identiques de part et d’autre de la frontière entre apprentissage et test. Le modèle n’a plus à généraliser ; il lui suffit de reconnaître. Une étude sur <em>Enterococcus</em> a montré que des variables apparaissant comme les plus informatives y étaient en réalité corrélées négativement à la résistance, par l’effet de cette structure de population<sup class="ref-call"><a href="#references">[4]</a></sup>.</p>
+<p>La question de ce travail n’est donc pas d’obtenir la meilleure performance, mais de mesurer la part de celle-ci qui provient de la reconnaissance plutôt que de la prédiction.</p>
+
+<h2>2. Question de recherche</h2>
+<p>Dans quelle mesure le contenu en gènes de résistance d’un génome de <em>Klebsiella pneumoniae</em> permet-il de prédire son phénotype vis-à-vis des carbapénèmes, et quelle part de la performance observée disparaît lorsque l’évaluation interdit à une même lignée clonale de figurer simultanément à l’apprentissage et au test ?</p>
+<p>Trois questions secondaires en découlent. Les représentations apprises par un modèle de langage protéique apportent-elles une information que la présence ou l’absence d’un nom de gène ne porte pas ? Un modèle génératif peut-il apprendre la distribution de ces représentations sur un jeu de cette taille ? Et sur quoi le modèle s’appuie-t-il réellement pour décider ?</p>
+
+<h2>3. Données</h2>
+<h3>3.1 Origine et sélection</h3>
+<p>Les antibiogrammes proviennent de BV-BRC<sup class="ref-call"><a href="#references">[1]</a></sup>, qui agrège des données de sensibilité rattachées à des génomes séquencés. Une distinction y est décisive : la base contient à la fois des mesures de laboratoire et des concentrations minimales inhibitrices <em>prédites par un modèle computationnel</em>. Entraîner un classifieur sur ces dernières reviendrait à apprendre les prédictions d’un autre modèle. Seules les mesures dont l’origine déclarée est une méthode de laboratoire ont été retenues.</p>
+<p class="note">La requête porte sur quatre carbapénèmes — méropénème, imipénème, ertapénème, doripénème — et sur le seul taxon <em>Klebsiella pneumoniae</em>. Elle a ramené 21 629 mesures réparties sur 9 099 génomes, le 27 décembre 2026. Les empreintes SHA-256 des trois fichiers téléchargés sont publiées dans <code>data/sources.json</code>.</p>
+
+<h3>3.2 Exclusions, et ce qu’elles coûtent</h3>
+<p>Trois exclusions ont été appliquées, et leurs effectifs sont consignés dans <code>results/construction.json</code>.</p>
+<div class="data-table"><table><caption>Du jeu téléchargé au jeu analysé</caption><thead><tr><th scope="col">Étape</th><th scope="col">Génomes</th><th scope="col">Motif</th></tr></thead><tbody>
+<tr><td>Génomes avec un antibiogramme de laboratoire</td><td>9 099</td><td>—</td></tr>
+<tr><td>Retrait des génomes marqués retirés par la base</td><td>−1</td><td>statut « Deprecated »</td></tr>
+<tr><td>Retrait des génomes sans type MLST</td><td>−162</td><td>sans eux, l’évaluation groupée par lignée est impossible</td></tr>
+<tr><td>Retrait des génomes sans gène annoté par AMRFinderPlus</td><td>−3 923</td><td>annotation absente, voir ci-dessous</td></tr>
+<tr><td><strong>Génomes analysés</strong></td><td><strong>2 498</strong></td><td>466 types MLST, 221 gènes observés dont 120 retenus</td></tr>
+</tbody></table></div>
+<p>La troisième exclusion mérite un examen, parce qu’elle n’est pas neutre. Un génome sans annotation AMRFinderPlus<sup class="ref-call"><a href="#references">[2]</a></sup> n’est pas un génome dépourvu de gènes de résistance. Vérification faite sur un échantillon, ces génomes portent des annotations provenant d’autres sources — CARD, ARDB, PATRIC : c’est le pipeline AMRFinderPlus qui n’a pas été exécuté sur eux. Leur attribuer un vecteur de gènes vide reviendrait à fabriquer une donnée. Ils sont donc écartés, mais ils sont écartés de façon orientée.</p>
+<div class="data-table"><table><caption>Le biais introduit par l’exclusion, mesuré sur le méropénème</caption><thead><tr><th scope="col">Ensemble</th><th scope="col">Génomes</th><th scope="col">Résistants</th><th scope="col">Sensibles</th><th scope="col">Part de résistants</th></tr></thead><tbody>
+<tr><td>Retenus dans l’analyse</td><td>2 498</td><td>1 333</td><td>1 059</td><td>55,7 %</td></tr>
+<tr><td>Écartés faute d’annotation</td><td>4 002</td><td>1 399</td><td>2 230</td><td>38,6 %</td></tr>
+</tbody></table></div>
+<p>Dix-sept points d’écart. Le jeu analysé est donc plus riche en souches résistantes que l’ensemble dont il est issu. Aucune proportion calculée dans cette fiche ne mesure la prévalence de la résistance dans une population réelle.</p>
+<p>Une seconde perte doit être signalée : 6 939 mesures, soit 32,1 % du total, portent une valeur de concentration mais aucune lecture « sensible, intermédiaire ou résistant ». Les interpréter supposerait d’appliquer une grille de concentrations critiques, choix méthodologique qui n’est pas fait ici. Ces mesures sont perdues pour l’analyse.</p>
+
+<h3>3.3 Variables</h3>
+<p>Chaque génome est décrit par la présence ou l’absence de 120 gènes de résistance, retenus parmi les 221 observés sur critère d’apparition dans au moins dix génomes. La cible est binaire : résistant contre sensible. Les phénotypes intermédiaires sont écartés de la cible et comptés à part.</p>
+<div class="data-table"><table><caption>Fréquence des principales bêta-lactamases et phénotype méropénème associé</caption><thead><tr><th scope="col">Gène</th><th scope="col">Génomes porteurs</th><th scope="col">Résistants</th><th scope="col">Sensibles</th><th scope="col">Part de résistants</th></tr></thead><tbody>
+<tr><td><code>blaVIM</code></td><td>23</td><td>16</td><td>0</td><td>100,0 %</td></tr>
+<tr><td><code>blaKPC</code></td><td>716</td><td>669</td><td>20</td><td>97,1 %</td></tr>
+<tr><td><code>blaNDM</code></td><td>268</td><td>255</td><td>11</td><td>95,9 %</td></tr>
+<tr><td><code>blaOXA</code></td><td>1 027</td><td>810</td><td>153</td><td>84,1 %</td></tr>
+<tr><td><code>blaTEM</code></td><td>1 097</td><td>836</td><td>199</td><td>80,8 %</td></tr>
+<tr><td><code>blaCTX-M</code></td><td>975</td><td>702</td><td>209</td><td>77,1 %</td></tr>
+<tr><td><code>blaSHV</code></td><td>2 022</td><td>1 271</td><td>652</td><td>66,1 %</td></tr>
+</tbody></table></div>
+<p><strong>Observation.</strong> <code>blaOXA</code> se distingue des trois autres carbapénémases par une part de résistants inférieure de treize points.</p>
+<p><strong>Interprétation.</strong> Cette colonne réunit des enzymes de propriétés opposées. OXA-48 hydrolyse les carbapénèmes ; OXA-1 ne les hydrolyse pas. Le nom de gène seul ne les sépare pas. Cette observation fonde l’hypothèse testée en section 5.</p>
+
+<h2>4. Méthodes</h2>
+<h3>4.1 Les deux régimes d’évaluation</h3>
+<p>Tous les modèles sont évalués deux fois sur les mêmes génomes et les mêmes variables, avec cinq répétitions sous des graines différentes.</p>
+<ul>
+<li><strong>Découpage aléatoire.</strong> Validation croisée stratifiée à cinq plis, tirés au hasard parmi les génomes.</li>
+<li><strong>Découpage groupé.</strong> Validation croisée stratifiée à cinq plis sous contrainte de groupe : aucun type MLST ne peut apparaître à la fois à l’apprentissage et au test.</li>
+</ul>
+<p>Une mesure de contrôle accompagne chaque régime : la part des génomes du jeu de test dont le type MLST est déjà présent à l’apprentissage. Elle vaut 87,0 % sous le découpage aléatoire pour le méropénème, et 0,0 % sous le découpage groupé, par construction.</p>
+<p>Un troisième protocole isole une lignée : apprentissage sur tous les autres types de séquence, test sur ce clone seul. Il répond à une question différente et plus exigeante — face à un isolat d’un clone jamais rencontré, puis face aux isolats d’un clone donné, que vaut la prédiction ?</p>
+<p class="note">Une aire sous la courbe ROC se calcule sur des paires formées d’un résistant et d’un sensible. Lorsque la classe minoritaire d’un clone compte une poignée de cas, l’estimation est trop instable pour être commentée. Les clones concernés sont signalés comme tels dans les tableaux et dans <code>results/pilier1_meropenem.json</code>.</p>
+
+<h3>4.2 Modèles</h3>
+<p>Cinq modèles sont comparés sur les variables de présence de gènes : un classifieur aléatoire stratifié servant de témoin, une régression logistique, une forêt aléatoire, une machine à vecteurs de support à noyau radial et un modèle de gradient boosté. Le témoin doit produire une aire sous la courbe voisine de 0,5 ; il vaut 0,4961 sous le découpage aléatoire, ce qui valide la chaîne de calcul.</p>
+<p>Deux modèles supplémentaires — régression logistique et perceptron multicouche — sont entraînés sur les représentations issues d’ESM-2<sup class="ref-call"><a href="#references">[3]</a></sup>, modèle de langage protéique de 650 millions de paramètres. La représentation d’une protéine est la moyenne des états de la dernière couche sur ses résidus, soit un vecteur de 1 280 nombres ; celle d’un génome est la moyenne des représentations de ses bêta-lactamases.</p>
+
+<h3>4.3 Un tri nécessaire des protéines</h3>
+<p>La requête initiale sélectionnait les protéines dont le libellé contient « lactamase ». Elle s’est révélée trop large. Le repliement dit « métallo-bêta-lactamase » est partagé par une superfamille entière d’hydrolases sans rapport avec les antibiotiques, dont la protéine PhnP du métabolisme des phosphonates. Sur 1 251 séquences distinctes ramenées, le tri par libellé en classe 594 comme homologues de repliement, 447 comme enzymes de résistance et 210 comme indéterminées. Seules les 447 enzymes de résistance alimentent les piliers 2 et 3. Le détail du tri et ses motifs sont publiés dans <code>results/tri_betalactamases.json</code>.</p>
+
+<h2>5. Résultats</h2>
+<h3>5.1 La performance, et ce qu’en retire l’évaluation groupée</h3>
+<div class="data-table"><table><caption>Aire sous la courbe ROC, moyenne de cinq répétitions, méropénème (n = 2 392 ; 1 333 résistants, 1 059 sensibles ; 451 types MLST)</caption><thead><tr><th scope="col">Modèle</th><th scope="col">Découpage aléatoire</th><th scope="col">Découpage groupé</th><th scope="col">Perte</th></tr></thead><tbody>
+<tr><td>Hasard stratifié (témoin)</td><td>0,4961</td><td>0,4980</td><td>—</td></tr>
+<tr><td>Régression logistique</td><td>0,9606</td><td>0,9425</td><td>0,0181</td></tr>
+<tr><td>SVM à noyau radial</td><td>0,9593</td><td>0,9404</td><td>0,0189</td></tr>
+<tr><td>Forêt aléatoire</td><td>0,9661</td><td>0,9527</td><td>0,0134</td></tr>
+<tr><td>Gradient boosté</td><td>0,9697</td><td>0,9476</td><td>0,0221</td></tr>
+<tr><td><em>Recouvrement des types MLST</em></td><td><em>87,0 %</em></td><td><em>0,0 %</em></td><td>—</td></tr>
+</tbody></table></div>
+<p>Le même protocole appliqué aux deux autres carbapénèmes donne des pertes du même ordre : de 0,9855 à 0,9741 pour l’ertapénème, de 0,9268 à 0,8905 pour l’imipénème, avec le modèle de gradient boosté.</p>
+<p><strong>Observation.</strong> Interdire à une lignée clonale de figurer des deux côtés coûte entre 0,011 et 0,036 d’aire sous la courbe selon l’antibiotique et le modèle.</p>
+<p><strong>Interprétation.</strong> La surestimation existe et elle est systématique, mais elle est faible. Le lien entre portage d’une carbapénémase et résistance est assez direct pour franchir les frontières de clones. C’est l’inverse de ce que la mise en garde initiale laissait craindre, et le résultat est rapporté tel quel.</p>
+
+<h3>5.2 Où la prédiction s’effondre réellement</h3>
+<div class="data-table"><table><caption>Apprentissage sur toutes les lignées sauf une, test sur cette lignée seule, modèle de gradient boosté</caption><thead><tr><th scope="col">Antibiotique</th><th scope="col">Clone</th><th scope="col">Résistants</th><th scope="col">Sensibles</th><th scope="col">ROC AUC</th></tr></thead><tbody>
+<tr><td>Méropénème</td><td>ST2096</td><td>191</td><td>23</td><td>0,4837</td></tr>
+<tr><td>Méropénème</td><td>ST11</td><td>135</td><td>51</td><td>0,7690</td></tr>
+<tr><td>Imipénème</td><td>ST2096</td><td>100</td><td>65</td><td>0,6176</td></tr>
+<tr><td>Imipénème</td><td>ST11</td><td>115</td><td>27</td><td>0,7256</td></tr>
+<tr><td>Ertapénème</td><td>ST11</td><td>108</td><td>29</td><td>0,9358</td></tr>
+<tr><td>Ertapénème</td><td>ST307</td><td>31</td><td>42</td><td>0,9086</td></tr>
+<tr><td>Ertapénème</td><td>ST15</td><td>20</td><td>26</td><td>0,8904</td></tr>
+</tbody></table></div>
+<p class="note">Les clones dont la classe minoritaire compte moins de vingt isolats sont exclus de ce tableau. ST258, lignée la plus nombreuse du jeu, n’y figure pas : sur 318 isolats testés au méropénème, 316 sont résistants et 2 sensibles. Toute aire sous la courbe calculée sur deux cas est dépourvue de sens, et la valeur obtenue n’est pas commentée ici.</p>
+<p><strong>Observation.</strong> Sur ST2096 au méropénème, la prédiction atteint 0,4837, c’est-à-dire le niveau du hasard, alors que le même modèle atteint 0,9476 en validation groupée. Sur ST307 et ST15 à l’ertapénème, elle se maintient autour de 0,90.</p>
+<p><strong>Interprétation.</strong> Le modèle distingue bien les lignées entre elles, et mal les isolats à l’intérieur d’une lignée. À l’intérieur d’un clone, le contenu en gènes est quasi constant tandis que le phénotype varie ; les variables disponibles n’expliquent pas cette variation. L’échec n’est pas universel, il dépend du clone et de l’antibiotique : là où le phénotype est plus équilibré au sein du clone, la prédiction tient.</p>
+<p><strong>Hypothèse.</strong> La variation intra-clonale pourrait tenir à des mécanismes que le codage par présence de gène ne capte pas : niveau d’expression, nombre de copies, mutations ponctuelles, altérations de porines. Cette hypothèse n’est pas testée ici ; elle demanderait des données d’expression ou une analyse des variants structuraux.</p>
+<figure><img src="results/fig_protocoles_evaluation.png" alt="Diagramme en barres comparant, pour l’ertapénème, le méropénème et l’imipénème, l’aire sous la courbe ROC du modèle de gradient boosté sous trois protocoles : découpage aléatoire, découpage groupé par lignée clonale, et apprentissage hors d’une lignée testé sur cette lignée seule." loading="lazy"><figcaption>Aire sous la courbe ROC du modèle de gradient boosté sous trois protocoles d’évaluation de plus en plus exigeants. Le passage du découpage aléatoire au découpage groupé coûte peu. L’effondrement survient au troisième protocole, et il dépend du clone : 0,890 sur ST15 à l’ertapénème, 0,484 sur ST2096 au méropénème. La ligne tiretée marque le niveau du hasard. Seuls les clones dont la classe minoritaire atteint vingt isolats sont représentés.</figcaption></figure>
+
+<h3>5.3 Les représentations de modèle de langage protéique</h3>
+<div class="data-table"><table><caption>Aire sous la courbe ROC sous découpage groupé, méropénème, jeu commun de 2 389 génomes</caption><thead><tr><th scope="col">Variables</th><th scope="col">Régression logistique</th><th scope="col">Perceptron multicouche</th></tr></thead><tbody>
+<tr><td>Présence de gènes (120 variables)</td><td>0,9461</td><td>0,9302</td></tr>
+<tr><td>Représentations ESM-2 (1 280 variables)</td><td>0,9366</td><td>0,9397</td></tr>
+<tr><td>Les deux ensemble</td><td>0,9286</td><td>0,9551</td></tr>
+</tbody></table></div>
+<p><strong>Observation.</strong> Sur l’ensemble du jeu, les représentations ESM-2 ne font pas mieux que la simple présence de gènes. Les écarts restent dans la dispersion entre plis.</p>
+<p>L’hypothèse formulée en section 3.3 portait sur un sous-ensemble précis : les génomes porteurs de <code>blaOXA</code>, là où le nom de gène confond une carbapénémase et une enzyme qui n’en est pas une. Elle a été posée avant le calcul.</p>
+<div class="data-table"><table><caption>Sous-ensemble des porteurs de <code>blaOXA</code> : 963 génomes, 810 résistants, 153 sensibles, découpage groupé</caption><thead><tr><th scope="col">Variables</th><th scope="col">Régression logistique</th><th scope="col">Perceptron multicouche</th></tr></thead><tbody>
+<tr><td>Présence de gènes</td><td>0,7440</td><td>0,7448</td></tr>
+<tr><td>Représentations ESM-2</td><td>0,8003</td><td><strong>0,8236</strong></td></tr>
+<tr><td>Les deux ensemble</td><td>0,7687</td><td>0,7997</td></tr>
+</tbody></table></div>
+<p><strong>Observation.</strong> Sur ce sous-ensemble, les représentations gagnent 0,079 d’aire sous la courbe par rapport à la présence de gènes, avec le même modèle.</p>
+<p><strong>Interprétation.</strong> Le gain apparaît exactement là où il était prédit, et nulle part ailleurs. La séquence de la protéine porte une information que son nom de famille ne porte pas, et cette information ne compte que lorsque le nom est ambigu. Le résultat survit au tri décrit en section 4.3 : retirer 594 protéines hors sujet ne l’a déplacé que de 0,0089.</p>
+
+<h3>5.4 Le modèle génératif, et pourquoi il échoue</h3>
+<p>Un autoencodeur variationnel a été entraîné sur les 447 représentations d’enzymes de résistance, avec un espace latent de dimension 16. Aucune séquence d’acides aminés n’est produite : le modèle travaille de bout en bout dans l’espace des représentations, et aucun décodeur vers des acides aminés n’est entraîné. Ce point est développé en section 8.</p>
+<div class="data-table"><table><caption>Ce que vaut l’espace latent et ce que valent les points produits</caption><thead><tr><th scope="col">Mesure</th><th scope="col">Valeur</th><th scope="col">Comparaison</th></tr></thead><tbody>
+<tr><td>Sonde linéaire distinguant les carbapénémases, depuis l’espace latent</td><td>0,9355</td><td>0,9949 depuis les représentations brutes</td></tr>
+<tr><td>Distance médiane d’un point produit à la protéine réelle la plus proche</td><td>13,446</td><td>3,708 entre deux protéines réelles voisines</td></tr>
+<tr><td>Classifieur appris sur points produits, testé sur réel</td><td>0,9841</td><td>1,0000 appris sur réel</td></tr>
+</tbody></table></div>
+<p><strong>Observation.</strong> L’espace latent conserve l’essentiel de la distinction entre carbapénémases et autres enzymes, bien que l’étiquette n’ait jamais été fournie au modèle, mais il en perd une partie. Les points produits tombent à 3,6 fois la distance qui sépare deux protéines réelles voisines.</p>
+<p><strong>Interprétation.</strong> Le modèle ne recopie pas son jeu d’apprentissage — c’était le risque à écarter, et il l’est. Mais il ne reproduit pas non plus la distribution réelle : ses échantillons tombent à l’extérieur du nuage de points. Avec 447 exemples en dimension 1 280, il y a environ un point tous les trois axes ; cette quantité ne permet pas d’apprendre une distribution dans un tel espace. Le résultat est négatif et il répond à la question posée : la limite n’est pas l’architecture, c’est le rapport entre le nombre d’exemples et la dimension.</p>
+
+<h3>5.5 Sur quoi le modèle s’appuie</h3>
+<div class="data-table"><table><caption>Dix variables les plus influentes, valeurs de Shapley moyennes en valeur absolue, méropénème</caption><thead><tr><th scope="col">Rang</th><th scope="col">Gène</th><th scope="col">Influence</th><th scope="col">Présent chez</th></tr></thead><tbody>
+<tr><td>1</td><td><code>blaKPC</code></td><td>1,7522</td><td>28,8 %</td></tr>
+<tr><td>2</td><td><code>parC</code></td><td>0,4407</td><td>49,3 %</td></tr>
+<tr><td>3</td><td><code>gyrA</code></td><td>0,3851</td><td>50,3 %</td></tr>
+<tr><td>4</td><td><code>bepF</code></td><td>0,3682</td><td>12,5 %</td></tr>
+<tr><td>5</td><td><code>blaOXA</code></td><td>0,3678</td><td>40,3 %</td></tr>
+<tr><td>6</td><td><code>ompK36</code></td><td>0,3526</td><td>25,6 %</td></tr>
+<tr><td>7</td><td><code>blaNDM</code></td><td>0,2975</td><td>11,1 %</td></tr>
+<tr><td>8</td><td><code>blaCTX-M</code></td><td>0,2464</td><td>38,1 %</td></tr>
+<tr><td>9</td><td><code>tet(A)</code></td><td>0,2379</td><td>15,1 %</td></tr>
+<tr><td>10</td><td><code>sul1</code></td><td>0,1717</td><td>41,6 %</td></tr>
+</tbody></table></div>
+<p><strong>Observation.</strong> La carbapénémase <code>blaKPC</code> domine, avec une influence quatre fois supérieure à la suivante. La porine <code>ompK36</code> figure au sixième rang. Les gènes <code>parC</code>, <code>gyrA</code>, <code>tet(A)</code> et <code>sul1</code>, qui concernent d’autres classes d’antibiotiques, occupent des rangs élevés.</p>
+<p><strong>Interprétation.</strong> Le classement est cohérent avec la biologie connue, ce qui est la condition minimale pour accorder du crédit au modèle. La présence d’<code>ompK36</code> au sixième rang rejoint un mécanisme établi : chez ST258, une insertion de deux acides aminés dans la boucle 3 de cette porine rétrécit le pore et multiplie par seize la concentration minimale inhibitrice du méropénème en présence de KPC-2<sup class="ref-call"><a href="#references">[5]</a></sup>. Les gènes sans rapport avec les bêta-lactamines sont des marqueurs de co-portage : ils voyagent sur les mêmes éléments mobiles et signalent un profil de multirésistance, sans causer la résistance aux carbapénèmes.</p>
+
+<h3>5.6 Calibration et structure des erreurs</h3>
+<p>Le score de Brier, calculé sur les prédictions hors échantillon du découpage groupé, vaut 0,0747 contre 0,2467 pour une prédiction constante égale au taux de base. Les probabilités annoncées sont donc informatives, et pas seulement l’ordre qu’elles induisent.</p>
+<div class="data-table"><table><caption>Structure des erreurs, découpage groupé, méropénème</caption><thead><tr><th scope="col">Catégorie</th><th scope="col">Effectif</th><th scope="col">Portant une carbapénémase annotée</th></tr></thead><tbody>
+<tr><td>Vrais résistants</td><td>1 234</td><td>97,1 %</td></tr>
+<tr><td>Vrais sensibles</td><td>929</td><td>5,3 %</td></tr>
+<tr><td>Faux sensibles</td><td>99</td><td>54,5 %</td></tr>
+<tr><td>Faux résistants</td><td>130</td><td>93,1 %</td></tr>
+</tbody></table></div>
+<p><strong>Observation.</strong> Les erreurs ne se répartissent pas au hasard. Parmi les 99 souches résistantes classées sensibles, 45,5 % ne portent aucune carbapénémase annotée. Parmi les 130 souches sensibles classées résistantes, 93,1 % en portent une.</p>
+<p><strong>Interprétation.</strong> Les deux types d’erreur correspondent à deux situations biologiques connues et opposées. Une souche résistante sans carbapénémase l’est par un autre mécanisme — association d’une bêta-lactamase à spectre étendu et d’une perte de perméabilité, notamment — que la présence de gènes acquis ne peut pas signaler. Une souche sensible porteuse d’une carbapénémase illustre l’écart entre portage et expression. Ces erreurs ne traduisent donc pas un défaut d’ajustement du modèle, mais une limite des variables fournies.</p>
+
+<h2>6. Compétences mobilisées</h2>
+<ul>
+<li>Interrogation programmatique d’une base génomique publique, pagination, traçabilité des requêtes et empreintes de fichiers.</li>
+<li>Construction d’un jeu de données à partir de sources hétérogènes, avec examen explicite du biais introduit par chaque exclusion.</li>
+<li>Apprentissage supervisé : régression logistique, forêt aléatoire, machines à vecteurs de support, gradient boosté.</li>
+<li>Conception d’un protocole d’évaluation adapté à la structure de dépendance des données, et quantification de l’écart avec un protocole naïf.</li>
+<li>Utilisation d’un modèle de langage protéique pour produire des représentations, et formulation d’une hypothèse testable avant le calcul.</li>
+<li>Modélisation générative, mesure de la mémorisation et de la distance au support réel.</li>
+<li>Interprétabilité par valeurs de Shapley et par permutation, calibration, analyse de la structure des erreurs.</li>
+</ul>
+
+<h2>7. Statut des éléments présentés</h2>
+<p>Travail personnel de formation, conduit sur données publiques. Il n’a pas été évalué par les pairs, n’a pas été soumis à une revue, et ne constitue pas une publication. Aucun de ses résultats ne doit guider une décision thérapeutique. Le code, les données téléchargées et les rapports de résultats sont publiés dans le dépôt, ce qui permet de refaire chaque calcul et de contester chaque chiffre.</p>
+
+<h2>8. Encadrement du volet génératif</h2>
+<p>Le pilier génératif de ce travail est volontairement borné, et la borne est inscrite dans le code.</p>
+<ul>
+<li>Le modèle est entraîné sur des vecteurs numériques de dimension 1 280 et produit des vecteurs de même nature. Aucun décodeur vers une séquence d’acides aminés n’existe dans ce dépôt.</li>
+<li>Aucune optimisation dirigée n’est effectuée : rien dans le code ne cherche à rendre une enzyme plus active, plus stable ou plus résistante à un inhibiteur.</li>
+<li>L’objet d’étude est la méthode générative et ses limites sur un jeu de petite taille, non la production de déterminants de résistance.</li>
+</ul>
+<p>Ce cadrage n’est pas une précaution de forme. Les méthodes génératives appliquées aux protéines posent des questions de double usage réelles, et un travail de formation n’a aucune raison de s’en approcher.</p>
+
+<h2>9. Limites</h2>
+<ul>
+<li><strong>Le jeu analysé n’est pas représentatif.</strong> Les génomes retenus comptent 55,7 % de souches résistantes au méropénème, contre 38,6 % parmi ceux qu’il a fallu écarter faute d’annotation. Aucune prévalence ne peut être tirée de ces données.</li>
+<li><strong>Les dépôts ne sont pas un échantillonnage.</strong> Les génomes de BV-BRC proviennent d’études, d’épidémies investiguées et de programmes de surveillance aux priorités hétérogènes. Les clones épidémiques y sont sur-représentés par construction.</li>
+<li><strong>Un tiers des mesures est perdu.</strong> 6 939 antibiogrammes portent une valeur sans lecture catégorielle et sont écartés, sans que l’on sache si cette absence est indépendante du résultat.</li>
+<li><strong>Le phénotype vient de laboratoires différents.</strong> Les mesures agrègent plusieurs méthodes — dilution en bouillon, dilution en gélose, automates — et plusieurs référentiels d’interprétation, sans harmonisation ici.</li>
+<li><strong>Le génotype dépend d’un seul outil d’annotation.</strong> Ne retenir qu’AMRFinderPlus assure l’homogénéité du codage, au prix des 3 923 génomes écartés.</li>
+<li><strong>La présence d’un gène n’est pas son expression.</strong> Le codage binaire ignore le nombre de copies, le niveau de transcription et les mutations ponctuelles. La section 5.6 montre que c’est de là que viennent les erreurs.</li>
+<li><strong>Le type MLST est une approximation grossière de la parenté.</strong> Grouper par type de séquence empêche les quasi-jumeaux les plus évidents de traverser la frontière, mais deux types distincts peuvent rester proches. La fuite résiduelle n’est pas mesurée.</li>
+<li><strong>Aucune donnée du Bénin.</strong> Le jeu est dominé par des génomes nord-américains et européens. Rien n’autorise à transposer ces résultats au contexte hospitalier béninois, qui motive pourtant ce travail.</li>
+<li><strong>Le modèle génératif n’aboutit pas.</strong> Avec 447 protéines en dimension 1 280, les points produits tombent hors du nuage réel. Ce volet documente un échec, pas une méthode utilisable.</li>
+</ul>
+
+<h2>10. Perspectives</h2>
+<ul>
+<li>Appliquer une grille de concentrations critiques aux 6 939 mesures sans lecture catégorielle, et vérifier si les conclusions tiennent sur le jeu élargi.</li>
+<li>Remplacer le groupement par type MLST par un groupement fondé sur une distance génomique, afin de mesurer la fuite résiduelle entre types proches.</li>
+<li>Rechercher les déterminants de la variation intra-clonale, en particulier les altérations de porines et le nombre de copies des gènes de carbapénémase, pour expliquer l’effondrement observé sur ST2096.</li>
+<li>Évaluer ce que deviendrait la prédiction sur des isolats d’Afrique de l’Ouest, lorsque de telles données appariées génotype-phénotype seront disponibles.</li>
+</ul>
+
+<h2>Reproduire</h2>
+<p>Depuis le répertoire du projet, dans l’ordre : <code>python3 scripts/fetch_data.py</code>, <code>python3 scripts/build_dataset.py</code>, <code>python3 scripts/pilier1_ml.py --cible meropenem</code>, <code>python3 scripts/fetch_proteines.py</code>, <code>python3 scripts/curate_betalactamases.py</code>, <code>python3 scripts/pilier2_embeddings.py</code>, <code>python3 scripts/pilier2_modele.py</code>, <code>python3 scripts/pilier3_vae.py</code> et <code>python3 scripts/pilier4_xai.py</code>. Le calcul des représentations ESM-2 demande environ 33 minutes sur quatre cœurs et télécharge un modèle de 2,6 Go. Toutes les graines aléatoires sont fixées.</p>
+
+<h2 id="references">Références</h2>
+<p class="note">Chaque référence a été vérifiée dans PubMed : auteurs, revue, année et identifiant contrôlés un par un.</p>
+<ol class="references">
+<li>Olson RD, Assaf R, Brettin T, et al. Introducing the Bacterial and Viral Bioinformatics Resource Center (BV-BRC): a resource combining PATRIC, IRD and ViPR. <em>Nucleic Acids Res</em>, 2023;51(D1):D678–D689. <a href="https://pubmed.ncbi.nlm.nih.gov/36350631/" target="_blank" rel="noopener">PMID 36350631</a></li>
+<li>Feldgarden M, Brover V, Gonzalez-Escalona N, et al. AMRFinderPlus and the Reference Gene Catalog facilitate examination of the genomic links among antimicrobial resistance, stress response, and virulence. <em>Sci Rep</em>, 2021;11(1):12728. <a href="https://pubmed.ncbi.nlm.nih.gov/34135355/" target="_blank" rel="noopener">PMID 34135355</a></li>
+<li>Lin Z, Akin H, Rao R, et al. Evolutionary-scale prediction of atomic-level protein structure with a language model. <em>Science</em>, 2023;379(6637):1123–1130. <a href="https://pubmed.ncbi.nlm.nih.gov/36927031/" target="_blank" rel="noopener">PMID 36927031</a></li>
+<li>Kim JI, Manuele A, Maguire F, Zaheer R, McAllister TA, Beiko RG. Identification of key drivers of antimicrobial resistance in <em>Enterococcus</em> using machine learning. <em>Can J Microbiol</em>, 2024;70(10):446–460. <a href="https://pubmed.ncbi.nlm.nih.gov/39079170/" target="_blank" rel="noopener">PMID 39079170</a></li>
+<li>Wong JLC, Romano M, Kerry LE, et al. OmpK36-mediated carbapenem resistance attenuates ST258 <em>Klebsiella pneumoniae</em> in vivo. <em>Nat Commun</em>, 2019;10(1):3957. <a href="https://pubmed.ncbi.nlm.nih.gov/31477712/" target="_blank" rel="noopener">PMID 31477712</a></li>
+</ol>
+
+<h2>Citer cette fiche</h2>
+<p class="cite-text">Singbo AST. <em>Prédire la résistance aux carbapénèmes depuis le génotype : ce que mesure vraiment une bonne performance.</em> Portfolio scientifique, 2026. Travail de formation non évalué par les pairs.</p>
+
+<nav class="project-pager" aria-label="Autres projets"><a class="prev" href="../project_06_sante_publique/index.html"><span>← Projet précédent</span><strong>Évolution des indicateurs de paludisme, de mortalité infanto-juvénile et de couverture vaccinale au Bénin : analyse descriptive comparative, 2000–2024</strong></a><a class="next" href="../project_01_antimicrobial_resistance/index.html"><span>Projet suivant →</span><strong>Microbiologie clinique : du prélèvement à l’antibiogramme</strong></a></nav>
+</main><footer class="site-footer"><div class="site-footer-inner"><span>Akonassou Sèdjro Tchédrac Singbo · Biotechnologie médicale</span><a href="../glossaire.html">Glossaire</a> · <a href="mailto:akonassousedjrotchedracs@gmail.com">Contact professionnel</a> · <a href="https://www.linkedin.com/in/akonassou-tchedrac-singbo-1740ab390" target="_blank" rel="noopener">LinkedIn</a></div></footer>
+<script src="../assets/project.js" defer></script>
+</body></html>

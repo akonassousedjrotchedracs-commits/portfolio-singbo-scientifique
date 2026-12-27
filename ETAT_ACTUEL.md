@@ -10,7 +10,7 @@ référence opérationnelle, les conclusions des documents d'audit antérieurs
 pour la traçabilité et portent chacun un avertissement les signalant comme état
 antérieur.
 
-## Les huit projets et leur répertoire
+## Les neuf projets et leur répertoire
 
 Les numéros publics ne suivent pas les noms de répertoires, qui n'ont pas été
 renommés afin de ne casser aucune adresse déjà diffusée.
@@ -23,15 +23,16 @@ renommés afin de ne casser aucune adresse déjà diffusée.
 | 02 | `project_08_carbapenemases` | Épidémiologie génomique des carbapénémases NDM et OXA-48-like | Analyse de données publiques |
 | 03 | `project_05_memoire_soutenance_prostate` | Biomarqueurs inflammatoires et dysfonctionnements prostatiques | Mémoire de licence, résultats agrégés |
 | 04 | `project_06_sante_publique` | Indicateurs de santé publique au Bénin | Analyse descriptive de séries publiques |
+| 05 | `project_11_ai_amr_intelligence` | Prédiction du phénotype carbapénème depuis le génotype chez *Klebsiella pneumoniae* | Analyse de données publiques, apprentissage automatique |
 
 ### Démonstrations techniques
 
 | N° | Répertoire | Sujet | Nature |
 |---|---|---|---|
-| 05 | `project_01_antimicrobial_resistance` | Microbiologie clinique et antibiogrammes | Données synthétiques |
-| 06 | `project_02_bacterial_sequence` | Contrôle qualité des séquences bactériennes | Données synthétiques |
-| 07 | `project_03_sql_advanced` | Pipeline ETL et analyse Python/SQL | Données synthétiques |
-| 08 | `project_04_advanced_biomedical_analysis` | Biostatistique et intervalles de Wilson | Données synthétiques |
+| 06 | `project_01_antimicrobial_resistance` | Microbiologie clinique et antibiogrammes | Données synthétiques |
+| 07 | `project_02_bacterial_sequence` | Contrôle qualité des séquences bactériennes | Données synthétiques |
+| 08 | `project_03_sql_advanced` | Pipeline ETL et analyse Python/SQL | Données synthétiques |
+| 09 | `project_04_advanced_biomedical_analysis` | Biostatistique et intervalles de Wilson | Données synthétiques |
 
 Aucun de ces huit travaux n'est une publication évaluée par les pairs.
 
@@ -60,16 +61,16 @@ versionnées, et non reprises d'un document antérieur.
 | p, association variante–région, NDM | 0,011 | 0,01075 | `results/robustesse_lots.json` |
 | p, OXA-48-like | 0,082 | 0,0821 | `results/robustesse_lots.json` |
 | Valeurs, projet 04 | 600 | 600, 4 indicateurs, 6 zones | `data/indicateurs_bm.csv` |
-| Observations, projet 05 | 100 | 100, 10 couples, 3 catégories | `results/amr_observations_synthetic_100.csv` |
-| Observations, projet 07 | 191 | 191 | `data/DEMO_SYNTHETIC_amr_sql.csv` |
-| Observations, projet 08 | 300 | 300, 6 groupes | `data/DEMO_SYNTHETIC_wilson.csv` |
+| Observations, projet 06 | 100 | 100, 10 couples, 3 catégories | `results/amr_observations_synthetic_100.csv` |
+| Observations, projet 08 | 191 | 191 | `data/DEMO_SYNTHETIC_amr_sql.csv` |
+| Observations, projet 09 | 300 | 300, 6 groupes | `data/DEMO_SYNTHETIC_wilson.csv` |
 
 Les intervalles de Wilson publiés ont été recalculés de deux façons indépendantes,
 par la formule explicite et par `scipy.stats.binomtest`, avec un accord exact à la
-précision machine : les six groupes du projet 08, puis les dix couples du projet 05,
+précision machine : les six groupes du projet 09, puis les dix couples du projet 06,
 auxquels un intervalle a été ajouté. Les bornes sont arrondies à la décimale dans
 les fichiers comme dans les pages ; elles l'étaient auparavant à dix-sept chiffres
-significatifs côté projet 08.
+significatifs côté projet 09.
 
 Le projet 02 ne publie aucun intervalle de confiance, et c'est délibéré : ses
 pourcentages décrivent exhaustivement les 747 séquences retenues, qui sont l'objet

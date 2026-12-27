@@ -1,0 +1,400 @@
+{
+  "calcule_utc": "2026-12-27T09:34:57+00:00",
+  "cible": "imipenem",
+  "n_genomes": 1861,
+  "n_resistants": 1135,
+  "n_sensibles": 726,
+  "n_genes": 120,
+  "n_types_mlst": 340,
+  "graine_de_base": 20261227,
+  "repetitions": 5,
+  "regimes": {
+    "aleatoire": {
+      "part_test_dont_le_ST_est_vu_en_apprentissage": 0.8733,
+      "modeles": {
+        "Hasard stratifie": {
+          "roc_auc": {
+            "moyenne": 0.5029,
+            "ecart_type_entre_repetitions": 0.0126
+          },
+          "pr_auc": {
+            "moyenne": 0.6118,
+            "ecart_type_entre_repetitions": 0.0061
+          },
+          "f1_macro": {
+            "moyenne": 0.5026,
+            "ecart_type_entre_repetitions": 0.0125
+          },
+          "exactitude_equilibree": {
+            "moyenne": 0.5029,
+            "ecart_type_entre_repetitions": 0.0126
+          }
+        },
+        "Regression logistique": {
+          "roc_auc": {
+            "moyenne": 0.9237,
+            "ecart_type_entre_repetitions": 0.0024
+          },
+          "pr_auc": {
+            "moyenne": 0.9484,
+            "ecart_type_entre_repetitions": 0.0027
+          },
+          "f1_macro": {
+            "moyenne": 0.8609,
+            "ecart_type_entre_repetitions": 0.0031
+          },
+          "exactitude_equilibree": {
+            "moyenne": 0.8601,
+            "ecart_type_entre_repetitions": 0.0031
+          }
+        },
+        "Foret aleatoire": {
+          "roc_auc": {
+            "moyenne": 0.9314,
+            "ecart_type_entre_repetitions": 0.0011
+          },
+          "pr_auc": {
+            "moyenne": 0.9548,
+            "ecart_type_entre_repetitions": 0.0012
+          },
+          "f1_macro": {
+            "moyenne": 0.862,
+            "ecart_type_entre_repetitions": 0.0034
+          },
+          "exactitude_equilibree": {
+            "moyenne": 0.8596,
+            "ecart_type_entre_repetitions": 0.0041
+          }
+        },
+        "SVM noyau RBF": {
+          "roc_auc": {
+            "moyenne": 0.9088,
+            "ecart_type_entre_repetitions": 0.0021
+          },
+          "pr_auc": {
+            "moyenne": 0.9316,
+            "ecart_type_entre_repetitions": 0.0016
+          },
+          "f1_macro": {
+            "moyenne": 0.8554,
+            "ecart_type_entre_repetitions": 0.0016
+          },
+          "exactitude_equilibree": {
+            "moyenne": 0.8511,
+            "ecart_type_entre_repetitions": 0.0014
+          }
+        },
+        "XGBoost": {
+          "roc_auc": {
+            "moyenne": 0.9268,
+            "ecart_type_entre_repetitions": 0.0014
+          },
+          "pr_auc": {
+            "moyenne": 0.9525,
+            "ecart_type_entre_repetitions": 0.001
+          },
+          "f1_macro": {
+            "moyenne": 0.86,
+            "ecart_type_entre_repetitions": 0.0022
+          },
+          "exactitude_equilibree": {
+            "moyenne": 0.8624,
+            "ecart_type_entre_repetitions": 0.0023
+          }
+        }
+      }
+    },
+    "groupe_par_mlst": {
+      "part_test_dont_le_ST_est_vu_en_apprentissage": 0.0,
+      "modeles": {
+        "Hasard stratifie": {
+          "roc_auc": {
+            "moyenne": 0.5098,
+            "ecart_type_entre_repetitions": 0.0127
+          },
+          "pr_auc": {
+            "moyenne": 0.6087,
+            "ecart_type_entre_repetitions": 0.0066
+          },
+          "f1_macro": {
+            "moyenne": 0.5077,
+            "ecart_type_entre_repetitions": 0.0131
+          },
+          "exactitude_equilibree": {
+            "moyenne": 0.5098,
+            "ecart_type_entre_repetitions": 0.0127
+          }
+        },
+        "Regression logistique": {
+          "roc_auc": {
+            "moyenne": 0.8742,
+            "ecart_type_entre_repetitions": 0.0037
+          },
+          "pr_auc": {
+            "moyenne": 0.9027,
+            "ecart_type_entre_repetitions": 0.0032
+          },
+          "f1_macro": {
+            "moyenne": 0.8329,
+            "ecart_type_entre_repetitions": 0.0046
+          },
+          "exactitude_equilibree": {
+            "moyenne": 0.8342,
+            "ecart_type_entre_repetitions": 0.0041
+          }
+        },
+        "Foret aleatoire": {
+          "roc_auc": {
+            "moyenne": 0.8848,
+            "ecart_type_entre_repetitions": 0.0031
+          },
+          "pr_auc": {
+            "moyenne": 0.9027,
+            "ecart_type_entre_repetitions": 0.0035
+          },
+          "f1_macro": {
+            "moyenne": 0.8401,
+            "ecart_type_entre_repetitions": 0.004
+          },
+          "exactitude_equilibree": {
+            "moyenne": 0.8379,
+            "ecart_type_entre_repetitions": 0.0037
+          }
+        },
+        "SVM noyau RBF": {
+          "roc_auc": {
+            "moyenne": 0.8653,
+            "ecart_type_entre_repetitions": 0.0026
+          },
+          "pr_auc": {
+            "moyenne": 0.8761,
+            "ecart_type_entre_repetitions": 0.0044
+          },
+          "f1_macro": {
+            "moyenne": 0.8244,
+            "ecart_type_entre_repetitions": 0.0058
+          },
+          "exactitude_equilibree": {
+            "moyenne": 0.8228,
+            "ecart_type_entre_repetitions": 0.0056
+          }
+        },
+        "XGBoost": {
+          "roc_auc": {
+            "moyenne": 0.8905,
+            "ecart_type_entre_repetitions": 0.004
+          },
+          "pr_auc": {
+            "moyenne": 0.9123,
+            "ecart_type_entre_repetitions": 0.0024
+          },
+          "f1_macro": {
+            "moyenne": 0.8334,
+            "ecart_type_entre_repetitions": 0.0052
+          },
+          "exactitude_equilibree": {
+            "moyenne": 0.8334,
+            "ecart_type_entre_repetitions": 0.0048
+          }
+        }
+      }
+    }
+  },
+  "ecart_entre_regimes": {
+    "Hasard stratifie": {
+      "roc_auc_aleatoire": 0.5029,
+      "roc_auc_groupe": 0.5098,
+      "perte_absolue": -0.0069
+    },
+    "Regression logistique": {
+      "roc_auc_aleatoire": 0.9237,
+      "roc_auc_groupe": 0.8742,
+      "perte_absolue": 0.0495
+    },
+    "Foret aleatoire": {
+      "roc_auc_aleatoire": 0.9314,
+      "roc_auc_groupe": 0.8848,
+      "perte_absolue": 0.0466
+    },
+    "SVM noyau RBF": {
+      "roc_auc_aleatoire": 0.9088,
+      "roc_auc_groupe": 0.8653,
+      "perte_absolue": 0.0435
+    },
+    "XGBoost": {
+      "roc_auc_aleatoire": 0.9268,
+      "roc_auc_groupe": 0.8905,
+      "perte_absolue": 0.0363
+    }
+  },
+  "hors_clone": [
+    {
+      "clone": "ST258",
+      "n_test": 317,
+      "n_resistants_dans_le_clone": 312,
+      "n_sensibles_dans_le_clone": 5,
+      "classe_minoritaire": 5,
+      "auc_interpretable": false,
+      "part_R_dans_le_clone": 0.9842,
+      "part_R_en_apprentissage": 0.533,
+      "modeles": {
+        "Hasard stratifie": {
+          "roc_auc": 0.5644,
+          "pr_auc": 0.9862,
+          "f1_macro": 0.3638,
+          "exactitude_equilibree": 0.5644
+        },
+        "Regression logistique": {
+          "roc_auc": 0.8401,
+          "pr_auc": 0.9961,
+          "f1_macro": 0.6927,
+          "exactitude_equilibree": 0.7888
+        },
+        "Foret aleatoire": {
+          "roc_auc": 0.7458,
+          "pr_auc": 0.9916,
+          "f1_macro": 0.4936,
+          "exactitude_equilibree": 0.4952
+        },
+        "SVM noyau RBF": {
+          "roc_auc": 0.8702,
+          "pr_auc": 0.9972,
+          "f1_macro": 0.7452,
+          "exactitude_equilibree": 0.7936
+        },
+        "XGBoost": {
+          "roc_auc": 0.8958,
+          "pr_auc": 0.9982,
+          "f1_macro": 0.4879,
+          "exactitude_equilibree": 0.484
+        }
+      }
+    },
+    {
+      "clone": "ST2096",
+      "n_test": 165,
+      "n_resistants_dans_le_clone": 100,
+      "n_sensibles_dans_le_clone": 65,
+      "classe_minoritaire": 65,
+      "auc_interpretable": true,
+      "part_R_dans_le_clone": 0.6061,
+      "part_R_en_apprentissage": 0.6103,
+      "modeles": {
+        "Hasard stratifie": {
+          "roc_auc": 0.515,
+          "pr_auc": 0.6134,
+          "f1_macro": 0.515,
+          "exactitude_equilibree": 0.515
+        },
+        "Regression logistique": {
+          "roc_auc": 0.5997,
+          "pr_auc": 0.6928,
+          "f1_macro": 0.3678,
+          "exactitude_equilibree": 0.48
+        },
+        "Foret aleatoire": {
+          "roc_auc": 0.7003,
+          "pr_auc": 0.7867,
+          "f1_macro": 0.3774,
+          "exactitude_equilibree": 0.5
+        },
+        "SVM noyau RBF": {
+          "roc_auc": 0.5919,
+          "pr_auc": 0.6989,
+          "f1_macro": 0.3774,
+          "exactitude_equilibree": 0.5
+        },
+        "XGBoost": {
+          "roc_auc": 0.6176,
+          "pr_auc": 0.7426,
+          "f1_macro": 0.3903,
+          "exactitude_equilibree": 0.4804
+        }
+      }
+    },
+    {
+      "clone": "ST11",
+      "n_test": 142,
+      "n_resistants_dans_le_clone": 115,
+      "n_sensibles_dans_le_clone": 27,
+      "classe_minoritaire": 27,
+      "auc_interpretable": true,
+      "part_R_dans_le_clone": 0.8099,
+      "part_R_en_apprentissage": 0.5934,
+      "modeles": {
+        "Hasard stratifie": {
+          "roc_auc": 0.3763,
+          "pr_auc": 0.7749,
+          "f1_macro": 0.3786,
+          "exactitude_equilibree": 0.3763
+        },
+        "Regression logistique": {
+          "roc_auc": 0.8422,
+          "pr_auc": 0.9529,
+          "f1_macro": 0.7665,
+          "exactitude_equilibree": 0.7375
+        },
+        "Foret aleatoire": {
+          "roc_auc": 0.7556,
+          "pr_auc": 0.9096,
+          "f1_macro": 0.6737,
+          "exactitude_equilibree": 0.6395
+        },
+        "SVM noyau RBF": {
+          "roc_auc": 0.7147,
+          "pr_auc": 0.8661,
+          "f1_macro": 0.7862,
+          "exactitude_equilibree": 0.7364
+        },
+        "XGBoost": {
+          "roc_auc": 0.7256,
+          "pr_auc": 0.9002,
+          "f1_macro": 0.8117,
+          "exactitude_equilibree": 0.7691
+        }
+      }
+    },
+    {
+      "clone": "ST147",
+      "n_test": 107,
+      "n_resistants_dans_le_clone": 93,
+      "n_sensibles_dans_le_clone": 14,
+      "classe_minoritaire": 14,
+      "auc_interpretable": false,
+      "part_R_dans_le_clone": 0.8692,
+      "part_R_en_apprentissage": 0.5941,
+      "modeles": {
+        "Hasard stratifie": {
+          "roc_auc": 0.4224,
+          "pr_auc": 0.8521,
+          "f1_macro": 0.4033,
+          "exactitude_equilibree": 0.4224
+        },
+        "Regression logistique": {
+          "roc_auc": 0.8068,
+          "pr_auc": 0.9581,
+          "f1_macro": 0.7407,
+          "exactitude_equilibree": 0.7481
+        },
+        "Foret aleatoire": {
+          "roc_auc": 0.9228,
+          "pr_auc": 0.9883,
+          "f1_macro": 0.7467,
+          "exactitude_equilibree": 0.7035
+        },
+        "SVM noyau RBF": {
+          "roc_auc": 0.7984,
+          "pr_auc": 0.9442,
+          "f1_macro": 0.7184,
+          "exactitude_equilibree": 0.6928
+        },
+        "XGBoost": {
+          "roc_auc": 0.8998,
+          "pr_auc": 0.983,
+          "f1_macro": 0.7286,
+          "exactitude_equilibree": 0.7427
+        }
+      }
+    }
+  ]
+}

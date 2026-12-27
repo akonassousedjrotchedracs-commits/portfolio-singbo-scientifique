@@ -14,23 +14,24 @@ Inspecteur d’actions sanitaires en analyse biomédicale (IAS/ABM) au laboratoi
 | 02 | [Épidémiologie génomique des carbapénémases NDM et OXA-48-like](project_08_carbapenemases/README.md) | 747 séquences du NCBI et 955 enregistrements génomiques longs : diversité allélique, contexte génétique, biais de représentativité. |
 | 03 | [Mémoire : biomarqueurs inflammatoires et dysfonctionnement prostatique](project_05_memoire_soutenance_prostate/README.md) | 81 patients, PSA, CRP et NFS ; note 17,67/20. |
 | 04 | [Santé publique au Bénin, 2000–2024](project_06_sante_publique/README.md) | Paludisme, mortalité des moins de cinq ans et couverture vaccinale sur données OMS, UNICEF et Banque mondiale. |
+| 05 | [Prédire la résistance aux carbapénèmes depuis le génotype](project_11_ai_amr_intelligence/README.md) | 2 498 génomes de *Klebsiella pneumoniae* et leurs antibiogrammes de laboratoire (BV-BRC) : apprentissage automatique, représentations ESM-2, modèle génératif et interprétabilité, sous un découpage groupé par lignée clonale. |
 
 ### Démonstrations techniques et méthodologiques — données synthétiques
 
 | | Projet | En bref |
 |---|---|---|
-| 05 | [Microbiologie clinique et antibiogramme](project_01_antimicrobial_resistance/README.md) | Chaîne traçable du résultat S/I/R à la proportion de résistance. |
-| 06 | [Contrôle qualité de séquences](project_02_bacterial_sequence/README.md) | FASTA/FASTQ : contenu GC, bases ambiguës, scores Phred. |
-| 07 | [SQL et pipeline ETL](project_03_sql_advanced/README.md) | Chargement SQLite, journal d’anomalies, traçabilité. |
-| 08 | [Proportions et intervalles de Wilson](project_04_advanced_biomedical_analysis/README.md) | Incertitude autour d’une proportion de résistance. |
+| 06 | [Microbiologie clinique et antibiogramme](project_01_antimicrobial_resistance/README.md) | Chaîne traçable du résultat S/I/R à la proportion de résistance. |
+| 07 | [Contrôle qualité de séquences](project_02_bacterial_sequence/README.md) | FASTA/FASTQ : contenu GC, bases ambiguës, scores Phred. |
+| 08 | [SQL et pipeline ETL](project_03_sql_advanced/README.md) | Chargement SQLite, journal d’anomalies, traçabilité. |
+| 09 | [Proportions et intervalles de Wilson](project_04_advanced_biomedical_analysis/README.md) | Incertitude autour d’une proportion de résistance. |
 
-Les projets 05 à 08 utilisent uniquement des données synthétiques : ils ne représentent ni des patients ni l’activité du CHU-MEL. Le mémoire n’est présenté que sous forme de résultats agrégés.
+Les projets 06 à 09 utilisent uniquement des données synthétiques : ils ne représentent ni des patients ni l’activité du CHU-MEL. Le mémoire n’est présenté que sous forme de résultats agrégés.
 
 ## Reproduire
 
 ```bash
 pip install matplotlib numpy
-python tools/make_figures.py                         # figures des projets 03 et 05 à 08
+python tools/make_figures.py                         # figures des projets 03 et 06 à 09
 python project_06_sante_publique/scripts/analyse.py  # projet 04
 python -m unittest discover tests                    # tests automatisés
 ```

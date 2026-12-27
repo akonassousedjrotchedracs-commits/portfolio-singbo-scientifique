@@ -4,7 +4,7 @@
 
 This document summarizes the methods and outputs included in the public project folders. Reproduction scripts are included and use the Python standard library, except for projects 01 and 02, which require the external phylogenetics tools named on their pages.
 
-The projects fall into two sets that must not be conflated. **Projects 05 to 08 use synthetic fixtures**: their results are computational outputs on a fixture, not clinical prevalence estimates or surveillance findings. **Projects 01 to 04 use real data**: aggregate results from a defended thesis (05), public indicators from international organisations (06), an ongoing research collaboration with no published result (07), public sequence repositories (08), public regulatory documents (09).
+The projects fall into two sets that must not be conflated. **Projects 06 to 09 use synthetic fixtures**: their results are computational outputs on a fixture, not clinical prevalence estimates or surveillance findings. **Projects 01 to 05 use real data**: an ongoing research collaboration with no published result (01), public sequence repositories (02), aggregate results from a defended thesis (03), public indicators from international organisations (04), laboratory susceptibility results and gene content from BV-BRC (05).
 
 ## Project 01 — Evolutionary genomics of manganese transporters
 
@@ -60,7 +60,19 @@ The projects fall into two sets that must not be conflated. **Projects 05 to 08 
 
 **Interpretation.** Two cautions govern how these series may be read. Vaccination coverage is a modelled estimate reconciling administrative data and population surveys, not a count of vaccinated children: a year-on-year change may reflect a revision of sources or of the model as much as a real change. The gap between DTP3 and measles coverage is a descriptive signal aggregated at national level; it follows no child from one dose to the next and therefore measures no individual drop-out from the vaccination schedule. The analysis is descriptive and ecological; it establishes no causality, and no series carries an uncertainty interval in the interface queried.
 
-## Project 05 — Antimicrobial resistance
+## Project 05 — Predicting carbapenem resistance from genotype
+
+**Question.** To what extent does a *Klebsiella pneumoniae* genome's resistance gene content allow its carbapenem phenotype to be predicted, and what share of the observed performance disappears when the evaluation forbids one clonal lineage from appearing in both training and test sets?
+
+**Nature of the data.** Real public data. BV-BRC, queried on 27 December 2026: 21,629 susceptibility measurements across 9,099 genomes, restricted to those whose declared provenance is a laboratory method, excluding minimum inhibitory concentrations predicted by a computational model. After documented exclusions, 2,498 genomes are analysed, spread over 466 MLST sequence types and described by 120 resistance genes. SHA-256 digests of the downloaded files are published in `data/sources.json`.
+
+**Method.** Five models on gene-presence features — stratified chance control, logistic regression, random forest, RBF-kernel SVM, gradient boosting — each evaluated twice on the same genomes: stratified five-fold cross-validation with random folds, then under a group constraint forbidding an MLST type from appearing on both sides. A third protocol trains on every lineage but one and tests on that lineage alone. Two further models are trained on ESM-2 representations. A variational autoencoder models the distribution of those representations. Interpretation rests on Shapley values, permutation importance, calibration and error analysis by genotype.
+
+**Results.** Under the random split, 87.0 % of test genomes belong to an MLST type already seen in training, and gradient boosting reaches 0.9697 area under the ROC curve for meropenem. Under the grouped split that overlap falls to 0.0 % and the measure to 0.9476; the loss ranges from 0.011 to 0.036 depending on the antibiotic. The collapse occurs under the third protocol: 0.4837 on ST2096 for meropenem, against 0.8904 on ST15 for ertapenem. ESM-2 representations add nothing across the whole dataset but gain 0.079 on the subset carrying `blaOXA`, where the gene name conflates OXA-48 and OXA-1. The Brier score is 0.0747 against 0.2467 for the base rate. The variational autoencoder does not copy its training set, but its samples fall 3.6 times further away than two neighbouring real proteins.
+
+**Interpretation.** Overestimation from a random split is real and systematic, but small: the link between carbapenemase carriage and resistance crosses clone boundaries. What does not cross them is discrimination within a lineage, where gene content is nearly constant while the phenotype varies. The analysed set holds 55.7 % resistant strains against 38.6 % among those excluded for lack of annotation: no prevalence can be drawn from it. The generative component documents a failure, attributable to the ratio of 447 examples to 1,280 dimensions rather than to the architecture. No amino acid sequence is produced and no directed optimisation is performed.
+
+## Project 06 — Antimicrobial resistance
 
 **Question.** How can descriptive summaries be calculated by organism and antibiotic while retaining S, I and R separately?
 
@@ -72,7 +84,7 @@ The projects fall into two sets that must not be conflated. **Projects 05 to 08 
 
 **Interpretation.** The script demonstrates aggregation and preservation of S/I/R. It cannot establish prevalence without a sampling design or harmonize undocumented breakpoint standards. Categories must match the original laboratory method and interpretive standard.
 
-## Project 06 — Sequence quality control
+## Project 07 — Sequence quality control
 
 **Tools.** Python 3 standard library, FASTA, FASTQ, CSV, JSON and SVG. The delivered scripts do not import Biopython or pandas.
 
@@ -82,7 +94,7 @@ The projects fall into two sets that must not be conflated. **Projects 05 to 08 
 
 **Interpretation.** QC identifies a sequence with a notable fraction of ambiguous symbols and checks metric generation. The ORF scan is intentionally simple; it is not annotation, does not scan the reverse strand and cannot identify taxonomy or infer resistance.
 
-## Project 07 — SQL and ETL
+## Project 08 — SQL and ETL
 
 **Tools.** Python 3 standard library, `sqlite3`, SQL, JSON and SHA-256 input fingerprint. The script does not depend on pandas.
 
@@ -92,7 +104,7 @@ The projects fall into two sets that must not be conflated. **Projects 05 to 08 
 
 **Interpretation.** A hash identifies the file used in a run but does not certify biological provenance. SQLite was the tested engine; migration to PostgreSQL, MySQL or DuckDB would require adaptation and a new test run. A DuckDB dependency in `requirements.txt` does not mean the verified loader used DuckDB: the execution output states SQLite.
 
-## Project 08 — Proportions and Wilson intervals
+## Project 09 — Proportions and Wilson intervals
 
 **Tools.** Python standard library, the Wilson formula implemented in the script, CSV/JSON and directly generated SVG.
 
@@ -104,7 +116,7 @@ The projects fall into two sets that must not be conflated. **Projects 05 to 08 
 
 ## Public repository artefacts
 
-The scripts, tables, figures and manifests linked from the project pages are included in this repository. The synthetic fixtures of projects 05 to 08 are neither CHU-MEL data nor patient records. No page in the portfolio carries data originating from CHU-MEL.
+The scripts, tables, figures and manifests linked from the project pages are included in this repository. The synthetic fixtures of projects 06 to 09 are neither CHU-MEL data nor patient records. No page in the portfolio carries data originating from CHU-MEL.
 
 ## Checks required before analysing real data
 

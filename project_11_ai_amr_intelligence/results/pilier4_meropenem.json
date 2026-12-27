@@ -1,0 +1,346 @@
+{
+  "calcule_utc": "2026-12-27T10:06:07+00:00",
+  "cible": "meropenem",
+  "regime": "groupe par type MLST",
+  "n_genomes": 2392,
+  "shap_top20": [
+    {
+      "gene": "blaKPC",
+      "shap_moyen_absolu": 1.75217,
+      "presence_pct": 28.8
+    },
+    {
+      "gene": "parC",
+      "shap_moyen_absolu": 0.44075,
+      "presence_pct": 49.3
+    },
+    {
+      "gene": "gyrA",
+      "shap_moyen_absolu": 0.38511,
+      "presence_pct": 50.3
+    },
+    {
+      "gene": "bepF",
+      "shap_moyen_absolu": 0.36822,
+      "presence_pct": 12.5
+    },
+    {
+      "gene": "blaOXA",
+      "shap_moyen_absolu": 0.36779,
+      "presence_pct": 40.3
+    },
+    {
+      "gene": "ompK36",
+      "shap_moyen_absolu": 0.3526,
+      "presence_pct": 25.6
+    },
+    {
+      "gene": "blaNDM",
+      "shap_moyen_absolu": 0.29753,
+      "presence_pct": 11.1
+    },
+    {
+      "gene": "blaCTX-M",
+      "shap_moyen_absolu": 0.2464,
+      "presence_pct": 38.1
+    },
+    {
+      "gene": "tet(A)",
+      "shap_moyen_absolu": 0.23792,
+      "presence_pct": 15.1
+    },
+    {
+      "gene": "sul1",
+      "shap_moyen_absolu": 0.1717,
+      "presence_pct": 41.6
+    },
+    {
+      "gene": "ble",
+      "shap_moyen_absolu": 0.16324,
+      "presence_pct": 11.2
+    },
+    {
+      "gene": "aac(6')-Ib-cr",
+      "shap_moyen_absolu": 0.15951,
+      "presence_pct": 27.6
+    },
+    {
+      "gene": "blaTEM",
+      "shap_moyen_absolu": 0.15625,
+      "presence_pct": 43.3
+    },
+    {
+      "gene": "blaSHV",
+      "shap_moyen_absolu": 0.15194,
+      "presence_pct": 80.4
+    },
+    {
+      "gene": "aph(3'')-Ib",
+      "shap_moyen_absolu": 0.14339,
+      "presence_pct": 27.7
+    },
+    {
+      "gene": "armA",
+      "shap_moyen_absolu": 0.12589,
+      "presence_pct": 11.3
+    },
+    {
+      "gene": "sat2",
+      "shap_moyen_absolu": 0.12377,
+      "presence_pct": 10.4
+    },
+    {
+      "gene": "aac(6')-Ib",
+      "shap_moyen_absolu": 0.11826,
+      "presence_pct": 21.5
+    },
+    {
+      "gene": "qnrB",
+      "shap_moyen_absolu": 0.1159,
+      "presence_pct": 18.4
+    },
+    {
+      "gene": "aac(3)-IId",
+      "shap_moyen_absolu": 0.10172,
+      "presence_pct": 3.8
+    }
+  ],
+  "permutation_top20": [
+    {
+      "gene": "blaKPC",
+      "perte_roc_auc": 0.31315,
+      "ecart_type": 0.01894
+    },
+    {
+      "gene": "oqxA",
+      "perte_roc_auc": 0.00161,
+      "ecart_type": 0.00091
+    },
+    {
+      "gene": "aac(6')-Ib",
+      "perte_roc_auc": 0.00129,
+      "ecart_type": 0.00103
+    },
+    {
+      "gene": "armA",
+      "perte_roc_auc": 0.00114,
+      "ecart_type": 1e-05
+    },
+    {
+      "gene": "bepF",
+      "perte_roc_auc": 0.00108,
+      "ecart_type": 0.00195
+    },
+    {
+      "gene": "blaCTX-M",
+      "perte_roc_auc": 0.00104,
+      "ecart_type": 0.00106
+    },
+    {
+      "gene": "cat",
+      "perte_roc_auc": 0.00098,
+      "ecart_type": 0.00083
+    },
+    {
+      "gene": "blaSHV",
+      "perte_roc_auc": 0.00097,
+      "ecart_type": 0.0006
+    },
+    {
+      "gene": "ompK36",
+      "perte_roc_auc": 0.00092,
+      "ecart_type": 0.00132
+    },
+    {
+      "gene": "blaTEM",
+      "perte_roc_auc": 0.0009,
+      "ecart_type": 0.00171
+    },
+    {
+      "gene": "dfrA27",
+      "perte_roc_auc": 0.00069,
+      "ecart_type": 0.0001
+    },
+    {
+      "gene": "catB3",
+      "perte_roc_auc": 0.00062,
+      "ecart_type": 0.00018
+    },
+    {
+      "gene": "aac(3)-IIe",
+      "perte_roc_auc": 0.00048,
+      "ecart_type": 0.00024
+    },
+    {
+      "gene": "floR",
+      "perte_roc_auc": 0.00047,
+      "ecart_type": 0.00011
+    },
+    {
+      "gene": "aadA",
+      "perte_roc_auc": 0.00041,
+      "ecart_type": 0.00015
+    },
+    {
+      "gene": "erm(B)",
+      "perte_roc_auc": 0.00031,
+      "ecart_type": 0.00063
+    },
+    {
+      "gene": "ompK35",
+      "perte_roc_auc": 0.00016,
+      "ecart_type": 0.0003
+    },
+    {
+      "gene": "catA2",
+      "perte_roc_auc": 0.00013,
+      "ecart_type": 6e-05
+    },
+    {
+      "gene": "pipB2",
+      "perte_roc_auc": 0.00012,
+      "ecart_type": 0.00026
+    },
+    {
+      "gene": "fosA",
+      "perte_roc_auc": 0.00011,
+      "ecart_type": 3e-05
+    }
+  ],
+  "rang_des_carbapenemases": {
+    "blaKPC": 1,
+    "blaNDM": 7,
+    "blaVIM": 110,
+    "blaOXA": 5
+  },
+  "calibration": {
+    "brier": 0.0747,
+    "brier_du_taux_de_base": 0.24672,
+    "courbe": [
+      {
+        "proba_moyenne_predite": 0.0015,
+        "part_observee_de_resistants": 0.0041
+      },
+      {
+        "proba_moyenne_predite": 0.0171,
+        "part_observee_de_resistants": 0.0484
+      },
+      {
+        "proba_moyenne_predite": 0.0321,
+        "part_observee_de_resistants": 0.0352
+      },
+      {
+        "proba_moyenne_predite": 0.1076,
+        "part_observee_de_resistants": 0.218
+      },
+      {
+        "proba_moyenne_predite": 0.5789,
+        "part_observee_de_resistants": 0.6481
+      },
+      {
+        "proba_moyenne_predite": 0.8584,
+        "part_observee_de_resistants": 0.8325
+      },
+      {
+        "proba_moyenne_predite": 0.97,
+        "part_observee_de_resistants": 0.9585
+      },
+      {
+        "proba_moyenne_predite": 0.9911,
+        "part_observee_de_resistants": 0.9482
+      },
+      {
+        "proba_moyenne_predite": 0.9963,
+        "part_observee_de_resistants": 0.9779
+      },
+      {
+        "proba_moyenne_predite": 0.9988,
+        "part_observee_de_resistants": 0.9623
+      }
+    ]
+  },
+  "matrice_de_confusion": {
+    "vrais_sensibles": 929,
+    "faux_resistants": 130,
+    "faux_sensibles": 99,
+    "vrais_resistants": 1234
+  },
+  "erreurs_par_genotype": {
+    "faux_sensibles": {
+      "n": 99,
+      "portant_une_carbapenemase_annotee": 54,
+      "part_pct": 54.5,
+      "clones_les_plus_representes": [
+        [
+          "ST2096",
+          11
+        ],
+        [
+          "ST15",
+          9
+        ],
+        [
+          "ST147",
+          8
+        ]
+      ]
+    },
+    "faux_resistants": {
+      "n": 130,
+      "portant_une_carbapenemase_annotee": 121,
+      "part_pct": 93.1,
+      "clones_les_plus_representes": [
+        [
+          "ST2096",
+          21
+        ],
+        [
+          "ST307",
+          20
+        ],
+        [
+          "ST11",
+          19
+        ]
+      ]
+    },
+    "vrais_resistants": {
+      "n": 1234,
+      "portant_une_carbapenemase_annotee": 1198,
+      "part_pct": 97.1,
+      "clones_les_plus_representes": [
+        [
+          "ST258",
+          315
+        ],
+        [
+          "ST2096",
+          180
+        ],
+        [
+          "ST11",
+          127
+        ]
+      ]
+    },
+    "vrais_sensibles": {
+      "n": 929,
+      "portant_une_carbapenemase_annotee": 49,
+      "part_pct": 5.3,
+      "clones_les_plus_representes": [
+        [
+          "ST11",
+          32
+        ],
+        [
+          "ST17",
+          28
+        ],
+        [
+          "ST15",
+          27
+        ]
+      ]
+    }
+  }
+}

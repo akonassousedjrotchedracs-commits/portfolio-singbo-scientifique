@@ -1,0 +1,64 @@
+{
+  "construit_utc": "2026-12-27T09:19:11+00:00",
+  "entrees": {
+    "mesures": 21629,
+    "genomes": 9099,
+    "lignes_genes": 102058
+  },
+  "exclusions": {
+    "mesures_discordantes": 1,
+    "lignes_gene_sans_nom": 40536,
+    "genomes_deprecies": 1,
+    "genomes_sans_mlst": 162,
+    "genomes_sans_gene_annote": 3923
+  },
+  "genomes_retenus": 2498,
+  "genes_distincts_observes": 221,
+  "genes_retenus_seuil_10": 120,
+  "phenotypes": {
+    "meropenem": {
+      "Resistant": 1333,
+      "Susceptible": 1059,
+      "absent": 38,
+      "Intermediate": 68
+    },
+    "imipenem": {
+      "Intermediate": 87,
+      "Resistant": 1135,
+      "Susceptible": 726,
+      "absent": 550
+    },
+    "ertapenem": {
+      "absent": 713,
+      "Susceptible": 917,
+      "Resistant": 849,
+      "Intermediate": 19
+    },
+    "doripenem": {
+      "absent": 1707,
+      "Resistant": 390,
+      "Intermediate": 28,
+      "Susceptible": 373
+    }
+  },
+  "mlst_types_distincts": 466,
+  "biais_d_exclusion": {
+    "retenus": {
+      "genomes": 2498,
+      "meropenem_R": 1333,
+      "meropenem_S": 1059,
+      "part_R_pct": 55.7
+    },
+    "ecartes_sans_gene_ndaro": {
+      "genomes": 4002,
+      "meropenem_R": 1399,
+      "meropenem_S": 2230,
+      "part_R_pct": 38.6
+    }
+  },
+  "mesures_sans_interpretation_SIR": {
+    "nombre": 6939,
+    "part_pct": 32.1,
+    "toutes_avec_valeur_de_mesure": true
+  }
+}
