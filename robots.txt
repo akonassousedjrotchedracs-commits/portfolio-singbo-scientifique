@@ -1,0 +1,7 @@
+# Portfolio scientifique — Akonassou Sèdjro Tchédrac Singbo
+# Tout le site est destiné à la lecture publique et à l'indexation.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/sitemap.xml

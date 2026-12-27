@@ -282,6 +282,40 @@ class NeufProjetsTests(unittest.TestCase):
             self.assertIn(f"{dossier}/index.html", chemins, f"{dossier} absent du sitemap")
         self.assertNotIn(PROJET_RETIRE, " ".join(chemins))
 
+    def test_10b_robots_txt_designe_le_sitemap_reellement_servi(self):
+        """L'adresse annoncee dans robots.txt doit etre celle du sitemap.
+
+        robots.txt n'est lu par les robots qu'a la racine du domaine. Sur
+        github.io, cette racine appartient a un depot « utilisateur » distinct,
+        que ce projet ne controle pas : le fichier publie ici reste donc inerte
+        tant que le site n'est pas servi sur un domaine propre. Il est conserve
+        parce qu'il deviendrait actif a ce moment-la, et le test garantit qu'il
+        ne pointera pas alors vers une adresse morte.
+        """
+        chemin = ROOT / "robots.txt"
+        self.assertTrue(chemin.is_file(), "robots.txt absent")
+        texte = chemin.read_text(encoding="utf-8")
+
+        self.assertNotIn("Disallow: /", texte,
+                         "robots.txt interdit l'exploration du site")
+
+        annoncees = re.findall(r"(?mi)^\s*Sitemap:\s*(\S+)", texte)
+        self.assertEqual(len(annoncees), 1,
+                         f"{len(annoncees)} ligne(s) Sitemap au lieu d'une")
+        annoncee = annoncees[0]
+
+        # L'adresse annoncee doit correspondre au prefixe que portent les URL
+        # du sitemap lui-meme : si la base change, les deux doivent changer
+        # ensemble, sinon le test echoue.
+        arbre = ET.parse(ROOT / "sitemap.xml")
+        ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+        premiere = arbre.getroot().find("s:url/s:loc", ns).text
+        base = premiere.split("portfolio-singbo-scientifique/")[0] + \
+            "portfolio-singbo-scientifique/"
+        self.assertEqual(annoncee, base + "sitemap.xml",
+                         f"robots.txt annonce {annoncee}, or les URL du "
+                         f"sitemap sont sous {base}")
+
     def test_11_generations_de_resultats_identifiees(self):
         index = ROOT / "project_08_carbapenemases/results/README.md"
         self.assertTrue(index.is_file(), "l'index de statut des résultats est absent")
