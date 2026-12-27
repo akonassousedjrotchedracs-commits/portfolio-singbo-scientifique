@@ -274,7 +274,9 @@ class NeufProjetsTests(unittest.TestCase):
         for url in urls:
             loc = url.find("s:loc", ns).text
             self.assertIsNotNone(url.find("s:lastmod", ns), f"lastmod absent pour {loc}")
-            reste = urlparse(loc).path.split("portfolio-singbo-scientifique/", 1)[-1]
+            # Chemin relatif a la racine du site, quel que soit l'endroit ou
+            # le site est publie (racine du domaine ou sous-dossier).
+            reste = urlparse(loc).path.lstrip("/")
             fichier = reste if reste.endswith(".html") else (reste + "index.html" if reste else "index.html")
             self.assertTrue((ROOT / fichier).is_file(), f"cible absente du dépôt : {fichier}")
             chemins.append(fichier)
@@ -309,9 +311,12 @@ class NeufProjetsTests(unittest.TestCase):
         # ensemble, sinon le test echoue.
         arbre = ET.parse(ROOT / "sitemap.xml")
         ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
-        premiere = arbre.getroot().find("s:url/s:loc", ns).text
-        base = premiere.split("portfolio-singbo-scientifique/")[0] + \
-            "portfolio-singbo-scientifique/"
+        # La premiere entree du sitemap est l'accueil : son adresse est la
+        # base du site, sans supposer d'ou il est servi.
+        base = arbre.getroot().find("s:url/s:loc", ns).text
+        self.assertTrue(base.endswith("/"),
+                        f"la premiere entree du sitemap devrait etre "
+                        f"l'accueil, or elle vaut {base}")
         self.assertEqual(annoncee, base + "sitemap.xml",
                          f"robots.txt annonce {annoncee}, or les URL du "
                          f"sitemap sont sous {base}")

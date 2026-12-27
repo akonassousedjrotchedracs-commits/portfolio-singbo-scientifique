@@ -1,6 +1,6 @@
 # Akonassou Sèdjro Tchédrac Singbo · Portfolio scientifique
 
-**🌐 Site : [akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique](https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/)**
+**🌐 Site : [akonassousedjrotchedracs-commits.github.io](https://akonassousedjrotchedracs-commits.github.io/)**
 
 Inspecteur d’actions sanitaires en analyse biomédicale (IAS/ABM) au laboratoire du CHU de la Mère et de l’Enfant-Lagune (CHU-MEL), Cotonou, Bénin. Recherche in silico en génomique bactérienne avec une équipe de l’INRS (Québec). Licence en Biotechnologie médicale (2021–2024), ENSBBA–UNSTIM, Dassa-Zoumè, Bénin.
 

@@ -2,7 +2,7 @@
 
 2 498 génomes de *Klebsiella pneumoniae* rattachés à des antibiogrammes **mesurés en laboratoire**, et non prédits par un autre modèle. Quatre familles de modèles, des représentations issues d'un modèle de langage protéique, un modèle génératif et une analyse d'interprétabilité, évalués sous deux découpages : l'un aléatoire, l'autre interdisant qu'une lignée clonale se retrouve des deux côtés.
 
-**Page du projet :** <https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/project_11_ai_amr_intelligence/>
+**Page du projet :** <https://akonassousedjrotchedracs-commits.github.io/project_11_ai_amr_intelligence/>
 
 ## Contexte
 

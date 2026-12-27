@@ -2,7 +2,7 @@
 
 747 séquences téléchargées depuis le NCBI et 955 enregistrements génomiques longs portant les mêmes allèles. Trois axes : la diversité allélique, nommée par identité exacte au catalogue de référence du NCBI et reconstruite par maximum de vraisemblance sur la protéine puis sur l'ADN ; le contexte génétique, du réplicon porteur aux éléments mobiles qui flanquent le gène ; et la représentativité des dépôts, mesurée par région et corrigée de la redondance des envois.
 
-**Page du projet :** <https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/project_08_carbapenemases/>
+**Page du projet :** <https://akonassousedjrotchedracs-commits.github.io/project_08_carbapenemases/>
 
 ## Contexte clinique
 

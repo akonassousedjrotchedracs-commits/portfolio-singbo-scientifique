@@ -2,7 +2,7 @@
 
 **Collaboration de recherche en cours, à distance, avec une équipe de l'Institut national de la recherche scientifique (INRS, Québec), depuis novembre 2026.**
 
-**Fiche du projet :** <https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/project_07_genomique_evolutive/>
+**Fiche du projet :** <https://akonassousedjrotchedracs-commits.github.io/project_07_genomique_evolutive/>
 
 ## Statut de ces travaux
 

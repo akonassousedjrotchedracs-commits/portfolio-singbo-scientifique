@@ -3,7 +3,7 @@
 *Allelic diversity, genetic context and representativeness of public sequence
 data.*
 
-**Page:** <https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/project_08_carbapenemases/>
+**Page:** <https://akonassousedjrotchedracs-commits.github.io/project_08_carbapenemases/>
 
 ## Question
 

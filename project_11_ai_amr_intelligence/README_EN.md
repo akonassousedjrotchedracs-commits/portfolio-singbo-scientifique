@@ -2,7 +2,7 @@
 
 2,498 *Klebsiella pneumoniae* genomes linked to susceptibility results **measured in a laboratory**, not predicted by another model. Four model families, representations from a protein language model, a generative model and an interpretability analysis, evaluated under two splits: one random, the other forbidding a clonal lineage from appearing on both sides.
 
-**Project page:** <https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/project_11_ai_amr_intelligence/>
+**Project page:** <https://akonassousedjrotchedracs-commits.github.io/project_11_ai_amr_intelligence/>
 
 ## Context
 

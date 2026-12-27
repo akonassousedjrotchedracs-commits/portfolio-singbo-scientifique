@@ -4,7 +4,7 @@ Descriptive analysis of four public indicators — malaria incidence, under-five
 mortality, DTP3 coverage and measles coverage — for Benin, four neighbouring
 countries and Sub-Saharan Africa.
 
-**Page:** <https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/project_06_sante_publique/>
+**Page:** <https://akonassousedjrotchedracs-commits.github.io/project_06_sante_publique/>
 
 ## Data
 

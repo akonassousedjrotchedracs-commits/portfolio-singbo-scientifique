@@ -3,7 +3,7 @@
 Ongoing research collaboration with a team at the Institut national de la
 recherche scientifique (INRS), Québec, Canada.
 
-**Page:** <https://akonassousedjrotchedracs-commits.github.io/portfolio-singbo-scientifique/project_07_genomique_evolutive/>
+**Page:** <https://akonassousedjrotchedracs-commits.github.io/project_07_genomique_evolutive/>
 
 ## Status of this page
 
